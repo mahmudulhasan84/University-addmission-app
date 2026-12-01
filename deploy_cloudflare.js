@@ -62,9 +62,10 @@ if (match) {
       fs.writeFileSync(appJsPath, updated, 'utf8');
       console.log(`✅ Updated defaultBaseUrl in js/app.js -> ${deployedUrl}`);
       buildDist();
-      if (rebuildApk) {
-        execSync('node bundle.js', { cwd: rootDir, stdio: 'inherit' });
-      }
     }
   }
+}
+
+if (rebuildApk) {
+  execSync('node bundle.js', { cwd: rootDir, stdio: 'inherit' });
 }
