@@ -3595,7 +3595,7 @@ button, input, select, textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.4s ease;
+  transition: opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.15s ease;
 }
 
 .app-splash-screen.fade-out {
@@ -3610,7 +3610,7 @@ button, input, select, textarea {
   align-items: center;
   text-align: center;
   padding: 24px;
-  animation: splashContentFadeIn 0.5s ease-out;
+  animation: splashContentFadeIn 0.15s ease-out;
 }
 
 @keyframes splashContentFadeIn {

@@ -708,8 +708,9 @@ const App = (() => {
     checkServerConnection();
     setupPWA();
     setupServiceWorkerUpdate();
-    restoreSavedOtaBundle().then(() => {
+    const bootReadyPromise = restoreSavedOtaBundle().then((restored) => {
       checkForOtaUpdate(false);
+      return restored;
     });
     
     // Restore latest exam review from vault history if available
@@ -734,13 +735,13 @@ const App = (() => {
       }
     } catch (e) {}
 
-    setupStartupFlow();
+    setupStartupFlow(bootReadyPromise);
   }
 
   // ========================================================================
   // STARTUP FLOW: ANIMATED DU LOGO SPINNER SPLASH & PURE LOGIN GATE
   // ========================================================================
-  function setupStartupFlow() {
+  function setupStartupFlow(bootPromise) {
     // Check existing authentication
     const savedUserStr = (typeof localStorage !== 'undefined') ? localStorage.getItem('du_auth_user') : null;
     let currentUser = null;
@@ -758,30 +759,28 @@ const App = (() => {
     }
 
     const splash = DOM.appSplashScreen || document.getElementById("appSplashScreen");
-    const loginGate = DOM.appLoginGate || document.getElementById("appLoginGate");
-
-    if (splash) {
-      // Let animated DU logo spinner rotate smoothly on entrance
-      setTimeout(() => {
-        splash.classList.add("fade-out");
-        setTimeout(() => {
-          splash.style.display = "none";
-          state.ota.splashDone = true;
-          // If user is not yet logged in, show pure login gate
-          if (!state.auth.user) {
-            showLoginGate();
-          } else {
-            maybePresentPendingOtaModal();
-          }
-        }, 400);
-      }, 1200);
-    } else {
+    const finishStartup = () => {
       state.ota.splashDone = true;
       if (!state.auth.user) {
         showLoginGate();
       } else {
         maybePresentPendingOtaModal();
       }
+    };
+
+    if (splash) {
+      // Brief ~160ms spin flash; stays spinning only if initial bootPromise is still loading
+      const minSpinFlash = new Promise((resolve) => setTimeout(resolve, 160));
+      const bootReady = Promise.resolve(bootPromise).catch(() => {});
+      Promise.all([bootReady, minSpinFlash]).then(() => {
+        splash.classList.add("fade-out");
+        setTimeout(() => {
+          splash.style.display = "none";
+          finishStartup();
+        }, 150);
+      });
+    } else {
+      finishStartup();
     }
   }
 

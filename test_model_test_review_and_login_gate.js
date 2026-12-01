@@ -17,11 +17,15 @@ console.log("\n--- TEST 1: Animated DU Logo Spinner Splash Screen ---");
 assert(indexHtml.includes('id="appSplashScreen"'), "index.html contains #appSplashScreen");
 assert(indexHtml.includes('class="splash-spinner-ring"'), "index.html contains .splash-spinner-ring");
 assert(indexHtml.includes('<div class="splash-logo-badge">DU</div>'), "index.html contains DU splash logo badge");
+assert(!indexHtml.includes('splash-brand-title'), "index.html splash has NO brand title text below logo");
+assert(!indexHtml.includes('splash-brand-subtitle'), "index.html splash has NO subtitle text below logo");
+assert(!indexHtml.includes('splash-loading-indicator'), "index.html splash has NO loading indicator text below logo");
 assert(styleCss.includes('.app-splash-screen'), "style.css contains .app-splash-screen");
 assert(styleCss.includes('duSpinnerRotate'), "style.css defines duSpinnerRotate keyframe animation");
 assert(styleCss.includes('duLogoPulse'), "style.css defines duLogoPulse keyframe animation");
 assert(appJs.includes('setupStartupFlow'), "app.js defines setupStartupFlow()");
-console.log("  ✅ PASS: Startup Animated DU Logo Spinner Splash is fully integrated with keyframe animations!");
+assert(!appJs.includes('}, 1200);'), "app.js has NO artificial 1200ms splash delay");
+console.log("  ✅ PASS: Startup Animated DU Logo Spinner Splash is logo-only, instantaneous, and integrated with keyframe animations!");
 
 // 2. Verify Pure Name & Phone Direct Login Gate
 console.log("\n--- TEST 2: Pure Name & Phone Direct Login Gate ---");
