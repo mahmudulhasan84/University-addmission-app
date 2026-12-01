@@ -37,29 +37,29 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 1: Education and Life",
           "formula": "The Parrot's Tale, Civic Engagement & Academic Values",
-          "explanation": "Reading comprehension on Rabindranath's The Parrot's Tale, education systems, humanistic values and civil rights.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "রবীন্দ্রনাথ ঠাকুরের The Parrot's Tale (তোতাকাহিনী), শিক্ষাব্যবস্থা, মানবিক মূল্যবোধ এবং নাগরিক দায়িত্ববোধ (Civic Engagement) নিয়ে Reading Comprehension ও Contextual Vocabulary অনুশীলন।",
+          "example": "The university faculty (শিক্ষকমণ্ডলী) vs mental faculty (মানসিক ক্ষমতা) — প্রসঙ্গ অনুযায়ী অর্থ পরিবর্তন হয়।"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Pedagogy / Indoctrinate",
+          "meaning": "শিক্ষণবিজ্ঞান / কোনো মতবাদ বিনা প্রশ্নে গেঁথে দেওয়া",
+          "example": "True education encourages critical thinking rather than trying to indoctrinate students. (প্রকৃত শিক্ষা মুখস্থ বা অন্ধ অনুকরণের বদলে চিন্তাশক্তি বাড়ায়)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Sentence Transformation এবং Preposition Collocation-এর সাধারণ ফাঁদ এড়িয়ে চলো — যেমন 'The Parrot's Tale'-এ ব্যঙ্গার্থ (Satire) বোঝা।"
       ],
       "highlights": [
-        "The Parrot's Tale (রবীন্দ্রনাথ ঠাকুর): তোতাকাহিনী ও মুখস্থ শিক্ষার অন্ধ কুফল।",
-        "Civic Engagement & Academic Values: নাগরিক দায়বদ্ধতা ও মানবিক মূল্যবোধ।",
-        "Academic Terminology: contextual vocabulary (pedagogy, indoctrinate, empirical)।"
+        "The Parrot's Tale (রবীন্দ্রনাথ ঠাকুর): তোতাকাহিনী ও মুখস্থ শিক্ষার অন্ধ কুফল নিয়ে ব্যঙ্গাত্মক রূপক।",
+        "Civic Engagement & Academic Values: নাগরিক দায়বদ্ধতা, স্বেচ্ছাসেবা ও মানবিক মূল্যবোধ।",
+        "Academic Terminology: প্রাসঙ্গিক শব্দকোষ যেমন pedagogy (শিক্ষণশাস্ত্র), indoctrinate (মগজধোলাই), empirical (অভিজ্ঞতালব্ধ)।"
       ],
       "formulas": [
         {
           "name": "Contextual Vocab Rule",
-          "rule": "Word meaning changes based on academic context",
+          "rule": "একই শব্দের অর্থ Academic Context অনুযায়ী বদলে যায়",
           "example": "The faculty (মানসিক ক্ষমতা) vs The university faculty (শিক্ষকমণ্ডলী)"
         }
       ],
@@ -147,30 +147,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 2: Art and Craft",
           "formula": "Folk Music, Traditional Crafts & Aesthetics",
-          "explanation": "Artistic heritage of Bangladesh, Nakshi Kantha, terracotta, folk singers and cultural preservation.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "বাংলাদেশের শিল্প ও কারুশিল্প ঐতিহ্য (নকশী কাঁথা, পোড়ামাটির শিল্প), লোকসংগীত ও সাংস্কৃতিক সংরক্ষণ নিয়ে Passage ও Art-সংক্রান্ত Vocabulary চর্চা।",
+          "example": "Intricately embroidered quilt (নিপুণভাবে নকশা করা কাঁথা) — এখানে Participle Adjective ব্যবহার হয়েছে।"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Aesthetic / Quintessential",
+          "meaning": "নান্দনিক / সর্বশ্রেষ্ঠ বা আদর্শ প্রতীকস্বরূপ",
+          "example": "Nakshi Kantha is a quintessential example of Bangladeshi folk art. (নকশী কাঁথা বাংলাদেশের লোকশিল্পের এক আদর্শ নিদর্শন)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Participle Adjective (-ed বনাম -ing) চিনতে ভুল কোরো না: কাজটি নিজে করলে -ing (Active), আর বস্তুর ওপর করা হলে -ed (Passive) বসে।"
       ],
       "highlights": [
-        "Nakshi Kantha: folk art tradition, motifs and heritage of Jasimuddin.",
-        "Crafts in our Time: artisanal industry, socio-economic challenges.",
-        "Art terminology: aesthetic, quintessential, indigenous, intricate motifs."
+        "Nakshi Kantha: জসীমউদ্‌দীনের 'নকশী কাঁথার মাঠ'-এর ঐতিহ্য, সূচিকর্মের নকশা (Motifs) ও লোকজ সংস্কৃতি।",
+        "Crafts in our Time: হস্তশিল্পীদের অর্থনৈতিক ও সামাজিক চ্যালেঞ্জ এবং ঐতিহ্য সংরক্ষণ।",
+        "Art Terminology: aesthetic (নান্দনিক), quintessential (আদর্শ), indigenous (দেশজ), intricate (জটিল ও সূক্ষ্ম)।"
       ],
       "formulas": [
         {
           "name": "Participle Adjectives",
-          "rule": "Noun modifying with -ed (passive) vs -ing (active)",
-          "example": "intricately embroidered quilt (নকশী কাঁথা)"
+          "rule": "Noun-কে Modify করতে Passive অর্থে V3 (-ed) এবং Active অর্থে V-ing বসে",
+          "example": "An intricately embroidered quilt (নিপুণভাবে বোনা কাঁথা — Passive meaning)"
         }
       ],
       "traps": [
@@ -257,30 +257,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 3: Myths and Literature",
           "formula": "Icarus & Daedalus, Gazi Pir & Legend of Hercules",
-          "explanation": "Classical Greek myths and Bengali folklore, literary devices, symbolism and allegorical meanings.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "গ্রিক পুরাণ (Icarus & Daedalus, Hercules) ও বাংলার লোককাহিনি (গাজী পীর)-এর Literary Device, প্রতীকী অর্থ (Symbolism) এবং রূপক (Allegory) বিশ্লেষণ।",
+          "example": "Had Icarus listened to his father, he would not have fallen. (ইকারুস বাবার কথা শুনলে পড়ে যেত না — 3rd Conditional Inversion)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Hubris / Archetype",
+          "meaning": "অতিরিক্ত অহংকার (যা পতন ডেকে আনে) / আদি আদর্শ বা মূল মডেল",
+          "example": "Icarus's hubris led to his tragic downfall. (ইকারুসের অতি-অহংকারই তার করুণ পতনের কারণ হয়েছিল)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Unreal Past বোঝাতে 'Had + Sub + V3' থাকলে Main Clause-এ অবশ্যই 'would have + V3' বসাবে; 'would + V1' নয়।"
       ],
       "highlights": [
-        "Greek Myths: Icarus and Daedalus (hubris, waxen wings, warning).",
-        "The Legend of Gazi: Sundarbans tiger lore and communal harmony.",
-        "Literary allusions: hubris, tragic flaw, archetype, folklore."
+        "Greek Myths (Icarus & Daedalus): মোমের ডানা, Hubris (অতি-অহংকার) ও সীমা লঙ্ঘনের পরিণতি।",
+        "The Legend of Gazi: সুন্দরবনের বাঘ ও কুমির বশ করা গাজী পীরের লোককাহিনি এবং সাম্প্রদায়িক সম্প্রীতি।",
+        "Literary Allusions: hubris (দম্ভ), tragic flaw (দুর্বলতা), archetype (আদি রূপ), folklore (লোকসাহিত্য)।"
       ],
       "formulas": [
         {
           "name": "Conditional Allusions",
-          "rule": "Had + Sub + V3 (unreal past in myths)",
-          "example": "Had Icarus listened to his father, he would not have fallen."
+          "rule": "Had + Subject + V3 (If ছাড়া 3rd Conditional Inversion)",
+          "example": "Had Icarus listened to his father, he would not have fallen. (যদি ইকারুস বাবার কথা শুনত...)"
         }
       ],
       "traps": [
@@ -367,30 +367,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 4: History & Speeches",
           "formula": "7th March Speech, 1971 Non-Cooperation & Nelson Mandela",
-          "explanation": "Historical speeches that changed the world, freedom struggles, leadership and human emancipation.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "বিশ্ব-ইতিহাস বদলে দেওয়া ভাষণ (৭ই মার্চের ভাষণ ও নেলসন ম্যান্ডেলার ভাষণ), মুক্তিসংগ্রাম, নেতৃত্ব এবং Rhetorical Devices (Anaphora, Parallelism) বিশ্লেষণ।",
+          "example": "The people demanded that martial law be withdrawn. (জনগণ দাবি করেছিল যে সামরিক আইন প্রত্যাহার করা হোক — Subjunctive)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Apartheid / Reconciliation",
+          "meaning": "বর্ণবৈষম্য নীতি / পুনর্মিলন বা আপস-মীমাংসা",
+          "example": "Nelson Mandela fought against apartheid and championed reconciliation. (ম্যান্ডেলা বর্ণবৈষম্যের বিরুদ্ধে লড়েছেন এবং সম্প্রীতির ডাক দিয়েছেন)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Demand, Insist, Order + that-এর পর Subject যা-ই হোক না কেন, Verb-এর Base Form (be / V1) বসে — 'was' বা 'should be' নয়!"
       ],
       "highlights": [
-        "The Historic 7th March Speech: Sheikh Mujibur Rahman's speech analysis.",
-        "Nelson Mandela: Two Decades of Freedom, apartheid struggle, reconciliation.",
-        "Rhetorical devices: anaphora, antithesis, parallel phrasing, cadence."
+        "The Historic 7th March Speech: বঙ্গবন্ধু শেখ মুজিবুর রহমানের ঐতিহাসিক ভাষণের শব্দচয়ন ও স্বাধীনতার ডাক।",
+        "Nelson Mandela: 'Two Decades of Freedom', বর্ণবাদবিরোধী সংগ্রাম ও মানবমুক্তির দর্শন।",
+        "Rhetorical Devices: Anaphora (শব্দ পুনরাবৃত্তি), Antithesis (বিপরীত ভাব), Parallel Phrasing (সমান্তরাল গঠন)।"
       ],
       "formulas": [
         {
           "name": "Subjunctive in Directives",
-          "rule": "Demand/Order/Insist + that + Sub + base V",
-          "example": "The people demanded that martial law be withdrawn."
+          "rule": "Demand/Order/Insist + that + Subject + Base Verb (V1 / be) — Subjunctive Rule",
+          "example": "The people demanded that martial law be withdrawn. (এখানে 'be' বসেছে, 'was' নয়)"
         }
       ],
       "traps": [
@@ -477,30 +477,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 5: Human Rights",
           "formula": "Universal Declaration, Frederick Douglass & Child Rights",
-          "explanation": "Universal human rights charter, anti-slavery narratives, gender equality and global civic advocacy.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "সার্বজনীন মানবাধিকার সনদ (UDHR), ফ্রেডরিক ডগলাসের দাসপ্রথা-বিরোধী বক্তব্য এবং পথশিশু আমেরিগোর (Amerigo) জীবনসংগ্রাম নিয়ে Comprehension ও Vocabulary।",
+          "example": "Under no circumstances should basic human rights be violated. (কোনো অবস্থাতেই মৌলিক মানবাধিকার লঙ্ঘন করা উচিত নয়)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Disenfranchised / Subjugation",
+          "meaning": "ভোটাধিকার বা নাগরিক অধিকারবঞ্চিত / পরাধীনতা বা দমন",
+          "example": "Education empowers marginalized and disenfranchised communities. (শিক্ষা প্রান্তিক ও অধিকারবঞ্চিত মানুষদের ক্ষমতায়ন করে)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "বাক্যের শুরুতে 'Under no circumstances' বা 'Never' থাকলে Subject-এর আগে Auxiliary Verb বসে (Inversion) — সাধারণ ক্রমে লিখলে ভুল হবে!"
       ],
       "highlights": [
-        "Universal Declaration of Human Rights: Article 1 (free and equal in dignity).",
-        "Amerigo, a Street Child: exploitation of child labor, socio-economic divide.",
-        "Rights Vocabulary: disenfranchised, marginalized, subjugation, emancipated."
+        "Universal Declaration of Human Rights: অনুচ্ছেদ ১ (সকল মানুষ মর্যাদা ও অধিকারে সমান ও স্বাধীন)।",
+        "Amerigo, a Street Child: শিশুশ্রম, শোষণ ও পথশিশুদের মানবেতর জীবনের বাস্তব চিত্র।",
+        "Rights Vocabulary: disenfranchised (অধিকারবঞ্চিত), marginalized (প্রান্তিক), subjugation (দমন), emancipated (মুক্ত)।"
       ],
       "formulas": [
         {
           "name": "Inversion for Emphasis",
-          "rule": "Under no circumstances + Auxiliary + Sub + Main V",
-          "example": "Under no circumstances should basic human rights be violated."
+          "rule": "Under no circumstances + Auxiliary Verb + Subject + Main Verb (Negative Inversion)",
+          "example": "Under no circumstances should basic human rights be violated. (Subject-এর আগে 'should' বসেছে)"
         }
       ],
       "traps": [
@@ -587,30 +587,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 6: Dreams",
           "formula": "What is a Dream, Romantic Literature & Scientific Outlook",
-          "explanation": "Poetic perspectives of dreams by Langston Hughes and D.H. Lawrence alongside cognitive neurology.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "স্বপ্ন নিয়ে ল্যাংস্টন হিউজ ও ডি. এইচ. লরেন্সের কবিতা এবং সিগমুন্ড ফ্রয়েডের মনস্তাত্ত্বিক ও স্নায়ুবিজ্ঞানের দৃষ্টিভঙ্গি (Cognitive Neurology) নিয়ে পাঠ।",
+          "example": "Life is a broken-winged bird that cannot fly. (জীবন হলো ডানা-ভাঙা পাখি — সরাসরি Metaphor)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Reverie / Subconscious",
+          "meaning": "দিবা-স্বপ্ন বা ভাবনায় ডুবে থাকা / অবচেতন মন",
+          "example": "Freud argued that dreams reflect our subconscious desires. (ফ্রয়েডের মতে স্বপ্ন আমাদের অবচেতন মনের ইচ্ছার প্রতিফলন)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Simile-তে 'like/as' থাকে, কিন্তু Metaphor-এ 'like/as' ছাড়াই সরাসরি তুলনা করা হয় — কবিতার লাইন তুলে দিলে এই পার্থক্য খেয়াল রাখবে।"
       ],
       "highlights": [
-        "What is a Dream: neurological vs psychological viewpoints (Sigmund Freud).",
-        "Poems of Dreams: Langston Hughes (Hold fast to dreams; for if dreams die).",
-        "D.H. Lawrence: dreams of the night vs dreamers of the day (dangerous people)."
+        "What is a Dream: স্বপ্নের স্নায়বিক বনাম মনস্তাত্ত্বিক ব্যাখ্যা (সিগমুন্ড ফ্রয়েডের তত্ত্ব)।",
+        "Poems of Dreams: Langston Hughes-এর 'Hold fast to dreams' (স্বপ্ন ছাড়া জীবন ডানা-ভাঙা পাখির মতো)।",
+        "D.H. Lawrence: রাতের স্বপ্নদ্রষ্টা বনাম দিনের বেলার স্বপ্নদ্রষ্টা (যারা খোলা চোখে স্বপ্ন দেখে ও বাস্তবায়ন করে)।"
       ],
       "formulas": [
         {
           "name": "Metaphor Comparison",
-          "rule": "Life is a broken-winged bird (direct metaphor without like/as)",
-          "example": "Life is a barren field frozen with snow."
+          "rule": "Metaphor = 'like' বা 'as' ছাড়া সরাসরি তুলনা (X is Y)",
+          "example": "Life is a barren field frozen with snow. (জীবন তুষারে জমা এক ঊষর মাঠ — Metaphor)"
         }
       ],
       "traps": [
@@ -697,30 +697,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 7: Youthful Achievers",
           "formula": "Brojen Das, Mountaineers & Extraordinary Feats",
-          "explanation": "Inspiring triumphs of young Bengalis crossing English Channel, climbing Everest and scientific innovation.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "ইংলিশ চ্যানেল বিজয়ী ব্রজেন দাস এবং এভারেস্টজয়ী নিশাত মজুমদার ও ওয়াসফিয়া নাজরীনের অদম্য সাফল্য ও কৃতিত্ব নিয়ে পাঠ ও Adjective Order।",
+          "example": "An intrepid young Bangladeshi mountaineer. (একজন নির্ভীক তরুণ বাংলাদেশি পর্বতারোহী)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Perseverance / Intrepid",
+          "meaning": "অধ্যবসায় / নির্ভীক বা অকুতোভয়",
+          "example": "Through sheer perseverance, Brojen Das conquered the English Channel. (অদম্য অধ্যবসায়ের মাধ্যমে ব্রজেন দাস ইংলিশ চ্যানেল জয় করেন)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "একাধিক Adjective একসাথে বসলে OSASCOMP (Opinion-Size-Age-Shape-Color-Origin-Material) ক্রম মেনে চলতে হয়।"
       ],
       "highlights": [
-        "Young Changemakers: Nishat Majumdar & Wasfia Nazreen (Everest summits).",
-        "Brojen Das: English Channel conquest and international records.",
-        "Vocabulary of achievement: perseverance, fortitude, intrepid, pinnacle."
+        "Young Changemakers: নিশাত মজুমদার ও ওয়াসফিয়া নাজরীনের এভারেস্ট জয় ও বাংলাদেশের নারীর ক্ষমতায়ন।",
+        "Brojen Das: প্রথম এশীয় হিসেবে ইংলিশ চ্যানেল অতিক্রম ও বিশ্বরেকর্ড।",
+        "Vocabulary of Achievement: perseverance (অধ্যবসায়), fortitude (সহনশীলতা), intrepid (নির্ভীক), pinnacle (চূড়া)।"
       ],
       "formulas": [
         {
           "name": "Adjective Order",
-          "rule": "Opinion + Size + Age + Shape + Color + Origin + Material",
-          "example": "An intrepid young Bangladeshi mountaineer."
+          "rule": "Adjective Order: Opinion + Size + Age + Shape + Color + Origin + Material + Noun",
+          "example": "An intrepid (Opinion) young (Age) Bangladeshi (Origin) mountaineer."
         }
       ],
       "traps": [
@@ -807,30 +807,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 8: Relationships",
           "formula": "Family Bonds, Interpersonal Dynamics & Loneliness",
-          "explanation": "Emotional architecture of human society, filial devotion, adolescent angst and psychological bonding.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "মানবসমাজের আবেগীয় সম্পর্ক, পারিবারিক বন্ধন, প্রবীণদের একাকিত্ব এবং শেক্সপিয়ারের 'As You Like It'-এর বিখ্যাত গান ও Personification অলংকার।",
+          "example": "Blow, blow, thou winter wind, thou art not so unkind as man's ingratitude. (শীতল বাতাস মানুষের অকৃতজ্ঞতার মতো নিষ্ঠুর নয় — Personification)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Kith and kin / At loggerheads",
+          "meaning": "আত্মীয়স্বজন / চরম বিরোধ বা মতানৈক্যে থাকা",
+          "example": "Despite minor disagreements, kith and kin stand together in crises. (সামান্য মতবিরোধ সত্ত্বেও বিপদে আত্মীয়স্বজন পাশে দাঁড়ায়)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "বাতাস বা প্রকৃতিকে মানুষের গুণ (unkind, ingratitude) দিয়ে সম্বোধন করলে তা Personification হয় — Metaphor নয়!"
       ],
       "highlights": [
-        "Love and Friendship: Shakespeare's As You Like It (Blow, blow, thou winter wind).",
-        "Family and kinship bonds: generational shifts, elderly care.",
-        "Idiomatic relations: kith and kin, see eye to eye, at loggerheads."
+        "Love and Friendship: শেক্সপিয়ারের 'As You Like It' নাটকের গান (মানুষের অকৃতজ্ঞতা বনাম শীতল বাতাস)।",
+        "Family & Kinship Bonds: প্রজন্মের ব্যবধান, যৌথ পরিবার ভাঙন এবং প্রবীণদের প্রতি দায়িত্ববোধ।",
+        "Idiomatic Relations: kith and kin (আত্মীয়স্বজন), see eye to eye (একমত হওয়া), at loggerheads (বিবাদমান)।"
       ],
       "formulas": [
         {
           "name": "Personification Rule",
-          "rule": "Giving human traits to non-human elements",
-          "example": "Thou winter wind, thou art not so unkind as man's ingratitude."
+          "rule": "Personification = জড় বস্তু বা প্রকৃতিতে মানুষের গুণ/আবেগ আরোপ করা",
+          "example": "Thou winter wind, thou art not so unkind as man's ingratitude. (বাতাসকে 'নিষ্ঠুর' বলা হয়েছে)"
         }
       ],
       "traps": [
@@ -917,30 +917,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 9: Adolescence",
           "formula": "Challenges of Puberty in Bangladesh & Social Protection",
-          "explanation": "Socio-economic hurdles confronting teenagers in Bangladesh, maternal health and education.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "বয়ঃসন্ধিকালের শারীরিক ও মানসিক পরিবর্তন, বাংলাদেশে কিশোরীদের বাল্যবিবাহের ঝুঁকি, মাতৃস্বাস্থ্য এবং Gerund-এর ব্যবহার।",
+          "example": "Overcoming emotional turbulence requires patient mentoring. (আবেগীয় অস্থিরতা কাটিয়ে ওঠার জন্য ধৈর্যশীল পরামর্শ প্রয়োজন)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Vulnerability / Autonomous",
+          "meaning": "ঝুঁকিপূর্ণ বা অরক্ষিত অবস্থা / স্বায়ত্তশাসিত বা স্বাধীন",
+          "example": "Early marriage increases the health vulnerability of adolescent girls. (বাল্যবিবাহ কিশোরীদের স্বাস্থ্যঝুঁকি বাড়িয়ে দেয়)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "বাক্যের শুরুতে Verb+ing (Gerund) Subject হিসেবে বসলে তার পরের Verb-টি সবসময় Singular হয় (যেমন: Overcoming ... requires, 'require' নয়)।"
       ],
       "highlights": [
-        "Stages of Life: physical and psychological transformations in teenagers.",
-        "Adolescent health & challenges: early marriage risks, mental wellbeing.",
-        "Key Terminology: transition, vulnerability, puberty, autonomous."
+        "Stages of Life: শৈশব থেকে কৈশোর ও যৌবনে পদার্পণের মনস্তাত্ত্বিক ও শারীরিক রূপান্তর।",
+        "Adolescent Challenges: বাল্যবিবাহের কুফল, শিক্ষা থেকে ঝরে পড়া এবং মানসিক স্বাস্থ্য।",
+        "Key Terminology: transition (রূপান্তর), vulnerability (ঝুঁকি), puberty (বয়ঃসন্ধি), autonomous (স্বনির্ভর)।"
       ],
       "formulas": [
         {
           "name": "Gerund as Subject",
-          "rule": "V-ing acting as noun taking singular verb",
-          "example": "Overcoming emotional turbulence requires patient mentoring."
+          "rule": "Gerund (Verb+ing) as Subject + Singular Verb",
+          "example": "Overcoming emotional turbulence requires (Singular) patient mentoring."
         }
       ],
       "traps": [
@@ -1027,30 +1027,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "EFT Unit 10: Lifestyle & Etiquette",
           "formula": "Netiquette, Dining Ethics & Global Cultural Codes",
-          "explanation": "Modern digital civility, social etiquette, cross-cultural diplomacy and healthy lifestyle habits.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "আধুনিক ডিজিটাল শিষ্টাচার (Netiquette), সামাজিক ও খাবার টেবিলের আদবকেতা (Dining Ethics), কূটনৈতিক সৌজন্য এবং ভদ্র অনুরোধের Modal কাঠামো।",
+          "example": "Would you mind maintaining polite telephone etiquette? (আপনি কি দয়া করে ফোনে ভদ্রতা বজায় রাখবেন?)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Faux pas / Decorum",
+          "meaning": "সামাজিক ভুল বা অসৌজন্যমূলক আচরণ / শালীনতা বা শিষ্টাচার",
+          "example": "Speaking loudly during a formal dinner is considered a social faux pas. (আনুষ্ঠানিক ডিনারে জোরে কথা বলা অসৌজন্য হিসেবে ধরা হয়)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "'Would you mind' বা 'Could you mind'-এর পর সবসময় Verb+ing (Gerund) বসে — কখনোই 'to + V1' বা শুধু V1 বসাবে না!"
       ],
       "highlights": [
-        "Etiquette and Manners: civic decorum, professional etiquette.",
-        "Cultural variations: hospitality, table manners across cultures.",
-        "Vocabulary: protocol, cordiality, faux pas, discourteous, decorum."
+        "Etiquette and Manners: নাগরিক শালীনতা, পেশাগত শিষ্টাচার ও অনলাইন আচরণবিধি (Netiquette)।",
+        "Cultural Variations: বিভিন্ন দেশের আতিথেয়তা, অভিবাদন ও খাবার টেবিলের নিয়মকানুন।",
+        "Vocabulary: protocol (শিষ্টাচারবিধি), cordiality (আন্তরিকতা), faux pas (সামাজিক ভুল), decorum (শালীনতা)।"
       ],
       "formulas": [
         {
           "name": "Modal Politeness",
-          "rule": "Would/Could you mind + V-ing",
-          "example": "Would you mind maintaining polite telephone etiquette?"
+          "rule": "Would / Could you mind + Verb-ing (Gerund)?",
+          "example": "Would you mind maintaining (V-ing) polite telephone etiquette?"
         }
       ],
       "traps": [
@@ -1137,30 +1137,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Parts of Speech: Nouns & Determiners Matrix",
           "formula": "Countable vs Uncountable, Collective & Abstract Nouns",
-          "explanation": "Classification of nouns, non-count noun traps (advice, information, furniture), quantifiers (few, little, a lot of).",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "Noun-এর শ্রেণিবিভাগ, Uncountable Noun-এর ফাঁদ (advice, information, furniture, scenery) এবং Quantifier (few, little, a lot of, number of)-এর সঠিক ব্যবহার।",
+          "example": "All the information provided by the registrar was accurate. (রেজিস্ট্রারের দেওয়া সব তথ্য সঠিক ছিল — Singular Verb)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Furniture / Scenery / Poetry",
+          "meaning": "আসবাবপত্র / প্রাকৃতিক দৃশ্য / কাব্যসমগ্র (সবগুলোই Uncountable)",
+          "example": "She gave me a piece of advice. (সে আমাকে একটি উপদেশ দিল — 'an advice' বা 'advices' ভুল)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Uncountable Noun-এর সাথে কখনো s/es যোগ হয় না এবং এদের আগে a/an বসে না। গণনা করতে হলে 'a piece of', 'an item of' ব্যবহার করতে হয়।"
       ],
       "highlights": [
-        "Noun Classification: Proper, Common, Collective, Material, Abstract.",
-        "Countable vs Uncountable Matrix (advice, furniture, luggage, scenery, information).",
-        "Determiners: many vs much, few vs little, fewer vs less, a number of vs the number of."
+        "Noun Classification: Proper, Common, Collective, Material এবং Abstract Noun চেনার সহজ উপায়।",
+        "Uncountable Matrix: advice, furniture, luggage, scenery, information, machinery — সবসময় Singular Verb নেয়।",
+        "Determiners: Countable-এ many/few/fewer/number of এবং Uncountable-এ much/little/less/amount of বসে।"
       ],
       "formulas": [
         {
           "name": "Uncountable Noun Rule",
-          "rule": "Uncountable + Singular Verb (No plural -s/es)",
-          "example": "All the information provided by the registrar was accurate."
+          "rule": "Uncountable Noun + Singular Verb (কখনো plural -s/es হবে না)",
+          "example": "The number of applicants has increased. (The number of + Plural Noun + Singular Verb)"
         },
         {
           "name": "The Number of Rule",
@@ -1252,30 +1252,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Pronouns Masterclass: Antecedents & Relative Pronouns",
           "formula": "Who vs Whom, Whose, Which, That & Case Concord",
-          "explanation": "Agreement between pronoun and antecedent, subjective vs objective cases, reciprocal and reflexive pronouns.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "Pronoun ও তার Antecedent-এর সংগতি, Subjective বনাম Objective Case (It is I who..., between you and me) এবং Relative Pronoun (who, whom, whose, which, that)।",
+          "example": "It is I who am responsible for this error. (আমিই এই ভুলের জন্য দায়ী — 'who'-এর আগে 'I' থাকায় 'am' বসেছে)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Antecedent / Reciprocal",
+          "meaning": "পূর্ববর্তী বিশেষ্য পদ / পারস্পরিক সর্বনাম (each other, one another)",
+          "example": "Between you and me, the exam was tough. (Preposition 'between'-এর পর Objective Case 'me' বসে, 'I' নয়)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "'Be' verb-এর পর (It is I / It was he) Subjective Case বসে, কিন্তু Preposition-এর পর (between you and me / except him) সবসময় Objective Case বসে!"
       ],
       "highlights": [
-        "Pronoun-Antecedent Agreement: gender, number and case harmony.",
-        "Subjective vs Objective case: It is I who am... / between you and me.",
-        "Relative Pronouns: who vs whom, which vs that, whose."
+        "Pronoun-Antecedent Agreement: Gender, Number ও Person অনুযায়ী Pronoun বসানোর নিয়ম।",
+        "Subjective vs Objective Case: It is I who am... (Subjective) বনাম between you and me (Objective)।",
+        "Relative Pronouns: ব্যক্তির জন্য who/whom, বস্তু/প্রাণীর জন্য which এবং উভয়ের জন্য that।"
       ],
       "formulas": [
         {
           "name": "Relative Pronoun Verb Concord",
-          "rule": "Verb agrees with Antecedent before who/which",
-          "example": "It is I who am responsible for this inadvertent error."
+          "rule": "Antecedent + who/which/that + Verb (Verb-টি পূর্ববর্তী Antecedent অনুযায়ী বসে)",
+          "example": "It is I who am responsible. ('I' অনুযায়ী 'am' বসেছে)"
         }
       ],
       "traps": [
@@ -1361,30 +1361,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Verbs: Finite, Non-Finite, Gerund vs Participle",
           "formula": "Causative Verbs, Subjunctive & Linking Verbs",
-          "explanation": "Distinguishing verbal nouns from participles, bare infinitives, verbs followed by gerunds, causative make/have/get.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "Finite ও Non-Finite Verb, Transitive বনাম Intransitive (raise/rise, lay/lie), Gerund (Verb+Noun) বনাম Participle (Verb+Adjective) এবং Causative Verb (make/have/get)।",
+          "example": "The proctor made him sign the pledge. (প্রক্টর তাকে অঙ্গীকারনামায় স্বাক্ষর করালেন — make + person + V1)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Gerund vs Participle",
+          "meaning": "ক্রিয়াবাচক বিশেষ্য (for + V-ing) বনাম ক্রিয়াবাচক বিশেষণ (is + V-ing)",
+          "example": "A walking stick (হাঁটার লাঠি -> Gerund) vs A sleeping dog (ঘুমন্ত কুকুর -> Participle)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Causative Verb-এ ব্যক্তি থাকলে Make/Let/Have-এর পর Bare Infinitive (V1) বসে, কিন্তু Get-এর পর 'to + V1' বসে!"
       ],
       "highlights": [
-        "Transitive vs Intransitive (raise/rise, lay/lie, sit/set).",
-        "Gerund (verbal noun) vs Present Participle (verbal adjective).",
-        "Infinitives: split infinitive, bare infinitive after let/make/bid/see/hear."
+        "Transitive vs Intransitive: Raise (উঠানো-Transitive) বনাম Rise (ওঠা-Intransitive); Lay (রাখা) বনাম Lie (শোয়া)।",
+        "Gerund vs Present Participle: 'for + V-ing' দিয়ে মিললে Gerund (Noun), আর 'is + V-ing' দিয়ে মিললে Participle (Adjective)।",
+        "Bare Infinitive: Let, make, bid, see, hear, watch-এর পর Active Voice-এ 'to' ছাড়া V1 বসে।"
       ],
       "formulas": [
         {
           "name": "Bare Infinitive After Causative",
-          "rule": "Make/Let/Have + Person + Base Verb (V1)",
-          "example": "The proctor made him sign the pledge without hesitation."
+          "rule": "Make / Let / Have + Person + Base Verb (V1) | Get + Person + to + V1",
+          "example": "The teacher made him rewrite the essay. (এখানে 'to rewrite' নয়, শুধু 'rewrite')"
         }
       ],
       "traps": [
@@ -1470,30 +1470,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Tense Masterclass: Time Signals & 'Since' Bridge",
           "formula": "Sequence of Tenses, Present Perfect vs Past Simple",
-          "explanation": "Tense consistency rules, past perfect conjunctions (before/after), conditional time clauses.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "Sequence of Tenses, 'Since'-এর দুটি গোল্ডেন ফর্মুলা, Before/After-এর Past Perfect নিয়ম এবং No sooner...than / Hardly...when কাঠামো।",
+          "example": "Many years have elapsed since we graduated from college. (কলেজ পাস করার পর অনেক বছর কেটে গেছে)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Since Bridge / No sooner",
+          "meaning": "সময়-সংযোগকারী সূত্র / হতে না হতেই",
+          "example": "No sooner had the invigilator arrived than the bell rang. (পরিদর্শক আসতে না আসতেই ঘণ্টা বাজল)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "'No sooner had'-এর সাথে সবসময় 'than' বসে ('when' বা 'then' নয়), আর 'Hardly/Scarcely had'-এর সাথে 'when' বসে!"
       ],
       "highlights": [
-        "Since as Time Connector: Present Perfect + Since + Simple Past.",
-        "Past Perfect with Before & After: Past Perfect before Before, after After.",
-        "No sooner had ... than / Scarcely had ... when structure."
+        "Since Bridge Rule: প্রথম Clause Present হলে পরেরটি Past Indefinite; প্রথমটি Past Indefinite হলে পরেরটি Past Perfect।",
+        "Before & After: Before-এর আগে Past Perfect (had+V3) এবং After-এর পরে Past Perfect (had+V3) বসে।",
+        "Negative Time Inversion: No sooner had ... than এবং Hardly/Scarcely had ... when।"
       ],
       "formulas": [
         {
           "name": "Since Bridge Rule",
-          "rule": "Present Perfect + since + Past Indefinite",
-          "example": "Many years have elapsed since we graduated from college."
+          "rule": "Present Perfect + since + Past Indefinite | Past Indefinite + since + Past Perfect",
+          "example": "No sooner had he arrived than the bell rang. ('than' খেয়াল রাখবে)"
         },
         {
           "name": "No Sooner Bridge",
@@ -1584,30 +1584,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Subject-Verb Agreement: Proximity & Plural Traps",
           "formula": "Neither/Nor, Either/Or, As well as, Together with",
-          "explanation": "Concord with expressions of quantity, compound subjects joined by conjunctions, fractional numbers and collective nouns.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "Subject ও Verb-এর সংগতি: Either...or / Neither...nor (নিকটবর্তী Subject অনুযায়ী), As well as / Together with (প্রথম Subject অনুযায়ী) এবং Singular-অর্থবোধক Plural শব্দ।",
+          "example": "The professor, along with his assistants, is conducting field work. (অধ্যাপক তাঁর সহকারীদের নিয়ে কাজ করছেন — ১ম Subject অনুযায়ী 'is')"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Proximity Rule / Concord",
+          "meaning": "নিকটবর্তী কর্তা অনুযায়ী ক্রিয়া / কর্তা-ক্রিয়ার সংগতি",
+          "example": "Neither the teacher nor the students were present. (নিকটবর্তী 'students' Plural হওয়ায় 'were' বসেছে)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "'One of the + Plural Noun'-এর পর Singular Verb বসে, কিন্তু 'One of the students who...' থাকলে 'who'-এর আগে Plural 'students' থাকায় Verb-টি Plural হবে!"
       ],
       "highlights": [
-        "Either...or / Neither...nor / Not only...but also (Verb agrees with nearest subject).",
-        "As well as / Along with / Together with / Accompanied by (Verb agrees with first subject).",
-        "Plural in form but singular in meaning (Physics, Economics, News, Politics)."
+        "Proximity Rule: Either...or, Neither...nor, Not only...but also থাকলে Verb সবসময় নিকটবর্তী Subject অনুযায়ী বসে।",
+        "First Subject Rule: As well as, Along with, Together with, Accompanied by থাকলে Verb প্রথম Subject অনুযায়ী বসে।",
+        "Plural Form, Singular Meaning: Physics, Economics, News, Politics, Innings দেখতে Plural হলেও Verb Singular নেয়।"
       ],
       "formulas": [
         {
           "name": "Accompanied-by Concord",
-          "rule": "Sub1 + as well as/together with + Sub2 + Verb agreeing with Sub1",
-          "example": "The professor, along with his research assistants, is conducting field work."
+          "rule": "Sub1 + as well as / along with / together with + Sub2 + Verb (Sub1 অনুযায়ী)",
+          "example": "The professor, along with his research assistants, is (Singular) conducting field work."
         }
       ],
       "traps": [
@@ -1693,30 +1693,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Conditionals & Inversion Masterclass",
           "formula": "Zero, 1st, 2nd, 3rd Conditionals & Negative Adverb Inversion",
-          "explanation": "Had I known / Were I a king inversion structures, mixed conditionals, unless, provided that.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "Zero, 1st, 2nd ও 3rd Conditional-এর পূর্ণাঙ্গ চার্ট, 'If' ছাড়া Inversion (Had I known / Were I a king) এবং Negative Adverb Inversion।",
+          "example": "Had he prepared meticulously, he would have secured admission. (সে নিখুঁতভাবে প্রস্তুতি নিলে চান্স পেত)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Conditional Inversion",
+          "meaning": "'If' বাদ দিয়ে Auxiliary Verb সামনে এনে শর্ত বোঝানো",
+          "example": "Were I a bird, I would fly to you. (আমি যদি পাখি হতাম তবে তোমার কাছে উড়ে যেতাম)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "2nd Conditional-এ অবাস্তব কল্পনা বোঝাতে সব Subject-এর সাথে 'were' বসে ('was' নয়) এবং 3rd Conditional-এর Main Clause-এ অবশ্যই 'would have + V3' থাকে।"
       ],
       "highlights": [
-        "1st, 2nd, 3rd and Zero Conditionals.",
-        "Negative Inversion: Seldom, Rarely, Never, Hardly, Barely, Not only.",
-        "Omission of 'If' (Had I known... / Were I a prince...)."
+        "Conditionals Matrix: 1st (Present -> will+V1), 2nd (V2 -> would+V1), 3rd (had+V3 -> would have+V3)।",
+        "Omission of 'If': If I had known = Had I known; If I were a prince = Were I a prince।",
+        "Negative Inversion: Seldom, Rarely, Never, Not only শুরুতে বসলে Auxiliary Verb + Subject + Main Verb হয়।"
       ],
       "formulas": [
         {
           "name": "3rd Conditional Inversion",
-          "rule": "Had + Sub + V3 ..., Sub + would have + V3",
-          "example": "Had he prepared meticulously, he would have secured admission."
+          "rule": "Had + Subject + V3 ..., Subject + would have + V3",
+          "example": "Had he worked hard, he would have succeeded. (If ছাড়া 3rd Conditional)"
         }
       ],
       "traps": [
@@ -1802,30 +1802,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Modifiers, Clauses & Parallelism Rules",
           "formula": "Dangling Modifiers, Adjective/Adverb Clauses & Symmetry",
-          "explanation": "Eliminating misplaced and dangling participles, coordinating structures with correlative conjunctions.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "Dangling ও Misplaced Modifier সংশোধন, Noun/Adjective/Adverbial Clause শনাক্তকরণ এবং Parallelism (সমজাতীয় ব্যাকরণগত কাঠামো বজায় রাখা)।",
+          "example": "The debate was neither persuasive nor coherent. (বিতর্কটি যুক্তিপূর্ণও ছিল না, সুসংগতও ছিল না — দুটিই Adjective)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Dangling Modifier / Parallelism",
+          "meaning": "অসংলগ্ন বিশেষণ বা খণ্ডবাক্য / সমান্তরাল পদবিন্যাস",
+          "example": "Walking through the park, I saw a bird. ('Walking'-এর কাজটি 'I' করছে, তাই কমার পর 'I' বসবে — 'a bird was seen' নয়!)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "বাক্যের শুরুতে Participle Phrase থাকলে কমার ঠিক পরের Subject-টিই যেন ওই কাজটি করতে পারে — নইলে তা Dangling Modifier-এর ভুল হবে!"
       ],
       "highlights": [
-        "Dangling Modifiers and Misplaced Modifiers.",
-        "Noun clause, Adjective clause, Adverbial clause identification.",
-        "Parallelism: items in series, correlative conjunctions must have identical grammatical form."
+        "Dangling Modifier: শুরুর Modifier যে Subject-কে নির্দেশ করে, কমার পর সেই আসল Subject-টিই বসাতে হয়।",
+        "Clause Identification: 'What?'-এর উত্তর দিলে Noun Clause, Noun-কে Modify করলে Adjective Clause, আর সময়/কারণ/শর্ত বোঝালে Adverbial Clause।",
+        "Parallelism: And, Or, Not only...but also দিয়ে যুক্ত পদগুলো একই Parts of Speech বা ফর্মে থাকতে হয়।"
       ],
       "formulas": [
         {
           "name": "Parallel Structure Rule",
-          "rule": "Not only X (adjective) but also Y (adjective)",
-          "example": "The debate was neither persuasive nor coherent."
+          "rule": "Correlative Conjunctions: Not only + (Adjective/Noun/Verb) + but also + (একই Form)",
+          "example": "The debate was neither persuasive (Adj) nor coherent (Adj)."
         }
       ],
       "traps": [
@@ -1911,30 +1911,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Appropriate Prepositions, Phrasal Verbs & Idioms",
           "formula": "High-Yield DU Past Year Idiomatic Matrix",
-          "explanation": "Fixed prepositions, verb-preposition collocations, high-frequency idioms and proverb meanings.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "ঢাকা বিশ্ববিদ্যালয়ের বিগত বছরের প্রশ্ন থেকে বাছাইকৃত Appropriate Prepositions, Group Verbs (Phrasal Verbs) এবং গুরুত্বপূর্ণ Idioms & Phrases।",
+          "example": "Smoking is detrimental to health. (ধূমপান স্বাস্থ্যের জন্য ক্ষতিকর — detrimental + to)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Abstain from / Bona fide",
+          "meaning": "বিরত থাকা / খাঁটি বা সৎ উদ্দেশ্যপ্রণোদিত",
+          "example": "I cannot put up with such insolence. (আমি এমন ধৃষ্টতা সহ্য করতে পারি না — put up with = সহ্য করা)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "'Senior, Junior, Superior, Inferior, Prior, Prefer'-এর পর কখনো 'than' বসে না; সবসময় 'to' বসে!"
       ],
       "highlights": [
-        "Fixed Prepositions: abstain from, adhere to, adjacent to, devoid of, conducive to.",
-        "Prepositions with verbs: look into (investigate), call off (cancel), put up with (tolerate).",
-        "High-Frequency Idioms: bona fide, apple of discord, at a loss, blue blood."
+        "Fixed Prepositions: abstain from (বিরত থাকা), adhere to (লেগে থাকা), devoid of (বর্জিত), conducive to (সহায়ক)।",
+        "Group Verbs: look into (তদন্ত করা), call off (বাতিল করা), put up with (সহ্য করা), break out (হঠাৎ ছড়িয়ে পড়া)।",
+        "High-Yield Idioms: bona fide (খাঁটি), apple of discord (বিবাদের মূল), at a loss (হতবুদ্ধি), blue blood (অভিজাত)।"
       ],
       "formulas": [
         {
           "name": "Adjective Preposition Collocations",
-          "rule": "Devoid of, Senior to, Congruent with, Accustomed to",
-          "example": "Smoking is detrimental to health and incompatible with athletic prowess."
+          "rule": "Fixed Adjective + Preposition: Devoid of, Senior to, Accustomed to, Compatible with",
+          "example": "He is senior to me by two years. ('senior than' ভুল, 'senior to' সঠিক)"
         }
       ],
       "traps": [
@@ -2020,30 +2020,30 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Synonyms, Antonyms & High-Yield Vocab Bank",
           "formula": "Etymology, Word Roots & Contextual Lexicon",
-          "explanation": "Advanced academic vocabulary frequently tested in DU B Unit, spelling error patterns and antonym matrices.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "ঢাবি বি ইউনিটের হাই-ইয়েল্ড Synonym ও Antonym, Word Roots (যেমন Bene/Mal, Chron, Phil/Mis), Prefix-Suffix এবং গুরুত্বপূর্ণ Foreign Words।",
+          "example": "Benevolent (দয়ালু) vs Malevolent (হিংসুটে); Synchronous (একই সময়ে ঘটা)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Ephemeral / Pragmatic / Ubiquitous",
+          "meaning": "ক্ষণস্থায়ী / বাস্তববাদী / সর্বব্যাপী",
+          "example": "Smartphones have become ubiquitous in modern life. (আধুনিক জীবনে স্মার্টফোন সর্বত্র বিরাজমান)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "Spelling-এর ক্ষেত্রে ডাবল লেটার (যেমন: Accommodation, Committee, Embarrass, Millennium, Questionnaire) খুব সতর্কতার সাথে অনুশীলন করবে।"
       ],
       "highlights": [
-        "GRE / SAT Standard DU Vocabulary: ephemeral, pragmatic, ubiquitous, tenacious, ambivalent.",
-        "Root words, prefixes (un-, dis-, in-, non-) and suffixes (-ous, -ful, -less).",
-        "Foreign words & legal/literary phrases: alma mater, ad hoc, bona fide, status quo."
+        "DU High-Yield Vocab: ephemeral (ক্ষণস্থায়ী), pragmatic (বাস্তবধর্মী), ubiquitous (সর্বব্যাপী), tenacious (দৃঢ়প্রতিজ্ঞ), ambivalent (দ্বিধাগ্রস্ত)।",
+        "Root Words & Affixes: Bene (ভালো), Mal (খারাপ), Chron (সময়), Omni (সর্ব) — রুট জানলে অর্থ অনুমান করা সহজ হয়।",
+        "Foreign Phrases: alma mater (প্রিয় বিদ্যাপীঠ), ad hoc (তদর্থক/অস্থায়ী), status quo (বর্তমান স্থিতাবস্থা), prima facie (প্রথম দর্শনে)।"
       ],
       "formulas": [
         {
           "name": "Root Word Decoding",
-          "rule": "Bene (good) vs Mal (bad) / Chron (time)",
-          "example": "Benevolent (দয়ালু) vs Malevolent (হিংসুটে); Synchronous (একই সময়ের)"
+          "rule": "Root Decoding: Bene (ভালো) vs Mal (মন্দ) / Chron (সময়)",
+          "example": "Benevolent (দয়ালু) vs Malevolent (ক্ষতিকর/হিংসুটে); Synchronous (সমকালীন)"
         }
       ],
       "traps": [
@@ -2129,29 +2129,29 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Written English Masterclass (DU 20 Marks)",
           "formula": "Passage Comprehension, Short Paragraphs & Translation",
-          "explanation": "Strategies for passage reading, thematic short paragraphs, sentence rearrangement, punctuation and accurate translation.",
-          "example": "Identify the correct contextual usage in DU admission questions."
+          "explanation": "ঢাবি লিখিত পরীক্ষার ২০ নম্বরের পূর্ণাঙ্গ প্রস্তুতি: Reading Comprehension, Thematic Short Paragraph, Sentence Transformation (Simple-Complex-Compound) এবং অনুবাদ কৌশল।",
+          "example": "As he was exhausted, he rested -> Being exhausted, he rested. (ক্লান্ত থাকায় সে বিশ্রাম নিল — Complex থেকে Simple)"
         }
       ],
       "memorizeList": [
         {
-          "item": "Contextual Vocab",
-          "meaning": "প্রাসঙ্গিক শব্দকোষ",
-          "example": "Master the academic terminology."
+          "item": "Contextual Translation",
+          "meaning": "আক্ষরিক নয় বরং ভাব ও Tense অনুযায়ী নির্ভুল অনুবাদ",
+          "example": "Honesty is the best policy. (সততাই সর্বোৎকৃষ্ট পন্থা — ভাবানুবাদ)"
         }
       ],
       "duTraps": [
-        "Avoid common traps in sentence transformation and preposition collocations."
+        "লিখিত অনুবাদে আক্ষরিক অনুবাদ করতে গিয়ে Tense ও Sentence Structure নষ্ট কোরো না; সহজ, শুদ্ধ ও প্রাসঙ্গিক ইংরেজি বাক্য লিখবে।"
       ],
       "highlights": [
-        "Sentence Transformation: Simple, Complex, Compound conversion without changing sense.",
-        "Short Composition / Paragraph Writing: Topic sentence, supporting details, concluding sentence.",
-        "Translation from Bengali to English: contextual accuracy, tense concordance, passive voice."
+        "Sentence Transformation: অর্থ পরিবর্তন না করে Simple, Complex ও Compound বাক্যে রূপান্তর।",
+        "Short Paragraph Writing: Topic Sentence (মূল কথা), Supporting Details (ব্যাখ্যা) ও Concluding Sentence-এর সুশৃঙ্খল গঠন।",
+        "Bengali-to-English Translation: সঠিক Tense, Passive Voice এবং Idiomatic Expression ব্যবহার করে ভাবানুবাদ।"
       ],
       "formulas": [
         {
           "name": "Complex to Simple Transformation",
-          "rule": "Since/As clause -> Being / Having + V3",
+          "rule": "Complex (Since/As) -> Simple (Being / Having + V3)",
           "example": "As he was exhausted, he rested -> Being exhausted, he rested."
         }
       ],
@@ -2207,10 +2207,3 @@ const ROUTINE_DATA = [
     ]
   }
 ];
-
-if (typeof window !== 'undefined') {
-  window.ROUTINE_DATA = ROUTINE_DATA;
-}
-if (typeof module !== 'undefined') {
-  module.exports = { ROUTINE_DATA };
-}

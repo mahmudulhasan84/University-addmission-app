@@ -5046,12 +5046,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_01",
       "bookId": "book_english",
       "day": 1,
-      "days": [1,11],
+      "days": [
+        1,
+        11
+      ],
       "title": "Noun Classification & Uncountable Noun Matrix",
       "subtitle": "Advice, Information, Furniture, Luggage, Scenery এবং এদের কাউন্ট করার নিয়ম",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Uncountable Nouns Masterclass</h3>\n <p>Uncountable nouns cannot be counted directly, cannot be pluralized (no -s/-es), and take singular verbs.</p>\n <div class=\"highlight-card\">\n <h4> Must-Know Uncountable Nouns List:</h4>\n <ul>\n <li>Advice, Information, Furniture, Luggage, Baggage, Scenery, Poetry, Bread, Soap, Machinery, Traffic, Homework, Equipment, Expenditure, Jewelry, Cash.</li>\n <li><strong>Quantification rule:</strong> You cannot say 'an advice'. You MUST say: <em>a piece of advice</em>, <em>two items of furniture</em>, <em>a loaf of bread</em>, <em>a bar of soap</em>.</li>\n <li><strong>Poem vs Poetry:</strong> Poem is countable (three poems), but Poetry is uncountable!</li>\n <li><strong>Scenery:</strong> Never say 'sceneries'. Say: <em>The scenery of Sylhet is breathtaking.</em></li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Uncountable Nouns Masterclass</h3>\n <p>Uncountable Noun সরাসরি গণনা করা যায় না, এর শেষে কখনো <strong>-s/-es</strong> যোগ করে Plural করা যায় না এবং এর পরে সবসময় <strong>Singular Verb</strong> বসে।</p>\n <div class=\"highlight-card\">\n <h4> অবশ্যপাঠ্য Uncountable Nouns তালিকা:</h4>\n <ul>\n <li>Advice (উপদেশ), Information (তথ্য), Furniture (আসবাবপত্র), Luggage/Baggage (মালপত্র), Scenery (দৃশ্য), Poetry (কবিতা সমগ্র), Bread (রুটি), Soap (সাবান), Machinery (যন্ত্রপাতি), Traffic (যানজট), Homework (বাড়ির কাজ), Equipment (সরঞ্জাম), Expenditure (ব্যয়), Jewelry (গহনা), Cash (নগদ টাকা)।</li>\n <li><strong>গণনার নিয়ম (Quantification Rule):</strong> কখনোই 'an advice' বলা যাবে না। বলতে হবে: <em>a piece of advice</em> (একটি উপদেশ), <em>two items of furniture</em> (দুটি আসবাব), <em>a loaf of bread</em> (এক টুকরো রুটি), <em>a bar of soap</em> (একটি সাবান)।</li>\n <li><strong>Poem বনাম Poetry:</strong> Poem হলো Countable (three poems বলা যায়), কিন্তু Poetry হলো Uncountable (poetries ভুল)!</li>\n <li><strong>Scenery:</strong> কখনোই 'sceneries' বলবে না। সঠিক: <em>The scenery of Sylhet is breathtaking.</em> (সিলেটের দৃশ্য মনোরম)।</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_01_s1_theory",
@@ -5063,13 +5066,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Noun Classification & Uncountable Noun Matrix",
           "title": "Noun Classification & Uncountable Noun Matrix: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Proper, Common, Collective, Material, Abstract Nouns & Uncountable Traps",
+          "subtitle": "Proper, Common, Collective, Material, Abstract Nouns এবং Uncountable Noun-এর ফাঁদ",
           "highlights": [
-            "Core Types: Proper (specific names), Common (general class), Collective (group singular/plural), Material (substance), Abstract (quality, idea, state).",
-            "Golden Uncountable Rule: Uncountable nouns cannot be counted with numbers, cannot be pluralized (never add -s/-es), cannot take 'a/an', and always take a singular verb.",
-            "Crucial Admission List: Advice, Information, Furniture, Luggage, Baggage, Scenery, Poetry, Bread, Soap, Machinery, Homework, Traffic, Evidence."
+            "Noun-এর ৫টি মূল প্রকার: Proper (নির্দিষ্ট নাম), Common (সাধারণ শ্রেণি), Collective (সমষ্টিবাচক — একক বা বহুবচন হতে পারে), Material (বস্তুবাচক), Abstract (গুণ, ভাব বা অবস্থা)।",
+            "গোল্ডেন Uncountable রুল: Uncountable Noun সংখ্যা দিয়ে গোনা যায় না, শেষে -s/-es যুক্ত হয় না, আগে 'a/an' বসে না এবং সর্বদা Singular Verb গ্রহণ করে।",
+            "গুরুত্বপূর্ণ ভর্তি তালিকা: Advice, Information, Furniture, Luggage, Baggage, Scenery, Poetry, Bread, Soap, Machinery, Homework, Traffic, Evidence।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>In DU exams, 2 questions consistently test uncountable noun errors where examiners try to trick students by adding '-s' or using plural verbs.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি ভর্তি পরীক্ষায় প্রতি বছরই Uncountable Noun-এর শেষে '-s' যোগ করে বা Plural Verb বসিয়ে ১-২টি প্রশ্ন আসে — তাই এই তালিকা মুখস্থ রাখা জরুরি।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5084,19 +5087,19 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Partitive Expressions (How to count uncountables):",
-            "• 'A piece of advice' (NOT an advice)",
-            "• 'A loaf / slice of bread' (NOT a bread)",
-            "• 'A bar of soap' (NOT a soap)",
-            "• 'An item / piece of furniture' (NOT a furniture)"
+            "Partitive Expressions (Uncountable Noun গণনা করার সঠিক নিয়ম):",
+            "• 'A piece of advice' (কখনোই 'an advice' নয়)",
+            "• 'A loaf / slice of bread' (কখনোই 'a bread' নয়)",
+            "• 'A bar of soap' (কখনোই 'a soap' নয়)",
+            "• 'An item / piece of furniture' (কখনোই 'a furniture' নয়)"
           ],
           "factsChart": [
             {
-              "label": "Countable Quantifiers",
+              "label": "Countable Quantifiers (গোনা যায়)",
               "value": "Many, Few, A few, Fewer, Number of"
             },
             {
-              "label": "Uncountable Quantifiers",
+              "label": "Uncountable Quantifiers (গোনা যায় না)",
               "value": "Much, Little, A little, Less, Amount of"
             }
           ],
@@ -5115,11 +5118,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'The sceneries of Cox's Bazar are charming' is WRONG. Correct: 'The scenery of Cox's Bazar is charming.'",
-            "Trap 2: 'Poetries' is wrong; say 'poems' or 'poetry'.",
-            "Trap 3: 'Few' means almost none (negative); 'A few' means some (positive)."
+            "ফাঁদ ১: 'The sceneries of Cox's Bazar are charming' বাক্যটি ভুল। সঠিক: 'The scenery of Cox's Bazar is charming.' (Scenery-এর plural হয় না)।",
+            "ফাঁদ ২: 'Poetries' শব্দটি ভুল; বলতে হবে 'poems' অথবা 'poetry'।",
+            "ফাঁদ ৩: 'Few' মানে প্রায় নেই বললেই চলে (নেতিবাচক); আর 'A few' মানে অল্প কিছু আছে (ইতিবাচক)।"
           ],
-          "tips": "Pro-Tip: News, Physics, Mathematics, Gallows, Innings look plural with -s, but are singular uncountable nouns!"
+          "tips": "Pro-Tip: News, Physics, Mathematics, Gallows, Innings দেখতে '-s' যুক্ত Plural মনে হলেও এগুলো আসলে Singular Uncountable Noun!"
         },
         {
           "id": "mod_en_01_s4_du_repeat",
@@ -5133,10 +5136,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Most Repeated Past Questions on Nouns:",
-            "• 'He gave me some good advice.' (NOT advices)",
-            "• 'The cattle are grazing in the field.' (Cattle, People, Poultry, Police are ALWAYS plural!)",
-            "• 'I need less water and fewer glasses.'"
+            "ঢাবি পরীক্ষায় Noun থেকে বারবার আসা প্রশ্নসমূহ:",
+            "• 'He gave me some good advice.' ('advices' ভুল!)",
+            "• 'The cattle are grazing in the field.' (Cattle, People, Poultry, Police দেখতে Singular হলেও সর্বদা Plural Verb নেয়!)",
+            "• 'I need less water and fewer glasses.' (Uncountable-এ less, Countable-এ fewer)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -5157,7 +5160,7 @@ const MEGA_BOOK_LIBRARY = {
             "All the furnitures were damaged by rain."
           ],
           "answer": 2,
-          "explanation": "'Bread' and 'Soap' are uncountable nouns. They are counted using partitives: 'two loaves of bread' and 'a bar of soap'. Advices, sceneries, and furnitures are incorrect forms."
+          "explanation": "'Bread' এবং 'Soap' হলো Uncountable Noun। এগুলো গণনা করতে Partitive ব্যবহার করতে হয়: 'two loaves of bread' ও 'a bar of soap'। Advices, sceneries এবং furnitures ভুল রূপ।"
         },
         {
           "id": "mod_en_01_q2",
@@ -5176,7 +5179,7 @@ const MEGA_BOOK_LIBRARY = {
             "a little"
           ],
           "answer": 2,
-          "explanation": "'Hope' is uncountable. 'Little' denotes almost nothing (negative sense), which fits the grave situation of being in a coma."
+          "explanation": "'Hope' হলো Uncountable Noun। রোগী কোমায় থাকায় আশা প্রায় নেই বললেই চলে (নেতিবাচক অর্থ), তাই 'little' বসেছে ('a little' নয়)।"
         },
         {
           "id": "mod_en_01_q3",
@@ -5195,7 +5198,7 @@ const MEGA_BOOK_LIBRARY = {
             "has been"
           ],
           "answer": 1,
-          "explanation": "'Cattle' is a collective noun that is always plural in form and takes a plural verb ('are')."
+          "explanation": "'Cattle' একটি Collective Noun যা সর্বদা Plural অর্থ দেয় এবং এর পরে সবসময় Plural Verb ('are') বসে।"
         }
       ],
       "paper": "1st",
@@ -5205,12 +5208,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_02",
       "bookId": "book_english",
       "day": 2,
-      "days": [2,12],
+      "days": [
+        2,
+        12
+      ],
       "title": "Pronouns Masterclass: Antecedents & Relative Pronouns",
       "subtitle": "Who vs Whom, Reflexive Pronouns এবং Each other vs One another",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Relative Pronouns & Case Agreements</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Who vs Whom Formula:</h4>\n <ul>\n <li><strong>WHO</strong> = Subject Pronoun (followed directly by a verb). Test: replace with 'he'.</li>\n <li><strong>WHOM</strong> = Object Pronoun (followed by Subject + Verb). Test: replace with 'him'.</li>\n <li><em>The man WHO called you is my uncle.</em> (He called you).</li>\n <li><em>The man WHOM you called is my uncle.</em> (You called him).</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Top DU Trap Rules:</h4>\n <ul>\n <li>Prepositions always take OBJECT pronouns: <em>Between you and ME (NOT I).</em></li>\n <li>Antecedent Agreement: <em>It is I who AM (NOT is) responsible.</em></li>\n <li>Each other (2 persons) vs One another (more than 2 persons).</li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Relative Pronouns & Case Agreements</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Who বনাম Whom ফর্মুলা:</h4>\n <ul>\n <li><strong>WHO</strong> = Subject Pronoun (এর ঠিক পরেই Verb বসে)। পরীক্ষা: 'he/they' বসিয়ে দেখো।</li>\n <li><strong>WHOM</strong> = Object Pronoun (এর পরে Subject + Verb বসে)। পরীক্ষা: 'him/them' বসিয়ে দেখো।</li>\n <li><em>The man WHO called you is my uncle.</em> (He called you — Subject তাই WHO)।</li>\n <li><em>The man WHOM you called is my uncle.</em> (You called him — Object তাই WHOM)।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> ঢাবির শীর্ষ ফাঁদ (Top Trap Rules):</h4>\n <ul>\n <li>Preposition-এর পর সবসময় OBJECT Pronoun বসে: <em>Between you and ME</em> ('I' নয়)।</li>\n <li>Antecedent Agreement: <em>It is I who AM</em> ('is' নয়, কারণ 'who'-এর আগে 'I' আছে)।</li>\n <li>Each other (২ জনের মধ্যে) বনাম One another (২ জনের বেশির মধ্যে)।</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_02_s1_theory",
@@ -5222,13 +5228,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Pronouns Masterclass: Antecedents & Relative Pronouns",
           "title": "Pronouns Masterclass: Antecedents & Relative Pronouns: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "The WHO vs WHOM Formula, Indefinite Pronoun Agreement & Case Orders",
+          "subtitle": "WHO বনাম WHOM ফর্মুলা, Indefinite Pronoun Agreement এবং Case-এর সঠিক ক্রম",
           "highlights": [
-            "Core Types: Personal, Demonstrative (this/that), Relative (who/whom/which/that), Reflexive (myself), Indefinite (one, someone, each).",
-            "Antecedent Agreement: A pronoun must agree in number, gender, and person with the noun it refers to (its antecedent).",
-            "Order of Pronouns: For general matters: 2-3-1 (You, he and I). For admitting fault/crime: 1-2-3 (I, you and he)."
+            "মূল প্রকারভেদ: Personal, Demonstrative (this/that), Relative (who/whom/which/that), Reflexive (myself), Indefinite (one, someone, each)।",
+            "Antecedent Agreement: Pronoun সবসময় তার পূর্ববর্তী Noun (Antecedent)-এর Number, Gender ও Person অনুযায়ী বসে।",
+            "Pronoun-এর ক্রম (Order): সাধারণ কাজে 2-3-1 (You, he and I); কিন্তু দোষ বা অপরাধ স্বীকার করলে 1-2-3 (I, you and he)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Mastering pronoun case and agreement is essential for acing DU sentence correction sections.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি ভর্তি পরীক্ষার Sentence Correction অংশে ভালো করতে Pronoun-এর Case এবং Antecedent Agreement আয়ত্ত করা অপরিহার্য।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5243,11 +5249,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "The Bulletproof WHO vs WHOM Test:",
-            "• WHO = Subject Pronoun (followed directly by a verb). Test: Substitute with 'he/they'.",
-            "• WHOM = Object Pronoun (followed by Subject + Verb). Test: Substitute with 'him/them'.",
-            "Example 1: The boy WHO won the prize is my brother. (He won).",
-            "Example 2: The man WHOM you met yesterday is a professor. (You met him)."
+            "WHO বনাম WHOM চেনার অকাট্য পরীক্ষা:",
+            "• WHO = Subject Pronoun (ঠিক পরেই Verb থাকে)। 'he/they' দিয়ে বদলে দেখো।",
+            "• WHOM = Object Pronoun (পরে Subject + Verb থাকে)। 'him/them' দিয়ে বদলে দেখো।",
+            "উদাহরণ ১: The boy WHO won the prize is my brother. (He won -> WHO)।",
+            "উদাহরণ ২: The man WHOM you met yesterday is a professor. (You met him -> WHOM)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -5265,11 +5271,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'One should do his duty' is INCORRECT. Correct: 'One should do one's duty.'",
-            "Trap 2: 'Each', 'Every', 'Everyone', 'Neither', 'Either' take SINGULAR pronouns (his/her, not their).",
-            "Trap 3: Between you and I is WRONG! Prepositions take objective pronouns: 'Between you and me'."
+            "ফাঁদ ১: 'One should do his duty' ভুল! সঠিক: 'One should do one's duty.' (One থাকলে Possessive সবসময় one's হয়)।",
+            "ফাঁদ ২: 'Each', 'Every', 'Everyone', 'Neither', 'Either' সর্বদা SINGULAR Pronoun (his/her) গ্রহণ করে, 'their' নয়।",
+            "ফাঁদ ৩: 'Between you and I' ভুল! Preposition-এর পরে Objective Pronoun বসে: 'Between you and me'।"
           ],
-          "tips": "Pro-Tip: After linking verbs (it is / it was), use subjective case: 'It was I who called you' (NOT me)."
+          "tips": "Pro-Tip: Linking Verb (it is / it was)-এর পরে সবসময় Subjective Case বসে: 'It was I who called you' ('me' নয়)।"
         },
         {
           "id": "mod_en_02_s4_du_repeat",
@@ -5283,10 +5289,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU High-Yield Pronoun Points:",
-            "• 'Let you and him be witnesses.' (Let takes objective case: you and him).",
-            "• 'Each of the girls has done her homework.'",
-            "• 'Who do you think will win?' (Who is subject of 'will win', do you think is parenthetical)."
+            "ঢাবির হাই-ইয়েল্ড Pronoun প্রশ্নাবলি:",
+            "• 'Let you and him be witnesses.' (Let-এর পরে Objective Case: you and him বসে)।",
+            "• 'Each of the girls has done her homework.' (Each থাকায় Singular Verb 'has' ও 'her')।",
+            "• 'Who do you think will win?' (এখানে 'do you think' বাড়তি অংশ; 'will win' Verb-এর Subject হিসেবে 'Who' বসেছে)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -5307,7 +5313,7 @@ const MEGA_BOOK_LIBRARY = {
             "which"
           ],
           "answer": 1,
-          "explanation": "You recommended 'him' (object of recommended), therefore the object pronoun 'whom' is required."
+          "explanation": "বাক্যে 'You recommended him' (recommended-এর Object), তাই Object Pronoun হিসেবে 'whom' বসবে।"
         },
         {
           "id": "mod_en_02_q2",
@@ -5326,7 +5332,7 @@ const MEGA_BOOK_LIBRARY = {
             "One should be careful about someone's words."
           ],
           "answer": 1,
-          "explanation": "The indefinite pronoun 'one' must be referred to by its possessive form 'one's', never 'his' or 'their'."
+          "explanation": "Indefinite Pronoun 'one'-এর Possessive রূপ সবসময় 'one's' হয়, কখনোই 'his' বা 'their' নয়।"
         },
         {
           "id": "mod_en_02_q3",
@@ -5345,7 +5351,7 @@ const MEGA_BOOK_LIBRARY = {
             "myself"
           ],
           "answer": 1,
-          "explanation": "'Between' is a preposition, and prepositions must be followed by the objective case pronoun ('me', not 'I')."
+          "explanation": "'Between' একটি Preposition, আর Preposition-এর পরে সবসময় Objective Case ('me', 'I' নয়) বসে।"
         }
       ],
       "paper": "1st",
@@ -5355,12 +5361,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_03",
       "bookId": "book_english",
       "day": 3,
-      "days": [3,13],
+      "days": [
+        3,
+        13
+      ],
       "title": "Verbs: Finite, Linking & Gerund vs Present Participle",
       "subtitle": "The 4 Golden Tests to differentiate Gerund (Noun) and Participle (Adjective)",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Gerund vs Present Participle: The 4 Tests</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> The 4 Distinction Tests:</h4>\n <ul>\n <li><strong>Test 1 (Replacement by 'Something'):</strong> If [Verb+ing] can be replaced by 'something' or 'it' -> <strong>GERUND</strong>. (<em>Swimming is fun -> Something is fun</em>).</li>\n <li><strong>Test 2 ('For the purpose of'):</strong> A swimming pool = A pool FOR swimming -> <strong>GERUND</strong>.</li>\n <li><strong>Test 3 ('While' continuous action):</strong> A sleeping dog = A dog WHILE sleeping -> <strong>PARTICIPLE</strong>.</li>\n <li><strong>Test 4 (Part of Speech):</strong> Gerund functions as NOUN; Participle functions as ADJECTIVE.</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Linking Verbs Rule:</h4>\n <ul>\n <li>Linking verbs (look, smell, taste, sound, feel, seem, appear, become) take <strong>ADJECTIVES</strong>, not Adverbs!</li>\n <li><em>The flower smells SWEET (NOT sweetly).</em></li>\n <li><em>He looks ANGRY (NOT angrily).</em></li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Gerund vs Present Participle: ৪টি অকাট্য পরীক্ষা</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> পার্থক্য ধরার ৪টি টেস্ট:</h4>\n <ul>\n <li><strong>টেস্ট ১ ('Something' দিয়ে বদল):</strong> [Verb+ing]-এর জায়গায় 'something' বা 'it' বসানো গেলে -> <strong>GERUND</strong>। (<em>Swimming is fun -> Something is fun</em>)।</li>\n <li><strong>টেস্ট ২ ('For + V-ing' উদ্দেশ্য):</strong> A swimming pool = সাঁতার কাটার জন্য পুল (A pool FOR swimming) -> <strong>GERUND</strong>।</li>\n <li><strong>টেস্ট ৩ (চলমান অবস্থা):</strong> A sleeping dog = কুকুরটি ঘুমাচ্ছে (The dog IS sleeping) -> <strong>PARTICIPLE</strong>।</li>\n <li><strong>টেস্ট ৪ (Parts of Speech):</strong> Gerund কাজ করে NOUN হিসেবে; আর Participle কাজ করে ADJECTIVE হিসেবে।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Linking Verbs রুল:</h4>\n <ul>\n <li>Linking Verb (look, smell, taste, sound, feel, seem, appear, become)-এর পরে Adverb নয়, <strong>ADJECTIVE</strong> বসে!</li>\n <li><em>The flower smells SWEET</em> ('sweetly' নয়)।</li>\n <li><em>He looks ANGRY</em> ('angrily' নয়)।</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_03_s1_theory",
@@ -5372,13 +5381,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Verbs: Finite, Linking & Gerund vs Present Participle",
           "title": "Verbs: Finite, Linking & Gerund vs Present Participle: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Transitive/Intransitive, Linking Verb Adjectives & The 4 Gerund Tests",
+          "subtitle": "Transitive/Intransitive, Linking Verb-এর পর Adjective এবং Gerund চেনার ৪টি টেস্ট",
           "highlights": [
-            "Finite Verb: Changes form with tense and subject person/number. Non-Finite: Gerund, Participle, Infinitive (does not change).",
-            "Transitive: Takes an object (He bought a book). Intransitive: No object (He sleeps).",
-            "Linking Verbs: Connect subject to subject complement. Always followed by an ADJECTIVE, not an adverb!"
+            "Finite Verb: Tense ও Subject-এর Number/Person অনুযায়ী রূপ বদলায়। Non-Finite (Gerund, Participle, Infinitive): রূপ বদলায় না।",
+            "Transitive Verb: Object গ্রহণ করে (He bought a book)। Intransitive Verb: Object নেয় না (He sleeps)।",
+            "Linking Verbs: Subject-কে তার Complement-এর সাথে যুক্ত করে এবং এর পরে সবসময় ADJECTIVE বসে, Adverb নয়!"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Recognizing verb types is crucial for syntax and identifying parts of speech in admission tests.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ভর্তি পরীক্ষায় Parts of Speech ও বাক্য গঠন নির্ণয়ের জন্য Verb-এর এই প্রকারভেদগুলো স্পষ্টভাবে জানা খুব জরুরি।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5393,11 +5402,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "List of Top Linking Verbs: Be, Seem, Appear, Look, Smell, Taste, Sound, Feel, Remain, Become.",
-            "Examples: 'The rose smells sweet' (NOT sweetly); 'The food tastes delicious' (NOT deliciously).",
-            "Gerund vs Present Participle 4-Step Test:",
-            "1. Replacement by 'Something': If [V+ing] = 'something' -> GERUND (Walking is good -> Something is good).",
-            "2. Continuous action in progress -> PARTICIPLE (I saw a flying bird = bird was flying)."
+            "শীর্ষ Linking Verbs তালিকা: Be, Seem, Appear, Look, Smell, Taste, Sound, Feel, Remain, Become।",
+            "উদাহরণ: 'The rose smells sweet' (sweetly নয়); 'The food tastes delicious' (deliciously নয়)।",
+            "Gerund বনাম Present Participle সহজ ২ ধাপের পরীক্ষা:",
+            "১. 'Something' দিয়ে বদলানো গেলে -> GERUND (Walking is good -> Something is good)।",
+            "২. চলমান ক্রিয়া বা গুণ বোঝালে -> PARTICIPLE (I saw a flying bird = পাখিটি উড়ছিল)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -5415,11 +5424,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'A rolling stone gathers no moss' -> 'Rolling' is a PARTICIPLE (modifying stone, stone is rolling).",
-            "Trap 2: 'A reading room' -> 'Reading' is a GERUND (a room for the purpose of reading, the room is not reading!).",
-            "Trap 3: Possessive before Gerund: 'I dislike his going there' (NOT him going)."
+            "ফাঁদ ১: 'A rolling stone gathers no moss' -> এখানে 'Rolling' হলো PARTICIPLE (পাথরটি নিজেই গড়িয়ে যাচ্ছে)।",
+            "ফাঁদ ২: 'A reading room' -> এখানে 'Reading' হলো GERUND (পড়ার জন্য কক্ষ — কক্ষ নিজে পড়ে না!)।",
+            "ফাঁদ ৩: Gerund-এর আগে Possessive Case বসে: 'I dislike his going there' ('him going' ভুল)।"
           ],
-          "tips": "Formula: Compound noun denoting PURPOSE = Gerund (Walking stick = stick FOR walking)."
+          "tips": "ফর্মুলা: কোনো বস্তুর উদ্দেশ্য বোঝানো Compound Noun = Gerund (Walking stick = হাঁটার জন্য লাঠি)।"
         },
         {
           "id": "mod_en_03_s4_du_repeat",
@@ -5433,10 +5442,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Repeated Verb Questions:",
-            "• Verbs followed only by Gerund: avoid, enjoy, consider, mind, finish, deny, postpone, admit.",
-            "• 'Would you mind opening the door?' (mind + Gerund).",
-            "• 'Hearing the noise, the boy woke up' (Hearing = Participle)."
+            "ঢাবিতে বারবার আসা Verb প্রশ্ন:",
+            "• যে Verb-গুলোর পর সবসময় Gerund (V+ing) বসে: avoid, enjoy, consider, mind, finish, deny, postpone, admit।",
+            "• 'Would you mind opening the door?' (mind + Gerund)।",
+            "• 'Hearing the noise, the boy woke up' (এখানে Hearing = Participle)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -5457,7 +5466,7 @@ const MEGA_BOOK_LIBRARY = {
             "Adverb"
           ],
           "answer": 1,
-          "explanation": "'Rolling' modifies the noun 'stone' and denotes an ongoing action (the stone that rolls), so it functions as an adjective: a Present Participle."
+          "explanation": "'Rolling' শব্দটি 'stone' Noun-কে Modify করছে এবং চলমান কাজ বোঝাচ্ছে (যে পাথর গড়িয়ে চলে), তাই এটি Adjective অর্থাৎ Present Participle।"
         },
         {
           "id": "mod_en_03_q2",
@@ -5476,7 +5485,7 @@ const MEGA_BOOK_LIBRARY = {
             "Finite Verb"
           ],
           "answer": 1,
-          "explanation": "The pool does not swim; it is a pool 'for the purpose of swimming'. When V-ing indicates purpose in a compound noun, it is a Gerund."
+          "explanation": "পুল নিজে সাঁতার কাটে না; এটি সাঁতার কাটার উদ্দেশ্যে তৈরি পুল (for swimming)। Compound Noun-এ উদ্দেশ্য বোঝালে Verb+ing হলো Gerund।"
         },
         {
           "id": "mod_en_03_q3",
@@ -5495,7 +5504,7 @@ const MEGA_BOOK_LIBRARY = {
             "The soup is tasting delicious."
           ],
           "answer": 1,
-          "explanation": "'Taste' is a sensory linking verb that takes an adjective complement ('delicious'), never an adverb ('deliciously')."
+          "explanation": "'Taste' একটি Sensory Linking Verb, যার পরে Adverb ('deliciously') নয় বরং Adjective ('delicious') বসে।"
         }
       ],
       "paper": "1st",
@@ -5505,12 +5514,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_04",
       "bookId": "book_english",
       "day": 4,
-      "days": [4,14],
+      "days": [
+        4,
+        14
+      ],
       "title": "Tense Masterclass: The 'Since' Bridge & Time Signals",
       "subtitle": "Since, As if/As though, By the time এবং No sooner had... than",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>The Tense Bridge Formulas</h3>\n <div class=\"highlight-card\">\n <h4> Formulas Every Student Must Memorize:</h4>\n <ul>\n <li><strong>The 'Since' Rule:</strong>\n <br>• Present Indefinite/Perfect + <strong>SINCE</strong> + Past Indefinite (<em>Five years have passed since his father died.</em>)\n <br>• Past Indefinite + <strong>SINCE</strong> + Past Perfect (<em>It was long since I had seen her.</em>)\n </li>\n <li><strong>As If / As Though:</strong>\n <br>• Present Simple + As If + Past Simple [were/V2] (<em>He speaks as if he knew everything.</em>)\n <br>• Past Simple + As If + Past Perfect [had + V3] (<em>He spoke as if he had known everything.</em>)\n </li>\n <li><strong>No Sooner Had ... THAN:</strong>\n <br>• <em>No sooner had the thief seen the police THAN he ran away.</em> (Notice THAN, not when!).\n </li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>The Tense Bridge Formulas</h3>\n <div class=\"highlight-card\">\n <h4> প্রতিটি শিক্ষার্থীর মুখস্থ রাখার মতো ফর্মুলা:</h4>\n <ul>\n <li><strong>The 'Since' Rule:</strong>\n <br>• Present Indefinite/Perfect + <strong>SINCE</strong> + Past Indefinite (<em>Five years have passed since his father died.</em> — বাবা মারা যাওয়ার পর পাঁচ বছর কেটে গেছে)\n <br>• Past Indefinite + <strong>SINCE</strong> + Past Perfect (<em>It was long since I had seen her.</em> — তাকে দেখার পর অনেক দিন পেরিয়ে গিয়েছিল)\n </li>\n <li><strong>As If / As Though (যেন):</strong>\n <br>• Present Simple + As If + Past Simple [were/V2] (<em>He speaks as if he knew everything.</em> — সে এমনভাবে বলে যেন সব জানে)\n <br>• Past Simple + As If + Past Perfect [had + V3] (<em>He spoke as if he had known everything.</em>)\n </li>\n <li><strong>No Sooner Had ... THAN:</strong>\n <br>• <em>No sooner had the thief seen the police THAN he ran away.</em> (খেয়াল রাখবে এখানে 'THAN' বসবে, 'when' নয়!)\n </li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_04_s1_theory",
@@ -5522,16 +5534,14 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Tense Masterclass: The 'Since' Bridge & Time Signals",
           "title": "Tense Masterclass: The 'Since' Bridge & Time Signals: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "The Since Formulas, Past Perfect Sequencing & No Sooner Had Structures",
+          "subtitle": "Since-এর ফর্মুলা, Past Perfect-এর ক্রম এবং No Sooner Had কাঠামো",
           "highlights": [
-            "Tense Signals: Just now, already, recently, yet (Present Perfect); Yesterday, ago, last year (Past Indefinite).",
-            "The Great 'Since' Bridge Formulas:",
-            "• Rule 1: Present Indefinite/Perfect + SINCE + Past Indefinite.",
-            "(It is / has been ten years since I met you.)",
-            "• Rule 2: Past Indefinite + SINCE + Past Perfect.",
-            "(It was long since I had seen her.)"
+            "Tense চেনার সংকেত (Signals): Just now, already, recently, yet (Present Perfect); Yesterday, ago, last year (Past Indefinite)।",
+            "গ্রেট 'Since' ব্রিজ ফর্মুলা:",
+            "• রুল ১: Present Indefinite/Perfect + SINCE + Past Indefinite (It has been ten years since I met you)।",
+            "• রুল ২: Past Indefinite + SINCE + Past Perfect (It was long since I had seen her)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Mastering sequence of tenses ensures that you never fall for the complex chronological traps common in DU questions.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Sequence of Tenses ভালোভাবে আয়ত্ত করলে ঢাবির জটিল সময়ের ফাঁদগুলোতে আর কখনো ভুল হবে না।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5546,10 +5556,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Past Perfect Golden Prepositions:",
-            "• Before: Past Perfect + BEFORE + Past Indefinite (The train had left before we reached).",
-            "• After: Past Indefinite + AFTER + Past Perfect (The doctor came after the patient had died).",
-            "Formula Mnemonic: 'Before-এর পূর্বে Had, After-এর পরে Had!'"
+            "Past Perfect-এর গোল্ডেন Preposition নিয়ম:",
+            "• Before: Past Perfect + BEFORE + Past Indefinite (The train had left before we reached)।",
+            "• After: Past Indefinite + AFTER + Past Perfect (The doctor came after the patient had died)।",
+            "সহজ ছন্দ: 'Before-এর পূর্বে Had, After-এর পরে Had!'"
           ],
           "factsChart": [],
           "formulas": [],
@@ -5567,11 +5577,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'No sooner had ... than' (NOT when / then!). Scarcely/Hardly take 'when'.",
-            "Trap 2: Universal truths never change to past tense in indirect speech: 'The teacher said that the earth moves around the sun.'",
-            "Trap 3: By the time + Present -> Future Perfect (By next month, he will have completed his degree)."
+            "ফাঁদ ১: 'No sooner had ... than' ('when' বা 'then' নয়!)। আর Scarcely/Hardly-এর সাথে 'when' বসে।",
+            "ফাঁদ ২: চিরন্তন সত্য (Universal Truth) Indirect Speech-এ কখনো Past Tense হয় না: 'The teacher said that the earth moves around the sun.'",
+            "ফাঁদ ৩: By the time + Present -> Future Perfect (By next month, he will have completed his degree)।"
           ],
-          "tips": "Pro-Tip: 'Since' as a conjunction of time resets the clock: earlier clause is Present, later clause is Past!"
+          "tips": "Pro-Tip: Conjunction হিসেবে 'Since' সময়ের ঘড়ি পেছনে নেয়: আগের Clause Present হলে পরেরটি Past, আর আগেরটি Past হলে পরেরটি Past Perfect!"
         },
         {
           "id": "mod_en_04_s4_du_repeat",
@@ -5585,7 +5595,7 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU High-Frequency Tense Questions:",
+            "ঢাবিতে সর্বাধিক আসা Tense প্রশ্ন:",
             "• 'No sooner had I reached the station than the train left.'",
             "• 'Five years have passed since my father died.'",
             "• 'I have known him since our childhood.'"
@@ -5609,7 +5619,7 @@ const MEGA_BOOK_LIBRARY = {
             "see"
           ],
           "answer": 0,
-          "explanation": "According to the 'Since' rule: Present Indefinite/Perfect + since + Past Indefinite ('saw')."
+          "explanation": "'Since'-এর নিয়ম অনুযায়ী: প্রথম Clause Present Indefinite/Perfect হলে 'since'-এর পর Past Indefinite ('saw') বসে।"
         },
         {
           "id": "mod_en_04_q2",
@@ -5628,7 +5638,7 @@ const MEGA_BOOK_LIBRARY = {
             "before"
           ],
           "answer": 2,
-          "explanation": "'No sooner had' is correlative with 'than' (comparative form 'sooner' takes 'than'). 'Hardly' and 'Scarcely' take 'when'."
+          "explanation": "'No sooner had'-এর সাথে সবসময় 'than' বসে (Comparative 'sooner' থাকায় 'than' হয়)। আর 'Hardly' ও 'Scarcely'-এর সাথে 'when' বসে।"
         },
         {
           "id": "mod_en_04_q3",
@@ -5647,7 +5657,7 @@ const MEGA_BOOK_LIBRARY = {
             "was coming"
           ],
           "answer": 0,
-          "explanation": "Rule: Past Perfect + before + Past Indefinite ('came'). Remember: Before-এর পূর্বে Had, After-এর পরে Had!"
+          "explanation": "নিয়ম: Past Perfect + before + Past Indefinite ('came')। মনে রাখবে: Before-এর পূর্বে Had, After-এর পরে Had!"
         }
       ],
       "paper": "1st",
@@ -5657,12 +5667,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_05",
       "bookId": "book_english",
       "day": 5,
-      "days": [5,15],
+      "days": [
+        5,
+        6
+      ],
       "title": "Subject-Verb Agreement: 25 Golden Rules Matrix",
       "subtitle": "As well as, Either... or, The Number vs A Number, Fractions & Collective Nouns",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>25 Golden Rules of Subject-Verb Agreement</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Parenthetical vs Proximity:</h4>\n <ul>\n <li><strong>Parenthetical Addition (First Subject):</strong> As well as, along with, together with, accompanied by, in addition to, with -> Verb matches <strong>Subject 1</strong>! (<em>The captain, along with all his players, WAS present.</em>)</li>\n <li><strong>Proximity Rule (Second Subject):</strong> Either... or, Neither... nor, Not only... but also -> Verb matches <strong>Subject 2</strong>! (<em>Neither the teacher nor the students WERE present.</em>)</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> The Number vs A Number Trap:</h4>\n <ul>\n <li><strong>The number of</strong> + Plural Noun + <strong>SINGULAR VERB</strong> (<em>The number of applicants IS huge.</em>)</li>\n <li><strong>A number of</strong> + Plural Noun + <strong>PLURAL VERB</strong> (<em>A number of students HAVE passed.</em>)</li>\n <li><strong>One of the boys:</strong> <em>One of the boys IS present</em>, BUT <em>He is one of the boys who ARE present!</em></li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>25 Golden Rules of Subject-Verb Agreement</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> ১ম Subject বনাম নিকটবর্তী Subject:</h4>\n <ul>\n <li><strong>১ম Subject অনুযায়ী:</strong> As well as, along with, together with, accompanied by, in addition to, with যুক্ত থাকলে Verb বসবে <strong>Subject 1</strong> অনুযায়ী! (<em>The captain, along with all his players, WAS present.</em>)</li>\n <li><strong>নিকটবর্তী Subject অনুযায়ী (Proximity Rule):</strong> Either... or, Neither... nor, Not only... but also থাকলে Verb বসবে নিকটবর্তী <strong>Subject 2</strong> অনুযায়ী! (<em>Neither the teacher nor the students WERE present.</em>)</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> The Number বনাম A Number ফাঁদ:</h4>\n <ul>\n <li><strong>The number of</strong> + Plural Noun + <strong>SINGULAR VERB</strong> (<em>The number of applicants IS huge.</em> — আবেদনকারীর সংখ্যা)</li>\n <li><strong>A number of</strong> + Plural Noun + <strong>PLURAL VERB</strong> (<em>A number of students HAVE passed.</em> — অনেক শিক্ষার্থী)</li>\n <li><strong>One of the boys:</strong> <em>One of the boys IS present</em>, কিন্তু <em>He is one of the boys who ARE present!</em> ('who'-এর আগে 'boys' থাকায় Plural!)</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_05_s1_theory",
@@ -5674,13 +5687,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Subject-Verb Agreement: 25 Golden Rules Matrix",
           "title": "Subject-Verb Agreement: 25 Golden Rules Matrix: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Intervening Phrases, Either/Or Nearness & Fraction/Percentage Formulas",
+          "subtitle": "Intervening Phrases, Either/Or নিকটবর্তী নিয়ম এবং ভগ্নাংশ/শতকরা ফর্মুলা",
           "highlights": [
-            "Core Law: A singular subject demands a singular verb; a plural subject demands a plural verb.",
-            "Rule 1 (Intervening Phrases): Words joined by 'as well as, along with, together with, accompanied by, in addition to, with' do NOT affect the verb; the verb agrees with the FIRST subject!",
-            "Example: 'The captain, along with his soldiers, WAS killed in action.'"
+            "মূল নিয়ম: Singular Subject-এর সাথে Singular Verb এবং Plural Subject-এর সাথে Plural Verb বসে।",
+            "রুল ১ (Intervening Phrases): 'as well as, along with, together with, accompanied by, in addition to, with' দিয়ে যুক্ত হলে Verb প্রথম Subject অনুযায়ী বসে!",
+            "উদাহরণ: 'The captain, along with his soldiers, WAS killed in action.' (এখানে 'captain' অনুযায়ী 'was')।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Subject-verb agreement is the single most tested grammar topic across all Bangladeshi admission tests.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>বাংলাদেশের সব ভর্তি পরীক্ষায় সবচেয়ে বেশি প্রশ্ন আসে এই Subject-Verb Agreement অধ্যায় থেকে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5695,11 +5708,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Rule 2 (The Nearness Rule): With 'Either...or', 'Neither...nor', 'Not only...but also', the verb agrees with the NEAREST subject.",
-            "Example: 'Neither the teacher nor the students WERE present.'",
-            "Rule 3 (A number of vs The number of):",
-            "• 'A number of' + Plural Noun + PLURAL verb (A number of students are absent).",
-            "• 'The number of' + Plural Noun + SINGULAR verb (The number of students is fifty)."
+            "রুল ২ (নিকটবর্তী নিয়ম / Nearness Rule): 'Either...or', 'Neither...nor', 'Not only...but also' থাকলে Verb সবসময় নিকটবর্তী Subject অনুযায়ী হয়।",
+            "উদাহরণ: 'Neither the teacher nor the students WERE present.'",
+            "রুল ৩ (A number of বনাম The number of):",
+            "• 'A number of' + Plural Noun + PLURAL verb (A number of students are absent)।",
+            "• 'The number of' + Plural Noun + SINGULAR verb (The number of students is fifty)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -5717,11 +5730,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: Fractions and percentages take singular or plural depending on the noun after 'of': 'Two-thirds of the money IS spent'; 'Two-thirds of the apples ARE rotten.'",
-            "Trap 2: Titles of books or films ending in -s take singular verbs: 'Gulliver's Travels IS an interesting novel.'",
-            "Trap 3: Expressions of distance, money, and time take singular verbs: 'Fifty miles IS a long distance.'"
+            "ফাঁদ ১: ভগ্নাংশ বা শতকরা হারের পর 'of'-এর পরের Noun অনুযায়ী Verb বসে: 'Two-thirds of the money IS spent' (money Uncountable); কিন্তু 'Two-thirds of the apples ARE rotten.'",
+            "ফাঁদ ২: বই বা সিনেমার নামের শেষে -s থাকলেও Verb Singular হয়: 'Gulliver's Travels IS an interesting novel.'",
+            "ফাঁদ ৩: নির্দিষ্ট দূরত্ব, টাকা বা সময়ের পরিমাণ বোঝালে Verb Singular হয়: 'Fifty miles IS a long distance.'"
           ],
-          "tips": "Pro-Tip: 'Each', 'Every', 'Everyone', 'Nobody' take singular verbs, even when followed by 'of the + plural noun'!"
+          "tips": "Pro-Tip: 'Each', 'Every', 'Everyone', 'Nobody'-এর পর 'of the + plural noun' থাকলেও Verb সবসময় Singular হয়!"
         },
         {
           "id": "mod_en_05_s4_du_repeat",
@@ -5735,10 +5748,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Tested SVA Questions:",
-            "• 'Bread and butter IS my favorite breakfast.' (Treated as a single concept).",
+            "ঢাবিতে পরীক্ষিত SVA প্রশ্নসমূহ:",
+            "• 'Bread and butter IS my favorite breakfast.' (একটি একক খাবার বোঝাচ্ছে তাই Singular)।",
             "• 'Slow and steady WINS the race.'",
-            "• 'Every boy and girl WAS given a prize.'"
+            "• 'Every boy and girl WAS given a prize.' (Every থাকায় Singular)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -5759,7 +5772,7 @@ const MEGA_BOOK_LIBRARY = {
             "have been"
           ],
           "answer": 1,
-          "explanation": "When subjects are connected by 'accompanied by', the verb agrees strictly with the first subject ('The Prime Minister' = singular -> 'is')."
+          "explanation": "'Accompanied by' দিয়ে দুটি Subject যুক্ত হলে Verb সবসময় প্রথম Subject ('The Prime Minister' = Singular -> 'is') অনুযায়ী বসে।"
         },
         {
           "id": "mod_en_05_q2",
@@ -5778,7 +5791,7 @@ const MEGA_BOOK_LIBRARY = {
             "have been"
           ],
           "answer": 1,
-          "explanation": "'The number of' specifies a single statistical figure and always takes a singular verb ('is'). (In contrast, 'A number of' takes a plural verb)."
+          "explanation": "'The number of' বলতে একটি নির্দিষ্ট সংখ্যা বোঝায়, তাই এর পরে সবসময় Singular Verb ('is') বসে। (বিপরীতে 'A number of' Plural Verb নেয়)।"
         },
         {
           "id": "mod_en_05_q3",
@@ -5797,12 +5810,8 @@ const MEGA_BOOK_LIBRARY = {
             "are"
           ],
           "answer": 1,
-          "explanation": "With 'Neither...nor', the verb agrees with the nearest subject ('his assistants' = plural), and 'yesterday' indicates past tense -> 'were'."
+          "explanation": "'Neither...nor' থাকলে Verb নিকটবর্তী Subject ('his assistants' = Plural) অনুযায়ী হয় এবং 'yesterday' থাকায় Past Tense ('were') বসেছে।"
         }
-      ],
-      "days": [
-        5,
-        6
       ],
       "paper": "1st",
       "subCategory": "eft_text"
@@ -5815,7 +5824,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "Lest, Would rather, Had better, It is high time & Look forward to",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Right Form of Verbs Formulas</h3>\n <div class=\"highlight-card\">\n <h4> High-Yield Exam Formulas:</h4>\n <ul>\n <li><strong>Lest:</strong> Clause + LEST + Subject + <strong>should / might</strong> + Base Verb (<em>Walk fast lest you should miss the train.</em>)</li>\n <li><strong>Had better / Would rather:</strong> Followed by <strong>Bare Infinitive</strong> (Base verb without 'to'). (<em>You had better go now.</em>)</li>\n <li><strong>It is high time:</strong> Followed by <strong>Past Indefinite (V2)</strong>. (<em>It is high time we changed our habits.</em>)</li>\n <li><strong>Prepositional Phrases taking V-ing:</strong> Look forward to, With a view to, Be used to, Accustomed to, Object to + <strong>Verb-ing</strong>! (<em>I look forward to meeting you.</em>)</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Right Form of Verbs Formulas</h3>\n <div class=\"highlight-card\">\n <h4> পরীক্ষার জন্য মোস্ট ইম্পর্ট্যান্ট ফর্মুলা:</h4>\n <ul>\n <li><strong>Lest (পাছে ভয় হয় যে):</strong> Clause + LEST + Subject + <strong>should / might</strong> + Base Verb (<em>Walk fast lest you should miss the train.</em> — দ্রুত হাঁটো পাছে ট্রেন মিস করো)</li>\n <li><strong>Had better / Would rather (বরং ভালো):</strong> এর পরে সবসময় <strong>Bare Infinitive</strong> ('to' ছাড়া Base Verb V1) বসে। (<em>You had better go now.</em>)</li>\n <li><strong>It is high time (এখনই উপযুক্ত সময়):</strong> এর পরে Subject থাকলে <strong>Past Indefinite (V2)</strong> বসে। (<em>It is high time we changed our habits.</em>)</li>\n <li><strong>যে Phrase-গুলোর পর V-ing বসে:</strong> Look forward to, With a view to, Be used to, Accustomed to, Object to + <strong>Verb-ing</strong>! (<em>I look forward to meeting you.</em>)</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_06_s1_theory",
@@ -5827,13 +5836,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Right Form of Verbs Master Formulas",
           "title": "Right Form of Verbs Master Formulas: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Look Forward To, It Is High Time, Had Better & As If Construction Rules",
+          "subtitle": "Look Forward To, It Is High Time, Had Better এবং As If গঠনের নিয়ম",
           "highlights": [
-            "The 'To + V-ing' Exception Matrix: Preposition 'to' normally takes base verb, BUT the following fixed idioms ALWAYS take [Verb + ing]:",
-            "• Look forward to, With a view to, Be used to, Get used to, Accustomed to, Confess to, Object to, Devoted to.",
-            "Example: 'I am looking forward to MEETING you' (NOT meet)."
+            "'To + V-ing' ব্যতিক্রম তালিকা: সাধারণত 'to'-এর পর V1 বসলেও নিচের Phrase-গুলোর পর অবশ্যই [Verb + ing] বসে:",
+            "• Look forward to, With a view to, Be used to, Get used to, Accustomed to, Confess to, Object to, Devoted to।",
+            "উদাহরণ: 'I am looking forward to MEETING you' ('meet' নয়)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Right Form of Verbs accounts for 3 to 4 direct questions in DU Unit B and Unit C exams.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি বি ও সি ইউনিট পরীক্ষায় Right Form of Verbs থেকে সরাসরি ৩-৪টি প্রশ্ন এসে থাকে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5848,10 +5857,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "The 'It Is Time / It Is High Time' Formula:",
-            "• Structure 1: It is high time + Subject + PAST TENSE (V2) (It is high time we changed our habits).",
-            "• Structure 2: It is high time + To + Base Verb (It is high time to start).",
-            "The 'Had better / Would rather' Formula: Always followed by bare infinitive (Base verb without 'to')! (You had better GO home now)."
+            "'It Is Time / It Is High Time' ফর্মুলা:",
+            "• গঠন ১: It is high time + Subject + PAST TENSE (V2) (It is high time we changed our habits)।",
+            "• গঠন ২: It is high time + To + Base Verb (It is high time to start)।",
+            "'Had better / Would rather' ফর্মুলা: এর পর 'to' ছাড়া সরাসরি Base Verb (V1) বসে! (You had better GO home now)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -5869,11 +5878,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'As if / As though': If clause 1 is Present -> were (He talks as if he were mad). If clause 1 is Past -> had been (He talked as if he had been mad).",
-            "Trap 2: 'Lest ... should': Lest means 'for fear that' and is always followed by 'should + V1' (Walk fast lest you should miss the train). Never use 'not' with lest!",
-            "Trap 3: Mind, worth, cannot help take [V+ing] (It is not worth buying)."
+            "ফাঁদ ১: 'As if / As though': প্রথম Clause Present হলে পরেরটি 'were/V2' (He talks as if he were mad)। প্রথমটি Past হলে পরেরটি 'had been/had+V3' (He talked as if he had been mad)।",
+            "ফাঁদ ২: 'Lest ... should': Lest-এর পর সবসময় 'should + V1' বসে। Lest নিজেই নেতিবাচক হওয়ায় কখনো 'not' বসাবে না!",
+            "ফাঁদ ৩: Mind, worth, cannot help-এর পর সবসময় [V+ing] বসে (It is not worth buying)।"
           ],
-          "tips": "Pro-Tip: 'Used to' alone takes V1 (He used to smoke); but 'Be / Get used to' takes V-ing (He is used to smoking)."
+          "tips": "Pro-Tip: শুধু 'Used to'-এর পর V1 বসে (He used to smoke); কিন্তু আগে Be/Get থাকলে (Be/Get used to) তার পর V-ing বসে (He is used to smoking)!"
         },
         {
           "id": "mod_en_06_s4_du_repeat",
@@ -5887,7 +5896,7 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Tested Right Form of Verb Items:",
+            "ঢাবিতে পরীক্ষিত Right Form of Verb প্রশ্নসমূহ:",
             "• 'I went to the library with a view to reading books.'",
             "• 'You had better leave this place immediately.'",
             "• 'It is high time we acted on this issue.'"
@@ -5911,7 +5920,7 @@ const MEGA_BOOK_LIBRARY = {
             "heard"
           ],
           "answer": 1,
-          "explanation": "The phrasal preposition 'look forward to' is strictly followed by the gerund form [Verb + ing] ('hearing')."
+          "explanation": "Phrasal Preposition 'look forward to'-এর পরে সবসময় Gerund অর্থাৎ [Verb + ing] ('hearing') বসে।"
         },
         {
           "id": "mod_en_06_q2",
@@ -5930,7 +5939,7 @@ const MEGA_BOOK_LIBRARY = {
             "had stopped"
           ],
           "answer": 1,
-          "explanation": "When 'It is high time' is followed by a subject pronoun/noun, the verb must be in the simple past tense (V2 -> 'stopped')."
+          "explanation": "'It is high time'-এর পরে Subject থাকলে Verb-টি সবসময় Past Indefinite (V2 -> 'stopped') হয়।"
         },
         {
           "id": "mod_en_06_q3",
@@ -5949,7 +5958,7 @@ const MEGA_BOOK_LIBRARY = {
             "had known"
           ],
           "answer": 1,
-          "explanation": "With 'as if' following a present tense verb ('speaks'), an unreal past or subjunctive verb ('knew' / 'were') is used."
+          "explanation": "প্রথম অংশ Present Tense ('speaks') থাকায় 'as if'-এর পর অবাস্তব কল্পনা বোঝাতে Past Simple / Subjunctive ('knew' বা 'were') বসে।"
         }
       ],
       "paper": "1st",
@@ -5959,12 +5968,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_07",
       "bookId": "book_english",
       "day": 7,
-      "days": [7,16],
+      "days": [
+        7,
+        16
+      ],
       "title": "Conditionals Master Matrix (1st, 2nd, 3rd & Inversions)",
       "subtitle": "Zero to 3rd Conditional এবং 'If' ছাড়া Inverted Conditionals",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Conditionals Matrix</h3>\n <div class=\"highlight-card\">\n <h4> Complete Conditional Formulas:</h4>\n <ul>\n <li><strong>Zero:</strong> If + Present Simple -> Present Simple (Scientific truths).</li>\n <li><strong>1st:</strong> If + Present Simple -> Future Simple (will / can / may + V1).</li>\n <li><strong>2nd:</strong> If + Past Simple (were/V2) -> would / could / might + Base Verb. (<em>If I were a bird, I would fly.</em>)</li>\n <li><strong>3rd:</strong> If + Past Perfect (had + V3) -> <strong>would have + V3</strong>. (<em>If I had studied, I would have passed.</em>)</li>\n <li><strong>Inversion without 'If':</strong>\n <br>• <em>Had I seen him, I would have told him the truth.</em>\n <br>• <em>Were I in your position, I would not accept the offer.</em>\n </li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Conditionals Matrix</h3>\n <div class=\"highlight-card\">\n <h4> পূর্ণাঙ্গ Conditional ফর্মুলা চার্ট:</h4>\n <ul>\n <li><strong>Zero Conditional:</strong> If + Present Simple -> Present Simple (বৈজ্ঞানিক বা চিরন্তন সত্য)।</li>\n <li><strong>1st Conditional:</strong> If + Present Simple -> Future Simple (will / can / may + V1)।</li>\n <li><strong>2nd Conditional:</strong> If + Past Simple (were/V2) -> would / could / might + V1। (<em>If I were a bird, I would fly.</em>)</li>\n <li><strong>3rd Conditional:</strong> If + Past Perfect (had + V3) -> <strong>would have + V3</strong>। (<em>If I had studied, I would have passed.</em>)</li>\n <li><strong>'If' ছাড়া Inversion:</strong>\n <br>• <em>Had I seen him, I would have told him the truth.</em> (আমি যদি তাকে দেখতাম...)\n <br>• <em>Were I in your position, I would not accept the offer.</em> (আমি যদি তোমার জায়গায় থাকতাম...)\n </li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_07_s1_theory",
@@ -5976,13 +5988,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Conditionals Master Matrix (1st, 2nd, 3rd & Inversions)",
           "title": "Conditionals Master Matrix (1st, 2nd, 3rd & Inversions): মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Zero to 3rd Conditionals, Unreal Past & The Had / Were Inversion Tricks",
+          "subtitle": "Zero থেকে 3rd Conditional, Unreal Past এবং Had / Were Inversion ট্রিকস",
           "highlights": [
-            "Zero Conditional: If + Present -> Present (General truths: If water reaches 100°C, it boils).",
-            "1st Conditional (Real Future): If + Present Simple -> Will / Can / May + V1 (If it rains, we will stay home).",
-            "2nd Conditional (Unreal Present): If + Past Simple -> Would / Could / Might + V1 (If I had money, I would buy a car)."
+            "Zero Conditional: If + Present -> Present (সাধারণ সত্য: If water reaches 100°C, it boils)।",
+            "1st Conditional (বাস্তব ভবিষ্যৎ): If + Present Simple -> Will / Can / May + V1 (If it rains, we will stay home)।",
+            "2nd Conditional (অবাস্তব বর্তমান): If + Past Simple -> Would / Could / Might + V1 (If I had money, I would buy a car)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Conditional sentences test both verb morphology and hypothetical semantics. Inversion forms appear in 80% of DU papers.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Conditional বাক্যে Verb-এর রূপ এবং কল্পিত অর্থ দুটিই যাচাই করা হয়। ঢাবির ৮০% প্রশ্নপত্রে Inversion-এর প্রশ্ন থাকে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5997,10 +6009,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "3rd Conditional (Unreal Past / Regret):",
-            "• Structure: If + Past Perfect (had + V3) -> Would / Could / Might have + V3.",
-            "• Example: 'If he had studied harder, he WOULD HAVE PASSED the exam.'",
-            "Conditional Inversions (Dropping 'If'):",
+            "3rd Conditional (অবাস্তব অতীত / অনুতাপ):",
+            "• গঠন: If + Past Perfect (had + V3) -> Would / Could / Might have + V3।",
+            "• উদাহরণ: 'If he had studied harder, he WOULD HAVE PASSED the exam.'",
+            "Conditional Inversion ('If' বাদ দিয়ে):",
             "• 2nd: 'Were I a king...' = 'If I were a king...'",
             "• 3rd: 'Had I known the answer, I would have told you' = 'If I had known...'"
           ],
@@ -6020,11 +6032,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: Never use 'would have' inside the 'if' clause! Incorrect: 'If I would have known'. Correct: 'If I had known'.",
-            "Trap 2: 'Unless' means 'If ... not'. Never put another negative inside an unless clause! Incorrect: 'Unless you do not come'.",
-            "Trap 3: 'Had' as main verb is 2nd conditional: 'If I had a car' (had = V2, so use 'would drive', NOT 'would have driven')."
+            "ফাঁদ ১: কখনোই 'if' Clause-এর ভেতরে 'would have' বসাবে না! ভুল: 'If I would have known' -> সঠিক: 'If I had known'।",
+            "ফাঁদ ২: 'Unless' মানেই 'If ... not'। তাই Unless-যুক্ত অংশে কখনোই 'not' বসাবে না! ভুল: 'Unless you do not come' -> সঠিক: 'Unless you come'।",
+            "ফাঁদ ৩: 'Had' মূল Verb হিসেবে থাকলে সেটি 2nd Conditional: 'If I had a car' (এখানে had = V2, তাই 'would drive' হবে, 'would have driven' নয়)।"
           ],
-          "tips": "Pro-Tip: Check the 'had': If 'had' is followed by V3 -> 3rd conditional (would have + V3). If 'had' is alone with a noun -> 2nd conditional (would + V1)!"
+          "tips": "Pro-Tip: 'had'-এর পর V3 থাকলে 3rd Conditional (would have + V3); আর 'had'-এর পর শুধু Noun থাকলে 2nd Conditional (would + V1)!"
         },
         {
           "id": "mod_en_07_s4_du_repeat",
@@ -6038,7 +6050,7 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Most Repeated Conditional Sentences:",
+            "ঢাবিতে বারবার আসা Conditional বাক্যসমূহ:",
             "• 'Had I possessed the wings of a bird, I would have flown to you.'",
             "• 'If I were you, I would accept the job.'",
             "• 'Unless you work hard, you will fail.'"
@@ -6062,7 +6074,7 @@ const MEGA_BOOK_LIBRARY = {
             "has tried"
           ],
           "answer": 1,
-          "explanation": "The result clause has 'would have won' (3rd conditional), so the if-clause must take the past perfect tense ('had tried')."
+          "explanation": "Result Clause-এ 'would have won' (3rd Conditional) থাকায় If-Clause-এ অবশ্যই Past Perfect ('had tried') বসবে।"
         },
         {
           "id": "mod_en_07_q2",
@@ -6081,7 +6093,7 @@ const MEGA_BOOK_LIBRARY = {
             "will inform"
           ],
           "answer": 1,
-          "explanation": "This is an inverted 3rd conditional ('Had I known' = 'If I had known'), which demands 'would have + V3' ('would have informed')."
+          "explanation": "এটি একটি Inverted 3rd Conditional ('Had I known' = 'If I had known'), যার Result Clause-এ 'would have + V3' ('would have informed') বসে।"
         },
         {
           "id": "mod_en_07_q3",
@@ -6100,7 +6112,7 @@ const MEGA_BOOK_LIBRARY = {
             "had"
           ],
           "answer": 1,
-          "explanation": "Here 'had' is the simple past (V2) of have (2nd conditional), NOT an auxiliary for past perfect. Therefore, the result clause takes 'would + V1' ('would travel')."
+          "explanation": "এখানে 'had' মূল Verb-এর Past রূপ (V2), Auxiliary নয়। তাই এটি 2nd Conditional এবং Result Clause-এ 'would + V1' ('would travel') বসবে।"
         }
       ],
       "paper": "1st",
@@ -6114,7 +6126,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "Insist, Demand, Suggest that + Base Verb এবং Make, Have, Get, Let, Help",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Subjunctive Mood & Causative Verbs</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Subjunctive Rule:</h4>\n <ul>\n <li>Demand, insist, recommend, suggest, require, urge, vital, imperative + <strong>THAT + Subject + [BASE VERB]</strong>.</li>\n <li>No 's/es', no past tense, no modal!</li>\n <li><em>The doctor recommended that he QUIT (NOT quits) smoking.</em></li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Causative Verbs Formulas:</h4>\n <ul>\n <li><strong>MAKE:</strong> Make + Person/Thing + <strong>Base Verb</strong> (<em>He made me laugh.</em>)</li>\n <li><strong>HAVE:</strong> Have + Person + <strong>Base Verb</strong> / Have + Thing + <strong>V3</strong> (<em>I had my car repaired.</em>)</li>\n <li><strong>GET:</strong> Get + Person + <strong>TO + Verb</strong> / Get + Thing + <strong>V3</strong> (<em>I got him to wash my car.</em>)</li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Subjunctive Mood & Causative Verbs</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Subjunctive নিয়ম:</h4>\n <ul>\n <li>Demand, insist, recommend, suggest, require, urge, vital, imperative + <strong>THAT + Subject + [BASE VERB V1]</strong>।</li>\n <li>কোনো 's/es', Past Tense বা Modal (should) বসবে না!</li>\n <li><em>The doctor recommended that he QUIT</em> ('quits' নয়)।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Causative Verbs ফর্মুলা:</h4>\n <ul>\n <li><strong>MAKE:</strong> Make + Person/Thing + <strong>Base Verb (V1)</strong> (<em>He made me laugh.</em>)</li>\n <li><strong>HAVE:</strong> Have + Person + <strong>Base Verb (V1)</strong> / Have + Thing + <strong>V3</strong> (<em>I had my car repaired.</em>)</li>\n <li><strong>GET:</strong> Get + Person + <strong>TO + Verb</strong> / Get + Thing + <strong>V3</strong> (<em>I got him to wash my car.</em>)</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_08_s1_theory",
@@ -6126,13 +6138,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Subjunctive Mood & Causative Verbs Toolkit",
           "title": "Subjunctive Mood & Causative Verbs Toolkit: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Mandative Subjunctive, Base Verb Mandate & Make/Have/Get Causative Formulas",
+          "subtitle": "Mandative Subjunctive, Base Verb রুল এবং Make/Have/Get Causative ফর্মুলা",
           "highlights": [
-            "The Mandative Subjunctive: Used to express demands, recommendations, or urgent requests.",
-            "Golden Law: After subjunctive verbs or adjectives, the 'that' clause takes the SUBJECT + BASE VERB (V1 without s/es, no modals, no past tense).",
-            "Key Subjunctive Verbs: Ask, Command, Demand, Insist, Order, Propose, Recommend, Request, Require, Suggest, Urge."
+            "Mandative Subjunctive: কোনো দাবি, সুপারিশ বা জরুরি অনুরোধ প্রকাশ করতে ব্যবহৃত হয়।",
+            "গোল্ডেন রুল: Subjunctive Verb বা Adjective-এর পর 'that' Clause-এ Subject + BASE VERB (s/es, modal বা past ছাড়া V1) বসে।",
+            "গুরুত্বপূর্ণ Subjunctive Verbs: Ask, Command, Demand, Insist, Order, Propose, Recommend, Request, Require, Suggest, Urge।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Subjunctive and Causative verbs are the favorite testing grounds for DU examiners to catch unprepared students.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>অপ্রস্তুত শিক্ষার্থীদের বিভ্রান্ত করতে ঢাবির পরীক্ষকরা Subjunctive এবং Causative Verb থেকে নিয়মিত প্রশ্ন দিয়ে থাকেন।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -6147,9 +6159,9 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Subjunctive Adjectives: Crucial, Essential, Imperative, Important, Mandatory, Necessary, Urgent, Vital.",
-            "Example: 'The doctor recommended that he STOP smoking.' (NOT stops, NOT should stop!).",
-            "Example: 'It is essential that she BE present at the meeting.' (NOT is, NOT was)."
+            "Subjunctive Adjectives: Crucial, Essential, Imperative, Important, Mandatory, Necessary, Urgent, Vital।",
+            "উদাহরণ: 'The doctor recommended that he STOP smoking.' ('stops' বা 'should stop' নয়!)।",
+            "উদাহরণ: 'It is essential that she BE present at the meeting.' ('is' বা 'was' নয়, সরাসরি 'be')।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -6167,13 +6179,13 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Causative Verbs Active Formulas:",
-            "• MAKE + Person + BASE VERB (She made him wash the car).",
-            "• HAVE + Person + BASE VERB (I had the mechanic repair my car).",
-            "• GET + Person + TO + BASE VERB (I got him TO help me).",
-            "Passive Causative Formula: HAVE / GET + Thing + PAST PARTICIPLE (V3) (I had / got my hair cut; I got my watch repaired)."
+            "Causative Verbs Active ফর্মুলা:",
+            "• MAKE + Person + BASE VERB (She made him wash the car)।",
+            "• HAVE + Person + BASE VERB (I had the mechanic repair my car)।",
+            "• GET + Person + TO + BASE VERB (I got him TO help me)।",
+            "Passive Causative ফর্মুলা: HAVE / GET + Thing (বস্তু) + PAST PARTICIPLE (V3) (I had / got my hair cut; I got my watch repaired)।"
           ],
-          "tips": "Mnemonic: Get needs 'to' with a person: 'Get someone TO do'; Make and Have take pure base verb!"
+          "tips": "মনে রাখার কৌশল: ব্যক্তি থাকলে Get-এর পর 'to' লাগে ('Get someone TO do'); কিন্তু Make ও Have-এর পর 'to' ছাড়াই সরাসরি V1 বসে!"
         },
         {
           "id": "mod_en_08_s4_du_repeat",
@@ -6187,7 +6199,7 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Subjunctive & Causative Trap Questions:",
+            "ঢাবির Subjunctive ও Causative ফাঁদ প্রশ্নসমূহ:",
             "• 'The judge ordered that the prisoner be released.'",
             "• 'The teacher made the students rewrite the essay.'",
             "• 'She got her brother to clean her room.'"
@@ -6211,7 +6223,7 @@ const MEGA_BOOK_LIBRARY = {
             "stayed"
           ],
           "answer": 1,
-          "explanation": "'Suggest' is a mandative subjunctive verb. In the 'that' clause, the verb must be in its base form ('stay'), regardless of the subject."
+          "explanation": "'Suggest' একটি Mandative Subjunctive Verb। তাই 'that' Clause-এ Subject যা-ই হোক না কেন, Verb-এর Base Form ('stay') বসবে।"
         },
         {
           "id": "mod_en_08_q2",
@@ -6230,7 +6242,7 @@ const MEGA_BOOK_LIBRARY = {
             "ate"
           ],
           "answer": 0,
-          "explanation": "Causative 'make' followed by a person takes a bare infinitive (base verb without 'to') -> 'eat'."
+          "explanation": "Causative 'make'-এর পরে ব্যক্তি থাকলে Bare Infinitive ('to' ছাড়া Base Verb) বসে -> 'eat'।"
         },
         {
           "id": "mod_en_08_q3",
@@ -6249,7 +6261,7 @@ const MEGA_BOOK_LIBRARY = {
             "repairing"
           ],
           "answer": 1,
-          "explanation": "Passive causative formula: Get + Object (Thing) + Past Participle (V3) -> 'get my computer repaired'."
+          "explanation": "Passive Causative ফর্মুলা: Get + Object (বস্তু: my computer) + Past Participle (V3) -> 'repaired'।"
         }
       ],
       "paper": "1st",
@@ -6259,12 +6271,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_09",
       "bookId": "book_english",
       "day": 9,
-      "days": [9,17],
+      "days": [
+        9,
+        17
+      ],
       "title": "Negative Inversion & Modifiers (Dangling & Misplaced)",
       "subtitle": "Hardly, Scarcely, Seldom বাক্যের শুরুতে এলে ইনভারশন এবং ড্যাংলিং মডিফায়ার",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Negative Inversion & Modifiers</h3>\n <div class=\"highlight-card\">\n <h4> Negative Inversion Structure:</h4>\n <ul>\n <li>Negative Trigger (Hardly, Scarcely, Seldom, Rarely, Never, Little, Not only) + <strong>Auxiliary + Subject + Main Verb</strong>!</li>\n <li><em>Seldom DO WE SEE such honesty.</em> (NOT: Seldom we see...).</li>\n <li><em>Hardly HAD HE ARRIVED when it began to rain.</em></li>\n <li><strong>Dangling Modifier:</strong> <em>Walking in the morning, a snake bit him. </em> (The snake was not walking!). Correct: <em>While he was walking in the morning, a snake bit him. </em></li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Negative Inversion & Modifiers</h3>\n <div class=\"highlight-card\">\n <h4> Negative Inversion গঠন:</h4>\n <ul>\n <li>Negative Trigger (Hardly, Scarcely, Seldom, Rarely, Never, Little, Not only) + <strong>Auxiliary + Subject + Main Verb</strong>!</li>\n <li><em>Seldom DO WE SEE such honesty.</em> ('Seldom we see...' ভুল)।</li>\n <li><em>Hardly HAD HE ARRIVED when it began to rain.</em></li>\n <li><strong>Dangling Modifier (অসংলগ্ন বিশেষণ):</strong> <em>Walking in the morning, a snake bit him.</em> (সাপ কি সকালে হাঁটছিল? না!)। সঠিক: <em>While he was walking in the morning, a snake bit him.</em></li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_09_s1_theory",
@@ -6276,13 +6291,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Negative Inversion & Modifiers (Dangling & Misplaced)",
           "title": "Negative Inversion & Modifiers (Dangling & Misplaced): মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Negative Adverbs Inversion, Dangling Participle Fixes & Parallelism",
+          "subtitle": "Negative Adverbs Inversion, Dangling Participle সংশোধন এবং Parallelism",
           "highlights": [
-            "Negative Inversion: When a sentence begins with a negative or restrictive adverb, the subject and auxiliary verb invert (Auxiliary + Subject + Main Verb).",
-            "Trigger Adverbs: Never, Seldom, Rarely, Scarcely, Barely, Hardly, Little, Nowhere, Not only, In no way.",
-            "Example: 'Rarely DOES he visit us' (NOT Rarely he visits us)."
+            "Negative Inversion: বাক্য কোনো Negative বা সীমাবদ্ধতা বোঝানো Adverb দিয়ে শুরু হলে Subject ও Auxiliary Verb উল্টে যায় (Auxiliary + Subject + Main Verb)।",
+            "Trigger Adverbs: Never, Seldom, Rarely, Scarcely, Barely, Hardly, Little, Nowhere, Not only, In no way।",
+            "উদাহরণ: 'Rarely DOES he visit us' ('Rarely he visits us' নয়)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Inversion and modifier questions test sophisticated sentence structure commonly featured in university reading and grammar sections.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Inversion এবং Modifier-এর প্রশ্নগুলো বিশ্ববিদ্যালয়ের Reading ও Grammar অংশে বাক্যের জটিল গঠন বোঝার দক্ষতা যাচাই করে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -6297,9 +6312,9 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Dangling Modifier Core Law: An introductory modifying phrase must immediately precede the noun it logically modifies!",
-            "Incorrect: 'Walking in the park, a snake bit him.' (Was the snake walking in the park? No!)",
-            "Correct: 'While he was walking in the park, a snake bit him.' OR 'Walking in the park, he was bitten by a snake.'"
+            "Dangling Modifier-এর মূল নিয়ম: বাক্যের শুরুতে থাকা Modifying Phrase-টি ঠিক যে Subject-কে বোঝায়, কমার পর সেই আসল Subject-টিই বসতে হবে!",
+            "ভুল: 'Walking in the park, a snake bit him.' (সাপ কি পার্কে হাঁটছিল? না!)",
+            "সঠিক: 'While he was walking in the park, a snake bit him.' অথবা 'Walking in the park, he was bitten by a snake.'"
           ],
           "factsChart": [],
           "formulas": [],
@@ -6317,11 +6332,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'Not only ... but also' inversion: 'Not only did he pass the exam, but he also won a prize.'",
-            "Trap 2: Parallelism Law: Items in a series connected by and/or/but must share identical grammatical form (She likes swimming, hiking, and reading - all gerunds!).",
-            "Trap 3: 'Under no circumstances should you open this door.'"
+            "ফাঁদ ১: 'Not only ... but also' Inversion: 'Not only did he pass the exam, but he also won a prize.'",
+            "ফাঁদ ২: Parallelism রুল: and/or/but দিয়ে যুক্ত পদগুলো একই ব্যাকরণিক রূপে থাকবে (She likes swimming, hiking, and reading — সবগুলোই Gerund!)।",
+            "ফাঁদ ৩: 'Under no circumstances should you open this door.' (Subject-এর আগে 'should')।"
           ],
-          "tips": "Pro-Tip: Look at the comma! The person or thing doing the action in the opening phrase MUST come right after the comma!"
+          "tips": "Pro-Tip: কমার দিকে তাকাও! শুরুর Phrase-এ যে ব্যক্তি বা বস্তু কাজটি করছে, কমার ঠিক পরপরই তাকে বসাতে হবে!"
         },
         {
           "id": "mod_en_09_s4_du_repeat",
@@ -6335,9 +6350,9 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Tested Inversion & Modifier Traps:",
+            "ঢাবিতে পরীক্ষিত Inversion ও Modifier ফাঁদ:",
             "• 'Seldom have I seen such an amazing sight.'",
-            "• 'Having finished the assignment, the TV was turned on' (WRONG -> Having finished the assignment, he turned on the TV)."
+            "• 'Having finished the assignment, the TV was turned on' (ভুল -> সঠিক: Having finished the assignment, he turned on the TV)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -6358,7 +6373,7 @@ const MEGA_BOOK_LIBRARY = {
             "He seldom does come to our house."
           ],
           "answer": 1,
-          "explanation": "When 'Seldom' fronts the sentence, auxiliary inversion is mandatory: Seldom + does (auxiliary) + he (subject) + come (base verb)."
+          "explanation": "বাক্যের শুরুতে 'Seldom' বসায় Auxiliary Inversion বাধ্যতামূলক: Seldom + does (Auxiliary) + he (Subject) + come (Base Verb)।"
         },
         {
           "id": "mod_en_09_q2",
@@ -6377,7 +6392,7 @@ const MEGA_BOOK_LIBRARY = {
             "Having walked down the street, a car was seen by John."
           ],
           "answer": 1,
-          "explanation": "John was doing the walking, so 'John' must immediately follow the introductory participial phrase."
+          "explanation": "হাঁটার কাজটি 'John' করছিল, তাই শুরুর Participial Phrase-এর পর কমার ঠিক পরেই 'John' বসবে।"
         },
         {
           "id": "mod_en_09_q3",
@@ -6396,7 +6411,7 @@ const MEGA_BOOK_LIBRARY = {
             "She likes dancing, to sing, and to swim."
           ],
           "answer": 2,
-          "explanation": "All three coordinate activities are balanced in identical gerund forms: dancing, singing, and swimming."
+          "explanation": "তিনটি সমজাতীয় কাজ একই Gerund রূপে (dancing, singing, and swimming) আছে, যা Parallelism-এর শর্ত পূরণ করে।"
         }
       ],
       "paper": "1st",
@@ -6410,7 +6425,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "Quasi-Passive, Imperatives, Universal Truths ও Reporting Verb Shifts",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Voice & Narration Masterclass</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Voice Change Special Cases:</h4>\n <ul>\n <li><strong>Quasi-Passive:</strong> Honey tastes sweet -> <em>Honey is sweet when it is tasted.</em></li>\n <li><strong>Imperative:</strong> Shut the door -> <em>Let the door be shut.</em></li>\n <li><strong>Double Objects:</strong> Prefer personal object: He gave me a pen -> <em>I was given a pen by him.</em></li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Narration Special Rules:</h4>\n <ul>\n <li><strong>Universal Truth:</strong> Teacher said, 'The sun rises in the east' -> <em>Teacher said that the sun rises in the east. (No tense shift).</em></li>\n <li><strong>Interrogative:</strong> Becomes Assertive: He said to me, 'Are you coming?' -> <em>He asked me IF I was coming.</em></li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Voice & Narration Masterclass</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Voice Change-এর বিশেষ নিয়ম:</h4>\n <ul>\n <li><strong>Quasi-Passive:</strong> Honey tastes sweet -> <em>Honey is sweet when it is tasted.</em> (মধু স্বাদে মিষ্টি)</li>\n <li><strong>Imperative (আদেশ/অনুরোধ):</strong> Shut the door -> <em>Let the door be shut.</em></li>\n <li><strong>Double Object:</strong> ব্যক্তিবাচক Object-কে Subject করা ভালো: He gave me a pen -> <em>I was given a pen by him.</em></li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Narration-এর বিশেষ নিয়ম:</h4>\n <ul>\n <li><strong>চিরন্তন সত্য (Universal Truth):</strong> Teacher said, 'The sun rises in the east' -> <em>Teacher said that the sun rises in the east.</em> (Tense বদলাবে না)।</li>\n <li><strong>প্রশ্নবোধক (Interrogative):</strong> Indirect-এ Assertive হয়ে যায়: He said to me, 'Are you coming?' -> <em>He asked me IF I was coming.</em></li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_10_s1_theory",
@@ -6422,13 +6437,13 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Voice Change & Indirect Narration Transformations",
           "title": "Voice Change & Indirect Narration Transformations: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Passive Voice Quirks, Quasi-Passive & Indirect Speech Tense/Pronoun Shifts",
+          "subtitle": "Passive Voice-এর ব্যতিক্রম, Quasi-Passive এবং Indirect Speech-এ Tense ও Pronoun পরিবর্তন",
           "highlights": [
-            "Voice Basics: Active: Subject performs action; Passive: Subject receives action (Object + Be verb + Past Participle V3 + by/with + Subject).",
-            "Imperative Passive: 'Do it' -> 'Let it be done'. 'Do not do it' -> 'Let it not be done'.",
-            "Preposition Quirks: Annoyed with/at, Pleased with, Surprised at, Shocked at, Known to (NOT known by!)."
+            "Voice-এর মূল কথা: Active-এ Subject কাজ করে; Passive-এ Subject কাজ গ্রহণ করে (Object + Be verb + V3 + by/with/at/to + Subject)।",
+            "Imperative Passive: 'Do it' -> 'Let it be done'। 'Do not do it' -> 'Let it not be done'।",
+            "Preposition ব্যতিক্রম: Annoyed with/at, Pleased with, Surprised at, Shocked at, Known to ('known by' নয়!)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Voice and Narration test overall command of syntax and structural transformation.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Voice ও Narration-এর মাধ্যমে শিক্ষার্থীর বাক্য রূপান্তর ও ব্যাকরণগত দক্ষতা যাচাই করা হয়।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -6443,10 +6458,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Quasi-Passive Verbs (Active in form, passive in meaning):",
+            "Quasi-Passive Verbs (গঠনে Active, অর্থে Passive):",
             "• 'Honey tastes sweet' -> 'Honey is sweet when it is tasted.'",
             "• 'The book sells well' -> 'The book is well sold.'",
-            "Indirect Narration Tense Shifts: Present -> Past; Past Simple -> Past Perfect; Will -> Would; Can -> Could."
+            "Indirect Narration-এ Tense পরিবর্তন: Present -> Past; Past Simple -> Past Perfect; Will -> Would; Can -> Could।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -6464,11 +6479,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: Interrogative Narration: 'He asked me where I lived' (Word order becomes assertive: Subject + Verb, NOT where did I live!).",
-            "Trap 2: 'Yes' in reporting: replied in the affirmative; 'No': replied in the negative.",
-            "Trap 3: Reflexive verbs cannot be made passive directly: 'He killed himself' -> 'He was killed by himself' is WRONG."
+            "ফাঁদ ১: Interrogative Narration: 'He asked me where I lived' (বাক্য Assertive হয়ে Subject + Verb ক্রমে বসবে, 'where did I live' নয়!)।",
+            "ফাঁদ ২: Reporting-এ 'Yes' থাকলে 'replied in the affirmative' এবং 'No' থাকলে 'replied in the negative' বসে।",
+            "ফাঁদ ৩: Reflexive Verb-কে সরাসরি Passive করা যায় না: 'He killed himself' -> 'He was killed by himself' ভুল।"
           ],
-          "tips": "Pro-Tip: In indirect questions, drop the auxiliary 'did/do' and never put a question mark at the end!"
+          "tips": "Pro-Tip: Indirect Question-এ Auxiliary 'did/do' বাদ দিয়ে দেবে এবং শেষে কখনোই প্রশ্নবোধক চিহ্ন (?) বসাবে না!"
         },
         {
           "id": "mod_en_10_s4_du_repeat",
@@ -6482,10 +6497,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Most Repeated Voice & Narration Items:",
-            "• 'He is known to me.' (NOT known by me).",
+            "ঢাবিতে বারবার আসা Voice ও Narration প্রশ্ন:",
+            "• 'He is known to me.' ('known by me' নয়)।",
             "• 'Panic seized the writer.' -> 'The writer was seized with panic.'",
-            "• 'He asked me what my name was.' (NOT what was my name)."
+            "• 'He asked me what my name was.' ('what was my name' নয়)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -6506,7 +6521,7 @@ const MEGA_BOOK_LIBRARY = {
             "Honey was sweet when tasted."
           ],
           "answer": 1,
-          "explanation": "Quasi-passive sentences with linking verbs are converted using the formula: Subject + be verb + adjective + when + pronoun + be + V3."
+          "explanation": "Linking Verb যুক্ত Quasi-Passive বাক্য Passive করার সূত্র: Subject + be verb + adjective + when + pronoun + be + V3।"
         },
         {
           "id": "mod_en_10_q2",
@@ -6525,7 +6540,7 @@ const MEGA_BOOK_LIBRARY = {
             "He asked me where do I live."
           ],
           "answer": 1,
-          "explanation": "In indirect questions, the clause word order shifts from question to statement (Subject + Verb: 'where I lived'), and the question mark disappears."
+          "explanation": "Indirect Question-এ বাক্যের গঠন প্রশ্নবোধক থেকে Assertive (Subject + Verb: 'where I lived') হয়ে যায় এবং প্রশ্নবোধক চিহ্ন থাকে না।"
         },
         {
           "id": "mod_en_10_q3",
@@ -6544,7 +6559,7 @@ const MEGA_BOOK_LIBRARY = {
             "All of us were surprised on the news."
           ],
           "answer": 1,
-          "explanation": "The verb 'surprise' when taking an event or thing takes the preposition 'at', not 'by' ('surprised at the news')."
+          "explanation": "কোনো ঘটনা বা বিষয়ে বিস্মিত হওয়া বোঝাতে 'surprise'-এর পর 'by' নয়, Preposition 'at' বসে ('surprised at the news')।"
         }
       ],
       "paper": "1st",
@@ -6554,12 +6569,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_11",
       "bookId": "book_english",
       "day": 12,
-      "days": [12,18],
+      "days": [
+        12,
+        18
+      ],
       "title": "High-Frequency Idioms & Phrases Top 150",
       "subtitle": "Bolt from the blue, Crocodile tears, Gift of the gab, Maiden speech",
       "icon": "",
       "tag": "English Vocabulary",
-      "content": "<div class=\"library-content-block\">\n <h3>Top High-Yield Idioms & Phrases</h3>\n <div class=\"highlight-card\">\n <h4> Idiom Master List:</h4>\n <ul>\n <li><strong>Apple of discord:</strong> বিবাদের বিষয় (Matter of dispute).</li>\n <li><strong>At sixes and sevens:</strong> বিশৃঙ্খল অবস্থায় (In disorder).</li>\n <li><strong>Bolt from the blue:</strong> বিনা মেঘে বজ্রপাত / অপ্রত্যাশিত বিপদ (Unexpected calamity).</li>\n <li><strong>Crocodile tears:</strong> মায়াকান্না / মিথ্যা শোক (False display of grief).</li>\n <li><strong>Gift of the gab:</strong> বাগ্মিতা / সুন্দর কথা বলার ক্ষমতা (Fluency in speaking).</li>\n <li><strong>Maiden speech:</strong> জীবনের প্রথম ভাষণ (First speech).</li>\n <li><strong>Once in a blue moon:</strong> কদাচিৎ / খুব বিরল (Very rarely).</li>\n <li><strong>Through thick and thin:</strong> সব পরিস্থিতিতে / সুখে-দুঃখে (Under all conditions).</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Top High-Yield Idioms & Phrases</h3>\n <div class=\"highlight-card\">\n <h4> ঢাবি পরীক্ষার সেরা Idiom তালিকা:</h4>\n <ul>\n <li><strong>Apple of discord:</strong> বিবাদের বিষয় (Matter of dispute)।</li>\n <li><strong>At sixes and sevens:</strong> বিশৃঙ্খল অবস্থায় (In disorder)।</li>\n <li><strong>Bolt from the blue:</strong> বিনা মেঘে বজ্রপাত / অপ্রত্যাশিত বিপদ (Unexpected calamity)।</li>\n <li><strong>Crocodile tears:</strong> মায়াকান্না / মিথ্যা শোক (False display of grief)।</li>\n <li><strong>Gift of the gab:</strong> বাগ্মিতা / সুন্দর কথা বলার ক্ষমতা (Fluency in speaking)।</li>\n <li><strong>Maiden speech:</strong> জীবনের প্রথম ভাষণ (First speech)।</li>\n <li><strong>Once in a blue moon:</strong> কদাচিৎ / খুব বিরল (Very rarely)।</li>\n <li><strong>Through thick and thin:</strong> সব পরিস্থিতিতে / সুখে-দুঃখে (Under all conditions)।</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_11_s1_theory",
@@ -6571,17 +6589,17 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "High-Frequency Idioms & Phrases Top 150",
           "title": "High-Frequency Idioms & Phrases Top 150: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "DU Top Repeated Idiomatic Expressions with Exact Admission Meanings",
+          "subtitle": "ঢাবি পরীক্ষায় বারবার আসা Idiomatic Expressions ও তাদের সঠিক অর্থ",
           "highlights": [
-            "Idioms are phrases whose figurative meaning cannot be deduced from the literal definitions of the individual words.",
-            "DU Favorite Top 10 Idioms:",
-            "• Apple of discord = A cause of dispute or quarrel.",
-            "• At sixes and sevens = In a state of total confusion or disorder.",
-            "• Bolt from the blue = An unexpected and sudden disaster.",
-            "• By leaps and bounds = Very rapidly.",
-            "• White elephant = A costly but useless possession."
+            "Idioms হলো এমন শব্দগুচ্ছ যার আক্ষরিক অর্থের চেয়ে রূপক অর্থ ভিন্ন হয়।",
+            "ঢাবির প্রিয় শীর্ষ Idioms:",
+            "• Apple of discord = বিবাদের মূল কারণ (A cause of dispute or quarrel)।",
+            "• At sixes and sevens = এলোমেলো বা বিশৃঙ্খল অবস্থা (In total confusion or disorder)।",
+            "• Bolt from the blue = আকস্মিক ও অপ্রত্যাশিত বিপদ (An unexpected disaster)।",
+            "• By leaps and bounds = দ্রুতগতিতে (Very rapidly)।",
+            "• White elephant = অত্যন্ত ব্যয়বহুল কিন্তু অকাজের সম্পদ (A costly but useless possession)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Learning high-frequency idioms by semantic categories guarantees 2 fast marks in DU English sections.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>অর্থের ধরন অনুযায়ী গুরুত্বপূর্ণ Idioms মনে রাখলে ঢাবি ইংরেজি অংশে দ্রুত ২ নম্বর নিশ্চিত করা যায়।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -6596,12 +6614,12 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Critical Character & Action Idioms:",
-            "• Maiden speech = The first speech delivered by someone.",
-            "• Red letter day = A memorable and joyous day.",
-            "• Once in a blue moon = Very rarely.",
-            "• Through thick and thin = Under all circumstances, good and bad.",
-            "• To cry over spilt milk = To regret what cannot be undone."
+            "গুরুত্বপূর্ণ চরিত্র ও কাজ-ভিত্তিক Idioms:",
+            "• Maiden speech = কারো জীবনের প্রথম ভাষণ (First speech)।",
+            "• Red letter day = স্মরণীয় ও আনন্দের দিন (A memorable and joyous day)।",
+            "• Once in a blue moon = কদাচিৎ / খুব কম (Very rarely)।",
+            "• Through thick and thin = সুখে-দুঃখে সব পরিস্থিতিতে (Under all circumstances)।",
+            "• To cry over spilt milk = অতীতের ক্ষতি নিয়ে বৃথা আফসোস করা (Regret what cannot be undone)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -6619,11 +6637,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'Cock and bull story' = An absurd, unbelievable tale (NOT a true story).",
-            "Trap 2: 'In a nutshell' = In a few words, briefly and concisely.",
-            "Trap 3: 'A snake in the grass' = A hidden, treacherous enemy."
+            "ফাঁদ ১: 'Cock and bull story' = গাঁজাখুরি বা অবিশ্বাস্য গল্প (Absurd, unbelievable tale — সত্য গল্প নয়)।",
+            "ফাঁদ ২: 'In a nutshell' = সংক্ষেপে বা অল্প কথায় (Briefly and concisely)।",
+            "ফাঁদ ৩: 'A snake in the grass' = গোপন বা বিশ্বাসঘাতক শত্রু (A hidden, treacherous enemy)।"
           ],
-          "tips": "Pro-Tip: Memorize the exact English meaning pairs; DU options usually quote Oxford dictionary definitions directly!"
+          "tips": "Pro-Tip: ইংরেজি মূল অর্থের জোড়াগুলো ভালোভাবে পড়ো; ঢাবির অপশনগুলোতে প্রায়ই সরাসরি Oxford ডিকশনারির ইংরেজি সংজ্ঞা তুলে দেয়!"
         },
         {
           "id": "mod_en_11_s4_du_repeat",
@@ -6637,10 +6655,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Past Exam Idiom Matchers:",
-            "• 'Burn the midnight oil' = To study or work late into the night.",
-            "• 'Call it a day' = To stop working on something for the day.",
-            "• 'Face the music' = To accept criticism or unpleasant consequences."
+            "ঢাবি বিগত বছরের প্রশ্ন থেকে বাছাইকৃত Idioms:",
+            "• 'Burn the midnight oil' = গভীর রাত পর্যন্ত পড়াশোনা বা পরিশ্রম করা (Study or work late into the night)।",
+            "• 'Call it a day' = দিনের কাজ শেষ করে থামা (Stop working for the day)।",
+            "• 'Face the music' = কৃতকর্মের সমালোচনা বা অপ্রীতিকর ফল মেনে নেওয়া (Accept unpleasant consequences)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -6661,7 +6679,7 @@ const MEGA_BOOK_LIBRARY = {
             "A clean and spotless house"
           ],
           "answer": 1,
-          "explanation": "'A white elephant' refers to something that is extremely expensive to maintain but yields no worthwhile practical return."
+          "explanation": "'A white elephant' বলতে এমন কিছুকে বোঝায় যা রক্ষণাবেক্ষণ করা অত্যন্ত ব্যয়বহুল কিন্তু বাস্তবে কোনো কাজে আসে না।"
         },
         {
           "id": "mod_en_11_q2",
@@ -6680,7 +6698,7 @@ const MEGA_BOOK_LIBRARY = {
             "An electric shock"
           ],
           "answer": 1,
-          "explanation": "'A bolt from the blue' denotes an unforeseen, sudden calamity or unpleasant event."
+          "explanation": "'A bolt from the blue' অর্থ বিনা মেঘে বজ্রপাত অর্থাৎ অপ্রত্যাশিত ও আকস্মিক কোনো বিপদ।"
         },
         {
           "id": "mod_en_11_q3",
@@ -6699,7 +6717,7 @@ const MEGA_BOOK_LIBRARY = {
             "On clear nights"
           ],
           "answer": 1,
-          "explanation": "'Once in a blue moon' is an idiom used to describe something that happens extremely rarely."
+          "explanation": "'Once in a blue moon' Idiom-টি এমন কিছু বোঝাতে ব্যবহৃত হয় যা অত্যন্ত বিরল বা কদাচিৎ ঘটে।"
         }
       ],
       "paper": "2nd",
@@ -6709,12 +6727,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_12",
       "bookId": "book_english",
       "day": 13,
-      "days": [13,18],
+      "days": [
+        13,
+        18
+      ],
       "title": "Appropriate Prepositions Master Bank (Top 120)",
       "subtitle": "Die of/from/for/by, Abide by, Preferable to, Accused of, Insist on",
       "icon": "",
       "tag": "English Vocabulary",
-      "content": "<div class=\"library-content-block\">\n <h3>Appropriate Prepositions High-Yield Bank</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> The 'DIE' Preposition Matrix:</h4>\n <ul>\n <li>Die <strong>OF</strong> = Disease (He died of cholera).</li>\n <li>Die <strong>FROM</strong> = Overeating / Wound / External cause (He died from overwork).</li>\n <li>Die <strong>FOR</strong> = Country / Noble cause (He died for his nation).</li>\n <li>Die <strong>BY</strong> = Violence / Suicide / Poison (He died by poison).</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> Top Repeated DU Prepositions:</h4>\n <ul>\n <li>Abide <strong>by</strong> (rules); Abstain <strong>from</strong> (smoking); Accused <strong>of</strong> (theft).</li>\n <li>Congratulate <strong>on</strong> (success); Devoid <strong>of</strong> (truth); Insist <strong>on</strong> (going).</li>\n <li>Preferable <strong>to</strong>; Senior / Junior / Superior <strong>to</strong>.</li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Appropriate Prepositions High-Yield Bank</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> 'DIE' Preposition চার্ট:</h4>\n <ul>\n <li>Die <strong>OF</strong> = রোগে মারা যাওয়া (He died of cholera — কলেরায় মারা গেছে)।</li>\n <li>Die <strong>FROM</strong> = অতিরিক্ত পরিশ্রম/খাওয়া/ক্ষত/বাহ্যিক কারণে মারা যাওয়া (He died from overwork)।</li>\n <li>Die <strong>FOR</strong> = দেশ বা মহৎ উদ্দেশ্যে জীবন দেওয়া (He died for his nation)।</li>\n <li>Die <strong>BY</strong> = দুর্ঘটনা, সহিংসতা, বিষ বা আত্মহত্যায় মারা যাওয়া (He died by poison)।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> ঢাবিতে সর্বাধিক আসা Prepositions:</h4>\n <ul>\n <li>Abide <strong>by</strong> (মেনে চলা); Abstain <strong>from</strong> (বিরত থাকা); Accused <strong>of</strong> (অভিযুক্ত)।</li>\n <li>Congratulate <strong>on</strong> (অভিনন্দন জানানো); Devoid <strong>of</strong> (বর্জিত); Insist <strong>on</strong> (জেদ করা)।</li>\n <li>Preferable <strong>to</strong>; Senior / Junior / Superior <strong>to</strong> ('than' নয়)।</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_12_s1_theory",
@@ -6726,16 +6747,16 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Appropriate Prepositions Master Bank (Top 120)",
           "title": "Appropriate Prepositions Master Bank (Top 120): মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Fixed Prepositions Matrix, Die Of/From/For Traps & High-Yield Combinations",
+          "subtitle": "Fixed Prepositions তালিকা, Die Of/From/For-এর ফাঁদ এবং হাই-ইয়েল্ড জোড়া",
           "highlights": [
-            "Fixed prepositions must be committed to memory with their specific contextual meaning.",
-            "The Famous 'DIE' Preposition Traps:",
-            "• Die OF = a disease (He died of cholera / cancer).",
-            "• Die FROM = an external cause/overeating (He died from overwork / hunger).",
-            "• Die FOR = a noble cause or country (He died for his motherland).",
-            "• Die BY = suicide or violence (He died by poison / his own hand)."
+            "Appropriate Preposition-গুলো তাদের নির্দিষ্ট প্রাসঙ্গিক অর্থসহ মুখস্থ রাখতে হয়।",
+            "বিখ্যাত 'DIE' Preposition-এর ফাঁদ:",
+            "• Die OF = রোগে মারা যাওয়া (He died of cholera / cancer)।",
+            "• Die FROM = বাহ্যিক কারণ/অতিরিক্ত খাওয়া বা পরিশ্রমে (He died from overwork / hunger)।",
+            "• Die FOR = মহৎ উদ্দেশ্য বা দেশের জন্য (He died for his motherland)।",
+            "• Die BY = বিষপান, আত্মহত্যা বা সহিংসতায় (He died by poison / his own hand)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Appropriate prepositions represent the largest single vocabulary category in DU admissions, testing 2-3 items annually.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি ভর্তি পরীক্ষায় ভোকাবুলারি অংশের সবচেয়ে বড় ক্ষেত্র হলো Appropriate Preposition, যেখান থেকে প্রতি বছর ২-৩টি প্রশ্ন আসে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -6750,12 +6771,12 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Essential High-Frequency Preposition Pairs:",
-            "• Abound IN = plentiful in quantity (Fish abound in the river).",
-            "• Abound WITH = teeming with life (The river abounds with fish).",
-            "• Blind OF = blind in one eye (blind of the left eye).",
-            "• Blind TO = blind to one's own faults (blind to his son's mistakes).",
-            "• Congratulate ON = someone on success (NOT for!)."
+            "অবশ্যপাঠ্য Preposition জোড়া:",
+            "• Abound IN = প্রচুর পরিমাণে থাকা (Fish abound in the river)।",
+            "• Abound WITH = কোনো কিছুতে পরিপূর্ণ থাকা (The river abounds with fish)।",
+            "• Blind OF = চোখে অন্ধ (blind of the left eye)।",
+            "• Blind TO = দোষ-ত্রুটি দেখেও না দেখা (blind to his son's mistakes)।",
+            "• Congratulate ON = সাফল্যে অভিনন্দন জানানো ('congratulate for' ভুল!)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -6773,11 +6794,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: 'Accused of' a crime (NOT accused for).",
-            "Trap 2: 'Comply with' rules, 'Adhere to' regulations.",
-            "Trap 3: 'Differ with' a person on opinion; 'Differ from' in physical appearance/characteristics."
+            "ফাঁদ ১: 'Accused of' (অভিযুক্ত) হয় — 'accused for' ভুল! (তবে 'Charged with' হয়)।",
+            "ফাঁদ ২: 'Comply with' rules, কিন্তু 'Adhere to' regulations।",
+            "ফাঁদ ৩: 'Differ with' (কারো মতের সাথে ভিন্নমত হওয়া) বনাম 'Differ from' (চেহারা বা বৈশিষ্ট্যে আলাদা হওয়া)।"
           ],
-          "tips": "Pro-Tip: Prepositions that never take an object after active verbs: discuss, describe, enter, marry, resemble (e.g., 'He discussed the matter', NOT discussed about!)."
+          "tips": "Pro-Tip: যে Active Verb-গুলোর পর সরাসরি Object বসে এবং কোনো Preposition লাগে না: discuss, describe, enter, marry, resemble (যেমন: 'He discussed the matter', 'discussed about' ভুল!)।"
         },
         {
           "id": "mod_en_12_s4_du_repeat",
@@ -6791,9 +6812,9 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Repeated Preposition Items:",
+            "ঢাবিতে বারবার আসা Preposition প্রশ্ন:",
             "• 'He was charged with theft.'",
-            "• 'I prefer reading to writing.' (Prefer takes 'to', never 'than').",
+            "• 'I prefer reading to writing.' (Prefer-এর পর 'to' বসে, কখনোই 'than' নয়)।",
             "• 'He is senior to me by two years.'"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
@@ -6815,7 +6836,7 @@ const MEGA_BOOK_LIBRARY = {
             "by"
           ],
           "answer": 2,
-          "explanation": "To sacrifice one's life for a noble purpose, belief, or country takes 'die for' ('died for his country')."
+          "explanation": "দেশ, আদর্শ বা মহৎ উদ্দেশ্যে জীবন উৎসর্গ করা বোঝাতে 'die for' ('died for his country') ব্যবহৃত হয়।"
         },
         {
           "id": "mod_en_12_q2",
@@ -6834,7 +6855,7 @@ const MEGA_BOOK_LIBRARY = {
             "with"
           ],
           "answer": 1,
-          "explanation": "The verb 'congratulate' is strictly paired with the preposition 'on' (congratulate someone ON something)."
+          "explanation": "'Congratulate' Verb-টির সাথে সবসময় Preposition 'on' বসে (congratulate someone ON something)।"
         },
         {
           "id": "mod_en_12_q3",
@@ -6853,7 +6874,7 @@ const MEGA_BOOK_LIBRARY = {
             "by"
           ],
           "answer": 1,
-          "explanation": "Comparative adjectives ending in -ior (senior, junior, superior, inferior, prior) take 'to', never 'than'."
+          "explanation": "-ior দিয়ে শেষ হওয়া Latin Comparative Adjective (senior, junior, superior, inferior, prior)-এর পর সবসময় 'to' বসে, 'than' নয়।"
         }
       ],
       "paper": "2nd",
@@ -6867,7 +6888,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "Lie-u-ten-ant, Bureau-cracy, Questionnaire, Millennium, Principle vs Principal",
       "icon": "",
       "tag": "English Vocabulary",
-      "content": "<div class=\"library-content-block\">\n <h3>Tricky Spellings & Confusing Word Pairs</h3>\n <div class=\"highlight-card\">\n <h4> Top 10 Repeated Spellings:</h4>\n <ul>\n <li><strong>Lieutenant:</strong> Lie + u + ten + ant (মিথ্যা তুমি দশ পিপড়া).</li>\n <li><strong>Bureaucracy:</strong> B-u-r-e-a-u-c-r-a-c-y.</li>\n <li><strong>Questionnaire:</strong> Question + n + aire.</li>\n <li><strong>Millennium:</strong> Double 'l' and double 'n' (M-i-l-l-e-n-n-i-u-m).</li>\n <li><strong>Embarrass:</strong> Double 'r' and double 's' (E-m-b-a-r-r-a-s-s).</li>\n <li><strong>Privilege:</strong> P-r-i-v-i-l-e-g-e (No 'd'!).</li>\n <li><strong>Principal vs Principle:</strong> Principal = প্রধান/অধ্যক্ষ; Principle = নীতি/আদর্শ.</li>\n <li><strong>Stationary vs Stationery:</strong> Stationary = স্থির; Stationery = কাগজের দোকান.</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Tricky Spellings & Confusing Word Pairs</h3>\n <div class=\"highlight-card\">\n <h4> ঢাবিতে বারবার আসা শীর্ষ ১০টি বানান (Spellings):</h4>\n <ul>\n <li><strong>Lieutenant:</strong> Lie + u + ten + ant (মনে রাখার কৌশল: মিথ্যা তুমি দশ পিঁপড়া)।</li>\n <li><strong>Bureaucracy:</strong> B-u-r-e-a-u-c-r-a-c-y (আমলাতন্ত্র)।</li>\n <li><strong>Questionnaire:</strong> Question + n + aire (প্রশ্নমালা — ডাবল 'n')।</li>\n <li><strong>Millennium:</strong> Double 'l' ও double 'n' (M-i-l-l-e-n-n-i-u-m — সহস্রাব্দ)।</li>\n <li><strong>Embarrass:</strong> Double 'r' ও double 's' (E-m-b-a-r-r-a-s-s — বিব্রত করা)।</li>\n <li><strong>Privilege:</strong> P-r-i-v-i-l-e-g-e (কোনো 'd' নেই! — বিশেষ সুবিধা)।</li>\n <li><strong>Principal vs Principle:</strong> Principal = প্রধান/অধ্যক্ষ; Principle = নীতি/আদর্শ।</li>\n <li><strong>Stationary vs Stationery:</strong> Stationary = স্থির; Stationery = কাগজ-কলমের দোকান।</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_13_s1_theory",
@@ -6879,17 +6900,17 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Tricky Spellings & Confusing Words (Top Traps)",
           "title": "Tricky Spellings & Confusing Words (Top Traps): মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "DU Top 50 Frequently Misspelled Words & Confusing Word Pairs Dissected",
+          "subtitle": "ঢাবির শীর্ষ ৫০টি ভুলপ্রবণ বানান এবং সমোচ্চারিত বিভ্রান্তিকর শব্দ",
           "highlights": [
-            "Spelling questions test double consonants, silent letters, and vowel shifts (ie vs ei).",
-            "DU Top 10 High-Trap Spellings:",
+            "বানানের প্রশ্নে মূলত ডাবল Consonant, উহ্য অক্ষর (Silent letters) এবং স্বরবর্ণের ক্রম (ie বনাম ei) পরীক্ষা করা হয়।",
+            "ঢাবির শীর্ষ হাই-ট্র্যাপ বানান:",
             "• Bureaucracy (B-U-R-E-A-U-C-R-A-C-Y)",
-            "• Questionnaire (double n: Q-U-E-S-T-I-O-N-N-A-I-R-E)",
+            "• Questionnaire (ডাবল n: Q-U-E-S-T-I-O-N-N-A-I-R-E)",
             "• Lieutenant (L-I-E-U-T-E-N-A-N-T)",
-            "• Millennium (double l, double n: M-I-L-L-E-N-N-I-U-M)",
-            "• Accommodation (double c, double m: A-C-C-O-M-M-O-D-A-T-I-O-N)"
+            "• Millennium (ডাবল l, ডাবল n: M-I-L-L-E-N-N-I-U-M)",
+            "• Accommodation (ডাবল c, ডাবল m: A-C-C-O-M-M-O-D-A-T-I-O-N)"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Spelling questions can be answered in 5 seconds if you know the exact consonant doubling traps.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ডাবল Consonant-এর ফাঁদগুলো জানা থাকলে মাত্র ৫ সেকেন্ডেই Spelling-এর প্রশ্নের সঠিক উত্তর দেওয়া সম্ভব।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -6904,12 +6925,12 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Confusing Word Pairs Dissected:",
-            "• Lie vs Lay:",
-            "- Lie / Lay / Lain (Intransitive: to recline on a bed; no object).",
-            "- Lay / Laid / Laid (Transitive: to place something down; takes object).",
-            "• Principal (Chief / Head of College) vs Principle (Fundamental moral truth / rule).",
-            "• Stationary (Standing still) vs Stationery (Paper & office supplies)."
+            "বিভ্রান্তিকর শব্দজোড়া (Confusing Word Pairs):",
+            "• Lie বনাম Lay:",
+            "- Lie / Lay / Lain (Intransitive: শুয়ে থাকা বা বিশ্রাম নেওয়া; Object থাকে না)।",
+            "- Lay / Laid / Laid (Transitive: কোনো কিছু রাখা বা ডিম পাড়া; Object থাকে)।",
+            "• Principal (কলেজের অধ্যক্ষ বা প্রধান) বনাম Principle (মৌলিক নীতি বা আদর্শ)।",
+            "• Stationary (স্থির/নিশ্চল) বনাম Stationery (কাগজ-কলম বা অফিস সামগ্রী)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -6927,11 +6948,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: Diarrhoea (D-I-A-R-R-H-O-E-A).",
-            "Trap 2: Embarrassment (double r, double s: E-M-B-A-R-R-A-S-S-M-E-N-T).",
-            "Trap 3: Complement (that completes) vs Compliment (praise)."
+            "ফাঁদ ১: Diarrhoea (D-I-A-R-R-H-O-E-A — ডাবল r ও hoea)।",
+            "ফাঁদ ২: Embarrassment (ডাবল r, ডাবল s: E-M-B-A-R-R-A-S-S-M-E-N-T)।",
+            "ফাঁদ ৩: Complement (যা পূর্ণতা দেয়/পরিপূরক) বনাম Compliment (প্রশংসা)।"
           ],
-          "tips": "Pro-Tip for Stationery: StationERy has 'ER' for PapER and LettER; StationARy has 'AR' for cAR parked still!"
+          "tips": "মনে রাখার ট্রিক: StationERy-তে 'ER' আছে যেমন PapER ও LettER-এ থাকে; আর StationARy-তে 'AR' আছে যেমন cAR স্থির দাঁড়িয়ে থাকে!"
         },
         {
           "id": "mod_en_13_s4_du_repeat",
@@ -6945,10 +6966,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Tested Spelling Traps:",
-            "• Maintenance (M-A-I-N-T-E-N-A-N-C-E; notice it is NOT maintainance!).",
-            "• Privilege (P-R-I-V-I-L-E-G-E; notice no 'd'!).",
-            "• Occurrence (O-C-C-U-R-R-E-N-C-E; double c, double r)."
+            "ঢাবিতে পরীক্ষিত Spelling ফাঁদসমূহ:",
+            "• Maintenance (M-A-I-N-T-E-N-A-N-C-E; খেয়াল রাখবে 'maintainance' নয়!)।",
+            "• Privilege (P-R-I-V-I-L-E-G-E; কোনো 'd' নেই!)।",
+            "• Occurrence (O-C-C-U-R-R-E-N-C-E; ডাবল c, ডাবল r)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -6969,7 +6990,7 @@ const MEGA_BOOK_LIBRARY = {
             "Qustionnaire"
           ],
           "answer": 1,
-          "explanation": "'Questionnaire' features a double 'n' (Q-U-E-S-T-I-O-N-N-A-I-R-E)."
+          "explanation": "'Questionnaire' বানানে ডাবল 'n' থাকে (Q-U-E-S-T-I-O-N-N-A-I-R-E)।"
         },
         {
           "id": "mod_en_13_q2",
@@ -6988,7 +7009,7 @@ const MEGA_BOOK_LIBRARY = {
             "lain"
           ],
           "answer": 1,
-          "explanation": "The intransitive verb 'lie' (to recline) has past tense 'lay' (lie -> lay -> lain). 'Laid' requires a direct object (to place something)."
+          "explanation": "Intransitive Verb 'lie' (শুয়ে থাকা)-এর Past Tense হলো 'lay' (lie -> lay -> lain)। আর 'Laid' ব্যবহার করলে অবশ্যই সরাসরি Object লাগে।"
         },
         {
           "id": "mod_en_13_q3",
@@ -7007,7 +7028,7 @@ const MEGA_BOOK_LIBRARY = {
             "Bureaucrasy"
           ],
           "answer": 0,
-          "explanation": "The correct spelling is B-U-R-E-A-U-C-R-A-C-Y."
+          "explanation": "সঠিক বানানটি হলো B-U-R-E-A-U-C-R-A-C-Y (আমলাতন্ত্র)।"
         }
       ],
       "paper": "2nd",
@@ -7021,7 +7042,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "Metaphor, Simile, Personification, Oxymoron, Irony & Hyperbole",
       "icon": "",
       "tag": "English Literature",
-      "content": "<div class=\"library-content-block\">\n <h3>Figures of Speech Masterclass</h3>\n <div class=\"highlight-card\">\n <h4> Literary Terms & Definitions:</h4>\n <ul>\n <li><strong>Metaphor:</strong> Direct implicit comparison WITHOUT 'like' or 'as' (<em>Life is a dream. / He is a lion in the fight.</em>).</li>\n <li><strong>Simile:</strong> Explicit comparison WITH 'like' or 'as' (<em>He fights LIKE a lion.</em>).</li>\n <li><strong>Personification:</strong> Giving human traits to non-human things (<em>The wind WHISPERED secrets.</em>).</li>\n <li><strong>Oxymoron:</strong> Contradictory terms together (<em>Deafening silence, Cruel kindness, Bitter sweet.</em>).</li>\n <li><strong>Hyperbole:</strong> Dramatic exaggeration (<em>I have loved her forty thousand brothers could not match!</em>).</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Figures of Speech Masterclass</h3>\n <div class=\"highlight-card\">\n <h4> সাহিত্যিক অলংকার ও সংজ্ঞা (Literary Terms):</h4>\n <ul>\n <li><strong>Metaphor (রূপক):</strong> 'like' বা 'as' ছাড়া সরাসরি তুলনা (<em>Life is a dream. / He is a lion in the fight.</em> — জীবন যেন এক স্বপ্ন)।</li>\n <li><strong>Simile (উপমা):</strong> 'like' বা 'as' ব্যবহার করে স্পষ্ট তুলনা (<em>He fights LIKE a lion.</em> — সে সিংহের মতো লড়ে)।</li>\n <li><strong>Personification (ব্যক্তিত্বারোপ):</strong> জড় বস্তু বা প্রকৃতিতে মানুষের গুণ আরোপ (<em>The wind WHISPERED secrets.</em> — বাতাস ফিসফিস করে কথা বলল)।</li>\n <li><strong>Oxymoron (বিরোধাভাস):</strong> পরপর দুটি বিপরীত শব্দ পাশাপাশি বসা (<em>Deafening silence, Cruel kindness, Bitter sweet.</em>)।</li>\n <li><strong>Hyperbole (অতিশয়োক্তি):</strong> নাটকীয়ভাবে বাড়িয়ে বলা (<em>I have loved her forty thousand brothers could not match!</em>)।</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_14_s1_theory",
@@ -7033,14 +7054,14 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Figures of Speech & Literary Devices (DU Special)",
           "title": "Figures of Speech & Literary Devices (DU Special): মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Simile, Metaphor, Personification, Hyperbole, Oxymoron & Poetry Devices",
+          "subtitle": "Simile, Metaphor, Personification, Hyperbole, Oxymoron এবং কবিতার অলংকার",
           "highlights": [
-            "Figures of speech enrich language by using words creatively rather than with literal definitions.",
-            "Simile vs Metaphor:",
-            "• Simile: Explicit comparison between two dissimilar things using 'like' or 'as' (He fights like a lion; Her cheeks are as red as a rose).",
-            "• Metaphor: Direct implicit comparison stating one thing IS another (He is a lion in battle; All the world's a stage)."
+            "Figures of Speech ভাষার আক্ষরিক অর্থের বাইরে গিয়ে শৈল্পিক ও রূপক সৌন্দর্য তৈরি করে।",
+            "Simile বনাম Metaphor:",
+            "• Simile: 'like' বা 'as' দিয়ে দুটি ভিন্ন জিনিসের স্পষ্ট তুলনা (He fights like a lion; Her cheeks are as red as a rose)।",
+            "• Metaphor: 'like/as' ছাড়া একটিকে আরেকটি বলে সরাসরি ঘোষণা করা (He is a lion in battle; All the world's a stage)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>DU Arts and Social Sciences units feature 1-2 direct literary identification questions each year.</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি কলা ও সামাজিক বিজ্ঞান অনুষদের ভর্তি পরীক্ষায় প্রতি বছরই Figures of Speech থেকে ১-২টি সরাসরি প্রশ্ন আসে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -7055,10 +7076,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "গ্রামার রুলস ও স্ট্রাকচার চার্ট",
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
-            "Core Literary Devices:",
-            "• Personification: Attributing human qualities to non-human things or abstractions (The wind whispered through the trees; Death lays his icy hands on kings).",
-            "• Hyperbole: Deliberate, obvious exaggeration for poetic effect (I have told you a million times; Ten thousand saw I at a glance).",
-            "• Oxymoron: Pairing two contradictory terms together (Deafening silence, sweet sorrow, bitter sweet, open secret)."
+            "মূল Literary Devices সমূহ:",
+            "• Personification: অমানবীয় বা জড় বস্তুতে মানুষের গুণ আরোপ (The wind whispered through the trees; Death lays his icy hands on kings)।",
+            "• Hyperbole: কাব্যিক প্রভাব তৈরির জন্য ইচ্ছাকৃত অতিশয়োক্তি (I have told you a million times; Ten thousand saw I at a glance)।",
+            "• Oxymoron: পরপর দুটি বিপরীতার্থক শব্দের যুগলবন্দি (Deafening silence, sweet sorrow, bitter sweet, open secret)।"
           ],
           "factsChart": [],
           "formulas": [],
@@ -7076,11 +7097,11 @@ const MEGA_BOOK_LIBRARY = {
           "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "Trap 1: Alliteration: Repetition of identical initial consonant sounds (Peter Piper picked a peck of pickled peppers).",
-            "Trap 2: Onomatopoeia: Words that imitate natural sounds (buzz, hiss, murmur, splash).",
-            "Trap 3: Synecdoche (part for the whole: 'All hands on deck' = sailors) vs Metonymy (associated symbol: 'The pen is mightier than the sword')."
+            "ফাঁদ ১: Alliteration (অনুপ্রাস): কাছাকাছি শব্দের শুরুতে একই ব্যঞ্জনধ্বনির পুনরাবৃত্তি (Peter Piper picked a peck of pickled peppers)।",
+            "ফাঁদ ২: Onomatopoeia (ধ্বন্যাত্মক শব্দ): প্রকৃতির শব্দ অনুকরণ করা শব্দ (buzz, hiss, murmur, splash)।",
+            "ফাঁদ ৩: Synecdoche (অংশ দিয়ে পুরোটা বোঝানো: 'All hands on deck' = নাবিকরা) বনাম Metonymy (সংশ্লিষ্ট প্রতীক: 'The pen is mightier than the sword')।"
           ],
-          "tips": "Pro-Tip: If you see 'like' or 'as' comparing two things -> 100% Simile! If no 'like/as' -> Metaphor!"
+          "tips": "Pro-Tip: দুটি ভিন্ন জিনিসের তুলনায় 'like' বা 'as' দেখলেই ১০০% Simile! আর 'like/as' না থাকলে -> Metaphor!"
         },
         {
           "id": "mod_en_14_s4_du_repeat",
@@ -7094,10 +7115,10 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "DU Literature Past Questions:",
-            "• 'I wandered lonely as a cloud' -> Simile (Wordsworth).",
-            "• 'Ten thousand saw I at a glance' -> Hyperbole.",
-            "• 'Parting is such sweet sorrow' -> Oxymoron (Shakespeare)."
+            "ঢাবির সাহিত্য অংশের বিগত বছরের প্রশ্ন:",
+            "• 'I wandered lonely as a cloud' -> Simile (Wordsworth)।",
+            "• 'Ten thousand saw I at a glance' -> Hyperbole।",
+            "• 'Parting is such sweet sorrow' -> Oxymoron (Shakespeare)।"
           ],
           "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
@@ -7118,7 +7139,7 @@ const MEGA_BOOK_LIBRARY = {
             "Hyperbole"
           ],
           "answer": 1,
-          "explanation": "The poet William Wordsworth compares his lonely wandering directly to a floating cloud using the word 'as', which defines a Simile."
+          "explanation": "কবি William Wordsworth তাঁর একাকী ঘুরে বেড়ানোকে 'as' শব্দ ব্যবহার করে ভেসে বেড়ানো মেঘের সাথে তুলনা করেছেন — তাই এটি Simile।"
         },
         {
           "id": "mod_en_14_q2",
@@ -7137,7 +7158,7 @@ const MEGA_BOOK_LIBRARY = {
             "Onomatopoeia"
           ],
           "answer": 0,
-          "explanation": "Juxtaposing two contradictory concepts—'deafening' (extremely loud) and 'silence' (absence of sound)—creates an Oxymoron."
+          "explanation": "দুটি সম্পূর্ণ বিপরীত ধারণা — 'deafening' (কান ফাটানো শব্দ) এবং 'silence' (নীরবতা) — পাশাপাশি বসায় এটি Oxymoron।"
         },
         {
           "id": "mod_en_14_q3",
@@ -7156,7 +7177,7 @@ const MEGA_BOOK_LIBRARY = {
             "Irony"
           ],
           "answer": 1,
-          "explanation": "Death is personified with human attributes ('icy hands'), making it a clear example of Personification."
+          "explanation": "এখানে মৃত্যুকে (Death) মানুষের মতো 'বরফশীতল হাত' ('icy hands') দিয়ে কল্পনা করা হয়েছে, তাই এটি Personification।"
         }
       ],
       "paper": "2nd",
@@ -7166,12 +7187,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_15",
       "bookId": "book_english",
       "day": 11,
-      "days": [11,17],
+      "days": [
+        11,
+        17
+      ],
       "title": "Clauses (Noun, Adjective, Adverbial) & Parallelism Rules",
       "subtitle": "ক্লজ আইডেন্টিফিকেশন, মার্কার ও প্যারালেল স্ট্রাকচারের গোল্ডেন রুলস",
       "icon": "",
       "tag": "English Masterclass",
-      "content": "<div class=\"library-content-block\">\n <h3>Clauses & Parallelism Masterclass</h3>\n <p>A clause is a group of words having both a subject and a finite verb. Subordinate clauses are of three types: Noun Clause, Adjective Clause, and Adverbial Clause. Parallelism requires coordinated grammatical structures.</p>\n <div class=\"highlight-card\">\n <h4> Three Core Subordinate Clauses:</h4>\n <ul>\n <li><strong>Noun Clause:</strong> Acts as Subject, Object, or Complement. Shortcut: Replace the whole clause with 'it' or 'something'—if the sentence remains grammatical, it is a Noun Clause. (e.g. \"I know <em>that he is honest</em>\" → \"I know <em>it</em>\").</li>\n <li><strong>Adjective (Relative) Clause:</strong> Modifies a preceding noun/pronoun (antecedent) and begins with relative pronouns (who, which, that, whose, whom). (e.g. \"The boy <em>who came here</em> is my brother\").</li>\n <li><strong>Adverbial Clause:</strong> Modifies verbs, adjectives, or other adverbs, answering when, where, why, how, condition, or concession. (e.g. \"Wait <em>until I return</em>\", \"<em>Though he is poor</em>, he is honest\").</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Parallelism Master Formula:</h4>\n <p>Elements connected by <em>and, but, or, either...or, neither...nor, not only...but also</em> must share identical grammatical forms:</p>\n <ul>\n <li>Gerund with Gerund: She likes <strong>swimming</strong>, <strong>dancing</strong>, and <strong>singing</strong>.</li>\n <li>Infinitive with Infinitive: To live is <strong>to struggle</strong> and <strong>to overcome</strong>.</li>\n <li>Adjective with Adjective: The lecture was <strong>informative</strong>, <strong>concise</strong>, and <strong>engaging</strong>.</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Clauses & Parallelism Masterclass</h3>\n <p>একটি Subject ও একটি Finite Verb থাকা শব্দগুচ্ছকে Clause বলে। Subordinate Clause তিন প্রকার: Noun Clause, Adjective Clause এবং Adverbial Clause। আর Parallelism-এর অর্থ হলো একই ধরনের ব্যাকরণিক কাঠামো বজায় রাখা।</p>\n <div class=\"highlight-card\">\n <h4> ৩টি মূল Subordinate Clause চেনার উপায়:</h4>\n <ul>\n <li><strong>Noun Clause:</strong> Subject, Object বা Complement হিসেবে কাজ করে। শর্টকাট: পুরো Clause-টির বদলে 'it' বা 'something' বসালে বাক্য শুদ্ধ থাকলে সেটি Noun Clause (যেমন: \"I know <em>that he is honest</em>\" → \"I know <em>it</em>\")।</li>\n <li><strong>Adjective (Relative) Clause:</strong> পূর্ববর্তী Noun/Pronoun (Antecedent)-কে Modify করে এবং Relative Pronoun (who, which, that, whose, whom) দিয়ে শুরু হয় (যেমন: \"The boy <em>who came here</em> is my brother\")।</li>\n <li><strong>Adverbial Clause:</strong> Verb, Adjective বা অন্য Adverb-কে Modify করে এবং কখন, কোথায়, কেন, কীভাবে বা শর্ত প্রশ্নের উত্তর দেয় (যেমন: \"Wait <em>until I return</em>\", \"<em>Though he is poor</em>, he is honest\")।</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Parallelism মাস্টার ফর্মুলা:</h4>\n <p><em>and, but, or, either...or, neither...nor, not only...but also</em> দ্বারা যুক্ত উপাদানগুলো অবশ্যই একই Parts of Speech বা ফর্মে থাকতে হবে:</p>\n <ul>\n <li>Gerund-এর সাথে Gerund: She likes <strong>swimming</strong>, <strong>dancing</strong>, and <strong>singing</strong>.</li>\n <li>Infinitive-এর সাথে Infinitive: To live is <strong>to struggle</strong> and <strong>to overcome</strong>.</li>\n <li>Adjective-এর সাথে Adjective: The lecture was <strong>informative</strong>, <strong>concise</strong>, and <strong>engaging</strong>.</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_15_s1_theory",
@@ -7333,7 +7357,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "এককথায় প্রকাশ, মোস্ট কনফিউজিং গ্রুপ ভার্ব ও এপ্রোপ্রিয়েট পার্টিকেলস",
       "icon": "",
       "tag": "English Masterclass",
-      "content": "<div class=\"library-content-block\">\n <h3>One Word Substitution & Group Verbs Toolkit</h3>\n <p>Mastering single-word replacements and compound verb idioms is essential for securing 100% marks in DU vocabulary and grammar sections.</p>\n <div class=\"highlight-card\">\n <h4> High-Frequency One Word Substitutions:</h4>\n <ul>\n <li><strong>Altruist:</strong> One who cares for the welfare of others unselfishly.</li>\n <li><strong>Philanthropist:</strong> A lover of mankind who donates generously. (Antonym: <em>Misanthrope</em>).</li>\n <li><strong>Polyglot:</strong> A person who knows and speaks many languages.</li>\n <li><strong>Omnipresent / Omnipotent / Omniscient:</strong> Present everywhere / All-powerful / Knowing everything.</li>\n <li><strong>Ephemeral:</strong> Lasting for a very short period of time (Transitory).</li>\n <li><strong>Fastidious:</strong> One who is very difficult to please; meticulous.</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Essential Group Verbs:</h4>\n <ul>\n <li><strong>Call off:</strong> Cancel (e.g. The strike was called off).</li>\n <li><strong>Call on:</strong> Visit a person (e.g. I called on him yesterday).</li>\n <li><strong>Call at:</strong> Visit a place (e.g. The ship called at Chittagong).</li>\n <li><strong>Put up with:</strong> Tolerate (e.g. I cannot put up with such insolence).</li>\n <li><strong>Look into:</strong> Investigate (e.g. The police are looking into the matter).</li>\n <li><strong>Break out:</strong> Spread suddenly like disease/fire (e.g. Cholera broke out).</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>One Word Substitution & Group Verbs Toolkit</h3>\n <p>ঢাবি ভর্তি পরীক্ষার Vocabulary ও Grammar অংশে পূর্ণ নম্বর পেতে এককথায় প্রকাশ (One Word Substitution) এবং Group Verbs আয়ত্ত করা অপরিহার্য।</p>\n <div class=\"highlight-card\">\n <h4> হাই-ইয়েল্ড এককথায় প্রকাশ (One Word Substitutions):</h4>\n <ul>\n <li><strong>Altruist (পরোপকারী):</strong> যে নিঃস্বার্থভাবে অন্যের কল্যাণে কাজ করে।</li>\n <li><strong>Philanthropist (মানবপ্রেমী):</strong> মানবজাতির কল্যাণে উদারভাবে দানকারী (বিপরীত: <em>Misanthrope</em> — মানববিদ্বেষী)।</li>\n <li><strong>Polyglot (বহুভাষাবিদ):</strong> যে ব্যক্তি অনেকগুলো ভাষা জানে ও বলতে পারে।</li>\n <li><strong>Omnipresent / Omnipotent / Omniscient:</strong> সর্বত্র বিরাজমান / সর্বশক্তিমান / সর্বজ্ঞ।</li>\n <li><strong>Ephemeral (ক্ষণস্থায়ী):</strong> খুব অল্প সময়ের জন্য স্থায়ী (Transitory)।</li>\n <li><strong>Fastidious (খুঁতখুঁতে):</strong> যাকে সহজে সন্তুষ্ট করা যায় না; অতি-সতর্ক।</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> গুরুত্বপূর্ণ Group Verbs:</h4>\n <ul>\n <li><strong>Call off:</strong> বাতিল করা (e.g. The strike was called off — ধর্মঘট বাতিল করা হয়েছিল)।</li>\n <li><strong>Call on:</strong> কোনো ব্যক্তির সাথে দেখা করা (e.g. I called on him yesterday)।</li>\n <li><strong>Call at:</strong> কোনো স্থানে যাওয়া বা থামা (e.g. The ship called at Chittagong)।</li>\n <li><strong>Put up with:</strong> সহ্য করা (e.g. I cannot put up with such insolence)।</li>\n <li><strong>Look into:</strong> তদন্ত করা (e.g. The police are looking into the matter)।</li>\n <li><strong>Break out:</strong> রোগ বা আগুন হঠাৎ ছড়িয়ে পড়া (e.g. Cholera broke out)।</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_16_s1_theory",
@@ -7495,7 +7519,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "ঢাবি রিডিং প্যাসেজ ট্রিকস, মেইন আইডিয়া, টোন ও স্কিমিং-স্ক্যানিং",
       "icon": "",
       "tag": "English Masterclass",
-      "content": "<div class=\"library-content-block\">\n <h3>Reading Comprehension & Cloze Test Masterclass</h3>\n <p>In Dhaka University B and C Unit admission tests, the reading comprehension passage carries 5 to 6 marks. Tackling it requires time management, skimming for main ideas, scanning for specific details, and deducing contextual meanings.</p>\n <div class=\"highlight-card\">\n <h4> Essential Passage Question Types:</h4>\n <ul>\n <li><strong>Main Idea / Central Theme:</strong> Look at the first and last sentences of each paragraph. Avoid options that are too narrow or too broad.</li>\n <li><strong>Author's Tone:</strong> Objective (unbiased facts), Critical (finding faults), Optimistic (hopeful), Pessimistic (gloomy), Didactic (moral teaching), Sarcastic (mocking).</li>\n <li><strong>Inference / Suggestion:</strong> What is logically implied but NOT explicitly stated in verbatim words.</li>\n <li><strong>Vocabulary in Context:</strong> Infer meaning from surrounding context clues, not just dictionary definitions.</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Cloze Test Elimination Hacks:</h4>\n <p>Read the whole sentence before looking at options. Identify part of speech required (Noun after adjective, Adverb modifying verb, Preposition fitting collocation).</p>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Reading Comprehension & Cloze Test Masterclass</h3>\n <p>ঢাকা বিশ্ববিদ্যালয় বি ও সি ইউনিটের ভর্তি পরীক্ষায় Reading Comprehension থেকে ৫-৬ নম্বর থাকে। সময় বাঁচিয়ে দ্রুত Skimming, Scanning ও প্রাসঙ্গিক অর্থ অনুমান করার কৌশল জানা থাকলে পূর্ণ নম্বর পাওয়া সহজ হয়।</p>\n <div class=\"highlight-card\">\n <h4> প্যাসেজের গুরুত্বপূর্ণ প্রশ্নের ধরন:</h4>\n <ul>\n <li><strong>Main Idea / Central Theme (মূল ভাব):</strong> প্রতিটি প্যারাগ্রাফের প্রথম ও শেষ বাক্য মনোযোগ দিয়ে পড়ো। অতিরিক্ত সংকীর্ণ বা অতিরিক্ত বিস্তৃত অপশন এড়িয়ে চলো।</li>\n <li><strong>Author's Tone (লেখকের দৃষ্টিভঙ্গি):</strong> Objective (নিরপেক্ষ তথ্য), Critical (সমালোচনামূলক), Optimistic (আশাবাদী), Pessimistic (হতাশাবাদী), Didactic (নীতিমূলক), Sarcastic (ব্যঙ্গাত্মক)।</li>\n <li><strong>Inference / Suggestion (অনুমান):</strong> যা প্যাসেজে সরাসরি লেখা নেই, কিন্তু যুক্তিসঙ্গতভাবে বোঝা যায়।</li>\n <li><strong>Vocabulary in Context:</strong> শুধু ডিকশনারির অর্থ নয়, প্যাসেজের আগের ও পরের বাক্যের প্রসঙ্গ দেখে অর্থ নির্ণয় করো।</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Cloze Test সমাধানের হ্যাক:</h4>\n <p>অপশন দেখার আগে পুরো বাক্যটি পড়ো। শূন্যস্থানে কোন Parts of Speech লাগবে (যেমন Adjective-এর পর Noun, Verb-কে Modify করতে Adverb, বা নির্দিষ্ট Preposition) তা আগে শনাক্ত করো।</p>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_17_s1_theory",
@@ -7652,12 +7676,15 @@ const MEGA_BOOK_LIBRARY = {
       "id": "mod_en_18",
       "bookId": "book_english",
       "day": 18,
-      "days": [18,19],
+      "days": [
+        18,
+        19
+      ],
       "title": "Synonyms & Antonyms Master Matrix (DU High-Yield Vocab)",
       "subtitle": "ল্যাটিন/গ্রিক রুট ওয়ার্ডস, প্রিফিক্স-সাফিক্স ডিকোড ও রিপিটেড ভোকাব",
       "icon": "",
       "tag": "English Masterclass",
-      "content": "<div class=\"library-content-block\">\n <h3>Synonyms & Antonyms Master Matrix</h3>\n <p>Vocabulary forms roughly 25-30% of Dhaka University English questions. Mastering words through morphological roots (Latin & Greek prefixes and roots) creates long-term associative memory.</p>\n <div class=\"highlight-card\">\n <h4> Essential Root Words for Admission:</h4>\n <ul>\n <li><strong>Bene- (Good/Well):</strong> Benefactor (দানশীল), Benevolent (দয়ালু), Benediction (আশীর্বাদ), Beneficent.</li>\n <li><strong>Mal- (Bad/Evil):</strong> Malevolent (বিদ্বেষপূর্ণ), Malicious (ক্ষতিকর), Malign (নিন্দা করা), Malady (ব্যাধি).</li>\n <li><strong>Chron- (Time):</strong> Chronological (কালানুক্রমিক), Chronic (দীর্ঘস্থায়ী), Synchronize (একই সময়ে ঘটা).</li>\n <li><strong>Loqu / Loc- (Speak):</strong> Eloquent (বাগ্মী), Loquacious (বাচাল), Colloquial (কথ্য), Soliloquy (স্বগতোক্তি).</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> DU Most Repeated High-Yield Pairs:</h4>\n <ul>\n <li><strong>Zenith:</strong> Synonym = Peak, Pinnacle, Acme, Apex | Antonym = Nadir (সর্বনিম্ন বিন্দু).</li>\n <li><strong>Ephemeral:</strong> Synonym = Transient, Fleeting, Transitory | Antonym = Eternal, Permanent.</li>\n <li><strong>Meticulous:</strong> Synonym = Scrupulous, Fastidious, Thorough | Antonym = Careless, Sloppy.</li>\n <li><strong>Frugal:</strong> Synonym = Economical, Thrifty | Antonym = Extravagant, Prodigal, Lavish.</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Synonyms & Antonyms Master Matrix</h3>\n <p>ঢাবি ইংরেজি প্রশ্নের প্রায় ২৫-৩০% আসে Vocabulary থেকে। মুখস্থ করার পাশাপাশি ল্যাটিন ও গ্রিক Root Words (শব্দের মূল) ও Prefix দিয়ে পড়লে দীর্ঘদিন মনে থাকে।</p>\n <div class=\"highlight-card\">\n <h4> ভর্তি পরীক্ষার জরুরি Root Words:</h4>\n <ul>\n <li><strong>Bene- (ভালো/কল্যাণ):</strong> Benefactor (দানশীল), Benevolent (দয়ালু), Benediction (আশীর্বাদ), Beneficent।</li>\n <li><strong>Mal- (মন্দ/ক্ষতিকর):</strong> Malevolent (বিদ্বেষপূর্ণ), Malicious (ক্ষতিকর), Malign (নিন্দা করা), Malady (ব্যাধি)।</li>\n <li><strong>Chron- (সময়):</strong> Chronological (কালানুক্রমিক), Chronic (দীর্ঘস্থায়ী), Synchronize (একই সময়ে ঘটা)।</li>\n <li><strong>Loqu / Loc- (কথা বলা):</strong> Eloquent (বাগ্মী), Loquacious (বাচাল), Colloquial (কথ্য), Soliloquy (স্বগতোক্তি)।</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> ঢাবিতে সর্বাধিক আসা শব্দজোড়া:</h4>\n <ul>\n <li><strong>Zenith (শীর্ষবিন্দু):</strong> Synonym = Peak, Pinnacle, Acme, Apex | Antonym = Nadir (সর্বনিম্ন বিন্দু)।</li>\n <li><strong>Ephemeral (ক্ষণস্থায়ী):</strong> Synonym = Transient, Fleeting, Transitory | Antonym = Eternal, Permanent।</li>\n <li><strong>Meticulous (অতি-সতর্ক/খুঁতখুঁতে):</strong> Synonym = Scrupulous, Fastidious, Thorough | Antonym = Careless, Sloppy।</li>\n <li><strong>Frugal (মিতব্যয়ী):</strong> Synonym = Economical, Thrifty | Antonym = Extravagant, Prodigal, Lavish।</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_18_s1_theory",
@@ -7819,7 +7846,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "ডিগ্রি অব কম্প্যারিজনের ফাঁদ, ডাবল কম্প্যারেটিভ ও অর্ডার অব এডজেক্টিভ",
       "icon": "",
       "tag": "English Masterclass",
-      "content": "<div class=\"library-content-block\">\n <h3>Adjectives, Adverbs & Degrees of Comparison</h3>\n <p>Distinguishing Adjectives and Adverbs and using proper comparative structures are essential for competitive examinations.</p>\n <div class=\"highlight-card\">\n <h4> Order of Adjectives (OSASCOMP):</h4>\n <p>When multiple adjectives modify a noun, they follow the strict sequence:</p>\n <ul>\n <li><strong>O</strong>pinion (beautiful, lovely)</li>\n <li><strong>S</strong>ize (large, tiny)</li>\n <li><strong>A</strong>ge (old, antique)</li>\n <li><strong>S</strong>hape (round, square)</li>\n <li><strong>C</strong>olor (black, blue)</li>\n <li><strong>O</strong>rigin (Bangladeshi, Italian)</li>\n <li><strong>M</strong>aterial (wooden, leather)</li>\n <li><strong>P</strong>urpose (sleeping [bag], wedding [ring])</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Double Comparatives & Latin Comparatives:</h4>\n <ul>\n <li><strong>The + comparative..., the + comparative...:</strong> The more you study, the higher marks you score.</li>\n <li><strong>Prefer... to (NOT than):</strong> I prefer reading books to watching television.</li>\n <li><strong>Latin Adjectives ending in '-ior':</strong> Senior, Junior, Superior, Inferior, Prior, Posterior take <strong>to</strong> (NEVER than)!</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Adjectives, Adverbs & Degrees of Comparison</h3>\n <p>ভর্তি পরীক্ষায় Adjective ও Adverb-এর পার্থক্য এবং Comparative/Superlative-এর বিশেষ গঠনগুলো থেকে নিয়মিত প্রশ্ন আসে।</p>\n <div class=\"highlight-card\">\n <h4> একাধিক Adjective বসার ক্রম (OSASCOMP):</h4>\n <p>একটি Noun-এর আগে একাধিক Adjective বসলে এই নির্দিষ্ট ক্রম অনুসরণ করে:</p>\n <ul>\n <li><strong>O</strong>pinion (মতামত: beautiful, lovely)</li>\n <li><strong>S</strong>ize (আকার: large, tiny)</li>\n <li><strong>A</strong>ge (বয়স: old, antique)</li>\n <li><strong>S</strong>hape (আকৃতি: round, square)</li>\n <li><strong>C</strong>olor (রং: black, blue)</li>\n <li><strong>O</strong>rigin (উৎস/দেশ: Bangladeshi, Italian)</li>\n <li><strong>M</strong>aterial (উপাদান: wooden, leather)</li>\n <li><strong>P</strong>urpose (উদ্দেশ্য: sleeping [bag], wedding [ring])</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Double Comparative ও Latin Comparative:</h4>\n <ul>\n <li><strong>The + comparative..., the + comparative... (যত... তত...):</strong> The more you study, the higher marks you score.</li>\n <li><strong>Prefer... to ('than' নয়):</strong> I prefer reading books to watching television.</li>\n <li><strong>'-ior' যুক্ত Latin Adjectives:</strong> Senior, Junior, Superior, Inferior, Prior, Posterior-এর পরে সবসময় <strong>to</strong> বসে (কখনোই 'than' নয়)!</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_19_s1_theory",
@@ -7981,7 +8008,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "কানেক্টরস ও লিঙ্কার্স, কো-অর্ডিনেটিং ও সাব-অর্ডিনেটিং কনজাংশন এবং বাক্য রূপান্তর",
       "icon": "",
       "tag": "English Masterclass",
-      "content": "<div class=\"library-content-block\">\n <h3>Conjunctions, Connectors & Transformations</h3>\n <p>Connecting words bind thoughts together and transformations test syntax flexibility without changing semantic meaning.</p>\n <div class=\"highlight-card\">\n <h4> Transformation Triad Matrix:</h4>\n <ul>\n <li><strong>Simple:</strong> In spite of / Despite + Noun/V+ing → <strong>Complex:</strong> Although / Though + Clause → <strong>Compound:</strong> Clause + but / yet + Clause.</li>\n <li><strong>Simple:</strong> Because of / On account of + Noun/V+ing → <strong>Complex:</strong> Since / As / Because + Clause → <strong>Compound:</strong> Clause + and so / therefore + Clause.</li>\n <li><strong>Simple:</strong> Too ... to → <strong>Complex:</strong> So ... that + cannot / could not → <strong>Compound:</strong> Very ... and therefore.</li>\n <li><strong>Simple:</strong> By + V+ing → <strong>Complex:</strong> If + Affirmative Clause → <strong>Compound:</strong> Imperative + and + Clause.</li>\n <li><strong>Simple:</strong> Without + V+ing → <strong>Complex:</strong> If + Negative Clause / Unless → <strong>Compound:</strong> Imperative + or + Clause.</li>\n </ul>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Conjunctions, Connectors & Transformations</h3>\n <p>Conjunction বাক্যের ভাবগুলোকে যুক্ত করে এবং Transformation অর্থ অপরিবর্তিত রেখে Simple, Complex ও Compound বাক্যে রূপান্তরের দক্ষতা যাচাই করে।</p>\n <div class=\"highlight-card\">\n <h4> রূপান্তরের গোল্ডেন ম্যাট্রিক্স (Simple ↔ Complex ↔ Compound):</h4>\n <ul>\n <li><strong>Simple:</strong> In spite of / Despite + Noun/V+ing → <strong>Complex:</strong> Although / Though + Clause → <strong>Compound:</strong> Clause + but / yet + Clause।</li>\n <li><strong>Simple:</strong> Because of / On account of + Noun/V+ing → <strong>Complex:</strong> Since / As / Because + Clause → <strong>Compound:</strong> Clause + and so / therefore + Clause।</li>\n <li><strong>Simple:</strong> Too ... to → <strong>Complex:</strong> So ... that + cannot / could not → <strong>Compound:</strong> Very ... and therefore।</li>\n <li><strong>Simple:</strong> By + V+ing → <strong>Complex:</strong> If + Affirmative Clause → <strong>Compound:</strong> Imperative + and + Clause।</li>\n <li><strong>Simple:</strong> Without + V+ing → <strong>Complex:</strong> If + Negative Clause / Unless → <strong>Compound:</strong> Imperative + or + Clause।</li>\n </ul>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_20_s1_theory",
@@ -11372,10 +11399,3 @@ const MEGA_BOOK_LIBRARY = {
     }
   ]
 };
-
-if (typeof window !== 'undefined') {
-  window.MEGA_BOOK_LIBRARY = MEGA_BOOK_LIBRARY;
-}
-if (typeof module !== 'undefined') {
-  module.exports = { MEGA_BOOK_LIBRARY };
-}

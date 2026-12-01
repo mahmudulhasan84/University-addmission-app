@@ -157,120 +157,120 @@ const MASTER_CONCEPT_SLIDES = [
     "id": "concept_en_01",
     "category": "english",
     "title": "The 'Since' Tense Bridge: Past vs Present",
-    "subtitle": "The most recurring tense rule in Dhaka University admission history",
+    "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ইতিহাসে সবচেয়ে বেশি আসা Tense-এর নিয়ম",
     "icon": "",
-    "badge": "English Grammar",
-    "summary": "Since as a conjunction connecting different clause tenses",
+    "badge": "ইংরেজি ব্যাকরণ",
+    "summary": "দুটি Clause-কে যুক্ত করার সময় Conjunction হিসেবে 'Since'-এর সঠিক Tense ব্যবহার",
     "content": {
-      "ruleTitle": "Rule of Since: The 2 Golden Formulas",
-      "explanation": "In DU question bank from 2008 to 2025, the 'Since' rule has appeared repeatedly. 'Since' acts as a time bridge between two clauses:",
+      "ruleTitle": "Rule of Since: ২টি গোল্ডেন ফর্মুলা (Golden Formulas)",
+      "explanation": "২০০৮ থেকে ২০২৫ সাল পর্যন্ত ঢাবি প্রশ্নব্যাংকে 'Since'-এর এই নিয়মটি বারবার এসেছে। এখানে 'Since' দুটি Clause-এর মাঝে সময়ের সেতু (Time Bridge) হিসেবে কাজ করে:",
       "cards": [
         {
           "type": "highlight",
           "title": "Formula 1: Present + SINCE + Past Indefinite",
-          "text": "If the first clause is in Present Indefinite or Present Perfect tense, the clause after 'since' MUST be in Past Indefinite (V2).",
-          "example": "It has been three centuries since Shahjahan BUILT the Taj Mahal.\nMany years have passed since we first MET.",
+          "text": "প্রথম Clause-টি Present Indefinite বা Present Perfect Tense-এ থাকলে 'since'-এর পরের Clause-টি অবশ্যই Past Indefinite (V2) হবে।",
+          "example": "It has been three centuries since Shahjahan BUILT the Taj Mahal. (তিন শতাব্দী পেরিয়ে গেছে শাহজাহান তাজমহল নির্মাণ করেছিলেন)\nMany years have passed since we first MET. (আমাদের প্রথম দেখা হওয়ার পর অনেক বছর কেটে গেছে)",
           "tag": "Present + since + Past Indefinite"
         },
         {
           "type": "warning",
           "title": "Formula 2: Past Indefinite + SINCE + Past Perfect",
-          "text": "If the first clause is in Past Indefinite (V2), the clause after 'since' MUST step back into Past Perfect (had + V3).",
-          "example": "It was many years since I HAD SEEN her last.\nTen years passed since his father HAD DIED.",
+          "text": "প্রথম Clause-টি Past Indefinite (V2) হলে 'since'-এর পরের Clause-টি এক ধাপ পেছনে গিয়ে Past Perfect (had + V3) হবে।",
+          "example": "It was many years since I HAD SEEN her last. (তাকে শেষ দেখার পর অনেক বছর পেরিয়ে গিয়েছিল)\nTen years passed since his father HAD DIED. (তার বাবা মারা যাওয়ার পর দশ বছর কেটে গিয়েছিল)",
           "tag": "Past Indefinite + since + Past Perfect"
         }
       ],
-      "proTip": "Trap Alert: Do NOT use 'ago' or 'when' in the middle of these sentences. 'Ago' is an adverb placed at the end (e.g. 'ten years ago'), while 'Since' connects two full subject-verb clauses!"
+      "proTip": "ফাঁদ সতর্কতা (Trap Alert): এ ধরনের বাক্যের মাঝে কখনো 'ago' বা 'when' বসাবে না। 'Ago' হলো Adverb যা বাক্যের শেষে বসে (যেমন: ten years ago), আর 'Since' দুটি পূর্ণাঙ্গ Subject-Verb Clause-কে যুক্ত করে!"
     }
   },
   {
     "id": "concept_en_02",
     "category": "english",
     "title": "Conditionals Master Matrix (1st, 2nd & 3rd)",
-    "subtitle": "Complete foolproof shortcut for If-clauses and Inversions",
+    "subtitle": "If-Clause এবং Inversion-এর নির্ভুল ও সহজ শর্টকাট",
     "icon": "",
-    "badge": "Conditional Structures",
-    "summary": "Structure chart and inversion rules (Had I known...)",
+    "badge": "ইংরেজি ব্যাকরণ",
+    "summary": "Conditional-এর ৩টি মূল Structure চার্ট এবং Inversion নিয়ম (Had I known...)",
     "content": {
-      "ruleTitle": "Conditional Clause Symmetry Rules",
-      "explanation": "A staple question in DU B & D unit. Notice the strict structural balance between the condition (if-clause) and the result (main clause):",
+      "ruleTitle": "Conditional Clause Symmetry Rules (শর্ত ও ফলাফলের সামঞ্জস্য)",
+      "explanation": "ঢাবি বি ও ডি ইউনিটের নিয়মিত প্রশ্ন। শর্তসূচক অংশ (If-clause) এবং ফলাফল অংশ (Main clause)-এর মধ্যে কঠোর গঠনগত সামঞ্জস্য বজায় থাকে:",
       "cards": [
         {
           "type": "highlight",
           "title": "1st & 2nd Conditionals",
-          "text": "• 1st: If + Present Indefinite -> Future Indefinite (will / can / may + V1).\n Ex: If you study hard, you WILL PASS.\n• 2nd: If + Past Indefinite (V2) -> would / could / might + V1.\n Ex: If I were a king, I WOULD HELP the poor.",
-          "example": "Note: In 2nd conditional, 'were' is used for all persons (If he were, If I were).",
-          "tag": "Real vs Unreal Present"
+          "text": "• 1st: If + Present Indefinite -> Future Indefinite (will / can / may + V1)।\n Ex: If you study hard, you WILL PASS. (তুমি কঠোর পড়াশোনা করলে পাস করবে)\n• 2nd: If + Past Indefinite (V2) -> would / could / might + V1।\n Ex: If I were a king, I WOULD HELP the poor. (আমি যদি রাজা হতাম, তবে গরিবদের সাহায্য করতাম)",
+          "example": "মনে রাখবে: 2nd Conditional-এ অবাস্তব কল্পনা বোঝাতে সব Subject-এর সাথেই 'were' বসে (If he were, If I were)।",
+          "tag": "বাস্তব বনাম অবাস্তব বর্তমান"
         },
         {
           "type": "warning",
-          "title": "3rd Conditional & Inversion (DU Favorite!)",
-          "text": "• 3rd: If + Past Perfect (had + V3) -> would have / could have + V3.\n Ex: If Rana had not been imprisoned, he WOULD HAVE BECOME a hero.",
-          "example": "• Inversion without 'If': HAD he worked hard, he WOULD HAVE SUCCEEDED. (Had + Sub + V3 replaces 'If + Sub + had + V3').",
-          "tag": "Unreal Past"
+          "title": "3rd Conditional & Inversion (ঢাবির প্রিয়!)",
+          "text": "• 3rd: If + Past Perfect (had + V3) -> would have / could have + V3।\n Ex: If Rana had not been imprisoned, he WOULD HAVE BECOME a hero.",
+          "example": "• 'If' ছাড়া Inversion: HAD he worked hard, he WOULD HAVE SUCCEEDED. ('If + Sub + had + V3'-এর পরিবর্তে সরাসরি 'Had + Sub + V3' বসে)।",
+          "tag": "অবাস্তব অতীত (Unreal Past)"
         }
       ],
-      "proTip": "Rapid Elimination Trick: Look at the main clause verb! If you see 'would have + V3', the if-clause MUST have 'had + V3'. If you see 'would + V1', the if-clause MUST have past simple (V2)."
+      "proTip": "দ্রুত উত্তর বের করার ট্রিক: Main clause-এর Verb দেখো! 'would have + V3' দেখলে If-clause-এ অবশ্যই 'had + V3' খুঁজবে। আর 'would + V1' দেখলে If-clause-এ Past Simple (V2) খুঁজবে।"
     }
   },
   {
     "id": "concept_en_03",
     "category": "english",
     "title": "Gerund vs Present Participle: The Function Test",
-    "subtitle": "Both end in -ing, but their grammatical soul is completely different!",
+    "subtitle": "দুটোর শেষেই -ing থাকে, কিন্তু ব্যাকরণগত কাজ ও পরিচয় সম্পূর্ণ আলাদা!",
     "icon": "",
-    "badge": "Parts of Speech",
-    "summary": "Verb+ing as Noun (Gerund) vs Verb+ing as Adjective (Participle)",
+    "badge": "ইংরেজি ব্যাকরণ",
+    "summary": "Noun হিসেবে Verb+ing (Gerund) বনাম Adjective হিসেবে Verb+ing (Participle)",
     "content": {
-      "ruleTitle": "Is it a Noun or is it an Adjective?",
-      "explanation": "Both Verb+ing forms look identical on paper. Here is the foolproof test to distinguish them in 2 seconds:",
+      "ruleTitle": "এটি কি Noun নাকি Adjective?",
+      "explanation": "কাগজে-কলমে দুটো Verb+ing দেখতে একই রকম। মাত্র ২ সেকেন্ডে এদের পার্থক্য ধরার অকাট্য পরীক্ষা নিচে দেওয়া হলো:",
       "cards": [
         {
           "type": "highlight",
-          "title": "Gerund = Verb + Noun (Static purpose/Thing)",
-          "text": "A Gerund acts as a Noun (Subject, Object, or Object of Preposition). It answers 'What?'.\nCompound Noun Test: Can you say 'for [Verb+ing]'?",
-          "example": "• A walking stick = A stick FOR walking (Gerund!)\n• A swimming pool = A pool FOR swimming (Gerund!)\n• Cycling is good exercise (Subject = Gerund!)",
-          "tag": "Noun function"
+          "title": "Gerund = Verb + Noun (স্থির উদ্দেশ্য বা কাজ)",
+          "text": "Gerund বাক্যে Noun হিসেবে (Subject, Object বা Preposition-এর Object) কাজ করে এবং 'কী (What)?' প্রশ্নের উত্তর দেয়।\nCompound Noun টেস্ট: মাঝখানে 'for' বসিয়ে 'for [Verb+ing]' বলা যায় কি না দেখো।",
+          "example": "• A walking stick = A stick FOR walking (হাঁটার লাঠি -> Gerund!)\n• A swimming pool = A pool FOR swimming (সাঁতারের পুল -> Gerund!)\n• Cycling is good exercise (Subject = Gerund!)",
+          "tag": "Noun-এর কাজ করে"
         },
         {
           "type": "warning",
-          "title": "Participle = Verb + Adjective (Continuous action/Quality)",
-          "text": "A Participle acts as an Adjective modifying a noun, showing an ongoing active state.\nTest: Can you say 'is [Verb+ing]'?",
-          "example": "• A sleeping dog = The dog IS sleeping (Participle!)\n• A barking dog seldom bites = The dog IS barking (Participle!)\n• I saw him running = He WAS running (Participle!)",
-          "tag": "Adjective function"
+          "title": "Participle = Verb + Adjective (চলমান অবস্থা বা গুণ)",
+          "text": "Participle বাক্যে Adjective হিসেবে Noun-কে Modify করে এবং একটি চলমান সক্রিয় অবস্থা বোঝায়।\nটেস্ট: Noun-টির পর 'is [Verb+ing]' বসিয়ে অর্থ মেলে কি না দেখো।",
+          "example": "• A sleeping dog = The dog IS sleeping (ঘুমন্ত কুকুর -> Participle!)\n• A barking dog seldom bites = The dog IS barking (ঘেউ ঘেউ করা কুকুর -> Participle!)\n• I saw him running = He WAS running (চলমান কাজ -> Participle!)",
+          "tag": "Adjective-এর কাজ করে"
         }
       ],
-      "proTip": "Golden Rule: If the noun can perform the action actively (a dog can sleep), it is a Participle. If the noun cannot perform the action and only serves as an instrument/purpose (a stick cannot walk, a pool cannot swim), it is a GERUND!"
+      "proTip": "গোল্ডেন রুল: Noun-টি যদি নিজে ওই কাজটি করতে পারে (যেমন: কুকুর ঘুমাতে পারে), তবে তা Participle। আর Noun-টি যদি নিজে কাজটি করতে না পারে এবং শুধু যন্ত্র বা উদ্দেশ্য বোঝায় (যেমন: লাঠি হাঁটতে পারে না, পুল সাঁতার কাটতে পারে না), তবে তা GERUND!"
     }
   },
   {
     "id": "concept_en_04",
     "category": "english",
     "title": "Figures of Speech: Metaphor, Simile, Oxymoron & Irony",
-    "subtitle": "Literature & Language questions frequently asked in recent DU papers",
+    "subtitle": "সাম্প্রতিক ঢাবি প্রশ্নপত্রে সাহিত্য ও অলংকার থেকে নিয়মিত আসা প্রশ্ন",
     "icon": "",
-    "badge": "Rhetoric & Literary Devices",
-    "summary": "Spotting literary techniques instantly in poetry and prose lines",
+    "badge": "সাহিত্য ও অলংকার",
+    "summary": "কবিতা ও গদ্যের লাইন দেখে মুহূর্তেই Literary Device শনাক্ত করার কৌশল",
     "content": {
-      "ruleTitle": "Literary Device Distinction Matrix",
-      "explanation": "Recent DU B-unit exams have asked multiple questions on figures of speech (e.g. 2024-25 Q2, 2023-24 Q1):",
+      "ruleTitle": "Literary Device পার্থক্য চার্ট",
+      "explanation": "সাম্প্রতিক ঢাবি বি ইউনিট পরীক্ষায় Figures of Speech থেকে একাধিক প্রশ্ন এসেছে (যেমন ২০২৪-২৫ ও ২০২৩-২৪ সেশন):",
       "cards": [
         {
           "type": "highlight",
-          "title": "Metaphor vs Simile",
-          "text": "• Simile: Explicit comparison using 'like' or 'as'. (e.g. 'He fought like a lion', 'As white as snow').\n• Metaphor: Direct equation without 'like/as'. It says X IS Y. (e.g. 'She has a heart of gold', 'All the world's a stage').",
-          "example": "DU 2024-25: 'She has a heart of gold' -> Metaphor!",
-          "tag": "Direct vs Explicit"
+          "title": "Metaphor বনাম Simile",
+          "text": "• Simile (উপমা): 'like' বা 'as' ব্যবহার করে সরাসরি তুলনা করা। (যেমন: 'He fought like a lion', 'As white as snow')।\n• Metaphor (রূপক): 'like/as' ছাড়া দুটি ভিন্ন জিনিসকে এক করে ফেলা অর্থাৎ X-ই যেন Y। (যেমন: 'She has a heart of gold', 'All the world's a stage')।",
+          "example": "DU 2024-25: 'She has a heart of gold' -> Metaphor! (সোনার মতো নয়, সরাসরি সোনার হৃদয় বলা হয়েছে)",
+          "tag": "সরাসরি তুলনা বনাম রূপক"
         },
         {
           "type": "warning",
-          "title": "Oxymoron vs Paradox",
-          "text": "• Oxymoron: Two contradictory words placed side by side. (e.g. 'terrible beauty', 'sweet sorrow', 'open secret', 'deafening silence').\n• Paradox: A whole statement that seems self-contradictory but contains a deeper truth. (e.g. 'Child is father of the man').",
+          "title": "Oxymoron বনাম Paradox",
+          "text": "• Oxymoron (বিরোধাভাস অলংকার): পরপর দুটি বিপরীতার্থক শব্দের পাশাপাশি অবস্থান। (যেমন: 'terrible beauty', 'sweet sorrow', 'open secret', 'deafening silence')।\n• Paradox (কূটাভাস): পুরো একটি বাক্য যা শুনতে স্ববিরোধী মনে হলেও ভেতরে গভীর সত্য লুকিয়ে থাকে। (যেমন: 'Child is father of the man')।",
           "example": "DU 2023-24: 'A terrible beauty is born' (W.B. Yeats) -> Oxymoron!",
-          "tag": "Contradiction side by side"
+          "tag": "পাশাপাশি বিপরীত শব্দ"
         }
       ],
-      "proTip": "Personification Check: Giving human qualities to non-human things (e.g. 'The wind whispered through the trees')."
+      "proTip": "Personification চেনার উপায়: জড় বা অমানবীয় বস্তুতে মানুষের গুণ আরোপ করা হলেই তা Personification (যেমন: 'The wind whispered through the trees' — বাতাস ফিসফিস করে কথা বলছে)।"
     }
   },
   {
@@ -471,67 +471,67 @@ const MASTER_CONCEPT_SLIDES = [
     "id": "concept_en_05",
     "category": "english",
     "title": "Negative Inversion Masterclass (Hardly, Scarcely, Seldom)",
-    "subtitle": "Emphatic Sentence Structure in Dhaka University Admission",
+    "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় জোর দিয়ে বলা (Emphatic) বাক্যের গঠন",
     "icon": "",
     "badge": "ইংরেজি ব্যাকরণ",
-    "summary": "নেগেটিভ অ্যাডভার্ব শুরুতে বসলে অক্সিলিয়ারি ভার্বের ইনভার্সন নিয়ম",
+    "summary": "Negative Adverb শুরুতে বসলে Auxiliary Verb-এর Inversion নিয়ম",
     "content": {
       "ruleTitle": "Negative Adverb + Auxiliary Verb + Subject + Main Verb",
-      "explanation": "When negative or restrictive adverbials are placed at the beginning of a sentence for emphasis, normal subject-verb order is inverted like a question:",
+      "explanation": "বাক্যে জোর দেওয়ার জন্য Negative বা সীমাবদ্ধতা বোঝানো Adverb শুরুতে বসলে সাধারণ Subject-Verb ক্রম উল্টে প্রশ্নবোধক বাক্যের মতো হয়ে যায় (Inversion):",
       "cards": [
         {
           "type": "highlight",
           "title": "No sooner ... than",
-          "text": "No sooner had + Subject + V3 + ... + THAN + Past Simple.",
-          "example": "No sooner had he seen the police than he ran away. (Notice 'than', not 'then'!).",
+          "text": "No sooner had + Subject + V3 + ... + THAN + Past Simple (V2)।",
+          "example": "No sooner had he seen the police than he ran away. (পুলিশকে দেখামাত্রই সে পালিয়ে গেল — খেয়াল রাখবে এখানে 'than' হবে, 'then' নয়!)",
           "tag": "No sooner ... THAN"
         },
         {
           "type": "contrast",
           "title": "Hardly / Scarcely ... when",
-          "text": "Hardly / Scarcely had + Subject + V3 + ... + WHEN + Past Simple.",
-          "example": "Hardly had we arrived at the hall when the bell rang.",
+          "text": "Hardly / Scarcely had + Subject + V3 + ... + WHEN + Past Simple (V2)।",
+          "example": "Hardly had we arrived at the hall when the bell rang. (আমরা হলে পৌঁছাতে না পৌঁছাতেই ঘণ্টা বেজে উঠল)",
           "tag": "Hardly/Scarcely ... WHEN"
         },
         {
           "type": "rule",
           "title": "Seldom / Barely / Never / Rarely",
-          "text": "Seldom/Never + Do/Does/Did/Have + Subject + Base Verb.",
-          "example": "Seldom have I seen such a breathtaking view. / Never will I forget your kindness.",
-          "tag": "Auxiliary before Subject"
+          "text": "Seldom/Never + Do/Does/Did/Have + Subject + Base Verb।",
+          "example": "Seldom have I seen such a breathtaking view. (এমন মনোরম দৃশ্য আমি খুব কমই দেখেছি) / Never will I forget your kindness.",
+          "tag": "Subject-এর আগে Auxiliary"
         }
       ],
-      "trap": "Critical Trap: Never say 'No sooner had I reached then it rained'. It MUST be 'than'. Never say 'Hardly had he left than'; it MUST be 'when'!"
+      "trap": "সতর্কতা (Critical Trap): কখনোই 'No sooner had I reached then it rained' বলবে না। অবশ্যই 'than' হবে। আবার 'Hardly had he left than' বলাও ভুল; Hardly/Scarcely-এর সাথে অবশ্যই 'when' (বা 'before') বসবে!"
     }
   },
   {
     "id": "concept_en_06",
     "category": "english",
     "title": "Subjunctive Mood & Causative Verbs Toolkit",
-    "subtitle": "Essential bare infinitive and base-form verb triggers",
+    "subtitle": "Bare Infinitive এবং Verb-এর Base Form (V1) ব্যবহারের অকাট্য নিয়ম",
     "icon": "",
     "badge": "ইংরেজি ব্যাকরণ",
-    "summary": "সাবজাংঙ্কটিভ মুড এবং পজিটিভ ভার্বের অকাট্য নিয়মাবলী",
+    "summary": "Subjunctive Mood এবং Causative Verb-এর অকাট্য নিয়মাবলী",
     "content": {
-      "ruleTitle": "The Base Form Trigger Rules",
-      "explanation": "Two most tested verb patterns in DU B & D Units:",
+      "ruleTitle": "Base Form (V1) বসার মূল নিয়মসমূহ",
+      "explanation": "ঢাবি বি ও ডি ইউনিটে সবচেয়ে বেশি পরীক্ষিত দুটি Verb Pattern নিচে দেওয়া হলো:",
       "cards": [
         {
           "type": "highlight",
           "title": "Subjunctive Trigger Verbs & Adjectives",
-          "text": "Verbs of urgency/demand: insist, recommend, suggest, demand, urge, require + THAT + Subject + BARE VERB (V1 without s/es/ed/should).",
-          "example": "The committee recommended that he BE expelled. (Not 'is' or 'was'!). / She insisted that John GO alone. (Not 'goes'!).",
-          "tag": "Always Base Form"
+          "text": "জরুরি অনুরোধ বা নির্দেশ বোঝানো Verb (insist, recommend, suggest, demand, urge, require) + THAT + Subject + BARE VERB (s/es/ed বা should ছাড়া মূল V1)।",
+          "example": "The committee recommended that he BE expelled. ('is' বা 'was' নয়, সরাসরি 'be'!) / She insisted that John GO alone. ('goes' নয়, সরাসরি 'go'!)",
+          "tag": "সবসময় Base Form (V1)"
         },
         {
           "type": "contrast",
-          "title": "Causative Verbs Matrix",
-          "text": "• Make + Person/Thing + V1 (The teacher made him write). • Let + Person/Thing + V1 (Let her speak). • Have + Person + V1 (I had the mechanic fix my car). • Get + Person + TO + V1 (I got the mechanic TO fix my car).",
-          "example": "Active: Have someone DO something vs Get someone TO DO something.",
-          "tag": "Get takes 'TO', Make/Have/Let take Bare V1"
+          "title": "Causative Verbs Matrix (প্রযোজক ক্রিয়া)",
+          "text": "• Make + Person/Thing + V1 (The teacher made him write)\n• Let + Person/Thing + V1 (Let her speak)\n• Have + Person + V1 (I had the mechanic fix my car)\n• Get + Person + TO + V1 (I got the mechanic TO fix my car)",
+          "example": "Active: Have someone DO something বনাম Get someone TO DO something (অর্থাৎ ব্যক্তি থাকলে Get-এর পর 'to + V1' বসে)।",
+          "tag": "Get নিলে 'TO', Make/Have/Let নিলে শুধু V1"
         }
       ],
-      "trap": "Passive Causative: Have/Get + Something + V3 (e.g. I had my car repaired / I got my tooth pulled)."
+      "trap": "Passive Causative ট্র্যাপ: Have/Get-এর পর বস্তু (Something) থাকলে সবসময় Verb-এর V3 (Past Participle) বসে (যেমন: I had my car repaired / I got my tooth pulled)।"
     }
   },
   {
