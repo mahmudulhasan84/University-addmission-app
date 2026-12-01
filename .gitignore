@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build / Deploy Outputs
+dist/
+.cloudflare/
+*.apk
+*.zip
+
+# Temp & Browser Profiles
+.temp_*
+verify_*.png
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db

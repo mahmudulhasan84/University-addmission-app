@@ -1,0 +1,29 @@
+{
+  "name": "du-admission-master",
+  "version": "3.0.0",
+  "description": "ঢাকা বিশ্ববিদ্যালয় মেগা ভর্তি সহায়িকা ও প্রশ্নব্যাংক (২০০৮-২০২৫) - স্বয়ংসম্পূর্ণ অফলাইন ও অনলাইন লার্নিং প্ল্যাটফর্ম",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_app.js",
+    "bundle": "node bundle.js",
+    "build:dist": "node build_dist.js",
+    "deploy": "node deploy_cloudflare.js"
+  },
+  "keywords": [
+    "du-admission",
+    "dhaka-university",
+    "question-bank",
+    "pwa",
+    "offline-first"
+  ],
+  "author": "DU Admission Master Team",
+  "license": "ISC",
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "apk_sign_ts": "^1.0.1",
+    "bijoy-to-unicode": "^0.1.1",
+    "node-forge": "^1.4.4",
+    "pdf-parse": "^2.4.5"
+  }
+}

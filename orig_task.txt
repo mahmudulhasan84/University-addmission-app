@@ -1,0 +1,120 @@
+The following is a <SYSTEM_MESSAGE> not actually sent by the user. It is provided by the system as important information to pay attention to.
+
+<SYSTEM_MESSAGE>
+[Message] timestamp=2026-11-22T08:57:00Z sender=16a10f1b-766e-4555-9d35-5584d006affa priority=MESSAGE_PRIORITY_HIGH content=<original_task>
+**Task**: এটা তো মোবাইল ফ্রেন্ডলি হয় নাই। তারপরে এটা থেকে আরও কিছু কমন ভুল রয়ে গেছে। এটা হচ্ছে এটার পুরোটার কালার। ব্যাকগ্রাউন্ড কালারটা হবে অফ হোয়াইট। আর ভিতরের কালার কম্বিনেশনগুলোও ভালোমতো হয় নাই। এখানে ফাস্টে যে জিনিসটা হয়েছে এটা হচ্ছে টাইটেলটা কিসের ভিত্তিতে দিছো? আমি তো জাস্ট এটার মধ্যে তো জাস্ট প্রশ্ন ব্যাংক আনি নাই। আমি তো ফুল বই, ফুল বলতে গেলে ফুল একটা সিলেবাস পরীক্ষার জন্য নিয়ে আসছি। তাহলে এখানে টাইটেলটা যেভাবে দিছো মনে হচ্ছে শুধুমাত্র এখানে প্রশ্ন আছে আর কিছু নাই। এখানে তো বই থেকে বইয়ের প্রত্যেকটা সাবজেক্ট, প্রত্যেকটা টপিক সবকিছু এখানে আছে। তো এখানে টাইটেলটা দেওয়া হয় নাই। টাইটেলটা একদম পারফেক্ট একটা টাইটেল দাও। এডমিশন গাইড বা কি দেওয়া যায়? এরকম কিছু দিতে পারো। তারপরে হচ্ছে মূল বই সমগ্র। এখানে মূল বই সমগ্রের ভিতরে যে সিস্টেমে সাজিয়েছো এখানে কিছু কিছু জায়গায় অতিরিক্ত লেখা আসছে। যে লেখাগুলো প্রয়োজনে ছিল না সেগুলো এসছে স্লাইডের বিভিন্ন জায়গাতেই। তারপরে হচ্ছে যে অংশগুলো আমি পড়বো সেই অংশগুলো দেখা যাচ্ছে এমনভাবে লেখা হয়েছে যেখানে পড়ার মতো এমন মন চাইবে না। তো পড়াগুলো এমনভাবে এমন ফন্টে ফন্ট যেটা আছে সেটা ঠিক আছে। আরগুলো যেই কালারে থাকলে পড়ার মন চাবে সেই কালার সেখানে ইউজ করো। যেখানে যে কালার ইউজ করলে স্লাইডটা পড়ার মন চাবে সেখানে সেই কালার ইউজ করো। তারপর এখানে সোশ্যাল শেয়ারের একটা অপশন আছে। এই অপশন প্রয়োজন নাই। তারপরে হচ্ছে সবকিছু হচ্ছে বাংলা ডিফল্ট করা। তো যেখানে বাংলা বইয়ের পড়া থাকবে সেখানে তো বাংলা থাকবেই, স্লাইডে বাংলা থাকবেই। যেখানে সাধারণ জ্ঞানের প্রশ্ন থাকবে সেখানে তো বাংলাই থাকবে। যেখানে ইংলিশের ভাষা থাকবে সেখানে ইংলিশ থাকবে। ঠিক আছে কিন্তু ডিফল্ট সিস্টেমটা থাকবে ইংলিশ। পুরো অ্যাপসের ডিফল্ট সিস্টেমটা থাকবে কি? ইংলিশ। অর্থাৎ যে জিনিসগুলো পড়ার বাহিরে সিস্টেমের রুলস বা নেভিগেশন বার ইত্যাদি সেই ডিফল্টটা থাকবে কি? ইংলিশে। বা সূচিপত্র পাশাপাশি অন্যান্য যেগুলো জিনিস এটা যেভাবে থাকে সেভাবে থাকবে। যেমন স্লাইড এক একত্রিশ এখানে স্লাইড ওয়ান থার্টি ওয়ান এরকম। তারপর কিবোর্ড শর্টকাট স্লাইড করুন স্পেস ব্যাখ্যা এই থেকে ফোর অপশন এই যে অতিরিক্ত জিনিসগুলো এই জিনিসগুলো থাকবে না। তারপর আরও কিছু অতিরিক্ত জিনিস আছে সেই জিনিস উপরে ডানদিকে নেভিগেশন বার আছে। ডান দিকে একটা থ্রি ডট মেনুতে চাপ দিলেও যা আসে আবার ভল্ট নামক যে একটা ইয়া আছে সেটাতে চাপ দিলেও সেইম জিনিস আসে। এখানে ভল্ট এই জিনিসটা তো রাখার কোনো প্রয়োজন আমি দেখতেছি না। ভল্ট এই জিনিসটাকে রিমুভ করে দিবা। তারপরে হচ্ছে থ্রি ডট বারের মেনুর ভিতরে যে জিনিসগুলো আছে এখানে নিচের দিকে ব্যাকআপ ডাউনলোড জেসন, ব্যাকআপ রেজিস্টার করো, এনক্রিপ্টেড ভল্ট ও ব্যাকআপ এই জিনিসগুলো থাকবে না। এটা তো আগেই বলছি যে ডিফল্ট ইংলিশ হবে সবকিছু। ডিফল্ট যেন ইংলিশ থাকে। তারপরে আরও কিছু মানে অপ্রয়োজনীয় কিছু অপশন রয়ে গেছে। এই অপশনগুলো রিমুভ করে দিবা। তারপরে ফোনে ব্যবহারের নিয়ম ও গাইড এই জিনিসটা তো এখানে রাখার প্রয়োজন নাই। এটা তুমি আমাকে পার্সোনালি বলে দিবা। এখানে অ্যাপসের ভিতরে এই জিনিসটা তো রাখার কোনো প্রয়োজন নাই। তারপরে হচ্ছে আরও কিছু কিছু বিষয় আছে অতিরিক্ত এই জিনিসগুলো তুমি ইয়া করবা রিমুভ করে দিবা। আর হচ্ছে লগইন রেজিস্টার এই জিনিসটাও ঠিকঠাক কাজ করছে না। এই জিনিসটা ফাংশনাল করবা যেভাবে করা যায় এবং এই জিনিসগুলো একটু সাজাবা সুন্দর করে যেন পারফেক্টলি দেখলে যেন সুন্দর লাগে। তারপরে এটা তো বলেই দিছি যে প্রত্যেকটা টপিক এবং প্রত্যেকটা বিষয়বস্তুর জন্য আলাদা করে মডেল টেস্ট রাখবা ভিতরে। আর একটা উপরে একটা অপশন রাখতে হবে একটা বার রাখতে হবে সেটা হচ্ছে প্রশ্ন ব্যাংক। ঢাবি প্রশ্ন ব্যাংকের জন্য মডেল অর্থাৎ জীবন থেকে যে প্রশ্নগুলো আসছে সেই প্রশ্নগুলোর এরকম এমসিকইউ টাইপ থাকবে। তো সেখানেও সঠিক উত্তর, সঠিক উত্তরের ব্যাখ্যা, কনফিউশন ইত্যাদি জিনিসগুলো থাকবে। আর এছাড়া প্রত্যেকটা স্লাইডের ভিতরে প্রত্যেকটা টপিকের উপর আলাদাভাবে এমসিকিউ থাকবে। এমসিকিউ মডেল টেস্ট থাকবে মোটামুটি অনেকগুলো। এগুলো তুমি প্রত্যেকটা সাবজেক্টের ভিতর থেকে এই মডেল টেস্টগুলো বানাইবা। মডেল টেস্ট বলতে এমসিকিউ আরকি। এমসিকিউগুলো তুমি বানাইবা যেন ওই সাবজেক্টটা পুরোপুরি ক্লিয়ার হয়ে যায় একদম। এরকমভাবে প্রত্যেকটা সাবজেক্টের উপরেই মোটামুটি মোটামুটি করে ভাই 20-30 টা করে এমসিকিউ দিবা প্রত্যেকটা সাবজেক্টের ভিতরে। সংক্ষিপ্ত প্রশ্ন দিবা, এমসিকিউ দিবা। আরেকটা বিষয় হচ্ছে সংক্ষিপ্ত প্রশ্ন। এমসিকিউ তো দিবাি সংক্ষিপ্ত প্রশ্ন আবার সংক্ষিপ্ত প্রশ্নের উত্তর প্রত্যেকটা টপিকের ভিতরে সেটার সংক্ষিপ্ত প্রশ্ন থাকবে, এমসিকিউ থাকবে। এমসিকিউয়ের ক্ষেত্রে আমি বলেই দিয়েছি চারটা অপশন থাকবে যেকোনো একটা সঠিক উত্তর থাকবে। তো সেখানে সঠিক উত্তর চাপ দিলে তো সঠিক উত্তর দেখাবেই চাপ না দিলেও সঠিক উত্তর কেন হইছে এটা এটার সংক্ষিপ্ত ব্যাখ্যা থাকবে। এটার সাথে কনফিউশনের বিষয়গুলো সেখানে থাকবে। অবশ্যই আরেকটা অপশন থাকবে সেটা হচ্ছে সংক্ষিপ্ত প্রশ্ন উত্তর এমসিকিউ ছাড়াও সেটা হচ্ছে এক কথায় প্রশ্ন থাকবে সেটাকে মোটামুটি ছোট করে যে উত্তর দেওয়া হয় সে উত্তর দেওয়া প্রশ্ন থাকবে। আর কোনো জায়গায় যদি এ থাকে ঢাবিতে যেভাবে প্রশ্ন আসে সেই যেভাবে প্রশ্ন আসে যেই সিস্টেমে প্রশ্ন আসে সেই সিস্টেম অনুসরণ করেই মূলত প্রশ্নগুলো তৈরি করবা। ঢাবিতে যেভাবে প্রশ্ন আসে ঢাবিতে যদি এই সিস্টেমে সংক্ষিপ্ত প্রশ্ন আসে তাহলে সংক্ষিপ্ত প্রশ্ন বানাবা। আর যদি সংক্ষিপ্ত প্রশ্ন না আসে তাহলে তো বানানোর প্রয়োজন নাই। এই জিনিসটাকে মোবাইলে ইউজ করার জন্য মোবাইল ফ্রেন্ডলি এখনো ভালোভাবে হয় নাই। মোবাইল ইউজ করার ক্ষেত্রে যেমন নিচের দিকে বার থাকে, অ্যাপসের সফটওয়্যারের ক্ষেত্রে নিচের দিকে বার থাকে, সেই জিনিসটা এখনো দেখলাম কার্যকর না। মোবাইলে ইউজ করার জন্য এটা পারফেক্ট না এখনো। রেসপন্সিভ না। এটাকে রেসপন্সিভ করবা। মোবাইল ফ্রেন্ডলি ইউজার করবা এটা। ঠিক আছে, কাজ শুরু করো। /browser /grill-me /boost
+
+**Additional Context**:
+(1) Relevant Project Context:
+- Project root directory: `C:\Users\ASDI\.gemini\antigravity\scratch\du-admission-master`
+- Core deliverables:
+  - Standalone bundled HTML: `C:\Users\ASDI\Downloads\ঢাকা_বিশ্ববিদ্যালয়_মেগা_ভর্তি_সহায়িকা_অ্যাপ.html`
+  - Backup copy: `C:\Users\ASDI\Downloads\New folder\ঢাকা_বিশ্ববিদ্যালয়_মেগা_ভর্তি_সহায়িকা_অ্যাপ.html`
+  - Synchronized app directory: `C:\Users\ASDI\Downloads\DU_Admission_Master_App`
+  - Compressed zip package: `C:\Users\ASDI\Downloads\DU_Admission_Master_App.zip`
+- Key technical constraints:
+  - Node.js zero external npm dependency backend (`server.js`).
+  - Base64 embedded AdorshoLipi font (`assets/fonts/adorsho-lipi-v1.0.woff2`) in `bundle.js`.
+  - Permanent user rules: Strictly address the user as 'তুমি' (never 'আপনি' or 'আপনার') in chat and Bengali content, and all user communication must be in fluent, natural Bengali.
+  - In the application UI, the user explicitly commanded:
+    * Default system UI language must be ENGLISH (e.g. Navigation bar, bottom bar, drawer menu headers, counters like "Slide 1 / 31", tabs: "Routine", "Books", "Question Bank", "Model Test", "Profile").
+    * Study content itself remains in its respective language: Bangla chapters in Bangla, English grammar in English, GK in Bangla.
+    * Background color MUST be pleasing Off-White (e.g., `#f8f9fa`, `#f4f6f8`), with high-readability modern typography and inviting color combinations so the student feels inspired to read.
+    * Perfect Title: Not just "Question Bank", but "DU Admission Master | Complete Preparation & Syllabus Guide (ঢাকা বিশ্ববিদ্যালয় পূর্ণাঙ্গ ভর্তি সহায়িকা)".
+    * Remove unwanted clutter:
+      - Remove Social Share button (`📤`).
+      - Remove keyboard shortcut hints bar (স্পেস, ব্যাখ্যা, ১-৪ অপশন).
+      - Remove "Vault" button/badge from the top navbar.
+      - Remove "Download JSON Backup", "Restore Backup", and "Encrypted Vault" section from the drawer.
+      - Remove "Phone Connection Guide & Rules" modal from inside the app (the user wants to be guided personally in chat).
+      - Clean up any repetitive or low-value filler texts from lecture slides.
+    * Mobile-Friendly App Experience:
+      - Add a persistent modern Mobile Bottom Navigation Bar (Tabs: 📅 Routine, 📖 Books, 🏛️ Question Bank, ⏱️ Model Test, 👤 Account / Menu).
+      - Ensure flawless touch responsiveness on mobile viewports (<768px).
+    * Authentication & Login/Register:
+      - Make the Login/Register modal fully functional, elegant, and working smoothly in both offline vault mode and server mode.
+    * Textbook Topic MCQs & Short Questions (DU Written Format):
+      - In addition to the dedicated Question Bank tab (विগত বছরের ১৭ বছরের প্রশ্নব্যাংক with 4 options, explanations, confusion notes), each topic/chapter in the 3 books must have:
+        1. 20-30 high-yield targeted MCQs per topic with explanation and confusion resolution.
+        2. Short questions and answers (সংক্ষিপ্ত প্রশ্নোত্তর / এক কথায় উত্তর) following the Dhaka University B Unit written exam pattern.
+- Run tests (`test_backend_and_pin_sort.js`, `test_app.js`, `test_book_chapter_slides.js`, `test_e2e_app.js`, `test_browser_cdp.js`) and bundle files with `node bundle.js`. Ensure 100% test pass.
+
+**Follow-up user instruction received during execution**:
+**Task**: উপরের বারগুলো একটু ছাঁটাই করবা। এগুলো তো ডিফল্ট ইংলিশ থাকবে। এখানে একদম রুটিন এরকম থাকা দরকার নাই, রুটিন এরকম থাকবে। তারপরে হচ্ছে মেইন বক্স, এখানে তিনটি দেওয়ার কোনো প্রয়োজন নাই। অতিরিক্ত কিছু জিনিস আছে, এই জিনিসগুলো ঠিক করবা। এটাকে আরও প্রফেশনাল করবা।
+
+**Additional Context**:
+(1) This is direct user feedback on top of the ongoing overhaul.
+Key requirements to integrate:
+- Top bar trimming: Keep the top navbar and controls clean, concise, and minimal. Use simple English labels (e.g. "Routine" instead of verbose text/emojis).
+- Main box / card simplification: Remove unnecessary nested triple boxes ("মেইন বক্স, এখানে তিনটি দেওয়ার কোনো প্রয়োজন নাই") or redundant badges. Make the main study reading card streamlined, focused, and distraction-free.
+- Overall feel: Ultra-clean, modern, distraction-free, elegant off-white background and professional admission portal design.
+</original_task>
+
+<prior_attempt>
+> [!WARNING] **Skepticism Disclaimer**
+> আমি শতভাগ নিশ্চিত যে কোড সিনট্যাক্স, ৮টি স্বয়ংক্রিয় টেস্ট ও ডেটাসেট যথাযথভাবে পাস করেছে, তবে বিভিন্ন বাস্তব অ্যান্ড্রয়েড ডিভাইসের ছোট স্ক্রিনে ব্রাউজারভেদে ওএমআর শিট প্যালেটের স্ক্রোলিং মসৃণতা আরও সূক্ষ্ম যাচাই সাপেক্ষ।
+
+## ১. আমি যা যা পরিবর্তন করেছি
+- **`index.html`**:
+  - টাইটেল ও মেটা ডেসক্রিপশন পরিবর্তন করে পূর্ণাঙ্গ এডমিশন গাইড হিসেবে আপডেট করেছি (`DU Admission Master | Complete Preparation & Syllabus Guide`)।
+  - উপরের ন্যাভিগেশন বার ছাঁটাই করে অপ্রয়োজনীয় লেখা ও ইমোজি সরিয়ে শুধু সংক্ষিপ্ত ইংলিশ ডিফল্ট লেবেল (`Routine`, `Books`, `Question Bank`, `Model Test`, `Concepts`, `Bookmarks`) রেখেছি।
+  - সোশ্যাল শেয়ার বাটন, অতিরিক্ত কীবোর্ড শর্টকাট টেক্সট এবং ভল্ট স্ট্যাটাস ব্যাজ সরিয়ে ফ্রন্টএন্ড ক্লিন করেছি।
+  - মোবাইল ডিভাইসের জন্য ৫-ট্যাব বিশিষ্ট ফিক্সড বটম ন্যাভিগেশন বার (`mobileBottomNav`) এবং লিখিত পরীক্ষার জন্য `chapterWrittenModal` যুক্ত করেছি।
+- **`css/style.css`**:
+  - অ্যাপের মূল ব্যাকগ্রাউন্ড চোখের জন্য আরামদায়ক অফ-হোয়াইট (`#f8f7f4` / `#f9f8f5`) করেছি এবং লেকচার স্লাইডের উজ্জ্বল ক্ষতিকর রঙের বদলে সফট সেমান্টিক কার্ড স্টাইল (`.highlight-card`, `.warning-card`) নির্ধারণ করেছি।
+  - মোবাইল ভিউপোর্টে (`< 768px`) স্ক্রিনের নিচে ৭৪ পিক্সেল সেফ প্যাডিং দিয়েছি যাতে বটম বার কোনো কনটেন্ট ঢেকে না ফেলে।
+- **`data/chapter_drills.js` ও `data/db.js`**:
+  - ৬২টি অধ্যায়ের প্রতিটির জন্য অতিরিক্ত প্রমিত এমসিকিউ ড্রিল ও ঢাকা বিশ্ববিদ্যালয় 'খ' ইউনিটের লিখিত প্রশ্নব্যাংক (জ্ঞানমূলক, অনুধাবনমূলক, বাক্য শুদ্ধি, শব্দার্থ ও এক কথায় উত্তর) তৈরি করেছি।
+  - `DUBankDB`-তে `getModuleMCQs`, `getModuleWritten` এবং `getSubjectMCQs` মেথড যুক্ত করেছি।
+- **`js/app.js`**:
+  - স্লাইড কাউন্টারে ইংলিশ ও বাংলা উভয়ের সামঞ্জস্য রেখে ফরম্যাট করেছি (`Slide 1 / 7 (স্লাইড ১ / ৭)`), সোশ্যাল শেয়ারিং অপশন দূর করেছি।
+  - মূল বই সমগ্রের ভিউ থেকে অপ্রয়োজনীয় ট্রিপল কার্ড বক্স ড্রপডাউন ভিত্তিক একক পোর্টাল হেডারে পরিণত করেছি।
+  - মডেল টেস্ট মোডে সরাসরি অন্ধ পরীক্ষা শুরু না করে ৪টি সুনির্দিষ্ট মডেল টেস্ট সহ একটি প্রফেশনাল **Model Test Hub** যুক্ত করেছি (পূর্ণাঙ্গ ৬০ প্রশ্ন, বাংলা ২৫ প্রশ্ন, ইংরেজি ২৫ প্রশ্ন, জিকে ২৫ প্রশ্ন) এবং টাইমার ও নেগেটিভ মার্কিং ফাংশনাল রেখেছি।
+  - লিখিত প্রশ্ন দেখার জন্য `openChapterWritten`, `closeChapterWrittenModal`, `toggleWrittenAnswer` এবং অধ্যায়ভিত্তিক এমসিকিউর জন্য `openChapterMCQs` ইমপ্লিমেন্ট করেছি।
+  - লগইন/রেজিস্ট্রেশন মোডাল ফাংশনাল করেছি যা অফলাইন ভল্ট এবং লোকাল সার্ভার উভয় মোডেই প্রোফাইল স্ট্যাটাস সহ কাজ করে।
+- **`bundle.js`**:
+  - বান্ডলারে `data/chapter_drills.js` যুক্ত করে ৪টি স্ট্যান্ডঅ্যালোন HTML ফাইল, সিঙ্কড ফোল্ডার এবং ZIP প্যাকেজ সফলভাবে রি-জেনারেট করেছি।
+
+## ২. কেন করেছি
+- তোমার সুনির্দিষ্ট নির্দেশনা অনুযায়ী অ্যাপটিকে প্রশ্নব্যাংকের চেয়েও বড় একটি পূর্ণাঙ্গ ভর্তি সহায়িকা (বই সমগ্র + সিলেবাস + রুটিন + মডেল টেস্ট) হিসেবে রূপ দিতে এই পরিবর্তনগুলো করা হয়েছে।
+- চোখের ক্লান্তিহীন পড়াশোনার জন্য ব্যাকগ্রাউন্ড অফ-হোয়াইট করা হয়েছে এবং অপ্রয়োজনীয় ট্রিপল বক্স ও টেক্সটের ভিড় দূর করে একটি গোছানো ও প্রিমিয়াম রূপ দেওয়া হয়েছে।
+- ফোনের জন্য অ্যাপের ভিতরে গাইড না রেখে তোমার চাওয়া অনুযায়ী পার্সোনালি নিচে জানিয়ে দেওয়া হয়েছে।
+
+---
+
+### 📱 ফোনে অ্যাপটি ব্যবহারের সহজ নিয়ম (তোমার জন্য পার্সোনাল গাইড)
+১. তোমার কম্পিউটারে কমান্ড প্রম্পট বা পাওয়ারশেলে গিয়ে অ্যাপের ফোল্ডারে `node server.js` চালাও।
+২. টার্মিনালে লোকাল আইপি অ্যাড্রেস দেখতে পাবে (যেমন: `http://10.13.130.217:3000` বা প্রদর্শিত পোর্ট)।
+৩. তোমার ফোনটি একই ওয়াইফাই বা কম্পিউটারের মোবাইল হটস্পটের সাথে কানেক্ট করো।
+৪. ফোনের গুগল ক্রোম (Chrome) ব্রাউজারে গিয়ে প্রদর্শিত লিংকটি লিখলে পুরো অ্যাপটি ফোনে খুলে যাবে।
+৫. ফোনের ক্রোমের ডানদিকের ৩-ডটে চাপ দিয়ে **'Add to Home Screen'** বা **'Install App'** চাপলে এটি ফোনে একটি আসল অ্যান্ড্রয়েড অ্যাপের মতো ইন্সটল হয়ে যাবে!
+*(অথবা কোনো সার্ভার ছাড়া চালাতে চাইলে `Downloads` ফোল্ডারের `ঢাকা_বিশ্ববিদ্যালয়_মেগা_ভর্তি_সহায়িকা_অ্যাপ.html` ফাইলটি ব্লুটুথ/ক্যাবল দিয়ে ফোনে নিয়ে যেকোনো ব্রাউজারে সরাসরি অফলাইনেও পড়তে পারবে।)*
+
+---
+
+## ৩. ভেরিফিকেশন রেকর্ড (Verification Record)
+- **Deep Verification (প্রকৃত টেস্ট রান):**
+  - `node test_app.js`: পাস (HTML ইন্টিগ্রিটি ও সার্ভার হেডার যাচাই)।
+  - `node test_app_runtime.js`: পাস (ডাটাবেস কুয়েরি, স্ট্রিক ক্যালকুলেশন ও এনক্রিপশন পাস)।
+  - `node test_backend_and_pin_sort.js`: পাস (রেজিস্ট্রেশন, লগইন, পিন সর্টিং ও ইউজার রুলস শতভাগ 'তুমি' নিশ্চিতকরণ)।
+  - `node test_book_chapter_slides.js`: পাস (৬২টি অধ্যায়ের ৪৩৪টি স্লাইড অক্ষত)।
+  - `node test_routine_and_books.js`: পাস (২০ দিনের রুটিন ও ৩টি বই সার্চ/ফিল্টার যাচাই)।
+  - `node test_mega_slide_system.js`: পাস (৫৯০টি রুটিন স্লাইড ও ৫১০টি বিগত প্রশ্ন যাচাই)।
+  - `node test_e2e_app.js`: পাস (স্লাইড নেভিগেশন, ডেক সুইচিং ও এন্ড-টু-এন্ড রেন্ডারিং যাচাই)।
+  - `node test_browser_cdp.js`: পাস (হেডলেস গুগল ক্রোমে বাস্তব ব্রাউজারে ডোম ও স্লাইড ডেক যাচাই)।
+- **Shallow Verification:**
+  - মডেল টেস্ট ওএমআর প্যালেটের ৬০টি সার্কেল ছোট মোবাইল ভিউপোর্টে কেমন দেখায় তা কোড সিএসএস ও টেস্ট স্ক্রিপ্টের মাধ্যমে পরীক্ষা করেছি।
+- **Unverified aspects:**
+  - আইওএস (iOS/Safari) ব্রাউজারে টাচ সোয়াইপ জেসচার বাস্তবে পরীক্ষা করা হয়নি (শুধুমাত্র উইন্ডোজ ও হেডলেস ক্রোম পরিবেশে পরীক্ষিত)।
+
+## ৪. পরিচিত সীমাবদ্ধতা (Known Issues)
+- `Minor Robustness Risk`: যদি ডিভাইসের স্ক্রিন প্রস্থ ৩২০ পিক্সেলের কম হয়, তবে ওএমআর প্যালেটের সংখ্যাগুলো সামান্য সংকুচিত হতে পারে যা স্ক্রোলযোগ্য রাখা হয়েছে।
+
+## ৫. অনুত্তীর্ণ এজ-কেস ও পরবর্তী পদক্ষেপ (Untested Edge Cases & Next Step)
+- রিভিউয়ার প্রথম আক্রমণ হিসেবে মডেল টেস্ট চলাকালীন ব্রাউজার রিফ্রেশ দিলে টাইমারের স্টেট লোকাল স্টোরেজ থেকে কতটুকু রিকভার হয় এবং একাধিক অধ্যায়ের লিখিত প্রশ্ন দ্রুত একের পর এক ওপেন করলে মোডাল মেমোরি বিহেভিয়ার চেক করতে পারেন।
+</prior_attempt>
+
+<instructions>
+A prior worker attempted this task. Its code changes are already present, and its report is provided in a `<prior_attempt>` tag. Follow your Step 1–4 workflow: understand the task independently FIRST, then break the prior attempt, fix it, and re-verify.
+</instructions>
+</SYSTEM_MESSAGE>

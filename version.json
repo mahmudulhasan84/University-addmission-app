@@ -1,0 +1,9 @@
+{
+  "version": "3.0.0",
+  "build": 300,
+  "releaseTitle": "নতুন আপডেট পাওয়া গেছে!",
+  "releaseSubtitle": "Explore New Features",
+  "releaseNotes": "নতুন ফিচার এক্সপেরিয়েন্সের জন্য অ্যাপটি আপডেট করুন। প্রশ্নব্যাংক, রুটিন ও লেকচার স্লাইডের সর্বশেষ সংস্করণ যুক্ত হয়েছে।",
+  "bundleUrl": "ota_bundle.json",
+  "updatedAt": "2026-12-01T00:00:00.000Z"
+}

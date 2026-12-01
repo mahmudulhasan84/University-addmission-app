@@ -1,0 +1,3437 @@
+{
+  "users": {
+    "fb_fbid_9876543210": {
+      "id": "usr_fb_1795579130521_598",
+      "username": "fb_fbid_9876543210",
+      "displayName": "সাদিয়া ইসলাম ফেসবুক",
+      "email": "student_fb@example.com",
+      "picture": "",
+      "facebookId": "fbid_9876543210",
+      "authProvider": "facebook",
+      "createdAt": "2026-11-25T03:58:50.521Z",
+      "lastLogin": "2026-11-30T15:41:59.933Z",
+      "vault": {
+        "pins": {
+          "chapters": [],
+          "questions": [],
+          "concepts": []
+        },
+        "bookmarks": [],
+        "customNotes": {},
+        "completedDays": [],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 0,
+          "totalCorrect": 0,
+          "totalWrong": 0,
+          "studyStreak": 1,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "crimson",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "phone_01712345678": {
+      "id": "usr_p_1795579130531_144",
+      "username": "phone_01712345678",
+      "displayName": "রহিম চৌধুরী ফোন",
+      "phone": "01712345678",
+      "authProvider": "phone",
+      "createdAt": "2026-11-25T03:58:50.531Z",
+      "lastLogin": "2026-11-30T15:41:59.938Z",
+      "vault": {
+        "pins": {
+          "chapters": [],
+          "questions": [],
+          "concepts": []
+        },
+        "bookmarks": [],
+        "customNotes": {},
+        "completedDays": [],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 0,
+          "totalCorrect": 0,
+          "totalWrong": 0,
+          "studyStreak": 1,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "crimson",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "google_student_google_example_com": {
+      "id": "usr_g_1795620593738_686",
+      "username": "google_student_google_example_com",
+      "displayName": "হামিম মাহমুদ গুগল",
+      "email": "student_google@example.com",
+      "picture": "https://example.com/photo.jpg",
+      "googleId": "gid_1234567890",
+      "authProvider": "google",
+      "createdAt": "2026-11-25T15:29:53.738Z",
+      "lastLogin": "2026-11-30T15:41:59.928Z",
+      "vault": {
+        "pins": {
+          "chapters": [],
+          "questions": [],
+          "concepts": []
+        },
+        "bookmarks": [],
+        "customNotes": {},
+        "completedDays": [],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 0,
+          "totalCorrect": 0,
+          "totalWrong": 0,
+          "studyStreak": 1,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "crimson",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "phone_01899998888": {
+      "id": "usr_ph_1795620593749_768",
+      "username": "phone_01899998888",
+      "displayName": "হামিম মাহমুদ ফোন",
+      "phone": "01899998888",
+      "authProvider": "phone",
+      "createdAt": "2026-11-25T15:29:53.749Z",
+      "lastLogin": "2026-11-30T15:41:59.935Z",
+      "vault": {
+        "pins": {
+          "chapters": [],
+          "questions": [],
+          "concepts": []
+        },
+        "bookmarks": [],
+        "customNotes": {},
+        "completedDays": [],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 0,
+          "totalCorrect": 0,
+          "totalWrong": 0,
+          "studyStreak": 1,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "crimson",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795620597642": {
+      "id": "usr_1795620597644_301",
+      "username": "student_1795620597642",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "df01c8d2fe3fcec3e47a61ae3b9ba24f1e1344996e16b5ec38a6b305edc99b79",
+      "salt": "5ab9f162d31b4f3880ee56b8364452fe",
+      "createdAt": "2026-11-25T15:29:57.644Z",
+      "lastLogin": "2026-11-25T15:29:57.646Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-25T15:29:57.657Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-25T15:29:57.662Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795624630690": {
+      "id": "usr_1795624630693_382",
+      "username": "student_1795624630690",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "1f4e44aea3bba067147a33680c0eeb8bb6739b65db49cbcf55bea61df3510749",
+      "salt": "fc93175978ec26b2d3d310fc96a10023",
+      "createdAt": "2026-11-25T16:37:10.693Z",
+      "lastLogin": "2026-11-25T16:37:10.694Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-25T16:37:10.704Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-25T16:37:10.709Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795624768197": {
+      "id": "usr_1795624768200_438",
+      "username": "student_1795624768197",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "381adc2691eccebdceae64742d5e062364c9cb9dcb3f19ef05651ea8d4ba5ffe",
+      "salt": "f2bd98a850e672674765c3ee2a757d16",
+      "createdAt": "2026-11-25T16:39:28.200Z",
+      "lastLogin": "2026-11-25T16:39:28.202Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-25T16:39:28.212Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-25T16:39:28.217Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795627024788": {
+      "id": "usr_1795627024790_257",
+      "username": "student_1795627024788",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "2ae4f0c63ccfd6945f7020de4b38024c0b2b1d61832ee0bec97d9d54817c865e",
+      "salt": "8227672ca19eca29b0675dc5b192b1b6",
+      "createdAt": "2026-11-25T17:17:04.790Z",
+      "lastLogin": "2026-11-25T17:17:04.792Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-25T17:17:04.803Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-25T17:17:04.804Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-25"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795678738578": {
+      "id": "usr_1795678738581_149",
+      "username": "student_1795678738578",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "7ecbae96da46a19ef9bed07a830735b26f44645d5b809a3fc0f1d2d6c1838aad",
+      "salt": "a107decf1bb5d4c4541c93f304a1d580",
+      "createdAt": "2026-11-26T07:38:58.581Z",
+      "lastLogin": "2026-11-26T07:38:58.583Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T07:38:58.594Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T07:38:58.598Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795681249070": {
+      "id": "usr_1795681249073_152",
+      "username": "student_1795681249070",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "5fddba2735da0d62a0acf229605800ba477a88ef8db55c181ed2b2b0cabbd796",
+      "salt": "b2bb41c8bfd4cd862eb110ae1e8b8312",
+      "createdAt": "2026-11-26T08:20:49.073Z",
+      "lastLogin": "2026-11-26T08:20:49.075Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T08:20:49.085Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T08:20:49.089Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795681970600": {
+      "id": "usr_1795681970602_667",
+      "username": "student_1795681970600",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "79198b5d9c1e13126b66d49484bfb95962520ed5b2e9439c4088140f7610573f",
+      "salt": "90557614652476a906f07087f246480f",
+      "createdAt": "2026-11-26T08:32:50.602Z",
+      "lastLogin": "2026-11-26T08:32:50.604Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T08:32:50.615Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T08:32:50.620Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795682444658": {
+      "id": "usr_1795682444661_29",
+      "username": "student_1795682444658",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "6935fd977eb02b55522b54c5b7ee473d5b709e0007e8d763da506f18ce4a8367",
+      "salt": "0e244a5c9fc55f4f787dfd96238139d8",
+      "createdAt": "2026-11-26T08:40:44.661Z",
+      "lastLogin": "2026-11-26T08:40:44.663Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T08:40:44.675Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T08:40:44.679Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795682693534": {
+      "id": "usr_1795682693536_109",
+      "username": "student_1795682693534",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "b16b17accbd108789aaa408c1b2d9fa4a6d523dc29e530a2a44cc3175fb0460b",
+      "salt": "5016b697457c1271079eaa626ac89bb2",
+      "createdAt": "2026-11-26T08:44:53.537Z",
+      "lastLogin": "2026-11-26T08:44:53.538Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T08:44:53.549Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T08:44:53.554Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795682835052": {
+      "id": "usr_1795682835054_917",
+      "username": "student_1795682835052",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "8cb746b7862e958f947859392b57dc0c5bd9035fe50cdb2e02e3702f65b586be",
+      "salt": "691d568decc1a429be4fcbebaf6b8ee5",
+      "createdAt": "2026-11-26T08:47:15.054Z",
+      "lastLogin": "2026-11-26T08:47:15.056Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T08:47:15.067Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T08:47:15.072Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795683627288": {
+      "id": "usr_1795683627290_21",
+      "username": "student_1795683627288",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "d4a40a78a57542067b63e3cafc2120f200232207fbef264d4234e32df4a9695f",
+      "salt": "3679398bc70a2bb0e5b60df0d13ed93f",
+      "createdAt": "2026-11-26T09:00:27.290Z",
+      "lastLogin": "2026-11-26T09:00:27.292Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T09:00:27.303Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T09:00:27.304Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795686250101": {
+      "id": "usr_1795686250104_847",
+      "username": "student_1795686250101",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "71cb7bc5b036c6d43ac1557554c3d88a9de245d60aa64b5f08955769613dad53",
+      "salt": "f2c4439b0d615245079586fd94baa31d",
+      "createdAt": "2026-11-26T09:44:10.104Z",
+      "lastLogin": "2026-11-26T09:44:10.106Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T09:44:10.117Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T09:44:10.122Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795686903966": {
+      "id": "usr_1795686903968_871",
+      "username": "student_1795686903966",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "f6da485ed5fd63f330fec0722a01e827c9bb6ab7909cd9ce741115f3e28dbf34",
+      "salt": "f951094aac4e49b77b5e4aa747ad952c",
+      "createdAt": "2026-11-26T09:55:03.968Z",
+      "lastLogin": "2026-11-26T09:55:03.971Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T09:55:03.985Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T09:55:03.994Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795694882512": {
+      "id": "usr_1795694882515_885",
+      "username": "student_1795694882512",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "19d11b67d48ca419da86d9c4b135bea7fbb4e9f25dbce03cb7c2466647d899cc",
+      "salt": "4942274322c502f7cf95a25dde153c4a",
+      "createdAt": "2026-11-26T12:08:02.515Z",
+      "lastLogin": "2026-11-26T12:08:02.517Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T12:08:02.528Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T12:08:02.533Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795699939851": {
+      "id": "usr_1795699939854_129",
+      "username": "student_1795699939851",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "a10b5942cd94e7cace68cabaf1b3cd9cde04847a0fbd4937b89f2b5f7d98081d",
+      "salt": "c579c58e47e3c7294ea4c39c529deb06",
+      "createdAt": "2026-11-26T13:32:19.854Z",
+      "lastLogin": "2026-11-26T13:32:19.856Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T13:32:19.869Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T13:32:19.873Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795700610661": {
+      "id": "usr_1795700610663_788",
+      "username": "student_1795700610661",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "a49833661541bde5f2c95a6693f3f667c500be09c628ce83f664e3ca7a99de98",
+      "salt": "fae2b04b210e80fce430ae29f066dbd1",
+      "createdAt": "2026-11-26T13:43:30.664Z",
+      "lastLogin": "2026-11-26T13:43:30.666Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T13:43:30.676Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T13:43:30.680Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795700834132": {
+      "id": "usr_1795700834134_654",
+      "username": "student_1795700834132",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "a7a50633c566751b138d78de68c2961ba6edc470cae420b52220ce73ec5ea1ba",
+      "salt": "c9bbd75b03dfe2e6c5f683c93809c7b4",
+      "createdAt": "2026-11-26T13:47:14.134Z",
+      "lastLogin": "2026-11-26T13:47:14.136Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T13:47:14.147Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T13:47:14.151Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795700944551": {
+      "id": "usr_1795700944553_376",
+      "username": "student_1795700944551",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "600da3b04bdaa1178d447a6ddddf8fb47602c394852141e64b89bbf0633f9c58",
+      "salt": "b8eab689bdf3120a2865e878bdbc7844",
+      "createdAt": "2026-11-26T13:49:04.553Z",
+      "lastLogin": "2026-11-26T13:49:04.555Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T13:49:04.566Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T13:49:04.570Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795701009516": {
+      "id": "usr_1795701009518_273",
+      "username": "student_1795701009516",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "af8639fab77c22155094cc948010b5df6d604d181dffb152935fc97affaad142",
+      "salt": "9c38b824450dc4c12af9d94359d3e4a3",
+      "createdAt": "2026-11-26T13:50:09.518Z",
+      "lastLogin": "2026-11-26T13:50:09.520Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T13:50:09.530Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T13:50:09.536Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795704865331": {
+      "id": "usr_1795704865333_395",
+      "username": "student_1795704865331",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "9dfd64afb776b210d467f44f82c5c7831c9f1e8563016807c20548fa84cd43fd",
+      "salt": "15e4bb68fa877404e4e95d70967330b5",
+      "createdAt": "2026-11-26T14:54:25.333Z",
+      "lastLogin": "2026-11-26T14:54:25.335Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T14:54:25.345Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T14:54:25.350Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795705170084": {
+      "id": "usr_1795705170086_256",
+      "username": "student_1795705170084",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "3efa3112ea7370c999e24d78d5920727ae1c38d2a25f523fbc958af6d7d51674",
+      "salt": "0a48486e77dafcf36a5b06b59ac8836d",
+      "createdAt": "2026-11-26T14:59:30.086Z",
+      "lastLogin": "2026-11-26T14:59:30.088Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T14:59:30.099Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T14:59:30.104Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795705473719": {
+      "id": "usr_1795705473721_816",
+      "username": "student_1795705473719",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "46c21dcd215513504e7aa33e4fe9f54c77cc39ca213bab66f62670d88407f948",
+      "salt": "668117964999709a8d21bcb1c3a2e390",
+      "createdAt": "2026-11-26T15:04:33.721Z",
+      "lastLogin": "2026-11-26T15:04:33.723Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T15:04:33.734Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T15:04:33.738Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795707289309": {
+      "id": "usr_1795707289311_306",
+      "username": "student_1795707289309",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "ec026c75999d4f46272f1c66425c80611dc00816144d711e4bebe6668096f22f",
+      "salt": "ccdc29d7e8956666a57cd7b72d9fea57",
+      "createdAt": "2026-11-26T15:34:49.312Z",
+      "lastLogin": "2026-11-26T15:34:49.314Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T15:34:49.324Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T15:34:49.329Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795707371944": {
+      "id": "usr_1795707371947_628",
+      "username": "student_1795707371944",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "6f13392017a3865eca6612e61b5dacd8c7bd899cf69690c7efa492c3709989aa",
+      "salt": "c6ebda7f404e01d89a1214d76ffcfb46",
+      "createdAt": "2026-11-26T15:36:11.947Z",
+      "lastLogin": "2026-11-26T15:36:11.949Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T15:36:11.962Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T15:36:11.967Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795707580312": {
+      "id": "usr_1795707580314_732",
+      "username": "student_1795707580312",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "28d7fc49c97a4b545b5d597d944def5abb54be25d9b7351b007b7758bd0ea56f",
+      "salt": "18bdb1fcabed4b9ea6766e042841863b",
+      "createdAt": "2026-11-26T15:39:40.314Z",
+      "lastLogin": "2026-11-26T15:39:40.317Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T15:39:40.327Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T15:39:40.332Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795707647712": {
+      "id": "usr_1795707647715_404",
+      "username": "student_1795707647712",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "9680d6658d92081b65fb6d55290ba285ed4b8e5622c8d27358a60fb631c5d476",
+      "salt": "a5704080922890fb84ffd31f9d1b6b28",
+      "createdAt": "2026-11-26T15:40:47.715Z",
+      "lastLogin": "2026-11-26T15:40:47.717Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T15:40:47.727Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T15:40:47.734Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795707799798": {
+      "id": "usr_1795707799801_919",
+      "username": "student_1795707799798",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "886bb5f1000784b2f5fae0b0d8934f212f5102e696b750e601c133c5ba5483ba",
+      "salt": "096374ee685e1273fc10534dbc7d63c1",
+      "createdAt": "2026-11-26T15:43:19.801Z",
+      "lastLogin": "2026-11-26T15:43:19.803Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-26T15:43:19.813Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-26T15:43:19.818Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-26"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795784589206": {
+      "id": "usr_1795784589212_493",
+      "username": "student_1795784589206",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "623d9ad28de704ff33fe1eccb038140ce545e96ebc35e38d9fe85e03caea4d46",
+      "salt": "4654bb99cc0e7abf9e6cc3ff79c5dc0b",
+      "createdAt": "2026-11-27T13:03:09.212Z",
+      "lastLogin": "2026-11-27T13:03:09.215Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-27T13:03:09.225Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-27T13:03:09.230Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-27"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795785552897": {
+      "id": "usr_1795785552900_94",
+      "username": "student_1795785552897",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "850c9cd9730343f10758e64f3ea3af8c55fcbfd79ae9bce368e54f99f02ee863",
+      "salt": "e7bb6d48f3aaab8f1f845c563934df7b",
+      "createdAt": "2026-11-27T13:19:12.900Z",
+      "lastLogin": "2026-11-27T13:19:12.902Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-27T13:19:12.912Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-27T13:19:12.916Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-27"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795790412328": {
+      "id": "usr_1795790412330_170",
+      "username": "student_1795790412328",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "60ee9ab37b25cdf7d4b146dc3c61deab9d25ec6be139ac2bec647d4b59d02ad4",
+      "salt": "c95cd5205e2831f1365847f8ebbb1b26",
+      "createdAt": "2026-11-27T14:40:12.330Z",
+      "lastLogin": "2026-11-27T14:40:12.333Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-27T14:40:12.343Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-27T14:40:12.348Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-27"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795790654399": {
+      "id": "usr_1795790654402_965",
+      "username": "student_1795790654399",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "76a580342679c8657a2274e4bc7b96300e1a976c0d8591ffb760587fc3e31f0e",
+      "salt": "0fd69cb532f015e9e332003339b7513c",
+      "createdAt": "2026-11-27T14:44:14.402Z",
+      "lastLogin": "2026-11-27T14:44:14.404Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-27T14:44:14.415Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-27T14:44:14.421Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-27"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1795791338385": {
+      "id": "usr_1795791338388_829",
+      "username": "student_1795791338385",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "951a06388b6b79fee107eaadaa129b7eac017b5c19285b44347366abb6245733",
+      "salt": "fdb1bbac68f5410899bae90a6cb40000",
+      "createdAt": "2026-11-27T14:55:38.388Z",
+      "lastLogin": "2026-11-27T14:55:38.390Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-27T14:55:38.401Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-27T14:55:38.406Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-27"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1796053301839": {
+      "id": "usr_1796053301840_56",
+      "username": "student_1796053301839",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "5f1d3000d439af6c5657405cf327c63c51a12dbb3b47b764a7447f7c09294c2a",
+      "salt": "e507e34df521cef89b0ee4492aa6db8e",
+      "createdAt": "2026-11-30T15:41:41.840Z",
+      "lastLogin": "2026-11-30T15:41:41.843Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-30T15:41:41.853Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-30T15:41:41.854Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-30"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1796053316855": {
+      "id": "usr_1796053316856_823",
+      "username": "student_1796053316855",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "6cf906858869116f997d116f03c0643842aaf12feef5308ffee8a3a07ed8cb5d",
+      "salt": "c720ca7dcd8cd0c9489bda914f68aa74",
+      "createdAt": "2026-11-30T15:41:56.856Z",
+      "lastLogin": "2026-11-30T15:41:56.859Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-30T15:41:56.865Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-30T15:41:56.867Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-30"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1796053658202": {
+      "id": "usr_1796053658204_980",
+      "username": "student_1796053658202",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "bbc4457bc2e9b3b8c02afd9e3a656117581e84204c51f3ea61ad5f2ada087ae9",
+      "salt": "ba4b0952452d651d278de0f08aad5f84",
+      "createdAt": "2026-11-30T15:47:38.204Z",
+      "lastLogin": "2026-11-30T15:47:38.207Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-30T15:47:38.213Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-30T15:47:38.214Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-30"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    },
+    "student_1796054370676": {
+      "id": "usr_1796054370678_558",
+      "username": "student_1796054370676",
+      "displayName": "হামিম মাহমুদ",
+      "authProvider": "standard",
+      "passwordHash": "99c6732760f4340109916937a759b21e9373657205ce621ecaa0de4f68aa4a00",
+      "salt": "8e6ebf41fa63545c22ddb1c119e2f070",
+      "createdAt": "2026-11-30T15:59:30.678Z",
+      "lastLogin": "2026-11-30T15:59:30.681Z",
+      "vault": {
+        "pins": {
+          "chapters": [
+            {
+              "id": "mod_en_01",
+              "title": "Subject-Verb Agreement"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q_2025_001",
+              "title": "শব্দার্থ প্রশ্ন",
+              "meta": {
+                "year": "2024-2025",
+                "unit": "B"
+              },
+              "pinnedAt": "2026-11-30T15:59:30.687Z"
+            },
+            {
+              "id": "q_2024_002",
+              "title": "Conditional Sentences"
+            }
+          ],
+          "concepts": [
+            {
+              "id": "rule_01",
+              "title": "Inversion of Verbs",
+              "meta": {},
+              "pinnedAt": "2026-11-30T15:59:30.688Z"
+            }
+          ]
+        },
+        "bookmarks": [
+          "q_2025_001",
+          "q_2024_005"
+        ],
+        "customNotes": {},
+        "completedDays": [
+          1,
+          2
+        ],
+        "completedQuestions": {},
+        "examHistory": [],
+        "stats": {
+          "totalAnswered": 25,
+          "totalCorrect": 22,
+          "totalWrong": 3,
+          "studyStreak": 4,
+          "lastStudyDate": "2026-11-30"
+        },
+        "settings": {
+          "theme": "indigo",
+          "sortBy": "pin_priority",
+          "soundEnabled": true,
+          "autoSpeech": false,
+          "negativeMarking": 0.25,
+          "notificationEnabled": true
+        }
+      }
+    }
+  },
+  "tokens": {
+    "e3af1ac70489f5aa8afef782df254a6f8ed43b0105d36d32": "fb_fbid_9876543210",
+    "d545e895dd260d81ec0c656e2ec942afddaa4029a0c44203": "phone_01712345678",
+    "954c49bba2d67a2983d3043aac2a581aa51f6fd56e2f936e": "fb_fbid_9876543210",
+    "0d152fe24adb6531799ae5b4e64cbfb2ea5ae195fed747bb": "phone_01712345678",
+    "fd8eff789c694c20149ecaf74eb3980c917f9c58e66acd71": "fb_fbid_9876543210",
+    "0618c846867f4c990bbd3fe22350e6f4726f26efee0a7904": "phone_01712345678",
+    "3d5cea96231b67830a04c3512ce6dbede037378eeb8e3006": "fb_fbid_9876543210",
+    "a36241c00e6e79aa3fd2c825762ad92e94d7e1493b727a52": "phone_01712345678",
+    "e6159b6348cd2cb025d055a0e9bd3e7cd004bdc79e6e0809": "fb_fbid_9876543210",
+    "19f5e7f223a587feae754175a04337179afa807eea893fc6": "phone_01712345678",
+    "90e189135d83a74178afed76ee32d15e4223b29bd91c085a": "fb_fbid_9876543210",
+    "2f019d4176c8ea2fc8b9d0d9ebc9d4cf7a59d79ddf846cf2": "phone_01712345678",
+    "d84a64bfd736baf3f8e8a517181469a505bf131ab927616a": "fb_fbid_9876543210",
+    "5cd71fd94e7183f0c0f2f12958ae7dc59bae68f93b40c04f": "phone_01712345678",
+    "853f619c645636ee7a728724cf598c9b13c9fc049f7129b3": "fb_fbid_9876543210",
+    "cda7b001e58d14f3a896ce3441aa69adafddd415bbae2bc1": "phone_01712345678",
+    "d06f01a68df1997dbd59d47a3300864e616f4cbb5273e81d": "fb_fbid_9876543210",
+    "9e1972825a6481a481abfa240080d7228a5935ebd2f01620": "phone_01712345678",
+    "74bc2b1b6553b98654451d9722354e84f76b3759a08b37ac": "google_student_google_example_com",
+    "2ec6901b032e04e5de03dd25e4c9bfaa9ddd2007eede3d1c": "fb_fbid_9876543210",
+    "1c89106311f3660dbda338fd4646c23fbf2636e5c05dea57": "phone_01899998888",
+    "a4694d0dd34d0407b827da09f3758a86bfad58e3056c393c": "phone_01712345678",
+    "b48ecd3e178a9e8c60d4cbe1760563fac6948be7d1a1beec": "student_1795620597642",
+    "6d38310bb182926ccb7198f4b5f50aa1eaedff0c3357ef4b": "student_1795620597642",
+    "d28ae472d942e8b46c8cc4d52469e785297e5c5c08828356": "google_student_google_example_com",
+    "f8e963646c12d472288f4760ec992b7fde7a0a1545ee54af": "fb_fbid_9876543210",
+    "a1c53ac629cbdff1216e828eacf7aa2f2c7dcd16335f2fc9": "phone_01899998888",
+    "7d8055769251505066ebf27d67ab23acc9ddbed3040cec50": "phone_01712345678",
+    "86b7a32917cfc5b3fb668ad80efc0d4f53d3b657a9aa3f4b": "student_1795624630690",
+    "3ab2567e8f261ea6f39451fe6d838dcc0f5407cd419d3146": "student_1795624630690",
+    "0edd4cb882b1a3cd66ec1adb53c0d515abd964f714d44fc7": "google_student_google_example_com",
+    "6c9546ea7faef214ba212899d732ba71108b726383e9ed68": "fb_fbid_9876543210",
+    "6f8da62317e408844ef8533c913f311b7dcf2659097629d9": "phone_01899998888",
+    "820cb1d76c1454a923f40caf9f2a47281f22f6aab5769d41": "phone_01712345678",
+    "00616f068d5829ebcedda369150f293e713894fe9b839d39": "student_1795624768197",
+    "c220848011f834cbf2018c8941a296bf6030d99d1c62b747": "student_1795624768197",
+    "547c1e2718b274d09c883b47301e97908d8b8c2da484e062": "google_student_google_example_com",
+    "95de882e43160a3abd4411304ed674442a0b234671dc234c": "fb_fbid_9876543210",
+    "f2c40ccb683649af71a0e7d0525c8f9ed47651824773ef35": "phone_01899998888",
+    "0608afb4aead17868c0374ba3220dbd69648648ef6367b6b": "phone_01712345678",
+    "4fecc49647e24b1681f36742b2a939d65acfa6d94171d109": "student_1795627024788",
+    "bb36e374392882de130819d7d6ad2e85fda0a8f77ce9d2d4": "student_1795627024788",
+    "71e54a0c335b761fcff95d80f62358dc9a43afcdc854aaf2": "google_student_google_example_com",
+    "dc44a3a2fc517e5df93ca3566f7eb3d1aaff3ffe2b06cb4a": "fb_fbid_9876543210",
+    "3d50c14d319f2e5e57275fcf69cd890adbe1024afad3e4ca": "phone_01899998888",
+    "cf4def84de6cecff3fa6025e9ab3cba095bca0d75f0d9190": "phone_01712345678",
+    "a3f9910b14ba4fad27d263b6b1296891a667e43617b64ffb": "student_1795678738578",
+    "54a256c222b411bfe5bc84366723dcae28adfee880b457c5": "student_1795678738578",
+    "84f0d144bfebcdcd9e3ef52d5669bf3f2e2647e9e08a7ea2": "student_1795681249070",
+    "08be9629beb10bde873dec593bc495d90b62f8ea3a83e4fa": "student_1795681249070",
+    "b40eb31323245d10ade73a7fb1240782e2395e9a5af15f49": "google_student_google_example_com",
+    "605811a35f5007e02b1f57af7892f7badae1812d311ff076": "fb_fbid_9876543210",
+    "c46f721154d4e1d04ace78e5f537ed2a27509fac18c8a926": "phone_01899998888",
+    "2664c83139b4655ac2cdc04a31517e50daf37a8c550074ee": "phone_01712345678",
+    "cf61d7cbb8a65d9fe9e975c4e261f5df0a726ba7792a6c47": "student_1795681970600",
+    "acfbfbb8de867d824c6edbe8b75e9cdf74a94af29a7beee7": "student_1795681970600",
+    "b06221dd20a4f90af057cec1e9220c5a401f550009547733": "student_1795682444658",
+    "1a9a71846f555f2a29f0dfe705b4c926cf86c03ee7431457": "student_1795682444658",
+    "9c2be19090afa8275015c0744b69e8013c82f1b4edebc8e5": "google_student_google_example_com",
+    "49c4e27edfe0f57cd5d7234385f1070e23b83c5bccb2da5f": "fb_fbid_9876543210",
+    "02e383642514ff03aa238dc4e7d8908ebbf8bb628424d4a8": "phone_01899998888",
+    "2b84d494693caeb6658f2d68c89c8b073396996bd25e6cd6": "phone_01712345678",
+    "8f14c3b5d00f17611bd1141fc7b813ca89b6bf158eb17f11": "student_1795682693534",
+    "0aacdc226da87f500fda10e6c5977176a39867e3022e651a": "student_1795682693534",
+    "087555254d99f3a86f00d1fd2425f6dcc6d2fa77f7c3a694": "google_student_google_example_com",
+    "8c8bc47fb4ff0c1e099769b12e29fd0902fb6b307f61a0eb": "fb_fbid_9876543210",
+    "650618b786e5685bb3b65c36789bfe9377e7d748ca594855": "phone_01899998888",
+    "72ff7fb0230d953da56a8eb5282c45f388eef0807baed53d": "phone_01712345678",
+    "c83f1638a159cf89db11b0297b606301243838babe4f22a5": "student_1795682835052",
+    "2281d5dad8ac3e468e966a0cccbf3dfec1dca2d552e4099e": "student_1795682835052",
+    "2942b8da0c5917eea4c921a3b77ff46bffdac8bd4fa4bb6a": "google_student_google_example_com",
+    "017582d28a93a72ca40f2b579e9e25dc692ac8050258d097": "fb_fbid_9876543210",
+    "884ad392766f37f06b07451800780b7d85ce923d60e54aa8": "phone_01899998888",
+    "45653ac029dd2ecf3533807da31ac2e70a5dbdc5a3052186": "phone_01712345678",
+    "95032dba5999112c78710f5f4cd2ba08b5455185bb368681": "student_1795683627288",
+    "7e32a465caae6ffc15a94bdfbcbfb0dc927a3c1676c656d3": "student_1795683627288",
+    "d161764c364f7eed6dc4722817257b081dcd8dffecee58b0": "google_student_google_example_com",
+    "0d8633ac000020dc5a655a8da800949bad03ed3e30603a86": "fb_fbid_9876543210",
+    "5aad0fa128bffb5a35f0d7b4b42ee154b7bbd824720e51c9": "phone_01899998888",
+    "1d0a1b706dad976387f6eb3cb7b7a6565961d1e32a533d6c": "phone_01712345678",
+    "3226c8996e5e7066e74aba62cfe92f3794a0014b97f15999": "student_1795686250101",
+    "5538eaa42870f10b722dfdd3934d1fca4f5d5c65b8aaee70": "student_1795686250101",
+    "6d5e9c44df3351ac888a330bb9123fe3d965dd0d22772a49": "google_student_google_example_com",
+    "3e298e50ce317cea975c8c249326cfdfb27ee4d635699ca1": "fb_fbid_9876543210",
+    "f2f523a798265608431b6a314b1bc3fd7edbcc2e90df38f0": "phone_01899998888",
+    "923ef0408e80cfc79a7cbb202399bdcc64679930ca0223a4": "phone_01712345678",
+    "e0011d3af70e6ffa9f2c0e4b6752f5ae62fe2c8469710260": "student_1795686903966",
+    "6f4c498c4c9890d39dc5e563d18777b1ff871ef0c4442c6f": "student_1795686903966",
+    "82ec493f0b466838b23613eec4679f883ecd353d9e9317f9": "google_student_google_example_com",
+    "82ed2bef5064a48354b4372aaf0ad2876cab599288645ba5": "fb_fbid_9876543210",
+    "14950a00302d870ba2028a2d58a14d8059b3639a0dca1375": "phone_01899998888",
+    "8be06407a33d61371f950e294557e04a918aa35b52708e07": "phone_01712345678",
+    "ec113beb60541eaaff99cc6471eb50bc061baee2702cb164": "google_student_google_example_com",
+    "f03d3e4e300797c2a66746594ced1f6974ca83b88c2d4d6f": "fb_fbid_9876543210",
+    "549941926918011d1b895366cc9cd241a084a72fc401bebd": "phone_01899998888",
+    "f2137e17046a8e366725568915b8af9d1583b7f383287be2": "phone_01712345678",
+    "95c620e922587bf90eb0a1668acad851e3e7948966205546": "student_1795694882512",
+    "602ea964eddecf0bc30f10b2cd94c6ee41e9e871e36c0aa7": "student_1795694882512",
+    "b31f5c79c9042cccacc61e6f38ecc58d1d2b97b1434902b6": "student_1795699939851",
+    "0f48b76ab83bc898bf1bbc7148c2d0327b4ad1371f631b1f": "student_1795699939851",
+    "f11d3cd11dba6c3d074422424f38f42557435c11d7c4a57f": "google_student_google_example_com",
+    "8c0e2e48266c3cda3044cfa53e25352ccb738916610b5265": "fb_fbid_9876543210",
+    "b2c57511cd0c52882efcabf2602aac119af8e5a77e3eb955": "phone_01899998888",
+    "dcce0bdaa0255a7cdeade454d1fc80d9f2c8bb675b6904bc": "phone_01712345678",
+    "e70870552cea39cf023bd6e94c3ef41031a3223d0819caad": "student_1795700610661",
+    "920ad6f9cd45c2ac9afff8dbabffeff19542a24735a44ac9": "student_1795700610661",
+    "fbf1e21b98dff746aaf574ea4cc01de6c75111e40a978982": "google_student_google_example_com",
+    "1273ffbdb5931bd303b2d33762e3a2c992d001be8c0b100f": "fb_fbid_9876543210",
+    "36728685fbfae8f980e73d49c77f167cad3fee171de3e448": "phone_01899998888",
+    "41990dc7c95bf0a096c4d11a38793c7b0a77267843b46edb": "phone_01712345678",
+    "41f5a42b29e8f824c1adf8da8b203982e5e024002678f417": "student_1795700834132",
+    "27295e35dc97ecc2c0797941d32be047b70e690938c250b6": "student_1795700834132",
+    "3559fc0b425fc4d3e908b41fa05cb9a6d26703b9f584caae": "google_student_google_example_com",
+    "377aa3234636a0604d76bcedebd24d96799d92ff55e6e861": "fb_fbid_9876543210",
+    "6b2a134a35f1b32243f6ea96235232d720b5d209728263d6": "phone_01899998888",
+    "f65f1ff685b838070f727992224590a10eaa80a548ac16ad": "phone_01712345678",
+    "d819dc5cb596fb07de11350c41647304262b3d59e30d8faa": "student_1795700944551",
+    "1f6cbb3e384c59cbbd90338c47233d17d8b5f6b92ae8b4c2": "student_1795700944551",
+    "ade601d23b10fbd4bab1f613d9f2e9f18b59087c3024c45a": "google_student_google_example_com",
+    "c9b20c89d6edd1eedc60adb388c80c5d1eef5da92c10a512": "fb_fbid_9876543210",
+    "698227a67d1bbd61cb476a8a202c3f7989f3776e1e937d0f": "phone_01899998888",
+    "e7240618e4c0a65542b3454beb38b064759e3cbcf84d1255": "phone_01712345678",
+    "3b6d84243a76a7ffad530594cebce5edf1cbc37708fb8a8a": "student_1795701009516",
+    "2b46d46de585e52c3ac9028b2a38134e97d644b8438df5f2": "student_1795701009516",
+    "3756e0b36cff19dcda4a94b94a74f3914f97cfa8ceaecdd6": "google_student_google_example_com",
+    "e58df963ac9ca8175561ee68606791f7bfb61b1513b5f97d": "fb_fbid_9876543210",
+    "7f4bc475dec5463d103ba1e788b7c6be09391cb0b79d02f1": "phone_01899998888",
+    "ffe60ff7c8cb75e4321250f6d88fedadc850d2abf1057725": "phone_01712345678",
+    "8ef8423b5a92296adef7150fb9d30dcdda9de4db814a87e1": "student_1795704865331",
+    "2b0b268f74d68c76407b755c809c519c8aa3450873c5e8b1": "student_1795704865331",
+    "567599a712871abc67f14304c598a45a9a52573bd5e51f1f": "google_student_google_example_com",
+    "e9b4517bd2f78942485e5a311496b896e253915d11746637": "fb_fbid_9876543210",
+    "9a95599f4adf0613e761bc48765513e11f59fce4588c8627": "phone_01899998888",
+    "7dd7ae85c2ab54207d6d87033e0d28741a3db86b7911bd40": "phone_01712345678",
+    "1437650d214f2b54760d8d7ec0db3877af6efd4ace80429e": "student_1795705170084",
+    "4b8ff5bfa033897c8503a37ed5b6d96383e5c49599a402db": "student_1795705170084",
+    "6df76781b3db55351c4cf6b89874d5e350b087349ffc99ae": "google_student_google_example_com",
+    "2c256d2449dfa848a8e7d9b7d8f7c04414161970e9583708": "fb_fbid_9876543210",
+    "6c570e402dd494d31ace76e6d791924c0c175bd44ad79ea1": "phone_01899998888",
+    "0ec63809e4ba27b9d230b5c7136e92b7c995a3cb51c2f885": "phone_01712345678",
+    "83b698310686b01ef61aa5866a8e862c948f30dd108b97e0": "student_1795705473719",
+    "3b06b552a5fb82a84443414a06174e497898de52febcd6aa": "student_1795705473719",
+    "47f29e218ed682a642453eec4ed1fa282ed663bc36d6b0dd": "google_student_google_example_com",
+    "db0230c391ef2ff3cefed484137668e38cf8c41c5d957971": "fb_fbid_9876543210",
+    "264da2979b8fa08739616296fb1beff00c575257f351a368": "phone_01899998888",
+    "04728280d2871a879bde4da99dd5a60d38fff980c3338c2f": "phone_01712345678",
+    "38a00edf801648124cbd726da93d96de20e1194f3f0a780e": "student_1795707289309",
+    "ba759b71fb2cde7820a5c85659349b7ec09007f66373f9f7": "student_1795707289309",
+    "802501ba6b6e22888f8216ab3cb492c6dc352bb23933bdc6": "student_1795707371944",
+    "f55a6e4490da5a04460a90d7aea0b8ddf1aa1bf170e46517": "student_1795707371944",
+    "9e8f349a385e028710a65ae994540680a26190a65409e760": "student_1795707580312",
+    "2a6a8eb6681394c8cccbecef25fff5b5f0e13693e8a9aa48": "student_1795707580312",
+    "ed595cc71769eb39461365c285df447898e1443727e50634": "google_student_google_example_com",
+    "5ac78d16673a8b3ba10fe6af25b0b7c55ab48291ebe4566f": "fb_fbid_9876543210",
+    "cdfabaf2a689eb8a4e311260d39d4969a0659d3139fa3b31": "phone_01899998888",
+    "27c590d2c5cede63a38da27d22c399d0a8d3a17d8f8ce4ac": "phone_01712345678",
+    "15df9bd762958e31d6451c2f208de568b65f84ed5933ebfb": "student_1795707647712",
+    "f4280395620a8e6ff39ef1587def27e03da21ae95bc19e23": "student_1795707647712",
+    "61135a618d79ab231f685eeeabc84f1d74aac1b9ed00cdeb": "google_student_google_example_com",
+    "055b50da46db117239b5f78b47dcd356e4d8ec15677a715a": "fb_fbid_9876543210",
+    "c2614e76af376e9cd93c655d1836c539f5075ff831b650a1": "phone_01899998888",
+    "5df62e4af04cc17077e9f9a4d39e9aa5820daf5d48fd12f7": "phone_01712345678",
+    "f7737b6091e1445b0f68f6c509b15018b6d372a9ecd2a437": "google_student_google_example_com",
+    "d77d42305bd26c4799c4928a75aa595b48c7f754e1327fe0": "fb_fbid_9876543210",
+    "4f93fa8ad978d03963edc39ac1e5aa05c6a8326fd45b46ae": "phone_01899998888",
+    "c37cac2dd0091a612a2261ba4df172733899d188830c2197": "phone_01712345678",
+    "ec0a8845cfdb03449381c01cd7d73a8c640b554259699f4b": "student_1795707799798",
+    "3d53965d876b2c92c119fbdb59650648e835454cdbc32348": "student_1795707799798",
+    "09bda95e24214a3ca935a12cc3366b723b76cd73b247066a": "student_1795784589206",
+    "aa723b95a9a806cdd49a8480dbba600484eb6be59943afd1": "student_1795784589206",
+    "3cb3af4d3f3d2bc18bdbf575bb7a4d9e054a861d04c4e7cb": "google_student_google_example_com",
+    "0a281bbd4ca8dc023a237ce378905866c58f6ed6f4a3fa02": "fb_fbid_9876543210",
+    "9b66c371ef25cf7241dc0b396af9da96fb22a51553bab968": "phone_01899998888",
+    "5f03a41f72ce1d3401bd27c9db2f53f0dc7fb73e6ab35759": "phone_01712345678",
+    "ba59a6cb469ca9af903ed7ab4a2c67a87299714e73975ecb": "google_student_google_example_com",
+    "0082d25f570782e8eb0ca0c1603880aa78f25ea0e1732e5c": "fb_fbid_9876543210",
+    "aefbd5a97307448ca30f5e4161bfe34d74e0546a6d004107": "phone_01899998888",
+    "331de8124ab48fa24c3f924ca11096811d640640fc5f5bf0": "phone_01712345678",
+    "bdb7b95d0c992a5b36689b8a4305fc48822f3b3ba4642a4a": "student_1795785552897",
+    "9e10f102349dcaa40ef6fa4fb1da861f5d002054ec96c1c9": "student_1795785552897",
+    "a2fa5d5d0e8552453045e55b01239b11b3f96820baa2b4a2": "student_1795790412328",
+    "6f3b06754ca36db512238d03e0d943d0d0db52dd53aa599a": "student_1795790412328",
+    "45572f0031261db9c5e9b821de991a2aecc7ad873b5dd367": "google_student_google_example_com",
+    "153d554ab1f0be25d674269ca92606b93d77ec9d12f7e58e": "fb_fbid_9876543210",
+    "94b97a2a6371da8bd1d43a5366e520834c731462a0f88d56": "phone_01899998888",
+    "f1a199e09ffefab84e9d587c0d9fc892c5ae37dff4d5c1dd": "phone_01712345678",
+    "70e2d278f49360c65efdead962f3a2240ce3693f2522aef3": "google_student_google_example_com",
+    "c0c1ccd92b5753dba1cfff3168e5aec9ca4bcf34415452bd": "fb_fbid_9876543210",
+    "a952839420c4e727dff7b8311c46ada9459172f01a76821c": "phone_01899998888",
+    "66159a95640872e20077cbaa8a939e1e2580cba2ecbaee96": "phone_01712345678",
+    "2e149fd78ce9807f18ff7baa3cf11382dcf9dfbee2daa80a": "student_1795790654399",
+    "874b955fbd67ee01e38fec1d5b7b63ee76ccdcec0cdeaf57": "student_1795790654399",
+    "9021bac14beaf98e9ce2978555ceb1c947c195813348d0ae": "google_student_google_example_com",
+    "e61a26632b7fc9885a166708f71108ead5bf6a4d5b425b85": "fb_fbid_9876543210",
+    "52c620da6b0ff64ef9325e64b00f3cb21d8d833739723694": "phone_01899998888",
+    "2d0c9c7437a11f932e61de59f4b7c6053802938e825fcce3": "phone_01712345678",
+    "3e448c9b967e3be1b3bf08cdee7b0d7f42e0fd71218e2a4b": "google_student_google_example_com",
+    "bf6e19ebdcb58fa22aa588ee434dbddc220d36b5ee8f83a9": "fb_fbid_9876543210",
+    "f4f77f5b8531a9654a788b6fd8f5542c0111403a94326a9f": "phone_01899998888",
+    "ad18dc5337c67d641bc16ef7425e39310e8cf0ad883329db": "phone_01712345678",
+    "3e8f312c89a89473499bb72fdb4569fd317fe795b50555b5": "student_1795791338385",
+    "d3f40bf4372d5cd1ac510c6715774bd829015f6ca03fbbff": "student_1795791338385",
+    "0ab0850866551c1fa12a393ec42243c49529d9a248247957": "google_student_google_example_com",
+    "d0bd1bb8b9b427d36c06347ffc605e23c36891d82ca4b53d": "fb_fbid_9876543210",
+    "6b153eaac846ef0b80d649919945b017236bd581a5bc0d64": "phone_01899998888",
+    "fc36b8a6447419fb1dc237f4edfb8e1aed9466f62601cd14": "phone_01712345678",
+    "2a0bcc6270067b6556cfb13190e57175192b79fe5a225a32": "google_student_google_example_com",
+    "c3aa64dfd71d47d3a18ad4430ca6f68467f18bcd2258a1b5": "fb_fbid_9876543210",
+    "d0a3ba02dbaa108fb8e53a0680d5c89012bb614b80b3a250": "phone_01899998888",
+    "41e5aab5200a2ad2ae88209abbd1e8aad3ca94b488173cca": "phone_01712345678",
+    "ffdcb0e9990c3d09d20394176b2e9ca069ceb30059509406": "google_student_google_example_com",
+    "154a23044c77d720b9260e882959bfc9c263c5c1a1599c43": "fb_fbid_9876543210",
+    "055a2d3d0908af53b2358a698d7565ff7ab14291dfa507c0": "phone_01899998888",
+    "8b7610e12364bb08b14b3db89147dc16f117066cba3cd18c": "phone_01712345678",
+    "4d6b0da0dfbc36cd3c66e06bfa4e78bccbf4d6d3a16f4979": "google_student_google_example_com",
+    "f3a9d3a02710e75196c2a58d07720226032d886ebd2c90f0": "fb_fbid_9876543210",
+    "f405acb1a7d0fcb4498d0d361182e370ddcc5f35c6c04a37": "phone_01899998888",
+    "5455e8720aa530e9d1f8fc0b3627445ce6f99b015bfe9798": "phone_01712345678",
+    "ee6b9f4740c0b018243bcb79485584fe949c19f17b843f52": "google_student_google_example_com",
+    "521b825c2d1c94cd9d1a077fd06d897d08821a4a0cea9adb": "fb_fbid_9876543210",
+    "4c7e040e88630c03959df2056d9fae1ddf7f23733e74685d": "phone_01899998888",
+    "74612d15ccd22c2142fffeff86b301fbc856ae8a65ba6b64": "phone_01712345678",
+    "8d12f8f14973a4695f3f62dd193c47d883c14cb319a9e74b": "google_student_google_example_com",
+    "77d6f60793faa7f042b34949932c034c549cbfdcf6a4f72a": "fb_fbid_9876543210",
+    "82748d47c7e9393057fd4c5d7427085c64ec811991919932": "phone_01899998888",
+    "79994b433a2610811924a7bd65496b3f66a83a14d0281a32": "phone_01712345678",
+    "728c068f29a373276cccd75a04dd6131921b3064b8cf93e5": "google_student_google_example_com",
+    "485d09f785c29f6bdb70aeaa03183bbdb75a63cf950de830": "fb_fbid_9876543210",
+    "ef984e056bab9c4b7dd3596344270a2625f321f2ea6b3806": "phone_01899998888",
+    "ee9999320dcbe9845dc269e922831fae6895b0ab6d9d3d46": "phone_01712345678",
+    "f38d3c48404b19be2d22a545833ec4b9639849d10a9a87f4": "google_student_google_example_com",
+    "2ac14b93a8f6c81f1a97304755fbb201ed29844b901aaa52": "fb_fbid_9876543210",
+    "2a26ef7ba39dacf182a5f7249477ee98a238867979e921af": "phone_01899998888",
+    "b6652899e3e1356ca65e56625b7ca0d1983da92ae7a0c239": "phone_01712345678",
+    "f498d706273e94c5cf925ba62f3c4fd21ed7e468ebf00b62": "google_student_google_example_com",
+    "54cce924fe1ee5b46a879a4816adcd316d4512b89f70c026": "fb_fbid_9876543210",
+    "b2d65b3378ee1162167d51c2737982242c1a147aaa16f5a1": "phone_01899998888",
+    "2037219db9ee629b264738f5f82444ecd866746ef575c055": "phone_01712345678",
+    "02331b5b53fbf1f026dacccba894f0d03dbd0c2059e4bb23": "student_1796053301839",
+    "552d8aaa5a8c8e10998f38d84af92c4432292d2f5367a1fb": "student_1796053301839",
+    "a82a7a5e75f401c086d39d216eb9d4e4cdef89d883b1982a": "student_1796053316855",
+    "0c39091aae141d63a75291ebc4440fcda3b0af70e00c1623": "student_1796053316855",
+    "b8f00bfc2674d79f8841f18b9c140a0789401e86b125f138": "google_student_google_example_com",
+    "205d33012b442e1557950c9e2395cd8f2c396e14310bd4a0": "fb_fbid_9876543210",
+    "f73fbc3a16da51ee1a53a481e6f839e48eab355951a04c38": "phone_01899998888",
+    "730dbaaf81ed8252abaf56aa26b5adfea1715f9f4a55746c": "phone_01712345678",
+    "d434f7f348817c44f9a8be93c9089be728c467a661843ce4": "student_1796053658202",
+    "a2a32f4365c69a6e6dc7897077138409d4e9bc32d3a626f8": "student_1796053658202",
+    "e1c4cc41570e89ee54cd09a849b6ca9e786db91d737377bb": "student_1796054370676",
+    "4f36a382b836bd083506d7ab186651d4134251851e9641c7": "student_1796054370676"
+  },
+  "otpStore": {},
+  "adminTokens": {
+    "adm_0e60f087af26553995b86a378ab3259584b7bdde10514f47": {
+      "role": "admin",
+      "createdAt": "2026-11-25T03:58:50.536Z",
+      "expiresAt": 1795665530536
+    },
+    "adm_4b48fa561cba6bd0e99909ce93f4d6e57e82ced57a49426e": {
+      "role": "admin",
+      "createdAt": "2026-11-25T03:59:37.580Z",
+      "expiresAt": 1795665577580
+    },
+    "adm_a6a73facc0cfd26941e7985451ec18b8398c195d0c874204": {
+      "role": "admin",
+      "createdAt": "2026-11-25T04:00:07.062Z",
+      "expiresAt": 1795665607062
+    },
+    "adm_403647503a21eb713959724139325b1af8a2ac8da9c0d125": {
+      "role": "admin",
+      "createdAt": "2026-11-25T08:00:14.605Z",
+      "expiresAt": 1795680014605
+    },
+    "adm_1d9dfc337c0a7eb7c81c1515291ed9e3173cff6ee007fce4": {
+      "role": "admin",
+      "createdAt": "2026-11-25T15:00:19.854Z",
+      "expiresAt": 1795705219854
+    },
+    "adm_a8e350e35271bf6650c140466a641e0060d33a3c1bb979b0": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T15:03:51.266Z",
+      "expiresAt": 1795705431266
+    },
+    "adm_24bd714c0327fb78e46ba70bdd2eac51f6ef477a80ed969a": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T15:11:54.816Z",
+      "expiresAt": 1795705914816
+    },
+    "adm_862849062f8aca25b2627c95ca2ef81cd6bbf431d313b86d": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T15:16:04.914Z",
+      "expiresAt": 1795706164914
+    },
+    "adm_c2204da062fef1931683d68397ca8af235c17d9fbb41eec6": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T15:18:04.595Z",
+      "expiresAt": 1795706284595
+    },
+    "adm_bbcd2ea03da5cd0172815c9d04a9b0bd06d7b99a712315b1": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T15:29:53.764Z",
+      "expiresAt": 1795706993764
+    },
+    "adm_68a8a50280852f622c8a357830045e7eb9589f80ecef2090": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T16:37:03.900Z",
+      "expiresAt": 1795711023900
+    },
+    "adm_dc203911c4c33b7ef199e6d4ff20437ea5545fc6c47e06e2": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T16:39:28.111Z",
+      "expiresAt": 1795711168111
+    },
+    "adm_ebf3090da26606b668f6f71675c0d539727aeed6b2eef709": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-25T17:17:04.695Z",
+      "expiresAt": 1795713424695
+    },
+    "adm_0a6881c2af96721435115e104020ad84ca958a8f5645a322": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T07:38:58.477Z",
+      "expiresAt": 1795765138477
+    },
+    "adm_389cec3a8a2fd8be41653d454e933d29d2942ecd2ec7a2ba": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T08:20:55.275Z",
+      "expiresAt": 1795767655275
+    },
+    "adm_2de1f1b3d8e3d803ba6a4ff46227ab8c8c07d13551d99f55": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T08:40:54.516Z",
+      "expiresAt": 1795768854516
+    },
+    "adm_db013712d4ce1cc75844ca6ee0596e2daa3eb06142a3fc8a": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T08:44:57.827Z",
+      "expiresAt": 1795769097827
+    },
+    "adm_37514b1d1716172386089ddbaa056156a70c8b783d021816": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T08:47:31.482Z",
+      "expiresAt": 1795769251482
+    },
+    "adm_da2effb84cf95c2c98fc1393c9ce893814561da6542e9570": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T09:00:32.483Z",
+      "expiresAt": 1795770032483
+    },
+    "adm_84c2e53b753267c7812e87638f73b4b57deaa8468ef9205b": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T09:44:20.378Z",
+      "expiresAt": 1795772660378
+    },
+    "adm_43a563a90273b021907e6327456d84c1cfae071d00849494": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T09:55:08.387Z",
+      "expiresAt": 1795773308387
+    },
+    "adm_b6fcf65340f955594162a916ca87f55bf3a541daabead72e": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T12:08:02.394Z",
+      "expiresAt": 1795781282394
+    },
+    "adm_3a49e0c9ce829b04f827168faa9ce7b59a725c1eedb1e6ed": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T13:43:30.567Z",
+      "expiresAt": 1795787010567
+    },
+    "adm_f756e4c70394de0cee8a8368b151796f3eed9970463bd53e": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T13:47:14.043Z",
+      "expiresAt": 1795787234043
+    },
+    "adm_49f0e3a680f59ee1d5ce9f831b4aea1ae17f21e1a65d0dfd": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T13:49:04.468Z",
+      "expiresAt": 1795787344468
+    },
+    "adm_cb60dee3c5ff100c22231709a3d4700e89ea0466ae6c13f1": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T13:50:09.427Z",
+      "expiresAt": 1795787409427
+    },
+    "adm_f2a7d07dfae8c1a49deffd8f287973f8aef0b9b8d41c7214": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T14:54:25.247Z",
+      "expiresAt": 1795791265247
+    },
+    "adm_a5c504b25382bf847036933b247afcd2aed7da9fe63f7b2d": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T14:59:25.576Z",
+      "expiresAt": 1795791565576
+    },
+    "adm_9c113bd11696b0058ce33fc44b1adee27d6477df9301b3d1": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T15:04:33.636Z",
+      "expiresAt": 1795791873636
+    },
+    "adm_ecdf0ae8ed9107e7069d4193031ddc1a2aae25629c6e6718": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T15:34:43.762Z",
+      "expiresAt": 1795793683762
+    },
+    "adm_98a273e210f27f723b34a125445a540518c68bbeac2ae6a4": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T15:39:44.216Z",
+      "expiresAt": 1795793984216
+    },
+    "adm_2a11d44e94bbdaa375b00950c9efbb5cb1d932cfbfff1623": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T15:40:47.877Z",
+      "expiresAt": 1795794047877
+    },
+    "adm_b624d7e972116df98ede8bf1437509349a9fe1d949cd9b09": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-26T15:43:19.712Z",
+      "expiresAt": 1795794199712
+    },
+    "adm_4cf9ef3a5af29eb83e9c4613d8815a3815cbdbdd858856c8": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T13:03:19.411Z",
+      "expiresAt": 1795870999411
+    },
+    "adm_b74d0ab3fd5cd8688adece0418f7bdb24ff507660f244432": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T13:18:40.757Z",
+      "expiresAt": 1795871920757
+    },
+    "adm_5d34889bd187a7fc03972be0cd820578c0ecf54e1d4b8e4d": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:39:42.464Z",
+      "expiresAt": 1795876782464
+    },
+    "adm_7907bc70ea32563de6bf90a912b8619302b4d744a1940406": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:40:42.080Z",
+      "expiresAt": 1795876842080
+    },
+    "adm_c0724c1b64f4bafb19a3c84964ea21e0142f4fc6fe5e38b3": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:42:14.940Z",
+      "expiresAt": 1795876934940
+    },
+    "adm_af51a5cc8001f87d128a915d58d684c9050f65765c7d7b2b": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:43:58.963Z",
+      "expiresAt": 1795877038963
+    },
+    "adm_0f758cd69b80c88e746974a2cdb7f6c6a948fa5a97c8e534": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:44:14.316Z",
+      "expiresAt": 1795877054316
+    },
+    "adm_6756385dd29e9a336691b3e13df07d99249435eaa93b25f1": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:51:56.076Z",
+      "expiresAt": 1795877516076
+    },
+    "adm_02aaef8767020e58086e8f2c2c1bebf3841991d4ca141720": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:54:04.058Z",
+      "expiresAt": 1795877644058
+    },
+    "adm_3bcbc527bec08d5e6c53f841e1e32f9f8d012e6aebd9e593": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:54:22.551Z",
+      "expiresAt": 1795877662551
+    },
+    "adm_3d4419b5e88c18bd463bfbbaf461c14b39d8af6a9a591445": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T14:54:22.558Z",
+      "expiresAt": 1795877662558
+    },
+    "adm_b6f9aeb4899f4eb9ce7fedd114a0d2edeb54bff8cb5d234d": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:54:33.140Z",
+      "expiresAt": 1795877673140
+    },
+    "adm_02b79c0cbdc2ccbb6ade6f5025de988ef24f69cc6b1ce10e": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T14:54:33.147Z",
+      "expiresAt": 1795877673147
+    },
+    "adm_23936f7e23773a4078f1af2c579a1dc247728779e71c8f5b": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T14:54:33.153Z",
+      "expiresAt": 1795877673153
+    },
+    "adm_e9e4010b825ea1cb6a0f663791a0c9bf93b6adccd4018e06": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:54:39.614Z",
+      "expiresAt": 1795877679614
+    },
+    "adm_6c6b0da73ba98d1df781f7349f995302956bd2c1777ce6cd": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:55:34.467Z",
+      "expiresAt": 1795877734467
+    },
+    "adm_8e6aa1e7d4271edcd723c4338f178c283a04a55c690a55fe": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T14:55:34.475Z",
+      "expiresAt": 1795877734475
+    },
+    "adm_76e9ea0199e53fce82df8732f593bd1dea1698bb8c9cde0c": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T14:55:34.481Z",
+      "expiresAt": 1795877734481
+    },
+    "adm_7f2630750258296fc01c84a8d1a63d0815a731dee4ae599e": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:55:42.604Z",
+      "expiresAt": 1795877742604
+    },
+    "adm_6fbb9013dc2d0ca65333722d73e21ed945665612f447a858": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T14:57:24.875Z",
+      "expiresAt": 1795877844875
+    },
+    "adm_bb314205c005484b9d7a994bb27673221b6482bd67f7248a": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T14:57:24.883Z",
+      "expiresAt": 1795877844883
+    },
+    "adm_587ad64e1f1063e22dda4e442a178bd5c736b07b101b220a": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T14:57:24.889Z",
+      "expiresAt": 1795877844889
+    },
+    "adm_f32a6a1aba9896f56d84939035030ba76875fc819ff37f99": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:23:33.248Z",
+      "expiresAt": 1795883013248
+    },
+    "adm_ce9bff168162c492263eae0b58659aa8bfc43de9123914b5": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:23:33.255Z",
+      "expiresAt": 1795883013255
+    },
+    "adm_b541161a1fbf482794105731ad24ca116ca5cca5a0f4b177": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:23:33.261Z",
+      "expiresAt": 1795883013261
+    },
+    "adm_c5251f170752ec4d0c2f6711000245b7bce2a8bc6bf47cae": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:27:19.919Z",
+      "expiresAt": 1795883239919
+    },
+    "adm_23cb98dbee6445e85c8c79d1a0e8a1e4bf8c8d94c9f5a997": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:37:58.913Z",
+      "expiresAt": 1795883878913
+    },
+    "adm_c28165e7366112c05945563c18425be974030d1d8109454f": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:37:58.920Z",
+      "expiresAt": 1795883878920
+    },
+    "adm_7a816987941a086deea1f4c7a0c7a4ba1f20bf0f8e35dba6": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:37:58.926Z",
+      "expiresAt": 1795883878926
+    },
+    "adm_05362edfd73d14475528d999a56e90b48b26227e3723a608": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:38:10.554Z",
+      "expiresAt": 1795883890554
+    },
+    "adm_c434b4e460b41ce9bc1e4f2e2808c8bd321e4efaa9fd9c6a": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:39:21.363Z",
+      "expiresAt": 1795883961363
+    },
+    "adm_9d5b6c179ecbb7cc400bcc38812afdb96c33faf5f88363e4": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:44:14.410Z",
+      "expiresAt": 1795884254410
+    },
+    "adm_85d9d3106561ebc98e0d58c7178e6152805754931b6476e5": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:44:14.419Z",
+      "expiresAt": 1795884254419
+    },
+    "adm_b95cadf3818b1326e48cd4b22911e745c55358f393f8b5f2": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:44:14.428Z",
+      "expiresAt": 1795884254428
+    },
+    "adm_b9fa37543bc22afda32b129d7c442eb91e1da4446041e5be": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:46:48.349Z",
+      "expiresAt": 1795884408349
+    },
+    "adm_eca6049bb882dbe43689d83ab570b5fc6abaf4cddcfaf5be": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:46:48.358Z",
+      "expiresAt": 1795884408358
+    },
+    "adm_aeb3382a8359dbf98a2516bc85200e94d2a0607895f770d5": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:46:48.368Z",
+      "expiresAt": 1795884408368
+    },
+    "adm_1422324a4b588441b090d6c892e35b0031368baf093c1d7c": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:47:10.347Z",
+      "expiresAt": 1795884430347
+    },
+    "adm_2a4c9395ddcd1d4059ffc715c4a64e06b3ac6d4ff124bbfd": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:51:52.611Z",
+      "expiresAt": 1795884712611
+    },
+    "adm_3552d855ea24dc32100f6ecb6ada6d718048e5134661b5f1": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:51:52.618Z",
+      "expiresAt": 1795884712618
+    },
+    "adm_733b9b4abe8b3edf173c39096ebb558ce765c9abc06cf05a": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:51:52.625Z",
+      "expiresAt": 1795884712625
+    },
+    "adm_99d0824f65822e383a4fb461f15da2119b4983b13d172e6b": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:51:56.510Z",
+      "expiresAt": 1795884716510
+    },
+    "adm_704ba2b81b342b165e9c52101aec760d9e434208ec99cd52": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:53:41.247Z",
+      "expiresAt": 1795884821247
+    },
+    "adm_5baaa3fa7bc1fd773945814d6ca4699a0fa7f3bf7678f400": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:53:41.255Z",
+      "expiresAt": 1795884821255
+    },
+    "adm_a02a18e472ebc11e7864ca60b80dcd9d3db0c7d21b040b78": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T16:53:41.261Z",
+      "expiresAt": 1795884821261
+    },
+    "adm_9d8673f2f2905e69908794bb79160213b88ecf4b4f399e0b": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T16:53:58.056Z",
+      "expiresAt": 1795884838056
+    },
+    "adm_8fa21bde54ee855aa460686ebe939240a15962e70051744e": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T17:30:43.591Z",
+      "expiresAt": 1795887043591
+    },
+    "adm_3c4a3a5e5468091084dc556c79e571983b4deec2a4f9ede7": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T17:30:43.599Z",
+      "expiresAt": 1795887043599
+    },
+    "adm_00598eebc91f88a24422b108f6ec324ee4d964d042e40a82": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-27T17:30:43.605Z",
+      "expiresAt": 1795887043605
+    },
+    "adm_7de4e3cf67acbada60f8c3037818859f33c5298d66c38c63": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-27T17:31:00.093Z",
+      "expiresAt": 1795887060093
+    },
+    "adm_6518ae437e27ce54b5ea709bbe34bac4c529b30bbd1ed33e": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-30T15:26:27.268Z",
+      "expiresAt": 1796138787268
+    },
+    "adm_ac4533bb3150553eb31c158447e40f1236bf044bdeebdb35": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-30T15:26:27.272Z",
+      "expiresAt": 1796138787272
+    },
+    "adm_c9df11149ab9a913a8d9c7f79f67d3a5c5e1a3bfecec4116": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-30T15:26:27.274Z",
+      "expiresAt": 1796138787274
+    },
+    "adm_f48e803800ec69ef3d1db5044df185223c6af76574d48cf3": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-30T15:26:30.665Z",
+      "expiresAt": 1796138790665
+    },
+    "adm_d2403a5ea7e2d97dbb13a6159531a9695810382bf18ecb99": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-30T15:38:50.897Z",
+      "expiresAt": 1796139530897
+    },
+    "adm_3a3fd1397284af4e4d9960746e991ac1c8d153cab78fd34d": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-30T15:38:50.902Z",
+      "expiresAt": 1796139530902
+    },
+    "adm_19d8625d89e3be2cbc36ac43a7d70f6e72018c27ddc70b4d": {
+      "role": "admin",
+      "username": "admin",
+      "createdAt": "2026-11-30T15:38:50.903Z",
+      "expiresAt": 1796139530903
+    },
+    "adm_b9e300e15a0de752869cdd385fcd4ba503006a419b5d6f99": {
+      "role": "admin",
+      "username": "Hameem Mahmud (Admin)",
+      "createdAt": "2026-11-30T15:41:59.941Z",
+      "expiresAt": 1796139719941
+    }
+  },
+  "adminConfig": {
+    "username": "admin",
+    "passwordHash": "870517dc1afbbd8285cf0e1dec5fd561fc0b06894308048c4f3f8eda835c209a",
+    "updatedAt": "2026-11-30T15:38:50.901Z"
+  }
+}

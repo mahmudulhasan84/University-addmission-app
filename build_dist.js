@@ -1,0 +1,124 @@
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+
+const rootDir = path.resolve(__dirname);
+const distDir = path.join(rootDir, 'dist');
+
+function copyRecursive(src, dest) {
+  if (!fs.existsSync(src)) return;
+  const stat = fs.statSync(src);
+  if (stat.isDirectory()) {
+    fs.mkdirSync(dest, { recursive: true });
+    for (const entry of fs.readdirSync(src)) {
+      copyRecursive(path.join(src, entry), path.join(dest, entry));
+    }
+  } else {
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(src, dest);
+  }
+}
+
+function loadDataSandbox() {
+  const sandbox = { window: {}, console };
+  sandbox.globalThis = sandbox;
+  vm.createContext(sandbox);
+
+  const dataFiles = [
+    'data/routine_data.js',
+    'data/mega_book_library.js',
+    'data/bangla_full_texts.js',
+    'data/chapter_drills.js',
+    'data/master_slides.js',
+    'data/questions_2020_2025.js',
+    'data/questions_2015_2019.js',
+    'data/questions_2008_2014.js'
+  ];
+
+  for (const rel of dataFiles) {
+    const full = path.join(rootDir, rel);
+    if (fs.existsSync(full)) {
+      let code = fs.readFileSync(full, 'utf8');
+      // Convert top-level const/let to var so vm context exposes them as properties
+      code = code.replace(/^(const|let)\s+([A-Z0-9_]+)\s*=/gm, 'var $2 =');
+      vm.runInContext(code, sandbox, { filename: rel });
+    }
+  }
+
+  return {
+    ROUTINE_DATA: sandbox.ROUTINE_DATA || sandbox.window.ROUTINE_DATA || [],
+    MEGA_BOOK_LIBRARY: sandbox.MEGA_BOOK_LIBRARY || sandbox.window.MEGA_BOOK_LIBRARY || { books: [], modules: [] },
+    BANGLA_FULL_TEXTS: sandbox.BANGLA_FULL_TEXTS || sandbox.window.BANGLA_FULL_TEXTS || {},
+    CHAPTER_DRILLS: sandbox.CHAPTER_DRILLS || sandbox.window.CHAPTER_DRILLS || {},
+    MASTER_CONCEPT_SLIDES: sandbox.MASTER_CONCEPT_SLIDES || sandbox.window.MASTER_CONCEPT_SLIDES || [],
+    QUESTIONS_2020_2025: sandbox.QUESTIONS_2020_2025 || sandbox.window.QUESTIONS_2020_2025 || [],
+    QUESTIONS_2015_2019: sandbox.QUESTIONS_2015_2019 || sandbox.window.QUESTIONS_2015_2019 || [],
+    QUESTIONS_2008_2014: sandbox.QUESTIONS_2008_2014 || sandbox.window.QUESTIONS_2008_2014 || []
+  };
+}
+
+function buildDist() {
+  if (fs.existsSync(distDir)) {
+    fs.rmSync(distDir, { recursive: true, force: true });
+  }
+  fs.mkdirSync(distDir, { recursive: true });
+
+  const staticFiles = ['index.html', 'manifest.json', 'sw.js', 'version.json'];
+  for (const file of staticFiles) {
+    const src = path.join(rootDir, file);
+    if (fs.existsSync(src)) {
+      fs.copyFileSync(src, path.join(distDir, file));
+    }
+  }
+
+  const staticDirs = ['css', 'js', 'data', 'assets'];
+  for (const dir of staticDirs) {
+    copyRecursive(path.join(rootDir, dir), path.join(distDir, dir));
+  }
+
+  // Generate CORS & Cache-Control _headers for Cloudflare Workers Static Assets
+  const headersContent = [
+    '/*',
+    '  Access-Control-Allow-Origin: *',
+    '  Access-Control-Allow-Methods: GET, HEAD, OPTIONS',
+    '  Access-Control-Allow-Headers: Content-Type, Cache-Control',
+    '',
+    '/version.json',
+    '  Access-Control-Allow-Origin: *',
+    '  Cache-Control: no-store, no-cache, must-revalidate, max-age=0',
+    '',
+    '/ota_bundle.json',
+    '  Access-Control-Allow-Origin: *',
+    '  Cache-Control: no-store, no-cache, must-revalidate, max-age=0',
+    ''
+  ].join('\n');
+  fs.writeFileSync(path.join(distDir, '_headers'), headersContent, 'utf8');
+
+  // Generate ota_bundle.json
+  const versionInfo = JSON.parse(fs.readFileSync(path.join(rootDir, 'version.json'), 'utf8'));
+  const dataPayload = loadDataSandbox();
+  const cssPatch = fs.readFileSync(path.join(rootDir, 'css', 'style.css'), 'utf8');
+
+  const otaBundle = {
+    version: versionInfo.version,
+    build: versionInfo.build,
+    releaseTitle: versionInfo.releaseTitle,
+    releaseSubtitle: versionInfo.releaseSubtitle,
+    releaseNotes: versionInfo.releaseNotes,
+    updatedAt: versionInfo.updatedAt || new Date().toISOString(),
+    data: dataPayload,
+    cssPatch
+  };
+
+  const bundlePath = path.join(distDir, 'ota_bundle.json');
+  fs.writeFileSync(bundlePath, JSON.stringify(otaBundle), 'utf8');
+
+  const bundleKb = (fs.statSync(bundlePath).size / 1024).toFixed(1);
+  console.log(`✅ Built dist/ for Cloudflare Workers Static Assets (v${versionInfo.version}, ota_bundle.json: ${bundleKb} KB)`);
+}
+
+if (require.main === module) {
+  buildDist();
+}
+
+module.exports = { buildDist };
