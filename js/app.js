@@ -769,9 +769,13 @@ const App = (() => {
     };
 
     if (splash) {
-      // Brief ~160ms spin flash; stays spinning only if initial bootPromise is still loading
-      const minSpinFlash = new Promise((resolve) => setTimeout(resolve, 160));
-      const bootReady = Promise.resolve(bootPromise).catch(() => {});
+      // Crisp ~500ms DU logo spin; capped at 800ms max so splash + fade-out never exceeds 1 second
+      const minSpinFlash = new Promise((resolve) => setTimeout(resolve, 500));
+      const maxWaitCap = new Promise((resolve) => setTimeout(resolve, 800));
+      const bootReady = Promise.race([
+        Promise.resolve(bootPromise).catch(() => {}),
+        maxWaitCap
+      ]);
       Promise.all([bootReady, minSpinFlash]).then(() => {
         splash.classList.add("fade-out");
         setTimeout(() => {
