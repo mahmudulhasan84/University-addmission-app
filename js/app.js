@@ -841,7 +841,7 @@ const App = (() => {
     // Strict Name Validation
     if (!name || name.length < 2) {
       if (errBox) {
-        errBox.innerText = "দয়া করে তোমার সঠিক পূর্ণ নাম লিখো (কমপক্ষে ২ অক্ষর)।";
+        errBox.innerText = "Please enter your full name (at least 2 characters).";
         errBox.style.display = "block";
       }
       if (nameInput) nameInput.focus();
@@ -851,7 +851,7 @@ const App = (() => {
     // Strict 11-digit Bangladeshi Phone Validation (01XXXXXXXXX)
     if (!cleanPhone || cleanPhone.length !== 11 || !cleanPhone.startsWith('01')) {
       if (errBox) {
-        errBox.innerText = "দয়া করে সঠিক ১১ ডিজিটের মোবাইল নম্বর দাও (যেমন: 01XXXXXXXXX)।";
+        errBox.innerText = "Please enter a valid 11-digit mobile number (e.g. 01XXXXXXXXX).";
         errBox.style.display = "block";
       }
       if (phoneInput) phoneInput.focus();
@@ -892,7 +892,6 @@ const App = (() => {
 
     hideLoginGate();
     SoundFX.playCorrect();
-    showToast(`স্বাগতম, ${name}! DU Admission Master-এ তোমার যাত্রা শুভ হোক।`, "");
     updateAuthUI();
     updatePinnedCount();
     renderPinnedList();
@@ -1050,20 +1049,10 @@ const App = (() => {
     if (isLecture) {
       DOM.slideCard.innerHTML = `
         <div class="slide-card-header">
-          <div class="slide-tags-group">
-            ${state.slideReturnMode ? `
-              <button class="nav-btn slide-return-btn" onclick="App.returnFromSlide()" style="padding: 3px 8px; font-size: 11.5px; font-weight: 700; background: var(--accent-light); color: var(--accent-primary); border: 1px solid var(--accent-primary); border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; margin-right: 6px;" title="ফিরে যাও">
-                ← ফিরে যাও (Back)
-              </button>
-            ` : ''}
-            <span class="tag-chip lecture-chip">${q.badgeText || 'Lecture'}</span>
-            ${q.dayTag ? `<span class="tag-chip year"> ${q.dayTag}</span>` : ''}
-            <span class="tag-chip topic">${q.topic || q.subjectBn || 'Syllabus'}</span>
-          </div>
+          <div class="slide-tags-group"></div>
           <div class="slide-header-actions">
             ${renderReportBtn("Slide / Content Mistake", `Slide: ${q.title || q.topic || 'Lecture Slide'} (${q.id || ''})`)}
-            <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'অধ্যায়টি পিন থেকে সরাও' : 'অধ্যায়টি পিন করো'}" onclick="App.toggleCurrentPin()"></button>
-            <button class="slide-action-icon-btn" title="উচ্চস্বরে পড়ো" onclick="App.speakCurrentQuestion()"></button>
+            <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'Unpin Chapter' : 'Pin Chapter'}" onclick="App.toggleCurrentPin()"><svg width="15" height="15" viewBox="0 0 24 24" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg></button>
           </div>
         </div>
 
@@ -1144,27 +1133,22 @@ const App = (() => {
         gk: "badge-gk"
       };
 
+      const subjEn = q.subject === 'bangla' ? 'Bangla' : (q.subject === 'english' ? 'English' : 'GK');
+
       DOM.slideCard.innerHTML = `
         <div class="slide-card-header">
           <div class="slide-tags-group">
-            ${state.slideReturnMode ? `
-              <button class="nav-btn slide-return-btn" onclick="App.returnFromSlide()" style="padding: 3px 8px; font-size: 11.5px; font-weight: 700; background: var(--accent-light); color: var(--accent-primary); border: 1px solid var(--accent-primary); border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; margin-right: 6px;" title="ফিরে যাও">
-                ← ফিরে যাও (Back)
-              </button>
-            ` : ''}
             <span class="tag-chip" style="background: var(--accent-light); color: var(--accent-primary); font-weight: 800;">
-              লিখিত প্রশ্ন (${toBengaliNumber(q.marks || 5)} নম্বর)
+              Written (${q.marks || 5} Marks)
             </span>
             ${q.year ? `<span class="tag-chip year">${q.year}</span>` : ''}
-            ${q.unit ? `<span class="tag-chip">${q.unit} ইউনিট</span>` : ''}
-            <span class="tag-chip ${subjectColors[q.subject] || ''}">${q.subjectBn || 'ঢাবি লিখিত'}</span>
-            ${q.topic ? `<span class="tag-chip topic">${q.topic}</span>` : ''}
+            <span class="tag-chip">Unit B</span>
+            <span class="tag-chip ${subjectColors[q.subject] || ''}">${subjEn}</span>
           </div>
           <div class="slide-header-actions">
             ${renderReportBtn("Wrong Question / Answer", `Written Q (${q.id || ''}): ${(q.question || '').slice(0, 60)}`)}
-            <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'প্রশ্নটি পিন থেকে সরাও' : 'প্রশ্নটি পিন করো'}" onclick="App.toggleCurrentPin()"></button>
-            <button class="slide-action-icon-btn ${isBookmarked ? 'bookmarked' : ''}" id="cardBookmarkBtn" title="বুকমার্ক" onclick="App.toggleCurrentBookmark()"></button>
-            <button class="slide-action-icon-btn" title="উচ্চস্বরে পড়ো" onclick="App.speakCurrentQuestion()"></button>
+            <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'Unpin Question' : 'Pin Question'}" onclick="App.toggleCurrentPin()"><svg width="15" height="15" viewBox="0 0 24 24" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg></button>
+            <button class="slide-action-icon-btn ${isBookmarked ? 'bookmarked' : ''}" id="cardBookmarkBtn" title="Bookmark" onclick="App.toggleCurrentBookmark()"><svg width="15" height="15" viewBox="0 0 24 24" fill="${isBookmarked ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></button>
           </div>
         </div>
 
@@ -1217,30 +1201,20 @@ const App = (() => {
       gk: "badge-gk"
     };
 
+    const subjEn = q.subject === 'bangla' ? 'Bangla' : (q.subject === 'english' ? 'English' : 'GK');
+
     DOM.slideCard.innerHTML = `
       <!-- Slide Card Header -->
       <div class="slide-card-header">
         <div class="slide-tags-group">
-          ${state.slideReturnMode ? `
-            <button class="nav-btn slide-return-btn" onclick="App.returnFromSlide()" style="padding: 3px 8px; font-size: 11.5px; font-weight: 700; background: var(--accent-light); color: var(--accent-primary); border: 1px solid var(--accent-primary); border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; margin-right: 6px;" title="ফিরে যাও">
-              ← ফিরে যাও (Back)
-            </button>
-          ` : ''}
           ${q.year ? `<span class="tag-chip year">${q.year}</span>` : ''}
-          ${q.unit ? `<span class="tag-chip"> ${q.unit} ইউনিট</span>` : ''}
-          <span class="tag-chip ${subjectColors[q.subject] || ''}">${q.subjectBn || 'ঢাবি প্রশ্ন'}</span>
-          ${q.topic ? `<span class="tag-chip topic"> ${q.topic}</span>` : ''}
-          ${q.dayTag ? `<span class="tag-chip" style="background: var(--accent-light); color: var(--accent-primary);"> ${q.dayTag}</span>` : ''}
+          <span class="tag-chip">Unit B</span>
+          <span class="tag-chip ${subjectColors[q.subject] || ''}">${subjEn}</span>
         </div>
         <div class="slide-header-actions">
           ${renderReportBtn("Wrong Question / Answer", `Question ${q.id || ''}: ${(q.question || '').slice(0, 60)}`)}
-          <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'প্রশ্নটি পিন থেকে সরাও' : 'প্রশ্নটি পিন করো'}" onclick="App.toggleCurrentPin()"></button>
-          <button class="slide-action-icon-btn ${isBookmarked ? 'bookmarked' : ''}" id="cardBookmarkBtn" title="বুকমার্ক" onclick="App.toggleCurrentBookmark()">
-            ${isBookmarked ? '' : ''}
-          </button>
-          <button class="slide-action-icon-btn" title="উচ্চস্বরে পড়ো" onclick="App.speakCurrentQuestion()">
-            
-          </button>
+          <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'Unpin Question' : 'Pin Question'}" onclick="App.toggleCurrentPin()"><svg width="15" height="15" viewBox="0 0 24 24" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg></button>
+          <button class="slide-action-icon-btn ${isBookmarked ? 'bookmarked' : ''}" id="cardBookmarkBtn" title="Bookmark" onclick="App.toggleCurrentBookmark()"><svg width="15" height="15" viewBox="0 0 24 24" fill="${isBookmarked ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></button>
         </div>
       </div>
 
@@ -1391,7 +1365,7 @@ const App = (() => {
   function updatePinnedCount() {
     const count = DUBankDB.getPinnedCount();
     if (DOM.drawerPinnedCount) {
-      DOM.drawerPinnedCount.innerText = `${toBengaliNumber(count)}টি`;
+      DOM.drawerPinnedCount.innerText = `${count}`;
     }
   }
 
@@ -1409,13 +1383,13 @@ const App = (() => {
     let items = [];
 
     if (state.pinnedTabFilter === 'all' || state.pinnedTabFilter === 'chapters') {
-      (allPins.chapters || []).forEach(p => items.push({ ...p, pinType: 'chapters', typeBn: 'অধ্যায়' }));
+      (allPins.chapters || []).forEach(p => items.push({ ...p, pinType: 'chapters', typeBn: 'Chapter' }));
     }
     if (state.pinnedTabFilter === 'all' || state.pinnedTabFilter === 'questions') {
-      (allPins.questions || []).forEach(p => items.push({ ...p, pinType: 'questions', typeBn: 'প্রশ্ন' }));
+      (allPins.questions || []).forEach(p => items.push({ ...p, pinType: 'questions', typeBn: 'Question' }));
     }
     if (state.pinnedTabFilter === 'all' || state.pinnedTabFilter === 'concepts') {
-      (allPins.concepts || []).forEach(p => items.push({ ...p, pinType: 'concepts', typeBn: 'রুলস' }));
+      (allPins.concepts || []).forEach(p => items.push({ ...p, pinType: 'concepts', typeBn: 'Rule' }));
     }
 
     if (items.length === 0) {
@@ -1683,29 +1657,24 @@ const App = (() => {
 
     if (!DOM.drawerAccountContent) return;
     if (state.auth.user) {
-      const isOnline = state.auth.isOnline;
+      const displayName = state.auth.user.displayName || state.auth.user.username || '';
+      const phoneText = state.auth.user.phone || state.auth.user.username || '';
       DOM.drawerAccountContent.innerHTML = `
         <div class="account-card-box">
-          <div style="display: flex; justify-content: space-between; align-items: center;">
-            <span class="account-status-badge ${isOnline ? 'online' : 'offline'}">${isOnline ? ' Cloud Sync Active' : ' Offline Vault'}</span>
-            <button onclick="App.handleLogout()" style="font-size: 11px; color: var(--danger); cursor: pointer; border: none; background: transparent; font-weight: 700;"> Sign Out</button>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
+            <div>
+              <div style="font-weight: 800; font-size: 14px; color: var(--text-primary);">${displayName}</div>
+              ${phoneText ? `<div style="font-size: 12px; color: var(--text-muted); margin-top: 2px;">${phoneText}</div>` : ''}
+            </div>
+            <button onclick="App.handleLogout()" style="font-size: 11px; color: var(--danger); cursor: pointer; border: none; background: transparent; font-weight: 700; flex-shrink: 0;">Sign Out</button>
           </div>
-          <div style="font-weight: 800; font-size: 14px; margin-top: 6px; color: var(--text-primary);"> ${state.auth.user.displayName || state.auth.user.username}</div>
-          <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 8px;">User ID: @${state.auth.user.username} ${!isOnline ? '• Offline' : ''}</div>
-          <button class="nav-btn" style="width: 100%; justify-content: center; font-size: 12px;" onclick="App.handleManualSync()">
-            <span>${isOnline ? 'Sync to Cloud' : 'Connect & Sync'}</span>
-          </button>
         </div>
       `;
     } else {
       DOM.drawerAccountContent.innerHTML = `
         <div class="account-card-box">
-          <div class="account-status-badge ${state.auth.isOnline ? 'online' : 'offline'}">
-            ${state.auth.isOnline ? ' Cloud Server Connected' : ' Secure Offline Vault'}
-          </div>
-          
           <button class="nav-btn primary" style="width: 100%; justify-content: center;" onclick="App.openAuthModal()">
-            <span> Sign In / Register</span>
+            <span>Sign In / Register</span>
           </button>
         </div>
       `;
@@ -1743,34 +1712,31 @@ const App = (() => {
             </div>
             <div>
               <div style="font-size: 16px; font-weight: 800; color: var(--text-primary);">${user.displayName || user.username}</div>
-              <div style="font-size: 12px; color: var(--text-muted); font-weight: 600;">@${user.username} • ${state.auth.isOnline ? 'Online Cloud Sync' : 'Local Secure Vault'}</div>
+              <div style="font-size: 12px; color: var(--text-muted); font-weight: 600;">${user.phone || user.username}</div>
             </div>
           </div>
 
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
             <div style="background: var(--bg-card); padding: 8px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
               <div style="font-size: 11px; color: var(--text-muted);">Routine Progress</div>
-              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${toBengaliNumber(completedDays)} / ২০ দিন</div>
+              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${completedDays} / 20 Days</div>
             </div>
             <div style="background: var(--bg-card); padding: 8px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
               <div style="font-size: 11px; color: var(--text-muted);">Pinned Items</div>
-              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${toBengaliNumber(pinsCount)}টি</div>
+              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${pinsCount}</div>
             </div>
             <div style="background: var(--bg-card); padding: 8px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
               <div style="font-size: 11px; color: var(--text-muted);">Bookmarks</div>
-              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${toBengaliNumber(bookmarksCount)}টি</div>
+              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${bookmarksCount}</div>
             </div>
             <div style="background: var(--bg-card); padding: 8px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
               <div style="font-size: 11px; color: var(--text-muted);">Model Tests</div>
-              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${toBengaliNumber(examCount)}টি</div>
+              <div style="font-size: 14px; font-weight: 800; color: var(--accent-primary);">${examCount}</div>
             </div>
           </div>
         </div>
 
         <div style="display: flex; gap: 10px;">
-          <button class="nav-btn primary" style="flex: 1; justify-content: center;" onclick="App.handleManualSync()">
-            <span>Sync Now</span>
-          </button>
           <button class="nav-btn" style="flex: 1; justify-content: center; color: var(--danger); border-color: var(--danger-border);" onclick="App.handleLogout()">
             <span>Logout</span>
           </button>
@@ -2682,11 +2648,14 @@ const App = (() => {
         <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
           <span style="font-size: 12px; color: var(--text-muted); font-weight: 700;">Routine Day:</span>
           <select class="deck-select-dropdown" style="max-width: 220px;" onchange="App.startDayMegaSlide(parseInt(this.value))">
-            ${routine.map(d => `
+            ${routine.map(d => {
+              const cleanTitle = String(d.title || '').replace(/^Day\s+\d+\s*:\s*/i, '');
+              return `
               <option value="${d.day}" ${d.day === state.selectedDeckDay ? 'selected' : ''}>
-                Day ${d.day}: ${d.title}
+                Day ${d.day}: ${cleanTitle}
               </option>
-            `).join("")}
+            `;
+            }).join("")}
           </select>
           <button class="nav-btn primary" style="padding: 4px 10px; font-size: 11.5px;" onclick="App.startDayPracticeSlide(${state.selectedDeckDay})">
             <span>Practice Questions</span>
@@ -2726,7 +2695,7 @@ const App = (() => {
           <span style="font-size: 12px; color: var(--text-muted); font-weight: 700;">Book:</span>
           <select class="deck-select-dropdown" style="max-width: 190px;" onchange="App.setDeckBookFilter(this.value)">
             <option value="all" ${selectedBookId === 'all' ? 'selected' : ''}>All Books (${totalCount} Chapters)</option>
-            <option value="book_bangla" ${selectedBookId === 'book_bangla' ? 'selected' : ''}>জয়কলি বাংলা বিচিত্রা (${bnCount})</option>
+            <option value="book_bangla" ${selectedBookId === 'book_bangla' ? 'selected' : ''}>Bangla Bichitra (${bnCount})</option>
             <option value="book_english" ${selectedBookId === 'book_english' ? 'selected' : ''}>English Master (${enCount})</option>
             <option value="book_gk" ${selectedBookId === 'book_gk' ? 'selected' : ''}>DU GK Master (${gkCount})</option>
           </select>
@@ -2768,17 +2737,17 @@ const App = (() => {
 
           <span style="font-size: 12px; color: var(--text-muted); font-weight: 700;">Type:</span>
           <select class="deck-select-dropdown" style="max-width: 165px;" onchange="App.setBankFilter('questionType', this.value)">
-            <option value="all" ${currentQType === 'all' ? 'selected' : ''}>সকল প্রশ্ন (MCQ ও লিখিত)</option>
-            <option value="mcq" ${currentQType === 'mcq' ? 'selected' : ''}>কেবল MCQ প্রশ্ন</option>
-            <option value="written" ${currentQType === 'written' ? 'selected' : ''}>কেবল লিখিত (Written) প্রশ্ন</option>
+            <option value="all" ${currentQType === 'all' ? 'selected' : ''}>All (MCQ & Written)</option>
+            <option value="mcq" ${currentQType === 'mcq' ? 'selected' : ''}>MCQ Only</option>
+            <option value="written" ${currentQType === 'written' ? 'selected' : ''}>Written Only</option>
           </select>
 
           <span style="font-size: 12px; color: var(--text-muted); font-weight: 700;">Subject:</span>
           <select class="deck-select-dropdown" style="max-width: 130px;" onchange="App.setBankFilter('subject', this.value)">
             <option value="all" ${currentSub === 'all' ? 'selected' : ''}>All Subjects</option>
-            <option value="bangla" ${currentSub === 'bangla' ? 'selected' : ''}>বাংলা</option>
-            <option value="english" ${currentSub === 'english' ? 'selected' : ''}>ইংরেজি</option>
-            <option value="gk" ${currentSub === 'gk' ? 'selected' : ''}>সাধারণ জ্ঞান</option>
+            <option value="bangla" ${currentSub === 'bangla' ? 'selected' : ''}>Bangla</option>
+            <option value="english" ${currentSub === 'english' ? 'selected' : ''}>English</option>
+            <option value="gk" ${currentSub === 'gk' ? 'selected' : ''}>General Knowledge</option>
           </select>
         </div>
       `;
@@ -2907,7 +2876,6 @@ const App = (() => {
     renderDeckSubSelector();
     renderCurrentQuestion();
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    showToast(`Day ${dayNum} মেগা স্লাইড ডেক চালু হয়েছে! (${slides.length}টি স্লাইড)`, "");
   }
 
   function startModuleSlide(moduleId, originMode) {
@@ -2941,13 +2909,12 @@ const App = (() => {
     state.selectedDedicatedChapter = moduleId;
     switchMode("study", true);
     if (DOM.activeFilterBadge) {
-      const topicName = (slides[0] && slides[0].topic) || (mod ? mod.title : "অধ্যায় স্লাইড");
-      DOM.activeFilterBadge.innerHTML = `<span>${topicName}</span> • <span>${toBengaliNumber(slides.length)}টি স্লাইড</span>`;
+      const topicName = (slides[0] && slides[0].topic) || (mod ? mod.title : "Chapter Slides");
+      DOM.activeFilterBadge.innerHTML = `<span>${topicName}</span> • <span>${slides.length} Slides</span>`;
     }
     renderDeckSubSelector();
     renderCurrentQuestion();
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    showToast(`${(slides[0] && slides[0].topic) || (mod ? mod.title : '')} স্লাইড ডেক চালু হয়েছে! (${toBengaliNumber(slides.length)}টি স্লাইড)`, "");
   }
 
   function startConceptsSlide(category = "all") {
@@ -2995,12 +2962,11 @@ const App = (() => {
     state.currentDeckType = "concepts";
     switchMode("study", true);
     if (DOM.activeFilterBadge) {
-      DOM.activeFilterBadge.innerHTML = `<span>মাস্টার কনসেপ্টস</span> • <span>${toBengaliNumber(slides.length)}টি স্লাইড</span>`;
+      DOM.activeFilterBadge.innerHTML = `<span>Master Concepts</span> • <span>${slides.length} Slides</span>`;
     }
     renderDeckSubSelector();
     renderCurrentQuestion();
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    showToast(`মাস্টার কনসেপ্টস স্লাইড ডেক চালু হয়েছে! (${toBengaliNumber(slides.length)}টি স্লাইড)`, "");
   }
 
   function startDayPracticeSlide(dayNum, originMode) {
@@ -3031,7 +2997,6 @@ const App = (() => {
     renderDeckSubSelector();
     renderCurrentQuestion();
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    showToast(`Day ${dayNum} প্র্যাকটিস ড্রিল (${dayQuestions.length}টি প্রশ্ন) চালু হয়েছে!`, "");
   }
 
   // ==========================================================================
@@ -3180,7 +3145,7 @@ const App = (() => {
                     <div>
                       <div style="font-weight: 700; font-size: 14px; color: var(--text-primary);">${formatSubjectBadgeTitle(m)}</div>
                       <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;">
-                        ${m.subtitle} • <strong style="color: var(--accent-primary);">${toBengaliNumber(m.slides ? m.slides.length : 7)}টি স্লাইড</strong>
+                        ${m.subtitle} • <strong style="color: var(--accent-primary);">${m.slides ? m.slides.length : 7} Slides</strong>
                       </div>
                     </div>
                     <button class="nav-btn primary" style="padding: 6px 14px; font-size: 12px;" onclick="event.stopPropagation(); App.startModuleSlide('${m.id}')">
@@ -3259,7 +3224,7 @@ const App = (() => {
                     <div>
                       <div style="font-weight: 700; font-size: 14px; color: var(--text-primary);">${formatSubjectBadgeTitle(m)}</div>
                       <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;">
-                        ${m.subtitle} • <strong style="color: var(--accent-primary);">${toBengaliNumber(m.slides ? m.slides.length : 7)}টি স্লাইড</strong>
+                        ${m.subtitle} • <strong style="color: var(--accent-primary);">${m.slides ? m.slides.length : 7} Slides</strong>
                       </div>
                     </div>
                     <button class="nav-btn primary" style="padding: 6px 14px; font-size: 12px;" onclick="event.stopPropagation(); App.startModuleSlide('${m.id}')">
@@ -3316,7 +3281,7 @@ const App = (() => {
             </button>
           ` : `
             <button class="nav-btn primary" style="margin-top: 10px; width: 100%; justify-content: center;" onclick="App.startDayMegaSlide(${day.day})">
-              <span>Day ${day.day} মেগা স্লাইড ডেকে পড়ো</span>
+              <span>Start Day ${day.day} Slides →</span>
             </button>
           `}
         </div>
@@ -3349,7 +3314,7 @@ const App = (() => {
                     <div>
                       <div style="font-weight: 700; font-size: 14px; color: var(--text-primary);">${formatSubjectBadgeTitle(m)}</div>
                       <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;">
-                        ${m.subtitle} • <strong style="color: var(--accent-primary);">${toBengaliNumber(m.slides ? m.slides.length : 7)}টি স্লাইড</strong>
+                        ${m.subtitle} • <strong style="color: var(--accent-primary);">${m.slides ? m.slides.length : 7} Slides</strong>
                       </div>
                     </div>
                     <button class="nav-btn primary" style="padding: 6px 14px; font-size: 12px;" onclick="event.stopPropagation(); App.startModuleSlide('${m.id}')">
@@ -3405,7 +3370,7 @@ const App = (() => {
             </button>
           ` : `
             <button class="nav-btn primary" style="margin-top: 10px; width: 100%; justify-content: center;" onclick="App.startDayMegaSlide(${day.day})">
-              <span>Day ${day.day} মেগা স্লাইড ডেকে পড়ো</span>
+              <span>Start Day ${day.day} Slides →</span>
             </button>
           `}
         </div>
@@ -3430,10 +3395,10 @@ const App = (() => {
             ${dayQuestions.map((q, idx) => `
               <div style="background: var(--bg-tertiary); padding: 12px 14px; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-size: 13.5px;">
                 <div style="display: flex; justify-content: space-between; margin-bottom: 4px; font-size: 11.5px; color: var(--text-muted); font-weight: 600;">
-                  <span>${q.year} • ${q.unit} ইউনিট • ${q.subjectBn}</span>
+                  <span>${q.year} • Unit B • ${q.subject === 'bangla' ? 'Bangla' : (q.subject === 'english' ? 'English' : 'GK')}</span>
                   <span style="color: var(--success); font-weight: 700;">Correct: Option ${['A','B','C','D'][q.answer]}</span>
                 </div>
-                <div style="font-weight: 700; color: var(--text-primary);">${toBengaliNumber(idx + 1)}. ${q.question}</div>
+                <div style="font-weight: 700; color: var(--text-primary);">${idx + 1}. ${q.question}</div>
               </div>
             `).join("")}
           </div>
@@ -3726,31 +3691,31 @@ const App = (() => {
         <div class="library-category-control-card">
           ${state.selectedLibraryBook === 'book_bangla' ? `
             <div class="library-paper-row">
-              <span class="paper-label-badge">পত্র নির্বাচন:</span>
+              <span class="paper-label-badge">Select Paper:</span>
               <div style="flex: 1;">
                 <select id="libraryPaperSelect" class="paper-dropdown" onchange="App.selectLibraryPaper(this.value)">
-                  <option value="1st" ${state.libraryPaper === '1st' ? 'selected' : ''}>বাংলা ১ম পত্র (সাহিত্যপাঠ ও সহপাঠ)</option>
-                  <option value="2nd" ${state.libraryPaper === '2nd' ? 'selected' : ''}>বাংলা ২য় পত্র (ব্যাকরণ ও নির্মিতি)</option>
+                  <option value="1st" ${state.libraryPaper === '1st' ? 'selected' : ''}>Bangla 1st Paper (Literature & Co-text)</option>
+                  <option value="2nd" ${state.libraryPaper === '2nd' ? 'selected' : ''}>Bangla 2nd Paper (Grammar & Composition)</option>
                 </select>
               </div>
             </div>
             <div class="library-subcat-pills">
               ${state.libraryPaper === '1st' ? `
                 <button class="subcat-pill-btn ${state.librarySubCategory === 'prose' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('prose')">
-                  <span>গদ্য (১২টি)</span>
+                  <span>Prose (12)</span>
                 </button>
                 <button class="subcat-pill-btn ${state.librarySubCategory === 'poetry' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('poetry')">
-                  <span>পদ্য (১২টি)</span>
+                  <span>Poetry (12)</span>
                 </button>
                 <button class="subcat-pill-btn ${state.librarySubCategory === 'cotext' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('cotext')">
-                  <span>উপন্যাস ও নাটক (২টি)</span>
+                  <span>Novel & Drama (2)</span>
                 </button>
               ` : `
                 <button class="subcat-pill-btn ${state.librarySubCategory === 'grammar' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('grammar')">
-                  <span>ব্যাকরণ (৮টি)</span>
+                  <span>Grammar (8)</span>
                 </button>
                 <button class="subcat-pill-btn ${state.librarySubCategory === 'written' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('written')">
-                  <span>লিখিত ও নির্মিতি</span>
+                  <span>Written & Composition</span>
                 </button>
               `}
             </div>
@@ -3781,13 +3746,13 @@ const App = (() => {
           ` : `
             <div class="library-subcat-pills">
               <button class="subcat-pill-btn ${state.librarySubCategory === 'bangladesh' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('bangladesh')">
-                <span>বাংলাদেশ বিষয়াবলি (১০টি)</span>
+                <span>Bangladesh Affairs (10)</span>
               </button>
               <button class="subcat-pill-btn ${state.librarySubCategory === 'international' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('international')">
-                <span>আন্তর্জাতিক বিষয়াবলি (৬টি)</span>
+                <span>International Affairs (6)</span>
               </button>
               <button class="subcat-pill-btn ${state.librarySubCategory === 'basic_recent' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('basic_recent')">
-                <span>মৌলিক ও তথ্যপ্রযুক্তি (৪টি)</span>
+                <span>Basic & ICT (4)</span>
               </button>
             </div>
           `}
@@ -3797,12 +3762,12 @@ const App = (() => {
         <div class="chapter-dropdown-row">
           <div style="flex: 1; position: relative; display: flex; gap: 8px; flex-wrap: wrap;">
             <select id="libraryBookSelect" class="chapter-dropdown-select" style="max-width: 180px;" onchange="App.selectLibraryBook(this.value)">
-              <option value="book_bangla" ${state.selectedLibraryBook === 'book_bangla' ? 'selected' : ''}>জয়কলি বাংলা বিচিত্রা</option>
+              <option value="book_bangla" ${state.selectedLibraryBook === 'book_bangla' ? 'selected' : ''}>Bangla Bichitra</option>
               <option value="book_english" ${state.selectedLibraryBook === 'book_english' ? 'selected' : ''}>English Master</option>
               <option value="book_gk" ${state.selectedLibraryBook === 'book_gk' ? 'selected' : ''}>DU GK Master</option>
             </select>
             <select id="quickChapterSelect" data-id="libraryChapterSelect" class="chapter-dropdown-select" style="flex: 1; min-width: 220px;" onchange="App.handleLibraryChapterChange(this.value)">
-              <optgroup label="নির্বাচিত ক্যাটাগরির অধ্যায়সমূহ">
+              <optgroup label="Selected Category Chapters">
                 ${currentSubCatModules.map(m => `
                   <option value="${m.id}" ${m.id === activeModule.id ? 'selected' : ''}>
                     ${formatSubjectBadgeTitle(m).replace(/<[^>]*>?/gm, '')}
@@ -3810,7 +3775,7 @@ const App = (() => {
                 `).join("")}
               </optgroup>
               ${otherBookModules.length > 0 ? `
-                <optgroup label="এই বিষয়ের অন্যান্য অধ্যায়">
+                <optgroup label="Other Chapters in This Subject">
                   ${otherBookModules.map(m => `
                     <option value="${m.id}" ${m.id === activeModule.id ? 'selected' : ''}>
                       ${formatSubjectBadgeTitle(m).replace(/<[^>]*>?/gm, '')}
@@ -4066,29 +4031,29 @@ const App = (() => {
 
     DOM.masterConceptsView.innerHTML = `
       <div style="margin-bottom: 20px; text-align: center;">
-        <h2 style="font-size: 22px; color: var(--accent-primary); margin-bottom: 6px;">মাস্টার কনসেপ্ট স্লাইডস</h2>
-        <p style="color: var(--text-secondary); font-size: 14px;">বাংলা ও ইংরেজি ব্যাকরণ এবং সাধারণ জ্ঞানের যে বিষয়গুলো থেকে সবচেয়ে বেশি প্রশ্ন ও কনফিউশন তৈরি হয়</p>
+        <h2 style="font-size: 22px; color: var(--accent-primary); margin-bottom: 6px;">Master Concept Slides</h2>
+        <p style="color: var(--text-secondary); font-size: 14px;">High-yield rules and common traps across Bangla, English, and General Knowledge</p>
       </div>
 
       <!-- Category Filter Tabs -->
       <div style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px;">
         <button class="nav-btn ${category === 'all' ? 'primary' : ''}" onclick="App.filterConceptCategory('all')">
-          সকল বিষয় (${toBengaliNumber(counts.all)})
+          All Subjects (${counts.all})
         </button>
         <button class="nav-btn ${category === 'bangla' ? 'primary' : ''}" onclick="App.filterConceptCategory('bangla')">
-          বাংলা ব্যাকরণ (${toBengaliNumber(counts.bangla)})
+          Bangla Grammar (${counts.bangla})
         </button>
         <button class="nav-btn ${category === 'english' ? 'primary' : ''}" onclick="App.filterConceptCategory('english')">
-          ইংরেজি ব্যাকরণ (${toBengaliNumber(counts.english)})
+          English Grammar (${counts.english})
         </button>
         <button class="nav-btn ${category === 'gk' ? 'primary' : ''}" onclick="App.filterConceptCategory('gk')">
-          সাধারণ জ্ঞান (${toBengaliNumber(counts.gk)})
+          General Knowledge (${counts.gk})
         </button>
       </div>
 
       <div style="text-align: center; margin-bottom: 16px;">
         <button class="nav-btn primary" style="padding: 10px 20px; font-size: 14px; font-weight: 700; box-shadow: 0 4px 12px rgba(225,29,72,0.3);" onclick="App.startConceptsSlide('${category}')">
-          <span>এই বিষয়ের মাস্টার কনসেপ্টগুলো স্লাইড ডেকে পড়ো</span>
+          <span>Study Master Concepts in Slide Deck</span>
         </button>
       </div>
 
@@ -4106,8 +4071,8 @@ const App = (() => {
               </div>
               <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
                 ${renderReportBtn("Slide / Content Mistake", `Master Concept: ${slide.title} (${slide.id})`)}
-                <button class="card-pin-trigger ${DUBankDB.isPinned('concepts', slide.id) ? 'pinned' : ''}" onclick="App.toggleConceptPin('${slide.id}', '${slide.title}', event)" title="রুলস পিন করো">
-                  <span>${DUBankDB.isPinned('concepts', slide.id) ? 'পিন করা' : 'পিন'}</span>
+                <button class="card-pin-trigger ${DUBankDB.isPinned('concepts', slide.id) ? 'pinned' : ''}" onclick="App.toggleConceptPin('${slide.id}', '${slide.title}', event)" title="Pin Rule">
+                  <span>${DUBankDB.isPinned('concepts', slide.id) ? 'Pinned' : 'Pin'}</span>
                 </button>
               </div>
             </div>
@@ -5037,11 +5002,8 @@ const App = (() => {
 
   // Study Notifications & Streaks
   function checkNotifications() {
-    const streakInfo = DUBankDB.updateStreak();
+    DUBankDB.updateStreak();
     updateBookmarksCount();
-    setTimeout(() => {
-      showToast(`স্বাগতম! তোমার নিয়মিত স্টাডি স্ট্রিক  ${toBengaliNumber(streakInfo.streak)} দিন। আজ অন্তত ২০টি প্রশ্ন রিভিশন করো!`, "");
-    }, 600);
   }
 
   // PWA & Offline Service Worker Registration
@@ -5071,33 +5033,32 @@ const App = (() => {
     SoundFX.playClick();
 
     if (titleEl) {
-      titleEl.innerHTML = `${mod ? mod.title : 'অধ্যায়'}: লিখিত প্রশ্ন ও সমাধান`;
+      titleEl.innerHTML = `${mod ? mod.title : 'Chapter'}: Written Questions & Solutions`;
     }
     if (subEl) {
-      subEl.innerHTML = `${mod ? mod.subtitle : ''} • মোট ${toBengaliNumber(writtenList.length)}টি প্রমিত ঢাবি লিখিত প্রশ্ন`;
+      subEl.innerHTML = `${mod ? mod.subtitle : ''} • ${writtenList.length} DU Written Questions`;
     }
 
     if (writtenList.length === 0) {
       bodyEl.innerHTML = `
         <div style="text-align: center; padding: 30px 10px; color: var(--text-muted);">
-          
-          <p>এই অধ্যায়ের লিখিত প্রশ্নোত্তর প্রস্তুত হচ্ছে।</p>
+          <p>Written questions for this chapter are being prepared.</p>
         </div>
       `;
     } else {
       bodyEl.innerHTML = writtenList.map((item, idx) => `
         <div class="written-qa-item" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 14px 16px; box-shadow: var(--shadow-sm); margin-bottom: 10px;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <span class="tag-chip topic" style="font-size: 11px;">প্রশ্ন ${toBengaliNumber(idx + 1)} • ${item.type || 'লিখিত'}</span>
+            <span class="tag-chip topic" style="font-size: 11px;">Question ${idx + 1} • ${item.type || 'Written'}</span>
             <button class="nav-btn" style="padding: 3px 10px; font-size: 11px; font-weight: 700;" onclick="App.toggleWrittenAnswer(${idx})">
-              <span id="writtenAnsToggleBtn_${idx}">উত্তর দেখো</span>
+              <span id="writtenAnsToggleBtn_${idx}">Show Answer</span>
             </button>
           </div>
           <div class="written-qa-q" style="font-weight: 700; font-size: 14px; color: var(--text-primary); margin-bottom: 8px; line-height: 1.5;">
             ${item.q}
           </div>
           <div class="written-qa-ans" id="writtenAnsBox_${idx}" style="display: none; background: var(--bg-tertiary); border-left: 3px solid var(--accent-primary); padding: 10px 12px; border-radius: var(--radius-sm); font-size: 13.5px; color: var(--text-secondary); line-height: 1.6;">
-            <strong style="color: var(--accent-primary);">আদর্শ উত্তর:</strong> ${item.a}
+            <strong style="color: var(--accent-primary);">Model Answer:</strong> ${item.a}
           </div>
         </div>
       `).join("");
@@ -5122,17 +5083,14 @@ const App = (() => {
     const isHidden = box.style.display === "none";
     box.style.display = isHidden ? "block" : "none";
     if (btn) {
-      btn.innerText = isHidden ? "উত্তর লুকাও" : "উত্তর দেখো";
+      btn.innerText = isHidden ? "Hide Answer" : "Show Answer";
     }
   }
 
   function openChapterMCQs(moduleId) {
     const mcqs = DUBankDB.getModuleMCQs(moduleId);
-    const lib = DUBankDB.getMegaLibrary();
-    const mod = (lib.modules || []).find(m => m.id === moduleId);
 
     if (!mcqs || mcqs.length === 0) {
-      showToast("এই অধ্যায়ের জন্য সরাসরি স্লাইড ডেকে সকল প্রশ্ন রয়েছে।", "");
       startModuleSlide(moduleId, 'library');
       return;
     }
@@ -5145,7 +5103,6 @@ const App = (() => {
     state.selectedDeckModule = moduleId;
     switchMode("study", true);
     renderCurrentQuestion();
-    showToast(` ${mod ? mod.title : ''} এর ${toBengaliNumber(mcqs.length)}টি এমসিকিউ লোড হয়েছে!`, "");
   }
 
   function resetFilters() {
