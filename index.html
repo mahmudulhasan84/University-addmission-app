@@ -5,6 +5,76 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>DU Admission Master | Complete Preparation & Syllabus Guide (ঢাকা বিশ্ববিদ্যালয় পূর্ণাঙ্গ ভর্তি সহায়িকা)</title>
   <meta name="description" content="DU Admission Master | ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষা প্রশ্নব্যাংক ও পূর্ণাঙ্গ ভর্তি সহায়িকা, ৩টি মূল বইয়ের অধ্যায়ভিত্তিক লেকচার ও রিভিশন, বিগত ১৭ বছরের প্রশ্নব্যাংক, কনফিউশন সমাধান ও রিয়েল মডেল টেস্ট।">
+
+  <!-- Full HTML+CSS+JS+Data OTA Bootloader for Android APK & Offline HTML -->
+  <script>
+    (function () {
+      if (window.__DU_OTA_BOOTED__ || window.location.protocol !== 'file:') return;
+      function cmpVer(a, b) {
+        var pa = String(a || '0.0.0').split('.').map(function (n) { return parseInt(n, 10) || 0; });
+        var pb = String(b || '0.0.0').split('.').map(function (n) { return parseInt(n, 10) || 0; });
+        for (var i = 0; i < Math.max(pa.length, pb.length); i++) {
+          var da = pa[i] || 0, db = pb[i] || 0;
+          if (da > db) return 1;
+          if (da < db) return -1;
+        }
+        return 0;
+      }
+      try {
+        var rawMeta = localStorage.getItem('du_ota_meta');
+        if (!rawMeta) return;
+        var meta = JSON.parse(rawMeta);
+        if (!meta || !meta.version) return;
+        var curVer = window.__DU_BUNDLED_VERSION__ || '0.0.0';
+        var curBuild = Number(window.__DU_BUNDLED_BUILD__ || 0);
+        var isNewer = cmpVer(meta.version, curVer) > 0 || (cmpVer(meta.version, curVer) === 0 && Number(meta.build || 0) > curBuild);
+        if (!isNewer || typeof indexedDB === 'undefined') return;
+
+        document.documentElement.style.visibility = 'hidden';
+        var safetyTimer = setTimeout(function () {
+          document.documentElement.style.visibility = '';
+        }, 1500);
+
+        var req = indexedDB.open('du_ota_db', 1);
+        req.onupgradeneeded = function (ev) {
+          var db = ev.target.result;
+          if (!db.objectStoreNames.contains('bundles')) db.createObjectStore('bundles');
+        };
+        req.onsuccess = function () {
+          try {
+            var db = req.result;
+            var tx = db.transaction('bundles', 'readonly');
+            var getReq = tx.objectStore('bundles').get('latest');
+            getReq.onsuccess = function () {
+              var saved = getReq.result;
+              if (saved && saved.standaloneHtml && (cmpVer(saved.version, curVer) > 0 || (cmpVer(saved.version, curVer) === 0 && Number(saved.build || 0) > curBuild))) {
+                clearTimeout(safetyTimer);
+                var bootFlag = '<script>window.__DU_OTA_BOOTED__=' + JSON.stringify(saved.version) + ';window.__DU_OTA_BOOTED_BUILD__=' + Number(saved.build || 0) + ';window.__DU_BUNDLED_VERSION__=' + JSON.stringify(saved.version) + ';window.__DU_BUNDLED_BUILD__=' + Number(saved.build || 0) + ';<\/script>';
+                var htmlOut = saved.standaloneHtml.replace('<head>', '<head>\n' + bootFlag);
+                document.open();
+                document.write(htmlOut);
+                document.close();
+                return;
+              }
+              clearTimeout(safetyTimer);
+              document.documentElement.style.visibility = '';
+            };
+            getReq.onerror = function () {
+              clearTimeout(safetyTimer);
+              document.documentElement.style.visibility = '';
+            };
+          } catch (e) {
+            clearTimeout(safetyTimer);
+            document.documentElement.style.visibility = '';
+          }
+        };
+        req.onerror = function () {
+          clearTimeout(safetyTimer);
+          document.documentElement.style.visibility = '';
+        };
+      } catch (e) {}
+    })();
+  </script>
   
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%238b0000%22/><text x=%2250%22 y=%2265%22 font-family=%22sans-serif%22 font-size=%2245%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22>DU</text></svg>">
@@ -274,7 +344,7 @@
           <div class="status-dot offline" id="drawerStatusDot"></div>
           <span id="drawerStatusText">Secure Local Storage Active</span>
         </div>
-        <div id="drawerAppVersionText" style="font-size: 11px; opacity: 0.8; margin-top: 2px;">DU Admission Master · v3.0.8</div>
+        <div id="drawerAppVersionText" style="font-size: 11px; opacity: 0.8; margin-top: 2px;">DU Admission Master · v3.0.9</div>
       </div>
     </aside>
   </div>

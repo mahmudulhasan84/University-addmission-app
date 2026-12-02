@@ -54,7 +54,7 @@ const versionInfo = fs.existsSync(path.join(srcDir, 'version.json'))
   : { version: '3.0.7', build: 307 };
 
 const metaScript = `<script>window.__DU_BUNDLED_VERSION__=${JSON.stringify(versionInfo.version)};window.__DU_BUNDLED_BUILD__=${Number(versionInfo.build || 307)};</script>`;
-html = html.replace('</head>', `${metaScript}\n</head>`);
+html = html.replace('<head>', `<head>\n${metaScript}`);
 html = html.replace(
   /(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\/div>)/,
   `$1${versionInfo.version}$2`
@@ -65,19 +65,22 @@ html = html.replace('<link rel="stylesheet" href="css/style.css">', () => '<styl
 function escInlineScript(s) {
   return String(s || '').replace(/<\/script/gi, '<\\/script');
 }
+function toVarTopLevel(s) {
+  return escInlineScript(s).replace(/^(const|let)\s+([A-Za-z0-9_$]+)\s*=/gm, 'var $2 =');
+}
 
 const scriptsBundle = [
   '<script>',
-  escInlineScript(sRoutine),
-  escInlineScript(sLibrary),
-  escInlineScript(sFullTexts),
-  escInlineScript(sDrills),
-  escInlineScript(sMaster),
-  escInlineScript(s2025),
-  escInlineScript(s2019),
-  escInlineScript(s2014),
-  escInlineScript(sDb),
-  escInlineScript(sApp),
+  toVarTopLevel(sRoutine),
+  toVarTopLevel(sLibrary),
+  toVarTopLevel(sFullTexts),
+  toVarTopLevel(sDrills),
+  toVarTopLevel(sMaster),
+  toVarTopLevel(s2025),
+  toVarTopLevel(s2019),
+  toVarTopLevel(s2014),
+  toVarTopLevel(sDb),
+  toVarTopLevel(sApp),
   '</script>'
 ].join('\n');
 

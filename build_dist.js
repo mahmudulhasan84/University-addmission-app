@@ -77,6 +77,7 @@ function buildDist() {
   }
 
   // Generate CORS & Cache-Control _headers for Cloudflare Workers Static Assets
+  // Note: Do NOT repeat Access-Control-Allow-Origin in specific path rules or Cloudflare appends "*, *"!
   const headersContent = [
     '/*',
     '  Access-Control-Allow-Origin: *',
@@ -84,11 +85,9 @@ function buildDist() {
     '  Access-Control-Allow-Headers: Content-Type, Cache-Control',
     '',
     '/version.json',
-    '  Access-Control-Allow-Origin: *',
     '  Cache-Control: no-store, no-cache, must-revalidate, max-age=0',
     '',
     '/ota_bundle.json',
-    '  Access-Control-Allow-Origin: *',
     '  Cache-Control: no-store, no-cache, must-revalidate, max-age=0',
     ''
   ].join('\n');
@@ -106,13 +105,56 @@ function buildDist() {
   const distIndexPath = path.join(distDir, 'index.html');
   if (fs.existsSync(distIndexPath)) {
     const metaScript = `<script>window.__DU_BUNDLED_VERSION__=${JSON.stringify(versionInfo.version)};window.__DU_BUNDLED_BUILD__=${Number(versionInfo.build || 300)};</script>`;
-    let distHtml = rawHtml.replace('</head>', `${metaScript}\n</head>`);
+    let distHtml = rawHtml.replace('<head>', `<head>\n${metaScript}`);
     distHtml = distHtml.replace(
       /(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\/div>)/,
       `$1${versionInfo.version}$2`
     );
     fs.writeFileSync(distIndexPath, distHtml, 'utf8');
   }
+
+  // Build self-contained standaloneHtml for full HTML+CSS+JS+Data OTA updates inside Android APK
+  function escInlineScript(s) {
+    return String(s || '').replace(/<\/script/gi, '<\\/script');
+  }
+  function toVarTopLevel(s) {
+    return escInlineScript(s).replace(/^(const|let)\s+([A-Za-z0-9_$]+)\s*=/gm, 'var $2 =');
+  }
+  const sRoutine = fs.existsSync(path.join(rootDir, 'data', 'routine_data.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'routine_data.js'), 'utf8') : '';
+  const sLibrary = fs.existsSync(path.join(rootDir, 'data', 'mega_book_library.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'mega_book_library.js'), 'utf8') : '';
+  const sFullTexts = fs.existsSync(path.join(rootDir, 'data', 'bangla_full_texts.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'bangla_full_texts.js'), 'utf8') : '';
+  const sDrills = fs.existsSync(path.join(rootDir, 'data', 'chapter_drills.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'chapter_drills.js'), 'utf8') : '';
+  const sMaster = fs.existsSync(path.join(rootDir, 'data', 'master_slides.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'master_slides.js'), 'utf8') : '';
+  const s2025 = fs.existsSync(path.join(rootDir, 'data', 'questions_2020_2025.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'questions_2020_2025.js'), 'utf8') : '';
+  const s2019 = fs.existsSync(path.join(rootDir, 'data', 'questions_2015_2019.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'questions_2015_2019.js'), 'utf8') : '';
+  const s2014 = fs.existsSync(path.join(rootDir, 'data', 'questions_2008_2014.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'questions_2008_2014.js'), 'utf8') : '';
+
+  let standaloneHtml = rawHtml.replace(
+    '<link rel="stylesheet" href="css/style.css">',
+    () => '<style>\n' + cssPatch.replace(/url\((['"]?)\.\.\/assets\//g, 'url($1assets/') + '\n</style>'
+  );
+  const otaScriptsBundle = [
+    '<script>',
+    toVarTopLevel(sRoutine),
+    toVarTopLevel(sLibrary),
+    toVarTopLevel(sFullTexts),
+    toVarTopLevel(sDrills),
+    toVarTopLevel(sMaster),
+    toVarTopLevel(s2025),
+    toVarTopLevel(s2019),
+    toVarTopLevel(s2014),
+    toVarTopLevel(dbJs),
+    toVarTopLevel(appJs),
+    '</script>'
+  ].join('\n');
+  standaloneHtml = standaloneHtml.replace(
+    /<script src="data\/routine_data\.js"><\/script>[\s\S]*?<script src="js\/app\.js"><\/script>/,
+    () => otaScriptsBundle
+  );
+  standaloneHtml = standaloneHtml.replace(
+    /(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\/div>)/,
+    `$1${versionInfo.version}$2`
+  );
 
   const otaBundle = {
     version: versionInfo.version,
@@ -121,10 +163,8 @@ function buildDist() {
     releaseSubtitle: versionInfo.releaseSubtitle,
     releaseNotes: versionInfo.releaseNotes,
     updatedAt: versionInfo.updatedAt || new Date().toISOString(),
-    html: rawHtml,
+    standaloneHtml,
     cssPatch,
-    dbJs,
-    appJs,
     data: dataPayload
   };
 
