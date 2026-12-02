@@ -320,6 +320,13 @@
               </div>
               <span class="badge-count" id="drawerBookmarksCount">0</span>
             </div>
+            <div class="drawer-nav-item" id="drawerFeedbackBtn" onclick="App.closeDrawer(); App.openFeedbackModal();">
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                <span>Feedback & Report Box</span>
+              </div>
+              <span class="badge-count">Report</span>
+            </div>
           </div>
         </div>
 
@@ -599,6 +606,42 @@
           <span>Close</span>
         </button>
       </div>
+    </div>
+  </div>
+
+  <!-- FEEDBACK & REPORT BOX MODAL (Default English UI) -->
+  <div class="modal-overlay" id="feedbackModal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="feedbackModalTitle">
+    <div class="auth-modal-box feedback-modal-box">
+      <div class="feedback-modal-header">
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <h3 id="feedbackModalTitle" style="font-size: 17px; font-weight: 800; color: var(--accent-primary); margin: 0;">Feedback & Report Box</h3>
+        </div>
+        <button type="button" class="drawer-close-btn" onclick="App.closeFeedbackModal()" aria-label="Close">✕</button>
+      </div>
+
+      <div id="feedbackContextPill" class="feedback-context-pill" style="display: none;"></div>
+
+      <form id="feedbackForm" onsubmit="App.handleFeedbackSubmit(event)">
+        <div style="margin-bottom: 10px;">
+          <label for="feedbackCategory" style="font-size: 12px; font-weight: 700; color: var(--text-secondary); display: block; margin-bottom: 4px;">Category</label>
+          <select id="feedbackCategory" class="drawer-select" style="width: 100%; font-size: 13px;">
+            <option value="Wrong Question / Answer">Wrong Question / Answer</option>
+            <option value="Slide / Content Mistake">Slide / Content Mistake</option>
+            <option value="App Bug / Technical Issue">App Bug / Technical Issue</option>
+            <option value="Feature Suggestion">Feature Suggestion</option>
+          </select>
+        </div>
+
+        <label for="feedbackMessageInput" id="feedbackPromptLabel" class="feedback-prompt-label">Write your complaint, mistake details, or suggestion here...</label>
+        <textarea id="feedbackMessageInput" class="feedback-textarea" rows="5" placeholder="" required></textarea>
+
+        <div id="feedbackStatusMsg" class="feedback-status-msg" style="display: none;"></div>
+
+        <button type="submit" id="feedbackSubmitBtn" class="nav-btn primary feedback-submit-btn">
+          <span>Submit</span>
+        </button>
+      </form>
     </div>
   </div>
 

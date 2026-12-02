@@ -736,6 +736,12 @@ const App = (() => {
     } catch (e) {}
 
     setupStartupFlow(bootReadyPromise);
+    if (typeof window !== "undefined") {
+      window.addEventListener("online", () => {
+        flushPendingFeedback();
+      });
+      setTimeout(() => flushPendingFeedback(), 2000);
+    }
   }
 
   // ========================================================================
@@ -1055,6 +1061,7 @@ const App = (() => {
             <span class="tag-chip topic">${q.topic || q.subjectBn || 'Syllabus'}</span>
           </div>
           <div class="slide-header-actions">
+            ${renderReportBtn("Slide / Content Mistake", `Slide: ${q.title || q.topic || 'Lecture Slide'} (${q.id || ''})`)}
             <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'অধ্যায়টি পিন থেকে সরাও' : 'অধ্যায়টি পিন করো'}" onclick="App.toggleCurrentPin()"></button>
             <button class="slide-action-icon-btn" title="উচ্চস্বরে পড়ো" onclick="App.speakCurrentQuestion()"></button>
           </div>
@@ -1154,6 +1161,7 @@ const App = (() => {
             ${q.topic ? `<span class="tag-chip topic">${q.topic}</span>` : ''}
           </div>
           <div class="slide-header-actions">
+            ${renderReportBtn("Wrong Question / Answer", `Written Q (${q.id || ''}): ${(q.question || '').slice(0, 60)}`)}
             <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'প্রশ্নটি পিন থেকে সরাও' : 'প্রশ্নটি পিন করো'}" onclick="App.toggleCurrentPin()"></button>
             <button class="slide-action-icon-btn ${isBookmarked ? 'bookmarked' : ''}" id="cardBookmarkBtn" title="বুকমার্ক" onclick="App.toggleCurrentBookmark()"></button>
             <button class="slide-action-icon-btn" title="উচ্চস্বরে পড়ো" onclick="App.speakCurrentQuestion()"></button>
@@ -1225,6 +1233,7 @@ const App = (() => {
           ${q.dayTag ? `<span class="tag-chip" style="background: var(--accent-light); color: var(--accent-primary);"> ${q.dayTag}</span>` : ''}
         </div>
         <div class="slide-header-actions">
+          ${renderReportBtn("Wrong Question / Answer", `Question ${q.id || ''}: ${(q.question || '').slice(0, 60)}`)}
           <button class="slide-action-icon-btn ${isPinned ? 'pinned' : ''}" id="cardPinBtn" title="${isPinned ? 'প্রশ্নটি পিন থেকে সরাও' : 'প্রশ্নটি পিন করো'}" onclick="App.toggleCurrentPin()"></button>
           <button class="slide-action-icon-btn ${isBookmarked ? 'bookmarked' : ''}" id="cardBookmarkBtn" title="বুকমার্ক" onclick="App.toggleCurrentBookmark()">
             ${isBookmarked ? '' : ''}
@@ -3100,9 +3109,9 @@ const App = (() => {
         <!-- Active Day Comprehensive Module Card -->
         <div class="active-day-card">
           <div class="day-card-header">
-            <div class="day-meta-row">
+            <div class="day-meta-row" style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
               <span class="tag-chip topic">Day ${currentDay.day}</span>
-              
+              ${renderReportBtn("Slide / Content Mistake", `Routine Day ${currentDay.day}: ${currentDay.title}`)}
             </div>
             <h2 class="day-main-title">${currentDay.title}</h2>
             ${currentDay.subtitle ? `<p class="day-main-subtitle">${currentDay.subtitle}</p>` : ""}
@@ -3907,8 +3916,9 @@ const App = (() => {
 
                   <!-- Active Slide Page Card -->
                   <div class="story-slide-page-card">
-                    <div class="story-slide-page-title">
-                      ${currentPage.title}
+                    <div class="story-slide-page-title" style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+                      <span>${currentPage.title}</span>
+                      ${renderReportBtn("Slide / Content Mistake", `${activeModule.title} - ${currentPage.title}`)}
                     </div>
 
                     ${currentPage.highlights && currentPage.highlights.length > 0 ? `
@@ -4094,9 +4104,12 @@ const App = (() => {
                   <p>${slide.subtitle}</p>
                 </div>
               </div>
-              <button class="card-pin-trigger ${DUBankDB.isPinned('concepts', slide.id) ? 'pinned' : ''}" onclick="App.toggleConceptPin('${slide.id}', '${slide.title}', event)" title="রুলস পিন করো">
-                <span>${DUBankDB.isPinned('concepts', slide.id) ? 'পিন করা' : 'পিন'}</span>
-              </button>
+              <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
+                ${renderReportBtn("Slide / Content Mistake", `Master Concept: ${slide.title} (${slide.id})`)}
+                <button class="card-pin-trigger ${DUBankDB.isPinned('concepts', slide.id) ? 'pinned' : ''}" onclick="App.toggleConceptPin('${slide.id}', '${slide.title}', event)" title="রুলস পিন করো">
+                  <span>${DUBankDB.isPinned('concepts', slide.id) ? 'পিন করা' : 'পিন'}</span>
+                </button>
+              </div>
             </div>
 
             <div style="background: var(--bg-tertiary); padding: 12px 16px; border-radius: var(--radius-md); margin-bottom: 14px; font-weight: 600; font-size: 14.5px;">
@@ -4746,10 +4759,11 @@ const App = (() => {
             ` : ''}
           </div>
 
-          <div class="review-pin-action">
+          <div class="review-pin-action" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
             <button class="review-pin-btn ${isPinned ? 'pinned' : ''}" onclick="App.toggleReviewPin('${q.id}', this)">
               <span>${isPinned ? '📌 পিন করা আছে' : '📌 প্রশ্নটি পিন করো'}</span>
             </button>
+            ${renderReportBtn("Wrong Question / Answer", `Model Test Q (${q.id || ''}): ${(q.question || '').slice(0, 60)}`)}
           </div>
         </div>
       `;
@@ -5159,6 +5173,242 @@ const App = (() => {
     return String(num).replace(/\d/g, d => digits[d]);
   }
 
+  // ==========================================================================
+  // FEEDBACK & REPORT BOX CONTROLLER (Offline Queue + Cloud Worker Sync)
+  // ==========================================================================
+  const FEEDBACK_QUEUE_KEY = 'du_pending_feedback_queue';
+  let activeFeedbackContextRef = '';
+
+  function escapeHtmlAttr(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+
+  function renderReportBtn(category, contextRef) {
+    return `<button type="button" class="card-report-btn" title="Report" data-report-category="${escapeHtmlAttr(category || 'Slide / Content Mistake')}" data-report-ref="${escapeHtmlAttr(contextRef || '')}" onclick="event.stopPropagation(); App.openFeedbackFromBtn(this)">Report</button>`;
+  }
+
+  function getFeedbackApiBase() {
+    try {
+      if (typeof localStorage !== 'undefined') {
+        const override = localStorage.getItem('du_ota_base_url');
+        if (override !== null && override !== '') return override.replace(/\/+$/, '');
+      }
+    } catch (e) {}
+    if (typeof window !== 'undefined' && window.location) {
+      const proto = window.location.protocol || '';
+      if (proto === 'http:' || proto === 'https:') {
+        return '';
+      }
+    }
+    return (state.ota.defaultBaseUrl || 'https://du-admission-master.mahmudulhasan18484.workers.dev').replace(/\/+$/, '');
+  }
+
+  function openFeedbackFromBtn(btn) {
+    if (!btn) return openFeedbackModal();
+    openFeedbackModal({
+      category: btn.dataset.reportCategory || 'Slide / Content Mistake',
+      contextRef: btn.dataset.reportRef || ''
+    });
+  }
+
+  function openFeedbackModal(opts = {}) {
+    const modal = document.getElementById('feedbackModal');
+    if (!modal) return;
+
+    const categoryEl = document.getElementById('feedbackCategory');
+    const contextPill = document.getElementById('feedbackContextPill');
+    const msgInput = document.getElementById('feedbackMessageInput');
+    const statusEl = document.getElementById('feedbackStatusMsg');
+    const submitBtn = document.getElementById('feedbackSubmitBtn');
+
+    activeFeedbackContextRef = String(opts.contextRef || '').trim();
+    if (categoryEl && opts.category) {
+      const hasOption = Array.from(categoryEl.options).some(o => o.value === opts.category);
+      if (hasOption) categoryEl.value = opts.category;
+    } else if (categoryEl && !activeFeedbackContextRef) {
+      categoryEl.value = 'Feature Suggestion';
+    }
+
+    if (contextPill) {
+      if (activeFeedbackContextRef) {
+        contextPill.textContent = `Reporting: ${activeFeedbackContextRef}`;
+        contextPill.style.display = 'block';
+      } else {
+        contextPill.textContent = '';
+        contextPill.style.display = 'none';
+      }
+    }
+
+    if (msgInput) msgInput.value = '';
+    if (statusEl) {
+      statusEl.style.display = 'none';
+      statusEl.className = 'feedback-status-msg';
+      statusEl.textContent = '';
+    }
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = '<span>Submit</span>';
+    }
+
+    modal.style.display = 'flex';
+    modal.classList.add('open');
+    setTimeout(() => {
+      if (msgInput) msgInput.focus();
+    }, 60);
+  }
+
+  function closeFeedbackModal() {
+    const modal = document.getElementById('feedbackModal');
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.style.display = 'none';
+  }
+
+  function getCurrentUserIdentityForFeedback() {
+    const u = state.auth.user || (typeof DUBankDB !== 'undefined' && DUBankDB.getLocalUser ? DUBankDB.getLocalUser() : null);
+    let fallbackUser = null;
+    if (!u && typeof localStorage !== 'undefined') {
+      try {
+        const raw = localStorage.getItem('du_auth_user');
+        if (raw) fallbackUser = JSON.parse(raw);
+      } catch (e) {}
+    }
+    const resolved = u || fallbackUser || {};
+    return {
+      userName: resolved.displayName || resolved.username || 'Guest Student',
+      userPhone: resolved.phone || resolved.email || 'N/A'
+    };
+  }
+
+  function queueFeedbackOffline(payload) {
+    if (typeof localStorage === 'undefined') return;
+    try {
+      const raw = localStorage.getItem(FEEDBACK_QUEUE_KEY);
+      const list = raw ? JSON.parse(raw) : [];
+      if (Array.isArray(list)) {
+        list.push(payload);
+        localStorage.setItem(FEEDBACK_QUEUE_KEY, JSON.stringify(list.slice(-30)));
+      }
+    } catch (e) {}
+  }
+
+  async function sendFeedbackPayload(payload) {
+    const base = getFeedbackApiBase();
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const tid = controller ? setTimeout(() => controller.abort(), 6000) : null;
+    try {
+      const res = await fetch(`${base}/api/feedback`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+        signal: controller ? controller.signal : undefined
+      });
+      if (tid) clearTimeout(tid);
+      const data = await res.json().catch(() => null);
+      return Boolean(res.ok && data && data.success);
+    } catch (e) {
+      if (tid) clearTimeout(tid);
+      return false;
+    }
+  }
+
+  async function flushPendingFeedback() {
+    if (typeof localStorage === 'undefined') return 0;
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return 0;
+    let list = [];
+    try {
+      const raw = localStorage.getItem(FEEDBACK_QUEUE_KEY);
+      list = raw ? JSON.parse(raw) : [];
+    } catch (e) {
+      list = [];
+    }
+    if (!Array.isArray(list) || list.length === 0) return 0;
+
+    const remaining = [];
+    let sentCount = 0;
+    for (const item of list) {
+      const ok = await sendFeedbackPayload(item);
+      if (ok) sentCount++;
+      else remaining.push(item);
+    }
+    try {
+      if (remaining.length > 0) {
+        localStorage.setItem(FEEDBACK_QUEUE_KEY, JSON.stringify(remaining));
+      } else {
+        localStorage.removeItem(FEEDBACK_QUEUE_KEY);
+      }
+    } catch (e) {}
+    return sentCount;
+  }
+
+  async function handleFeedbackSubmit(e) {
+    if (e) e.preventDefault();
+    const categoryEl = document.getElementById('feedbackCategory');
+    const msgInput = document.getElementById('feedbackMessageInput');
+    const statusEl = document.getElementById('feedbackStatusMsg');
+    const submitBtn = document.getElementById('feedbackSubmitBtn');
+
+    const message = msgInput ? msgInput.value.trim() : '';
+    if (!message) {
+      if (statusEl) {
+        statusEl.className = 'feedback-status-msg error';
+        statusEl.textContent = 'Please write your complaint, mistake details, or suggestion first.';
+        statusEl.style.display = 'block';
+      }
+      return;
+    }
+
+    const identity = getCurrentUserIdentityForFeedback();
+    const payload = {
+      userName: identity.userName,
+      userPhone: identity.userPhone,
+      category: categoryEl ? categoryEl.value : 'General Feedback',
+      contextRef: activeFeedbackContextRef || 'Drawer Menu',
+      message,
+      appVersion: state.ota.currentVersion || state.ota.bundledVersion || '3.0.4'
+    };
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Submitting...</span>';
+    }
+
+    const isOffline = typeof navigator !== 'undefined' && navigator.onLine === false;
+    let ok = false;
+    if (!isOffline) {
+      ok = await sendFeedbackPayload(payload);
+    }
+
+    if (ok) {
+      if (statusEl) {
+        statusEl.className = 'feedback-status-msg success';
+        statusEl.textContent = 'Thank you! Your feedback has been submitted.';
+        statusEl.style.display = 'block';
+      }
+      showToast('Feedback submitted successfully!', '');
+      setTimeout(() => closeFeedbackModal(), 900);
+    } else {
+      queueFeedbackOffline(payload);
+      if (statusEl) {
+        statusEl.className = 'feedback-status-msg success';
+        statusEl.textContent = 'Saved offline. It will be sent automatically when you are online.';
+        statusEl.style.display = 'block';
+      }
+      showToast('Saved offline — will auto-send when online.', '');
+      setTimeout(() => closeFeedbackModal(), 1100);
+    }
+
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = '<span>Submit</span>';
+    }
+  }
+
   // Public Interface
   return {
     init,
@@ -5276,6 +5526,11 @@ const App = (() => {
     checkServerConnection,
     loadQuestions,
     setBankFilter,
+    openFeedbackModal,
+    openFeedbackFromBtn,
+    closeFeedbackModal,
+    handleFeedbackSubmit,
+    flushPendingFeedback,
     getState: () => state
   };
 })();

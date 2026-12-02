@@ -63,7 +63,7 @@ function buildDist() {
   }
   fs.mkdirSync(distDir, { recursive: true });
 
-  const staticFiles = ['index.html', 'manifest.json', 'sw.js', 'version.json'];
+  const staticFiles = ['index.html', 'admin_portal.html', 'manifest.json', 'sw.js', 'version.json'];
   for (const file of staticFiles) {
     const src = path.join(rootDir, file);
     if (fs.existsSync(src)) {
@@ -114,7 +114,60 @@ function buildDist() {
   fs.writeFileSync(bundlePath, JSON.stringify(otaBundle), 'utf8');
 
   const bundleKb = (fs.statSync(bundlePath).size / 1024).toFixed(1);
-  console.log(`✅ Built dist/ for Cloudflare Workers Static Assets (v${versionInfo.version}, ota_bundle.json: ${bundleKb} KB)`);
+
+  // Also populate .cloudflare/output/v1 for Worker + Static Assets + KV deployment via `cf deploy --prebuilt`
+  const cfOutV1 = path.join(rootDir, '.cloudflare', 'output', 'v1');
+  const cfWorkerDir = path.join(cfOutV1, 'workers', 'default');
+  const cfAssetsDir = path.join(cfWorkerDir, 'assets');
+  const cfBundleDir = path.join(cfWorkerDir, 'bundle');
+
+  if (fs.existsSync(cfOutV1)) {
+    fs.rmSync(cfOutV1, { recursive: true, force: true });
+  }
+  fs.mkdirSync(cfAssetsDir, { recursive: true });
+  fs.mkdirSync(cfBundleDir, { recursive: true });
+
+  copyRecursive(distDir, cfAssetsDir);
+
+  const workerSrc = path.join(rootDir, 'worker.js');
+  if (fs.existsSync(workerSrc)) {
+    fs.copyFileSync(workerSrc, path.join(cfBundleDir, 'worker.js'));
+  }
+
+  fs.writeFileSync(
+    path.join(cfOutV1, 'config.json'),
+    JSON.stringify({
+      producer: { name: 'du-admission-master-build', version: versionInfo.version },
+      buildContext: { isPreview: false }
+    })
+  );
+
+  const workerConfig = {
+    name: 'du-admission-master',
+    compatibilityDate: '2026-12-02',
+    assets: {
+      runWorkerFirst: ['/api/*']
+    },
+    observability: {
+      enabled: true,
+      traces: { enabled: true }
+    },
+    env: {
+      ASSETS: { type: 'assets' },
+      FEEDBACK_KV: { type: 'kv', id: 'edda8b051c0e442597ef057c9006593c' },
+      ADMIN_SECRET_KEY: { type: 'text', value: 'du_admin_2026_master_key' }
+    },
+    manifest: {
+      type: 'complete',
+      mainModule: 'worker.js',
+      modules: {
+        'worker.js': { type: 'esm' }
+      }
+    }
+  };
+  fs.writeFileSync(path.join(cfWorkerDir, 'worker.config.json'), JSON.stringify(workerConfig, null, 2));
+
+  console.log(`✅ Built dist/ and .cloudflare/output/v1/ (v${versionInfo.version}, ota_bundle.json: ${bundleKb} KB)`);
 }
 
 if (require.main === module) {

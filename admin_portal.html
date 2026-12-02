@@ -526,6 +526,120 @@
       from { transform: translateY(20px); opacity: 0; }
       to { transform: translateY(0); opacity: 1; }
     }
+
+    /* Admin Section Tabs */
+    .admin-tabs-bar {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 12px;
+    }
+
+    .admin-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      font-size: 13.5px;
+      font-weight: 700;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .admin-tab-btn.active {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: #fff;
+    }
+
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.22);
+      color: inherit;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .admin-tab-btn:not(.active) .tab-badge {
+      background: var(--accent-light);
+      color: var(--accent-primary);
+    }
+
+    /* Feedback Cards */
+    .feedback-list-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .feedback-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--accent-primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .feedback-card.resolved {
+      border-left-color: var(--success);
+      opacity: 0.85;
+    }
+
+    .feedback-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .feedback-status-pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .feedback-status-pill.open {
+      background: var(--danger-light);
+      color: var(--danger);
+    }
+
+    .feedback-status-pill.resolved {
+      background: var(--success-light);
+      color: var(--success);
+    }
+
+    .feedback-msg-body {
+      background: var(--bg-tertiary);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-primary);
+      margin: 10px 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .telegram-settings-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 22px 24px;
+      max-width: 640px;
+      box-shadow: var(--card-shadow);
+    }
   </style>
 </head>
 <body>
@@ -550,6 +664,21 @@
 
   <!-- Main Container -->
   <main class="portal-container" id="adminMainContent" style="display: none;">
+    <!-- Section Tabs -->
+    <nav class="admin-tabs-bar">
+      <button type="button" class="admin-tab-btn active" id="tabBtnStudents" onclick="switchAdminTab('students')">
+        <span>Students & Analytics</span>
+      </button>
+      <button type="button" class="admin-tab-btn" id="tabBtnFeedback" onclick="switchAdminTab('feedback')">
+        <span>Feedback & Complaints</span>
+        <span class="tab-badge" id="feedbackOpenBadge">0</span>
+      </button>
+      <button type="button" class="admin-tab-btn" id="tabBtnTelegram" onclick="switchAdminTab('telegram')">
+        <span>Telegram Alerts Settings</span>
+      </button>
+    </nav>
+
+    <div id="adminStudentsTab">
     <!-- Live Analytics Cards -->
     <section class="stats-grid" id="statsGrid">
       <div class="stat-card">
@@ -626,6 +755,59 @@
       <!-- Mobile Cards View -->
       <div class="mobile-cards-view" id="adminCardsMobile">
         <!-- Dynamically populated -->
+      </div>
+    </section>
+    </div>
+
+    <!-- Feedback & Complaints Tab -->
+    <section id="adminFeedbackTab" style="display: none;">
+      <div class="toolbar-bar">
+        <div style="font-size: 16px; font-weight: 800; color: var(--accent-primary);">
+          Feedback & Complaints (<span id="feedbackTotalCount">0</span>)
+        </div>
+        <div class="filter-group">
+          <select class="select-dropdown" id="feedbackStatusFilter" onchange="renderFeedbackList()">
+            <option value="all">All Status</option>
+            <option value="open">Open Only</option>
+            <option value="resolved">Resolved Only</option>
+          </select>
+          <button class="btn primary" onclick="loadFeedbackItems()">Refresh Feedback</button>
+        </div>
+      </div>
+
+      <div id="adminFeedbackList" class="feedback-list-grid">
+        <div style="text-align: center; padding: 30px; color: var(--text-muted);">Loading feedback...</div>
+      </div>
+    </section>
+
+    <!-- Telegram Alerts Settings Tab -->
+    <section id="adminTelegramTab" style="display: none;">
+      <div class="telegram-settings-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+          <h2 style="font-size: 18px; font-weight: 800; color: var(--accent-primary);">Telegram Alerts Settings</h2>
+          <span id="tgConfigStatusBadge" class="feedback-status-pill open">Not Configured</span>
+        </div>
+        <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.55; margin-bottom: 16px;">
+          Receive instant Telegram notifications whenever a student submits a complaint, mistake report, or suggestion.
+          Create a bot via <b>@BotFather</b>, paste the Bot Token and your numeric Chat ID below, then save &amp; test.
+        </p>
+
+        <div class="form-group">
+          <label class="form-label" for="tgBotToken">Telegram Bot Token:</label>
+          <input type="text" id="tgBotToken" class="form-input" placeholder="e.g. 123456789:ABCdefGHIjklMNOpqrsTUVwxyz">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="tgChatId">Telegram Chat ID:</label>
+          <input type="text" id="tgChatId" class="form-input" placeholder="e.g. 987654321 or -1001234567890">
+        </div>
+
+        <div id="tgSettingsStatusMsg" style="font-size: 12.5px; font-weight: 700; margin-bottom: 12px; display: none;"></div>
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn primary" onclick="saveTelegramConfig(false)">Save Settings</button>
+          <button type="button" class="btn" onclick="saveTelegramConfig(true)">Test Telegram Alert</button>
+        </div>
       </div>
     </section>
   </main>
@@ -962,7 +1144,226 @@
 
       renderKPIs(stats);
       filterAdminUsers();
+      await loadFeedbackItems();
+      await loadTelegramConfig();
       showToast("ডাটাবেজ সফলভাবে আপডেট হয়েছে!", "");
+    }
+
+    function getAdminKey() {
+      try {
+        const stored = localStorage.getItem('du_admin_credentials');
+        if (stored) {
+          const creds = JSON.parse(stored);
+          if (creds && creds.masterKey) return creds.masterKey;
+        }
+      } catch (e) {}
+      return 'du_admin_2026_master_key';
+    }
+
+    let feedbackItems = [];
+
+    function switchAdminTab(tab) {
+      const tabs = {
+        students: { panel: 'adminStudentsTab', btn: 'tabBtnStudents' },
+        feedback: { panel: 'adminFeedbackTab', btn: 'tabBtnFeedback' },
+        telegram: { panel: 'adminTelegramTab', btn: 'tabBtnTelegram' }
+      };
+      for (const [key, cfg] of Object.entries(tabs)) {
+        const p = document.getElementById(cfg.panel);
+        const b = document.getElementById(cfg.btn);
+        if (p) p.style.display = key === tab ? 'block' : 'none';
+        if (b) b.classList.toggle('active', key === tab);
+      }
+      if (tab === 'feedback') loadFeedbackItems();
+      if (tab === 'telegram') loadTelegramConfig();
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadFeedbackItems() {
+      try {
+        const res = await fetch(`${API_BASE}/api/admin/feedback`, {
+          headers: {
+            'x-admin-key': getAdminKey(),
+            'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+          }
+        }).then(r => r.json()).catch(() => null);
+
+        if (res && res.success && Array.isArray(res.items)) {
+          feedbackItems = res.items;
+        }
+      } catch (e) {}
+      renderFeedbackList();
+    }
+
+    function renderFeedbackList() {
+      const container = document.getElementById('adminFeedbackList');
+      const openBadge = document.getElementById('feedbackOpenBadge');
+      const totalCountEl = document.getElementById('feedbackTotalCount');
+      const filterEl = document.getElementById('feedbackStatusFilter');
+      if (!container) return;
+
+      const openCount = feedbackItems.filter(f => f.status !== 'resolved').length;
+      if (openBadge) openBadge.textContent = String(openCount);
+      if (totalCountEl) totalCountEl.textContent = String(feedbackItems.length);
+
+      const filterVal = filterEl ? filterEl.value : 'all';
+      let list = feedbackItems;
+      if (filterVal === 'open') list = feedbackItems.filter(f => f.status !== 'resolved');
+      if (filterVal === 'resolved') list = feedbackItems.filter(f => f.status === 'resolved');
+
+      if (list.length === 0) {
+        container.innerHTML = `<div style="text-align: center; padding: 36px; background: var(--bg-secondary); border: 1px dashed var(--border-color); border-radius: 12px; color: var(--text-muted);">No feedback or complaints found.</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map(item => {
+        const isResolved = item.status === 'resolved';
+        const dateStr = item.createdAt ? new Date(item.createdAt).toLocaleString() : 'N/A';
+        return `
+          <div class="feedback-card ${isResolved ? 'resolved' : ''}">
+            <div class="feedback-card-top">
+              <div>
+                <div style="font-weight: 800; font-size: 14.5px; color: var(--text-primary);">
+                  ${escapeHtml(item.userName || 'Guest Student')}
+                  <span style="font-weight: 600; font-size: 12.5px; color: var(--text-muted);">(${escapeHtml(item.userPhone || 'N/A')})</span>
+                </div>
+                <div style="font-size: 12px; color: var(--text-secondary); margin-top: 3px;">
+                  <b>Category:</b> ${escapeHtml(item.category || 'General')} • <b>Ref:</b> ${escapeHtml(item.contextRef || 'Drawer Menu')} • <span>${escapeHtml(dateStr)}</span>
+                </div>
+              </div>
+              <span class="feedback-status-pill ${isResolved ? 'resolved' : 'open'}">${isResolved ? 'Resolved' : 'Open'}</span>
+            </div>
+            <div class="feedback-msg-body">${escapeHtml(item.message)}</div>
+            <div style="display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap;">
+              ${isResolved
+                ? `<button type="button" class="btn" onclick="updateFeedbackStatus('${escapeHtml(item.id)}', 'open')">Reopen</button>`
+                : `<button type="button" class="btn primary" onclick="updateFeedbackStatus('${escapeHtml(item.id)}', 'resolved')">Mark Resolved</button>`
+              }
+              <button type="button" class="btn danger" onclick="updateFeedbackStatus('${escapeHtml(item.id)}', 'delete')">Delete</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function updateFeedbackStatus(id, mode) {
+      if (mode === 'delete' && !confirm('Delete this feedback item permanently?')) return;
+      const body = mode === 'delete' ? { id, action: 'delete' } : { id, status: mode };
+      try {
+        const res = await fetch(`${API_BASE}/api/admin/feedback`, {
+          method: 'PATCH',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-admin-key': getAdminKey(),
+            'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+          },
+          body: JSON.stringify(body)
+        }).then(r => r.json()).catch(() => null);
+
+        if (res && res.success) {
+          if (mode === 'delete') {
+            feedbackItems = feedbackItems.filter(f => f.id !== id);
+            showToast('Feedback deleted.', '');
+          } else {
+            const idx = feedbackItems.findIndex(f => f.id === id);
+            if (idx !== -1) feedbackItems[idx] = res.item;
+            showToast(`Marked as ${mode}.`, '');
+          }
+          renderFeedbackList();
+        } else {
+          showToast((res && res.message) || 'Failed to update feedback.', '');
+        }
+      } catch (e) {
+        showToast('Network error updating feedback.', '');
+      }
+    }
+
+    async function loadTelegramConfig() {
+      const badge = document.getElementById('tgConfigStatusBadge');
+      const tokenEl = document.getElementById('tgBotToken');
+      const chatEl = document.getElementById('tgChatId');
+      try {
+        const res = await fetch(`${API_BASE}/api/admin/telegram-config`, {
+          headers: {
+            'x-admin-key': getAdminKey(),
+            'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+          }
+        }).then(r => r.json()).catch(() => null);
+
+        if (res && res.success) {
+          if (tokenEl && res.botToken) tokenEl.value = res.botToken;
+          if (chatEl && res.chatId) chatEl.value = res.chatId;
+          if (badge) {
+            badge.textContent = res.configured ? 'Configured' : 'Not Configured';
+            badge.className = `feedback-status-pill ${res.configured ? 'resolved' : 'open'}`;
+          }
+        }
+      } catch (e) {}
+    }
+
+    async function saveTelegramConfig(isTest) {
+      const botToken = (document.getElementById('tgBotToken').value || '').trim();
+      const chatId = (document.getElementById('tgChatId').value || '').trim();
+      const statusEl = document.getElementById('tgSettingsStatusMsg');
+      const badge = document.getElementById('tgConfigStatusBadge');
+
+      if (!botToken || !chatId) {
+        if (statusEl) {
+          statusEl.style.display = 'block';
+          statusEl.style.color = 'var(--danger)';
+          statusEl.textContent = 'Please enter both Bot Token and Chat ID.';
+        }
+        return;
+      }
+
+      if (statusEl) {
+        statusEl.style.display = 'block';
+        statusEl.style.color = 'var(--text-secondary)';
+        statusEl.textContent = isTest ? 'Saving & sending test Telegram alert...' : 'Saving settings...';
+      }
+
+      try {
+        const res = await fetch(`${API_BASE}/api/admin/telegram-config`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-admin-key': getAdminKey(),
+            'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+          },
+          body: JSON.stringify({ botToken, chatId, test: Boolean(isTest) })
+        }).then(r => r.json()).catch(() => null);
+
+        if (res && res.success) {
+          if (badge) {
+            badge.textContent = 'Configured';
+            badge.className = 'feedback-status-pill resolved';
+          }
+          if (statusEl) {
+            statusEl.style.color = 'var(--success)';
+            statusEl.textContent = isTest
+              ? 'Settings saved & test Telegram alert sent successfully!'
+              : 'Telegram settings saved successfully!';
+          }
+          showToast(isTest ? 'Test Telegram alert sent!' : 'Telegram settings saved!', '');
+        } else {
+          if (statusEl) {
+            statusEl.style.color = 'var(--danger)';
+            statusEl.textContent = (res && res.message) || 'Failed to save/test Telegram settings.';
+          }
+        }
+      } catch (e) {
+        if (statusEl) {
+          statusEl.style.color = 'var(--danger)';
+          statusEl.textContent = 'Network error communicating with server.';
+        }
+      }
     }
 
     function renderKPIs(stats) {

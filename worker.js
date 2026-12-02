@@ -1,0 +1,262 @@
+// ==========================================================================
+// DU Admission Master — Cloudflare Worker (Static Assets + KV Feedback + Telegram)
+// ==========================================================================
+
+const DEFAULT_ADMIN_KEY = 'du_admin_2026_master_key';
+
+function getCorsHeaders() {
+  return {
+    'Access-Control-Allow-Origin': '*',
+    'Access-Control-Allow-Methods': 'GET, POST, PATCH, DELETE, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type, Authorization, x-admin-key, X-Admin-Key, Cache-Control',
+    'Access-Control-Max-Age': '86400'
+  };
+}
+
+function jsonResponse(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store',
+      ...getCorsHeaders()
+    }
+  });
+}
+
+function isAuthorizedAdmin(request, env) {
+  const headerKey = (request.headers.get('x-admin-key') || '').trim();
+  const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
+  return Boolean(headerKey && headerKey === expectedKey);
+}
+
+function escapeTelegramHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+async function sendTelegramAlert(botToken, chatId, item) {
+  if (!botToken || !chatId) {
+    return { ok: false, skipped: true, description: 'Telegram not configured' };
+  }
+  const text = [
+    '<b>DU Admission Master — New Feedback / Report</b>',
+    '',
+    `<b>Category:</b> ${escapeTelegramHtml(item.category || 'General Feedback')}`,
+    `<b>Context:</b> ${escapeTelegramHtml(item.contextRef || 'Drawer Menu')}`,
+    `<b>User:</b> ${escapeTelegramHtml(item.userName || 'Anonymous')} (${escapeTelegramHtml(item.userPhone || 'N/A')})`,
+    `<b>Message:</b>`,
+    escapeTelegramHtml(item.message || ''),
+    '',
+    `<i>ID: ${escapeTelegramHtml(item.id)} • ${escapeTelegramHtml(item.createdAt)}</i>`
+  ].join('\n');
+
+  const url = `https://api.telegram.org/bot${encodeURIComponent(botToken)}/sendMessage`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      chat_id: chatId,
+      text,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true
+    })
+  });
+  const data = await res.json().catch(() => ({ ok: false, description: `HTTP ${res.status}` }));
+  return data;
+}
+
+async function listAllFeedback(kv) {
+  if (!kv) return [];
+  const items = [];
+  let cursor = undefined;
+  do {
+    const page = await kv.list({ prefix: 'fb:', cursor, limit: 1000 });
+    const values = await Promise.all(
+      page.keys.map(k => kv.get(k.name, 'json').catch(() => null))
+    );
+    for (const val of values) {
+      if (val && val.id) items.push(val);
+    }
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+
+  items.sort((a, b) => new Date(b.createdAt || 0).getTime() - new Date(a.createdAt || 0).getTime());
+  return items;
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const pathname = url.pathname;
+
+    // Handle CORS preflight for API routes
+    if (request.method === 'OPTIONS' && pathname.startsWith('/api/')) {
+      return new Response(null, { status: 204, headers: getCorsHeaders() });
+    }
+
+    // 1. Public: Submit Feedback / Report
+    if (pathname === '/api/feedback' && request.method === 'POST') {
+      try {
+        const body = await request.json().catch(() => null);
+        if (!body || typeof body !== 'object') {
+          return jsonResponse({ success: false, message: 'Invalid JSON payload' }, 400);
+        }
+        const message = String(body.message || '').trim().slice(0, 2000);
+        if (!message) {
+          return jsonResponse({ success: false, message: 'Please write your complaint, mistake details, or suggestion.' }, 400);
+        }
+
+        const item = {
+          id: `fb_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+          createdAt: new Date().toISOString(),
+          userName: String(body.userName || 'Guest Student').trim().slice(0, 100),
+          userPhone: String(body.userPhone || 'N/A').trim().slice(0, 30),
+          category: String(body.category || 'General Feedback').trim().slice(0, 80),
+          contextRef: String(body.contextRef || 'Drawer Menu').trim().slice(0, 200),
+          message,
+          appVersion: String(body.appVersion || '').trim().slice(0, 30),
+          status: 'open'
+        };
+
+        if (env.FEEDBACK_KV) {
+          await env.FEEDBACK_KV.put(`fb:${item.id}`, JSON.stringify(item));
+        }
+
+        let telegramSent = false;
+        try {
+          const tgCfg = env.FEEDBACK_KV
+            ? await env.FEEDBACK_KV.get('telegram_config', 'json')
+            : null;
+          if (tgCfg && tgCfg.botToken && tgCfg.chatId) {
+            const tgRes = await sendTelegramAlert(tgCfg.botToken, tgCfg.chatId, item);
+            telegramSent = Boolean(tgRes && tgRes.ok);
+          }
+        } catch (tgErr) {
+          console.error('Telegram send error:', tgErr);
+        }
+
+        return jsonResponse({ success: true, feedback: item, telegramSent }, 201);
+      } catch (err) {
+        return jsonResponse({ success: false, message: err.message || 'Server error' }, 500);
+      }
+    }
+
+    // 2. Admin: Get All Feedback
+    if (pathname === '/api/admin/feedback' && request.method === 'GET') {
+      if (!isAuthorizedAdmin(request, env)) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const items = await listAllFeedback(env.FEEDBACK_KV);
+      return jsonResponse({ success: true, items });
+    }
+
+    // 3. Admin: Update (resolve/reopen) or Delete Feedback
+    if (pathname === '/api/admin/feedback' && request.method === 'PATCH') {
+      if (!isAuthorizedAdmin(request, env)) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      if (!body || !body.id) {
+        return jsonResponse({ success: false, message: 'Feedback ID is required' }, 400);
+      }
+      const key = `fb:${body.id}`;
+      if (body.action === 'delete') {
+        if (env.FEEDBACK_KV) await env.FEEDBACK_KV.delete(key);
+        return jsonResponse({ success: true, deleted: true, id: body.id });
+      }
+      const existing = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get(key, 'json') : null;
+      if (!existing) {
+        return jsonResponse({ success: false, message: 'Feedback item not found' }, 404);
+      }
+      existing.status = body.status === 'resolved' ? 'resolved' : 'open';
+      existing.updatedAt = new Date().toISOString();
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put(key, JSON.stringify(existing));
+      }
+      return jsonResponse({ success: true, item: existing });
+    }
+
+    // 4. Admin: Get Telegram Config
+    if (pathname === '/api/admin/telegram-config' && request.method === 'GET') {
+      if (!isAuthorizedAdmin(request, env)) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const cfg = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('telegram_config', 'json') : null;
+      return jsonResponse({
+        success: true,
+        configured: Boolean(cfg && cfg.botToken && cfg.chatId),
+        botToken: (cfg && cfg.botToken) || '',
+        chatId: (cfg && cfg.chatId) || '',
+        updatedAt: (cfg && cfg.updatedAt) || null
+      });
+    }
+
+    // 5. Admin: Save / Test Telegram Config
+    if (pathname === '/api/admin/telegram-config' && request.method === 'POST') {
+      if (!isAuthorizedAdmin(request, env)) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      if (!body) {
+        return jsonResponse({ success: false, message: 'Invalid JSON' }, 400);
+      }
+
+      let botToken = String(body.botToken || '').trim();
+      let chatId = String(body.chatId || '').trim();
+
+      if ((!botToken || !chatId) && env.FEEDBACK_KV) {
+        const existing = await env.FEEDBACK_KV.get('telegram_config', 'json');
+        if (existing) {
+          if (!botToken) botToken = existing.botToken || '';
+          if (!chatId) chatId = existing.chatId || '';
+        }
+      }
+
+      if (body.botToken && body.chatId && env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('telegram_config', JSON.stringify({
+          botToken,
+          chatId,
+          updatedAt: new Date().toISOString()
+        }));
+      }
+
+      let testResult = null;
+      if (body.test) {
+        if (!botToken || !chatId) {
+          return jsonResponse({ success: false, message: 'Bot Token and Chat ID are required to test Telegram.' }, 400);
+        }
+        testResult = await sendTelegramAlert(botToken, chatId, {
+          id: 'test_' + Date.now(),
+          createdAt: new Date().toISOString(),
+          userName: 'Admin Portal Test',
+          userPhone: 'System',
+          category: 'Connection Test',
+          contextRef: 'Admin Portal -> Telegram Alerts',
+          message: 'Telegram alert integration is working properly!'
+        });
+        if (!testResult || !testResult.ok) {
+          return jsonResponse({
+            success: false,
+            message: (testResult && testResult.description) || 'Telegram API rejected the request',
+            testResult
+          }, 400);
+        }
+      }
+
+      return jsonResponse({
+        success: true,
+        configured: Boolean(botToken && chatId),
+        testResult
+      });
+    }
+
+    // 6. Serve Static Assets for all non-API requests
+    if (env.ASSETS) {
+      return env.ASSETS.fetch(request);
+    }
+    return new Response('Not Found', { status: 404 });
+  }
+};

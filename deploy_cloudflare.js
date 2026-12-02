@@ -46,7 +46,7 @@ if (!isAuthed && !useTemp && !process.env.CLOUDFLARE_API_TOKEN) {
   process.exit(1);
 }
 
-const deployCmd = useTemp ? 'cf deploy dist --temporary-account' : 'cf deploy dist';
+const deployCmd = useTemp ? 'cf deploy --prebuilt --temporary-account' : 'cf deploy --prebuilt';
 console.log(`🚀 Running: ${deployCmd}`);
 const out = execSync(deployCmd, { cwd: rootDir, encoding: 'utf8', stdio: ['inherit', 'pipe', 'pipe'] });
 console.log(out);
