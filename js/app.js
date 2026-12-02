@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.10",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 310,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.10",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 310,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.11",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 311,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.11",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 311,
       defaultBaseUrl: "https://du-admission-master.mahmudulhasan18484.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -5129,6 +5129,30 @@ const App = (() => {
     renderCurrentQuestion();
   }
 
+  function toggleUnitDropdown(e) {
+    if (e) e.stopPropagation();
+    const menu = document.getElementById('unitDropdownMenu');
+    const btn = document.getElementById('unitDropdownBtn');
+    if (!menu) return;
+    const isOpen = menu.style.display === 'flex';
+    menu.style.display = isOpen ? 'none' : 'flex';
+    if (btn) btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+  }
+
+  function selectUnitOption(unitCode) {
+    const menu = document.getElementById('unitDropdownMenu');
+    const btn = document.getElementById('unitDropdownBtn');
+    if (menu) menu.style.display = 'none';
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+
+    if (unitCode === 'B') {
+      state.currentFilters.unit = 'B';
+      showToast('Unit B selected (Active)', '');
+      return;
+    }
+    showToast(`Unit ${unitCode} is Coming Soon!`, '');
+  }
+
   function resetFilters() {
     state.currentFilters = {
       year: "all",
@@ -5445,6 +5469,8 @@ const App = (() => {
     shareResultScore,
     handleExportBackup,
     handleImportBackup,
+    toggleUnitDropdown,
+    selectUnitOption,
     resetFilters,
     setDeckBookFilter,
     prevModuleDeck,
