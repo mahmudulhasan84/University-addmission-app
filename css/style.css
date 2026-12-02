@@ -217,7 +217,17 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-html, body {
+html {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+}
+
+body {
   width: 100%;
   max-width: 100%;
   min-height: 100%;
@@ -226,6 +236,10 @@ html, body {
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: hidden;
+  overflow-x: clip;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+  touch-action: pan-y;
   position: relative;
   transition: background-color var(--transition-normal), color var(--transition-normal);
 }
@@ -880,6 +894,8 @@ button, input, select, textarea {
   -webkit-backdrop-filter: blur(4px);
   z-index: 200;
   overflow: hidden;
+  overscroll-behavior: contain;
+  overscroll-behavior-y: contain;
 }
 
 .drawer-backdrop.open {
@@ -902,6 +918,8 @@ button, input, select, textarea {
   flex-direction: column;
   animation: slideDrawerIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   overflow: hidden;
+  overscroll-behavior: contain;
+  overscroll-behavior-y: contain;
 }
 
 @keyframes slideDrawerIn {
@@ -915,6 +933,7 @@ button, input, select, textarea {
 
 .drawer-header {
   height: var(--header-height);
+  flex-shrink: 0;
   padding: 0 16px;
   display: flex;
   align-items: center;
@@ -954,7 +973,13 @@ button, input, select, textarea {
 
 .drawer-body {
   flex: 1;
+  min-height: 0;
   overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   padding: 14px;
   display: flex;
   flex-direction: column;
@@ -1273,6 +1298,10 @@ button, input, select, textarea {
   visibility: hidden;
   pointer-events: none;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   box-sizing: border-box;
   transition: opacity var(--transition-normal), visibility var(--transition-normal);
 }
@@ -1294,6 +1323,10 @@ button, input, select, textarea {
   box-shadow: var(--shadow-xl);
   max-height: 90vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
 }
 
 .result-score-ring {
@@ -2084,6 +2117,9 @@ button, input, select, textarea {
   gap: 8px;
   max-height: 260px;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   padding-right: 4px;
 }
 
@@ -2288,6 +2324,9 @@ button, input, select, textarea {
   box-shadow: var(--shadow-xl);
   max-height: 85vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
 }
 
 .phone-guide-step {
@@ -3335,6 +3374,9 @@ button, input, select, textarea {
   max-width: 980px;
   max-height: 90vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -3697,6 +3739,10 @@ button, input, select, textarea {
   padding: 20px;
   transition: opacity 0.3s ease, visibility 0.3s ease;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
 }
 
 .app-login-gate.hidden {
@@ -3916,7 +3962,11 @@ button, input, select, textarea {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  min-height: 0;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   flex: 1;
   padding-right: 4px;
   margin-bottom: 16px;
