@@ -94,10 +94,25 @@ function buildDist() {
   ].join('\n');
   fs.writeFileSync(path.join(distDir, '_headers'), headersContent, 'utf8');
 
-  // Generate ota_bundle.json
+  // Generate ota_bundle.json (includes full HTML + CSS + JS + Data for complete mobile APK OTA)
   const versionInfo = JSON.parse(fs.readFileSync(path.join(rootDir, 'version.json'), 'utf8'));
   const dataPayload = loadDataSandbox();
+  const rawHtml = fs.readFileSync(path.join(rootDir, 'index.html'), 'utf8');
   const cssPatch = fs.readFileSync(path.join(rootDir, 'css', 'style.css'), 'utf8');
+  const dbJs = fs.readFileSync(path.join(rootDir, 'data', 'db.js'), 'utf8');
+  const appJs = fs.readFileSync(path.join(rootDir, 'js', 'app.js'), 'utf8');
+
+  // Inject bundled version metadata into dist/index.html so web/PWA never triggers spurious OTA popups
+  const distIndexPath = path.join(distDir, 'index.html');
+  if (fs.existsSync(distIndexPath)) {
+    const metaScript = `<script>window.__DU_BUNDLED_VERSION__=${JSON.stringify(versionInfo.version)};window.__DU_BUNDLED_BUILD__=${Number(versionInfo.build || 300)};</script>`;
+    let distHtml = rawHtml.replace('</head>', `${metaScript}\n</head>`);
+    distHtml = distHtml.replace(
+      /(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\/div>)/,
+      `$1${versionInfo.version}$2`
+    );
+    fs.writeFileSync(distIndexPath, distHtml, 'utf8');
+  }
 
   const otaBundle = {
     version: versionInfo.version,
@@ -106,8 +121,11 @@ function buildDist() {
     releaseSubtitle: versionInfo.releaseSubtitle,
     releaseNotes: versionInfo.releaseNotes,
     updatedAt: versionInfo.updatedAt || new Date().toISOString(),
-    data: dataPayload,
-    cssPatch
+    html: rawHtml,
+    cssPatch,
+    dbJs,
+    appJs,
+    data: dataPayload
   };
 
   const bundlePath = path.join(distDir, 'ota_bundle.json');

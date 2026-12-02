@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: "3.0.0",
-      bundledBuild: 300,
-      currentVersion: "3.0.0",
-      currentBuild: 300,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.8",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 308,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.8",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 308,
       defaultBaseUrl: "https://du-admission-master.mahmudulhasan18484.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -377,6 +377,12 @@ const App = (() => {
 
   async function restoreSavedOtaBundle() {
     try {
+      if (typeof window !== 'undefined' && window.__DU_OTA_BOOTED__) {
+        state.ota.currentVersion = window.__DU_OTA_BOOTED__;
+        state.ota.currentBuild = Number(window.__DU_OTA_BOOTED_BUILD__ || state.ota.currentBuild);
+        updateDrawerVersionLabel();
+        return true;
+      }
       const saved = await OtaStore.loadBundle();
       if (!saved || !saved.version) {
         updateDrawerVersionLabel();
@@ -384,7 +390,7 @@ const App = (() => {
       }
       const isNewerThanBundled =
         compareVersions(saved.version, state.ota.bundledVersion) > 0 ||
-        (Number(saved.build || 0) > state.ota.bundledBuild);
+        (compareVersions(saved.version, state.ota.bundledVersion) === 0 && Number(saved.build || 0) > state.ota.bundledBuild);
 
       if (isNewerThanBundled) {
         state.ota.currentVersion = saved.version;
@@ -494,7 +500,7 @@ const App = (() => {
 
       const isNewer =
         compareVersions(remote.version, state.ota.currentVersion) > 0 ||
-        (Number(remote.build || 0) > state.ota.currentBuild);
+        (compareVersions(remote.version, state.ota.currentVersion) === 0 && Number(remote.build || 0) > state.ota.currentBuild);
 
       if (!isNewer) {
         state.ota.availableUpdate = null;
@@ -562,7 +568,16 @@ const App = (() => {
       if (!bundle || !bundle.version) bundle.version = info.version;
       if (!bundle.build) bundle.build = info.build || state.ota.currentBuild + 1;
 
-      await OtaStore.saveBundle(bundle);
+      const savedOk = await OtaStore.saveBundle(bundle);
+      if (!savedOk) {
+        throw new Error('Failed to persist OTA bundle');
+      }
+      if (typeof caches !== 'undefined') {
+        try {
+          const keys = await caches.keys();
+          await Promise.all(keys.map(k => caches.delete(k)));
+        } catch (e) {}
+      }
       if (bundle.data) {
         DUBankDB.applyOtaBundle(bundle);
       }
@@ -5501,9 +5516,13 @@ if (typeof module !== "undefined" && module.exports) {
   module.exports = { App };
 }
 
-// Boot Application on DOM Ready
+// Boot Application on DOM Ready (supports both normal load and document.write OTA swap)
 if (typeof document !== "undefined") {
-  document.addEventListener("DOMContentLoaded", () => {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => {
+      App.init();
+    });
+  } else {
     App.init();
-  });
+  }
 }

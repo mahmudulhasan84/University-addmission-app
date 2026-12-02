@@ -26,6 +26,25 @@ if (shouldBump && fs.existsSync(versionPath)) {
   v.updatedAt = new Date().toISOString();
   fs.writeFileSync(versionPath, JSON.stringify(v, null, 2) + '\n', 'utf8');
   console.log(`🔼 Bumped version.json to v${v.version} (build ${v.build})`);
+
+  if (fs.existsSync(appJsPath)) {
+    let appJs = fs.readFileSync(appJsPath, 'utf8');
+    appJs = appJs
+      .replace(/(bundledVersion:[^:]+:\s*)"[^"]*"/, `$1"${v.version}"`)
+      .replace(/(bundledBuild:[^:]+:\s*)\d+/, `$1${v.build}`)
+      .replace(/(currentVersion:[^:]+:\s*)"[^"]*"/, `$1"${v.version}"`)
+      .replace(/(currentBuild:[^:]+:\s*)\d+/, `$1${v.build}`);
+    fs.writeFileSync(appJsPath, appJs, 'utf8');
+  }
+  const indexHtmlPath = path.join(rootDir, 'index.html');
+  if (fs.existsSync(indexHtmlPath)) {
+    let idx = fs.readFileSync(indexHtmlPath, 'utf8');
+    idx = idx.replace(
+      /(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\/div>)/,
+      `$1${v.version}$2`
+    );
+    fs.writeFileSync(indexHtmlPath, idx, 'utf8');
+  }
 }
 
 buildDist();

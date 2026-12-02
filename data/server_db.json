@@ -3433,5 +3433,19 @@
     "username": "admin",
     "passwordHash": "870517dc1afbbd8285cf0e1dec5fd561fc0b06894308048c4f3f8eda835c209a",
     "updatedAt": "2026-11-30T15:38:50.901Z"
-  }
+  },
+  "feedback": [
+    {
+      "id": "fb_1796191616250_dxb1u",
+      "createdAt": "2026-12-02T06:06:56.250Z",
+      "userName": "Test Student",
+      "userPhone": "01711223344",
+      "category": "App Bug / Technical Issue",
+      "contextRef": "Offline Test",
+      "message": "E2E Offline Queued 1796191615711",
+      "appVersion": "3.0.7",
+      "status": "open"
+    }
+  ],
+  "telegramConfig": null
 }

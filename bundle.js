@@ -49,24 +49,195 @@ const s2014 = fs.readFileSync(path.join(srcDir, 'data', 'questions_2008_2014.js'
 const sDb = fs.readFileSync(path.join(srcDir, 'data', 'db.js'), 'utf8');
 const sApp = fs.readFileSync(path.join(srcDir, 'js', 'app.js'), 'utf8');
 
-html = html.replace('<link rel="stylesheet" href="css/style.css">', '<style>\n' + css + '\n</style>');
+const versionInfo = fs.existsSync(path.join(srcDir, 'version.json'))
+  ? JSON.parse(fs.readFileSync(path.join(srcDir, 'version.json'), 'utf8'))
+  : { version: '3.0.7', build: 307 };
+
+const metaScript = `<script>window.__DU_BUNDLED_VERSION__=${JSON.stringify(versionInfo.version)};window.__DU_BUNDLED_BUILD__=${Number(versionInfo.build || 307)};</script>`;
+html = html.replace('</head>', `${metaScript}\n</head>`);
+html = html.replace(
+  /(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\/div>)/,
+  `$1${versionInfo.version}$2`
+);
+
+html = html.replace('<link rel="stylesheet" href="css/style.css">', () => '<style>\n' + css.replace(/url\((['"]?)\.\.\/assets\//g, 'url($1assets/') + '\n</style>');
+
+function escInlineScript(s) {
+  return String(s || '').replace(/<\/script/gi, '<\\/script');
+}
 
 const scriptsBundle = [
   '<script>',
-  sRoutine,
-  sLibrary,
-  sFullTexts,
-  sDrills,
-  sMaster,
-  s2025,
-  s2019,
-  s2014,
-  sDb,
-  sApp,
+  escInlineScript(sRoutine),
+  escInlineScript(sLibrary),
+  escInlineScript(sFullTexts),
+  escInlineScript(sDrills),
+  escInlineScript(sMaster),
+  escInlineScript(s2025),
+  escInlineScript(s2019),
+  escInlineScript(s2014),
+  escInlineScript(sDb),
+  escInlineScript(sApp),
   '</script>'
 ].join('\n');
 
-html = html.replace(/<script src="data\/routine_data\.js"><\/script>[\s\S]*?<script src="js\/app\.js"><\/script>/, scriptsBundle);
+html = html.replace(/<script src="data\/routine_data\.js"><\/script>[\s\S]*?<script src="js\/app\.js"><\/script>/, () => scriptsBundle);
+
+function wrapWithOtaBootLoader(standaloneHtml, verInfo) {
+  const escapedPayload = standaloneHtml.replace(/<\/script>/gi, '__DU_SCRIPT_END__');
+  const verJson = JSON.stringify(verInfo.version || '3.0.7');
+  const buildNum = Number(verInfo.build || 307);
+
+  return `<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>DU Admission Master</title>
+  <style>
+    html,body{margin:0;padding:0;width:100%;height:100%;background:#fdfbf7;display:flex;align-items:center;justify-content:center;font-family:sans-serif;}
+    .boot-ring{width:64px;height:64px;border-radius:50%;border:3px solid rgba(139,0,0,0.18);border-top-color:#8b0000;display:flex;align-items:center;justify-content:center;animation:bootSpin .8s linear infinite;}
+    .boot-badge{width:46px;height:46px;border-radius:50%;background:#8b0000;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;}
+    @keyframes bootSpin{to{transform:rotate(360deg);}}
+  </style>
+</head>
+<body>
+  <div class="boot-ring"><div class="boot-badge">DU</div></div>
+  <script id="__DU_BUNDLED_HTML__" type="text/plain">${escapedPayload}</script>
+  <script>
+  (function() {
+    var BUNDLED_VERSION = ${verJson};
+    var BUNDLED_BUILD = ${buildNum};
+
+    function compareVersions(a, b) {
+      var pa = String(a || "0").replace(/^v/i, "").split(".").map(function(n) { return parseInt(n, 10) || 0; });
+      var pb = String(b || "0").replace(/^v/i, "").split(".").map(function(n) { return parseInt(n, 10) || 0; });
+      var len = Math.max(pa.length, pb.length);
+      for (var i = 0; i < len; i++) {
+        var va = pa[i] || 0, vb = pb[i] || 0;
+        if (va > vb) return 1;
+        if (va < vb) return -1;
+      }
+      return 0;
+    }
+
+    function escScript(s) {
+      return String(s || '').replace(/<\\/script/gi, '<\\\\/script');
+    }
+
+    function bootHtml(targetHtml) {
+      document.open();
+      document.write(targetHtml);
+      document.close();
+    }
+
+    function bootBundled() {
+      var el = document.getElementById('__DU_BUNDLED_HTML__');
+      var raw = el ? el.textContent.split('__DU_SCRIPT_END__').join('</' + 'script>') : '';
+      bootHtml(raw);
+    }
+
+    function assembleOtaHtml(saved) {
+      var docHtml = String(saved.html);
+      var css = String(saved.cssPatch || '').replace(/url\\((['"]?)\\.\\.\\/assets\\//g, 'url($1assets/');
+      if (css) {
+        docHtml = docHtml.replace('<link rel="stylesheet" href="css/style.css">', function() {
+          return '<style>\\n' + css + '\\n</style>';
+        });
+      }
+      var d = saved.data || {};
+      var dataVars = [
+        'window.__DU_OTA_BOOTED__ = ' + JSON.stringify(saved.version) + ';',
+        'window.__DU_OTA_BOOTED_BUILD__ = ' + Number(saved.build || 0) + ';',
+        'window.__DU_BUNDLED_VERSION__ = ' + JSON.stringify(BUNDLED_VERSION) + ';',
+        'window.__DU_BUNDLED_BUILD__ = ' + Number(BUNDLED_BUILD) + ';',
+        'const ROUTINE_DATA = ' + escScript(JSON.stringify(d.ROUTINE_DATA || [])) + ';',
+        'const MEGA_BOOK_LIBRARY = ' + escScript(JSON.stringify(d.MEGA_BOOK_LIBRARY || { books: [], modules: [] })) + ';',
+        'const BANGLA_FULL_TEXTS = ' + escScript(JSON.stringify(d.BANGLA_FULL_TEXTS || {})) + ';',
+        'const CHAPTER_DRILLS = ' + escScript(JSON.stringify(d.CHAPTER_DRILLS || {})) + ';',
+        'const MASTER_CONCEPT_SLIDES = ' + escScript(JSON.stringify(d.MASTER_CONCEPT_SLIDES || [])) + ';',
+        'const QUESTIONS_2020_2025 = ' + escScript(JSON.stringify(d.QUESTIONS_2020_2025 || [])) + ';',
+        'const QUESTIONS_2015_2019 = ' + escScript(JSON.stringify(d.QUESTIONS_2015_2019 || [])) + ';',
+        'const QUESTIONS_2008_2014 = ' + escScript(JSON.stringify(d.QUESTIONS_2008_2014 || [])) + ';'
+      ].join('\\n');
+
+      var scriptsBlock = '<' + 'script>\\n' + dataVars + '\\n' + escScript(saved.dbJs || '') + '\\n' + escScript(saved.appJs || '') + '\\n</' + 'script>';
+      docHtml = docHtml.replace(/<script src="data\\/routine_data\\.js"><\\/script>[\\s\\S]*?<script src="js\\/app\\.js"><\\/script>/, function() {
+        return scriptsBlock;
+      });
+      docHtml = docHtml.replace(/(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\\/div>)/, '$1' + saved.version + '$2');
+      return docHtml;
+    }
+
+    var booted = false;
+    function finishWith(fn) {
+      if (booted) return;
+      booted = true;
+      fn();
+    }
+
+    var safetyTimer = setTimeout(function() {
+      finishWith(bootBundled);
+    }, 1500);
+
+    try {
+      if (typeof indexedDB === 'undefined') {
+        clearTimeout(safetyTimer);
+        finishWith(bootBundled);
+        return;
+      }
+      var req = indexedDB.open('du_ota_db', 1);
+      req.onupgradeneeded = function(e) {
+        var db = e.target.result;
+        if (!db.objectStoreNames.contains('bundles')) {
+          db.createObjectStore('bundles');
+        }
+      };
+      req.onsuccess = function(e) {
+        var db = e.target.result;
+        try {
+          var tx = db.transaction('bundles', 'readonly');
+          var getReq = tx.objectStore('bundles').get('latest');
+          getReq.onsuccess = function() {
+            clearTimeout(safetyTimer);
+            var saved = getReq.result;
+            try { db.close(); } catch (err) {}
+            if (saved && saved.version && saved.html && saved.appJs) {
+              var cmp = compareVersions(saved.version, BUNDLED_VERSION);
+              var isNewer = cmp > 0 || (cmp === 0 && Number(saved.build || 0) > BUNDLED_BUILD);
+              if (isNewer) {
+                finishWith(function() { bootHtml(assembleOtaHtml(saved)); });
+                return;
+              }
+            }
+            finishWith(bootBundled);
+          };
+          getReq.onerror = function() {
+            clearTimeout(safetyTimer);
+            try { db.close(); } catch (err) {}
+            finishWith(bootBundled);
+          };
+        } catch (txErr) {
+          clearTimeout(safetyTimer);
+          try { db.close(); } catch (err) {}
+          finishWith(bootBundled);
+        }
+      };
+      req.onerror = function() {
+        clearTimeout(safetyTimer);
+        finishWith(bootBundled);
+      };
+    } catch (err) {
+      clearTimeout(safetyTimer);
+      finishWith(bootBundled);
+    }
+  })();
+  </script>
+</body>
+</html>`;
+}
+
+html = wrapWithOtaBootLoader(html, versionInfo);
 
 // 1. Write Standalone HTML Bundles (Client App)
 const homeDir = process.env.HOME || process.env.USERPROFILE || '';
@@ -389,11 +560,17 @@ async function generateAndroidApk() {
     console.log("✅ Replaced launcher icons and splash screens with DU Master badge!");
   }
 
-  // Inject standalone HTML assets
+  // Inject standalone HTML assets + offline font/image assets for OTA-updated HTML/CSS
   const standaloneHtml = Buffer.from(html, 'utf8');
   zip.addFile('assets/index.html', standaloneHtml);
   zip.addFile('assets/web/index.html', standaloneHtml);
   zip.addFile('assets/web/offline.html', standaloneHtml);
+  if (fs.existsSync(fontPath)) {
+    zip.addFile('assets/assets/fonts/adorsho-lipi-v1.0.woff2', fs.readFileSync(fontPath));
+  }
+  if (fs.existsSync(creatorPhotoPath)) {
+    zip.addFile('assets/assets/images/hameem_mahmud.jpg', fs.readFileSync(creatorPhotoPath));
+  }
 
   const swvProps = [
     '# DU Admission Master App Configuration',
