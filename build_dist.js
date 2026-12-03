@@ -133,6 +133,11 @@ function buildDist() {
     '<link rel="stylesheet" href="css/style.css">',
     () => '<style>\n' + cssPatch.replace(/url\((['"]?)\.\.\/assets\//g, 'url($1assets/') + '\n</style>'
   );
+  const creatorPhotoPath = path.join(rootDir, 'assets', 'images', 'hameem_mahmud.jpg');
+  if (fs.existsSync(creatorPhotoPath)) {
+    const photoBase64 = fs.readFileSync(creatorPhotoPath).toString('base64');
+    standaloneHtml = standaloneHtml.replace('assets/images/hameem_mahmud.jpg', `data:image/jpeg;base64,${photoBase64}`);
+  }
   const otaScriptsBundle = [
     '<script>',
     toVarTopLevel(sRoutine),
