@@ -76,6 +76,17 @@ function buildDist() {
     copyRecursive(path.join(rootDir, dir), path.join(distDir, dir));
   }
 
+  // Include Android APK in dist/ for direct web download
+  const apkCandidates = [
+    path.join(require('os').homedir(), 'Downloads', 'DU_Admission_Master.apk'),
+    path.join(require('os').homedir(), 'Desktop', 'DU_Admission_Master.apk')
+  ];
+  const apkSrc = apkCandidates.find(p => fs.existsSync(p));
+  if (apkSrc) {
+    fs.copyFileSync(apkSrc, path.join(distDir, 'DU_Admission_Master.apk'));
+    console.log(`📦 Included Android APK in dist/: ${(fs.statSync(apkSrc).size / 1024 / 1024).toFixed(2)} MB`);
+  }
+
   // Generate CORS & Cache-Control _headers for Cloudflare Workers Static Assets
   // Note: Do NOT repeat Access-Control-Allow-Origin in specific path rules or Cloudflare appends "*, *"!
   const headersContent = [
@@ -89,6 +100,10 @@ function buildDist() {
     '',
     '/ota_bundle.json',
     '  Cache-Control: no-store, no-cache, must-revalidate, max-age=0',
+    '',
+    '/DU_Admission_Master.apk',
+    '  Content-Type: application/vnd.android.package-archive',
+    '  Content-Disposition: attachment; filename="DU_Admission_Master.apk"',
     ''
   ].join('\n');
   fs.writeFileSync(path.join(distDir, '_headers'), headersContent, 'utf8');

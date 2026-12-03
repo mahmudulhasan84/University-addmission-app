@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.15",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 315,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.15",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 315,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.16",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 316,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.16",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 316,
       defaultBaseUrl: "https://du-admission-master.mahmudulhasan18484.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -725,6 +725,10 @@ const App = (() => {
     checkServerConnection();
     setupPWA();
     setupServiceWorkerUpdate();
+    const apkBtn = typeof document !== 'undefined' ? document.getElementById('drawerApkDownloadBtn') : null;
+    if (apkBtn && typeof window !== 'undefined' && window.location && window.location.protocol !== 'file:') {
+      apkBtn.style.display = 'flex';
+    }
     const bootReadyPromise = restoreSavedOtaBundle().then((restored) => {
       checkForOtaUpdate(false);
       return restored;

@@ -262,6 +262,15 @@
           <span class="badge-count">Report</span>
         </div>
 
+        <!-- Download Android App (.apk) - Shown automatically on Web, hidden inside APK -->
+        <a href="https://du-admission-master.mahmudulhasan18484.workers.dev/DU_Admission_Master.apk" download="DU_Admission_Master.apk" class="drawer-nav-item" id="drawerApkDownloadBtn" style="display: none; text-decoration: none; margin-bottom: 4px;" onclick="App.closeDrawer();">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            <span>Download Android App</span>
+          </div>
+          <span class="badge-count" style="background: var(--accent-light); color: var(--accent-primary);">APK</span>
+        </a>
+
         <!-- Section 1: Pinned Items Management (Pinned Items) -->
         <div id="drawerPinnedSection">
           <div class="drawer-section-title" style="display: flex; justify-content: space-between; align-items: center;">
@@ -374,7 +383,7 @@
           <div class="status-dot offline" id="drawerStatusDot"></div>
           <span id="drawerStatusText">Secure Local Storage Active</span>
         </div>
-        <div id="drawerAppVersionText" style="font-size: 11px; opacity: 0.8; margin-top: 2px;">DU Admission Master · v3.0.15</div>
+        <div id="drawerAppVersionText" style="font-size: 11px; opacity: 0.8; margin-top: 2px;">DU Admission Master · v3.0.16</div>
       </div>
     </aside>
   </div>
