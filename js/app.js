@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.13",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 313,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.13",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 313,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.14",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 314,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.14",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 314,
       defaultBaseUrl: "https://du-admission-master.mahmudulhasan18484.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -429,7 +429,7 @@ const App = (() => {
     const badge = document.getElementById('drawerOtaVersionBadge');
     const desc = document.getElementById('drawerOtaDesc');
     if (badge) badge.textContent = `v${info.version}`;
-    if (desc) desc.textContent = info.releaseNotes || "নতুন ফিচার এক্সপেরিয়েন্সের জন্য অ্যাপটি আপডেট করুন।";
+    if (desc) desc.textContent = info.releaseNotes || "Update the app to experience the latest features.";
     card.style.display = 'block';
   }
 
@@ -448,9 +448,9 @@ const App = (() => {
     const laterBtn = document.getElementById('otaUpdateLaterBtn');
 
     if (eyebrow) eyebrow.textContent = info.releaseSubtitle || "Explore New Features";
-    if (title) title.textContent = info.releaseTitle || "নতুন আপডেট পাওয়া গেছে!";
+    if (title) title.textContent = info.releaseTitle || "New Update Available!";
     if (pill) pill.textContent = `Version ${info.version}`;
-    if (desc) desc.textContent = info.releaseNotes || "নতুন ফিচার এক্সপেরিয়েন্সের জন্য অ্যাপটি আপডেট করুন।";
+    if (desc) desc.textContent = info.releaseNotes || "Update the app to experience the latest features.";
     if (progWrap) progWrap.style.display = 'none';
     if (progFill) progFill.style.width = '18%';
     if (nowBtn) {
@@ -542,7 +542,7 @@ const App = (() => {
 
     if (progWrap) progWrap.style.display = 'block';
     if (progFill) progFill.style.width = '28%';
-    if (progText) progText.textContent = 'আপডেট ডাউনলোড হচ্ছে...';
+    if (progText) progText.textContent = 'Downloading update...';
     if (nowBtn) {
       nowBtn.disabled = true;
       nowBtn.innerHTML = '<span>Updating...</span>';
@@ -564,7 +564,7 @@ const App = (() => {
       if (!res || !res.ok) throw new Error(`HTTP ${res ? res.status : 'error'}`);
 
       if (progFill) progFill.style.width = '68%';
-      if (progText) progText.textContent = 'নতুন ফিচার ইনস্টল হচ্ছে...';
+      if (progText) progText.textContent = 'Installing new features...';
 
       const bundle = await res.json();
       if (!bundle || !bundle.version) bundle.version = info.version;
@@ -588,7 +588,7 @@ const App = (() => {
       }
 
       if (progFill) progFill.style.width = '100%';
-      if (progText) progText.textContent = 'আপডেট সম্পন্ন হয়েছে!';
+      if (progText) progText.textContent = 'Update completed!';
 
       state.ota.currentVersion = bundle.version;
       state.ota.currentBuild = Number(bundle.build || state.ota.currentBuild);
@@ -604,7 +604,7 @@ const App = (() => {
       renderMasterSlides();
 
       SoundFX.playCorrect();
-      showToast(`অ্যাপ সফলভাবে v${bundle.version}-এ আপডেট হয়েছে!`, "");
+      showToast(`App updated successfully to v${bundle.version}!`, "");
 
       setTimeout(() => {
         hideOtaUpdateModal();
@@ -618,7 +618,7 @@ const App = (() => {
       }, 650);
     } catch (err) {
       state.ota.isUpdating = false;
-      if (progText) progText.textContent = 'আপডেট ব্যর্থ হয়েছে! ইন্টারনেট সংযোগ পরীক্ষা করো।';
+      if (progText) progText.textContent = 'Update failed! Please check your internet connection.';
       if (nowBtn) {
         nowBtn.disabled = false;
         nowBtn.innerHTML = '<span>Retry Update</span>';
@@ -628,7 +628,7 @@ const App = (() => {
         drawerBtn.disabled = false;
         drawerBtn.innerHTML = '<span>Update Now</span>';
       }
-      showToast("আপডেট ডাউনলোড করা যায়নি, আবার চেষ্টা করো।", "");
+      showToast("Could not download update. Please try again.", "");
     }
   }
 
