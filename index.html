@@ -297,24 +297,28 @@
             <div class="unit-dropdown-wrap" id="unitDropdownWrap">
               <label style="font-size: 11.5px; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 4px;">Admission Unit:</label>
               <button type="button" class="drawer-select unit-dropdown-trigger" id="unitDropdownBtn" onclick="App.toggleUnitDropdown(event)" aria-expanded="false">
-                <span id="unitDropdownLabel">Unit B (Arts, Law & Social Sciences)</span>
+                <span id="unitDropdownLabel">B (Arts, Law & Social Science)</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
               </button>
               <div class="unit-dropdown-menu" id="unitDropdownMenu" style="display: none;">
                 <button type="button" class="unit-dropdown-option coming-soon" data-unit="A" onclick="App.selectUnitOption('A')">
-                  <span>Unit A (Science)</span>
+                  <span>A (Science)</span>
                   <span class="unit-coming-soon-badge">Coming Soon</span>
                 </button>
                 <button type="button" class="unit-dropdown-option active" data-unit="B" onclick="App.selectUnitOption('B')">
-                  <span>Unit B (Arts, Law & Social Sciences)</span>
+                  <span>B (Arts, Law & Social Science)</span>
                   <span class="unit-active-dot">Active</span>
                 </button>
                 <button type="button" class="unit-dropdown-option coming-soon" data-unit="C" onclick="App.selectUnitOption('C')">
-                  <span>Unit C (Business Studies)</span>
+                  <span>C (Business Studies)</span>
                   <span class="unit-coming-soon-badge">Coming Soon</span>
                 </button>
-                <button type="button" class="unit-dropdown-option coming-soon" data-unit="Cha" onclick="App.selectUnitOption('Cha')">
-                  <span>Unit Cha (Fine Arts)</span>
+                <button type="button" class="unit-dropdown-option coming-soon" data-unit="F" onclick="App.selectUnitOption('F')">
+                  <span>F (Fine Arts)</span>
+                  <span class="unit-coming-soon-badge">Coming Soon</span>
+                </button>
+                <button type="button" class="unit-dropdown-option coming-soon" data-unit="IBA" onclick="App.selectUnitOption('IBA')">
+                  <span>IBA (Business Administration)</span>
                   <span class="unit-coming-soon-badge">Coming Soon</span>
                 </button>
               </div>
@@ -383,7 +387,7 @@
           <div class="status-dot offline" id="drawerStatusDot"></div>
           <span id="drawerStatusText">Secure Local Storage Active</span>
         </div>
-        <div id="drawerAppVersionText" style="font-size: 11px; opacity: 0.8; margin-top: 2px;">DU Admission Master · v3.0.16</div>
+        <div id="drawerAppVersionText" style="font-size: 11px; opacity: 0.8; margin-top: 2px;">DU Admission Master · v3.0.17</div>
       </div>
     </aside>
   </div>
