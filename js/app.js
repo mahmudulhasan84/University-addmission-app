@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.12",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 312,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.12",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 312,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.13",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 313,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.13",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 313,
       defaultBaseUrl: "https://du-admission-master.mahmudulhasan18484.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -3458,14 +3458,16 @@ const App = (() => {
       state.libraryPaper = '1st';
       state.librarySubCategory = 'prose';
     } else if (bookId === 'book_english') {
-      state.libraryPaper = '1st';
-      state.librarySubCategory = 'eft_text';
+      state.libraryPaper = 'general';
+      state.librarySubCategory = 'all';
     } else if (bookId === 'book_gk') {
       state.libraryPaper = 'general';
       state.librarySubCategory = 'bangladesh';
     }
     const lib = DUBankDB.getMegaLibrary();
-    const modules = (lib.modules || []).filter(m => m.bookId === bookId && m.subCategory === state.librarySubCategory);
+    const modules = (state.librarySubCategory === 'all')
+      ? (lib.modules || []).filter(m => m.bookId === bookId)
+      : (lib.modules || []).filter(m => m.bookId === bookId && m.subCategory === state.librarySubCategory);
     const fallbackMods = (lib.modules || []).filter(m => m.bookId === bookId);
     const targetMods = modules.length > 0 ? modules : fallbackMods;
     if (targetMods.length > 0 && !targetMods.some(m => m.id === state.selectedDedicatedChapter)) {
@@ -3481,8 +3483,6 @@ const App = (() => {
     state.libraryPaper = paper;
     if (state.selectedLibraryBook === 'book_bangla') {
       state.librarySubCategory = paper === '1st' ? 'prose' : 'grammar';
-    } else if (state.selectedLibraryBook === 'book_english') {
-      state.librarySubCategory = paper === '1st' ? 'eft_text' : 'grammar';
     }
     const lib = DUBankDB.getMegaLibrary();
     const modules = (lib.modules || []).filter(m => m.bookId === state.selectedLibraryBook && m.subCategory === state.librarySubCategory);
@@ -3498,7 +3498,9 @@ const App = (() => {
     SoundFX.playClick();
     state.librarySubCategory = subCat;
     const lib = DUBankDB.getMegaLibrary();
-    const modules = (lib.modules || []).filter(m => m.bookId === state.selectedLibraryBook && m.subCategory === subCat);
+    const modules = (subCat === 'all')
+      ? (lib.modules || []).filter(m => m.bookId === state.selectedLibraryBook)
+      : (lib.modules || []).filter(m => m.bookId === state.selectedLibraryBook && m.subCategory === subCat);
     if (modules.length > 0) {
       state.selectedDedicatedChapter = modules[0].id;
       state.selectedDeckModule = modules[0].id;
@@ -3514,7 +3516,9 @@ const App = (() => {
     if (mod) {
       if (mod.bookId) state.selectedLibraryBook = mod.bookId;
       if (mod.paper) state.libraryPaper = mod.paper;
-      if (mod.subCategory) state.librarySubCategory = mod.subCategory;
+      if (mod.subCategory && !(mod.bookId === 'book_english' && state.librarySubCategory === 'all')) {
+        state.librarySubCategory = mod.subCategory;
+      }
     }
     state.selectedDedicatedChapter = moduleId;
     state.selectedDeckModule = moduleId;
@@ -3576,7 +3580,9 @@ const App = (() => {
       state.selectedDeckModule = targetMod.id;
       if (targetMod.bookId) state.selectedLibraryBook = targetMod.bookId;
       if (targetMod.paper) state.libraryPaper = targetMod.paper;
-      if (targetMod.subCategory) state.librarySubCategory = targetMod.subCategory;
+      if (targetMod.subCategory && !(targetMod.bookId === 'book_english' && state.librarySubCategory === 'all')) {
+        state.librarySubCategory = targetMod.subCategory;
+      }
       state.storyPageNum = 1;
       renderLibraryView();
     }
@@ -3631,7 +3637,9 @@ const App = (() => {
       const activeModObj = (lib.modules || []).find(m => m.id === state.selectedDedicatedChapter);
       if (activeModObj && activeModObj.bookId === state.selectedLibraryBook) {
         if (activeModObj.paper) state.libraryPaper = activeModObj.paper;
-        if (activeModObj.subCategory) state.librarySubCategory = activeModObj.subCategory;
+        if (activeModObj.subCategory && !(state.selectedLibraryBook === "book_english" && state.librarySubCategory === "all")) {
+          state.librarySubCategory = activeModObj.subCategory;
+        }
       }
     }
 
@@ -3646,13 +3654,9 @@ const App = (() => {
         state.librarySubCategory = "grammar";
       }
     } else if (state.selectedLibraryBook === "book_english") {
-      if (!state.libraryPaper || (state.libraryPaper !== "1st" && state.libraryPaper !== "2nd")) {
-        state.libraryPaper = "1st";
-      }
-      if (state.libraryPaper === "1st") {
-        state.librarySubCategory = "eft_text";
-      } else if (state.libraryPaper === "2nd" && !["grammar", "written"].includes(state.librarySubCategory)) {
-        state.librarySubCategory = "grammar";
+      state.libraryPaper = "general";
+      if (!["all", "eft_text", "grammar", "written"].includes(state.librarySubCategory)) {
+        state.librarySubCategory = "all";
       }
     } else if (state.selectedLibraryBook === "book_gk") {
       state.libraryPaper = "general";
@@ -3667,7 +3671,9 @@ const App = (() => {
       state.selectedLibraryBook = "book_bangla";
     }
 
-    let currentSubCatModules = currentBookModules.filter(m => m.subCategory === state.librarySubCategory);
+    let currentSubCatModules = (state.selectedLibraryBook === "book_english" && state.librarySubCategory === "all")
+      ? currentBookModules
+      : currentBookModules.filter(m => m.subCategory === state.librarySubCategory);
     if (currentSubCatModules.length === 0) {
       currentSubCatModules = currentBookModules;
     }
@@ -3744,28 +3750,19 @@ const App = (() => {
               `}
             </div>
           ` : state.selectedLibraryBook === 'book_english' ? `
-            <div class="library-paper-row">
-              <span class="paper-label-badge">Section:</span>
-              <div style="flex: 1;">
-                <select id="libraryPaperSelect" class="paper-dropdown" onchange="App.selectLibraryPaper(this.value)">
-                  <option value="1st" ${state.libraryPaper === '1st' ? 'selected' : ''}>English 1st Paper (EFT Text 10 Units)</option>
-                  <option value="2nd" ${state.libraryPaper === '2nd' ? 'selected' : ''}>English 2nd Paper (Grammar & Written)</option>
-                </select>
-              </div>
-            </div>
             <div class="library-subcat-pills">
-              ${state.libraryPaper === '1st' ? `
-                <button class="subcat-pill-btn active" onclick="App.selectLibrarySubCategory('eft_text')">
-                  <span>EFT Text Units (10)</span>
-                </button>
-              ` : `
-                <button class="subcat-pill-btn ${state.librarySubCategory === 'grammar' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('grammar')">
-                  <span>Grammar Topics (9)</span>
-                </button>
-                <button class="subcat-pill-btn ${state.librarySubCategory === 'written' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('written')">
-                  <span>Written Preparation (1)</span>
-                </button>
-              `}
+              <button class="subcat-pill-btn ${state.librarySubCategory === 'all' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('all')">
+                <span>All English (${currentBookModules.length})</span>
+              </button>
+              <button class="subcat-pill-btn ${state.librarySubCategory === 'eft_text' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('eft_text')">
+                <span>Core Grammar (${currentBookModules.filter(m => m.subCategory === 'eft_text').length})</span>
+              </button>
+              <button class="subcat-pill-btn ${state.librarySubCategory === 'grammar' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('grammar')">
+                <span>Vocab, Lit & Reading (${currentBookModules.filter(m => m.subCategory === 'grammar').length})</span>
+              </button>
+              <button class="subcat-pill-btn ${state.librarySubCategory === 'written' ? 'active' : ''}" onclick="App.selectLibrarySubCategory('written')">
+                <span>Connectors & Written (${currentBookModules.filter(m => m.subCategory === 'written').length})</span>
+              </button>
             </div>
           ` : `
             <div class="library-subcat-pills">
@@ -3785,11 +3782,6 @@ const App = (() => {
         <!-- 3. Chapter / Story Dropdown Row -->
         <div class="chapter-dropdown-row">
           <div style="flex: 1; position: relative; display: flex; gap: 8px; flex-wrap: wrap;">
-            <select id="libraryBookSelect" class="chapter-dropdown-select" style="max-width: 180px;" onchange="App.selectLibraryBook(this.value)">
-              <option value="book_bangla" ${state.selectedLibraryBook === 'book_bangla' ? 'selected' : ''}>Bangla Bichitra</option>
-              <option value="book_english" ${state.selectedLibraryBook === 'book_english' ? 'selected' : ''}>English Master</option>
-              <option value="book_gk" ${state.selectedLibraryBook === 'book_gk' ? 'selected' : ''}>DU GK Master</option>
-            </select>
             <select id="quickChapterSelect" data-id="libraryChapterSelect" class="chapter-dropdown-select" style="flex: 1; min-width: 220px;" onchange="App.handleLibraryChapterChange(this.value)">
               <optgroup label="Selected Category Chapters">
                 ${currentSubCatModules.map(m => `

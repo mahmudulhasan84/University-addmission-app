@@ -5201,7 +5201,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "'Cattle' একটি Collective Noun যা সর্বদা Plural অর্থ দেয় এবং এর পরে সবসময় Plural Verb ('are') বসে।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -5354,7 +5354,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "'Between' একটি Preposition, আর Preposition-এর পরে সবসময় Objective Case ('me', 'I' নয়) বসে।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -5507,7 +5507,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "'Taste' একটি Sensory Linking Verb, যার পরে Adverb ('deliciously') নয় বরং Adjective ('delicious') বসে।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -5660,7 +5660,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "নিয়ম: Past Perfect + before + Past Indefinite ('came')। মনে রাখবে: Before-এর পূর্বে Had, After-এর পরে Had!"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -5813,7 +5813,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "'Neither...nor' থাকলে Verb নিকটবর্তী Subject ('his assistants' = Plural) অনুযায়ী হয় এবং 'yesterday' থাকায় Past Tense ('were') বসেছে।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -5961,7 +5961,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "প্রথম অংশ Present Tense ('speaks') থাকায় 'as if'-এর পর অবাস্তব কল্পনা বোঝাতে Past Simple / Subjunctive ('knew' বা 'were') বসে।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -6115,7 +6115,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "এখানে 'had' মূল Verb-এর Past রূপ (V2), Auxiliary নয়। তাই এটি 2nd Conditional এবং Result Clause-এ 'would + V1' ('would travel') বসবে।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -6264,7 +6264,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "Passive Causative ফর্মুলা: Get + Object (বস্তু: my computer) + Past Participle (V3) -> 'repaired'।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -6414,7 +6414,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "তিনটি সমজাতীয় কাজ একই Gerund রূপে (dancing, singing, and swimming) আছে, যা Parallelism-এর শর্ত পূরণ করে।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -6562,7 +6562,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "কোনো ঘটনা বা বিষয়ে বিস্মিত হওয়া বোঝাতে 'surprise'-এর পর 'by' নয়, Preposition 'at' বসে ('surprised at the news')।"
         }
       ],
-      "paper": "1st",
+      "paper": "general",
       "subCategory": "eft_text"
     },
     {
@@ -6720,7 +6720,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "'Once in a blue moon' Idiom-টি এমন কিছু বোঝাতে ব্যবহৃত হয় যা অত্যন্ত বিরল বা কদাচিৎ ঘটে।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -6877,7 +6877,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "-ior দিয়ে শেষ হওয়া Latin Comparative Adjective (senior, junior, superior, inferior, prior)-এর পর সবসময় 'to' বসে, 'than' নয়।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -7031,7 +7031,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "সঠিক বানানটি হলো B-U-R-E-A-U-C-R-A-C-Y (আমলাতন্ত্র)।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -7180,7 +7180,7 @@ const MEGA_BOOK_LIBRARY = {
           "explanation": "এখানে মৃত্যুকে (Death) মানুষের মতো 'বরফশীতল হাত' ('icy hands') দিয়ে কল্পনা করা হয়েছে, তাই এটি Personification।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -7346,7 +7346,7 @@ const MEGA_BOOK_LIBRARY = {
           "confusion": "অনেকে 'to' প্রিপজিশন দেখে অবজেক্টিভ 'whomever' ভুল করে দাগিয়ে ফেলে।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -7508,7 +7508,7 @@ const MEGA_BOOK_LIBRARY = {
           "confusion": "'Prodigy' মানে অসাধারণ প্রতিভাধর শিশু বা কিশোর; কিন্তু বহু ক্ষেত্রে পারদর্শী ব্যক্তিকে Versatile বলা হয়।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -7669,7 +7669,7 @@ const MEGA_BOOK_LIBRARY = {
           "confusion": "সরাসরি উল্লিখিত তথ্যকে 'Direct Fact' বলে, Inference নয়।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -7835,7 +7835,7 @@ const MEGA_BOOK_LIBRARY = {
           "confusion": "'Aggravate' ও 'Exacerbate' মানে পরিস্থিতি আরও খারাপ করা (Antonyms)।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -7997,7 +7997,7 @@ const MEGA_BOOK_LIBRARY = {
           "confusion": "অনেকে '-ly' প্রত্যয় দেখেই এটিকে Adverb ভেবে ভুল করে।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "grammar"
     },
     {
@@ -8159,7 +8159,7 @@ const MEGA_BOOK_LIBRARY = {
           "confusion": "বাংলাভাষী শিক্ষার্থীরা 'Despite of' ভুলটি সবচেয়ে বেশি করে থাকে।"
         }
       ],
-      "paper": "2nd",
+      "paper": "general",
       "subCategory": "written"
     },
     {
