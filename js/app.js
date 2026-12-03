@@ -53,11 +53,11 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.17",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 317,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.17",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 317,
-      defaultBaseUrl: "https://du-admission-master.mahmudulhasan18484.workers.dev",
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.18",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 318,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.18",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 318,
+      defaultBaseUrl: "https://du.admission-master.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
       splashDone: false,
@@ -5207,7 +5207,7 @@ const App = (() => {
         return '';
       }
     }
-    return (state.ota.defaultBaseUrl || 'https://du-admission-master.mahmudulhasan18484.workers.dev').replace(/\/+$/, '');
+    return (state.ota.defaultBaseUrl || 'https://du.admission-master.workers.dev').replace(/\/+$/, '');
   }
 
   function openFeedbackFromBtn(btn) {

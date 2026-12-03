@@ -221,7 +221,7 @@ function buildDist() {
   );
 
   const workerConfig = {
-    name: 'du-admission-master',
+    name: 'du',
     compatibilityDate: '2026-12-02',
     assets: {
       runWorkerFirst: ['/api/*']
