@@ -6,27 +6,53 @@ const srcDir = path.resolve(__dirname);
 let html = fs.readFileSync(path.join(srcDir, 'index.html'), 'utf8');
 let css = fs.readFileSync(path.join(srcDir, 'css', 'style.css'), 'utf8');
 
-// Embed AdorshoLipi font as Base64 for 100% offline standalone usage
+// Embed Hind Siliguri (400, 500, 700) + AdorshoLipi fonts as Base64 for 100% offline standalone usage
 let embeddedFontFace = '';
+const hindSpecs = [
+  { file: 'hind-siliguri-400-bengali.woff2', weight: 400, range: 'U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1' },
+  { file: 'hind-siliguri-400-latin.woff2', weight: 400, range: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' },
+  { file: 'hind-siliguri-500-bengali.woff2', weight: 500, range: 'U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1' },
+  { file: 'hind-siliguri-500-latin.woff2', weight: 500, range: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' },
+  { file: 'hind-siliguri-700-bengali.woff2', weight: 700, range: 'U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1' },
+  { file: 'hind-siliguri-700-latin.woff2', weight: 700, range: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' }
+];
+for (const spec of hindSpecs) {
+  const fp = path.join(srcDir, 'assets/fonts', spec.file);
+  if (fs.existsSync(fp)) {
+    const b64 = fs.readFileSync(fp).toString('base64');
+    embeddedFontFace += `
+@font-face {
+  font-family: 'Hind Siliguri';
+  font-display: swap;
+  font-style: normal;
+  font-weight: ${spec.weight};
+  src: url('data:font/woff2;base64,${b64}') format('woff2');
+  unicode-range: ${spec.range};
+}
+`;
+  }
+}
 const fontPath = path.join(srcDir, 'assets/fonts/adorsho-lipi-v1.0.woff2');
 if (fs.existsSync(fontPath)) {
   const fontBase64 = fs.readFileSync(fontPath).toString('base64');
-  embeddedFontFace = `
+  embeddedFontFace += `
 @font-face {
   font-family: 'AdorshoLipi';
   font-display: swap;
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400;
   src: url('data:font/woff2;base64,${fontBase64}') format('woff2');
 }
 @font-face {
   font-family: 'Adorsho Lipi';
   font-display: swap;
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400;
   src: url('data:font/woff2;base64,${fontBase64}') format('woff2');
 }
 `;
+}
+if (embeddedFontFace) {
   css = embeddedFontFace + '\n' + css;
 }
 

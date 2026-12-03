@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.18",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 318,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.18",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 318,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.19",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 319,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.19",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 319,
       defaultBaseUrl: "https://du.admission-master.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -4354,7 +4354,7 @@ const App = (() => {
         ${history.length > 0 ? `
           <!-- Previous History Card -->
           <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 18px 20px; box-shadow: var(--shadow-sm);">
-            <h4 style="font-size: 15px; font-weight: 800; color: var(--accent-primary); margin-bottom: 12px;"> विगत মডেল টেস্ট ফলাফল হিস্ট্রি:</h4>
+            <h4 style="font-size: 15px; font-weight: 800; color: var(--accent-primary); margin-bottom: 12px;">বিগত মডেল টেস্ট ফলাফল হিস্ট্রি:</h4>
             <div style="display: flex; flex-direction: column; gap: 8px;">
               ${history.slice(-10).reverse().map((h, i) => `
                 <div style="display: flex; justify-content: space-between; align-items: center; background: var(--bg-tertiary); padding: 12px 14px; border-radius: var(--radius-sm); font-size: 13px; flex-wrap: wrap; gap: 8px; border: 1px solid var(--border-color);">
