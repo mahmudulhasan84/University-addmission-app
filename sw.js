@@ -2,7 +2,7 @@
 // Service Worker for 100% Offline Capability & PWA Support
 // ==========================================================================
 
-const CACHE_NAME = 'du-admission-master-v6';
+const CACHE_NAME = 'du-admission-master-v7';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -18,13 +18,9 @@ const STATIC_ASSETS = [
   './data/questions_2008_2014.js',
   './data/db.js',
   './manifest.json',
-  './assets/fonts/hind-siliguri-400-bengali.woff2',
-  './assets/fonts/hind-siliguri-400-latin.woff2',
-  './assets/fonts/hind-siliguri-500-bengali.woff2',
-  './assets/fonts/hind-siliguri-500-latin.woff2',
-  './assets/fonts/hind-siliguri-700-bengali.woff2',
-  './assets/fonts/hind-siliguri-700-latin.woff2',
-  './assets/fonts/adorsho-lipi-v1.0.woff2',
+  './assets/fonts/solaimanlipi-normal-v1.0.woff2',
+  './assets/fonts/solaimanlipi-bold-v1.0.woff2',
+  './assets/fonts/solaimanlipi-thin-v1.0.woff2',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png'
 ];

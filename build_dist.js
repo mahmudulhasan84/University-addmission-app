@@ -145,29 +145,22 @@ function buildDist() {
   const s2014 = fs.existsSync(path.join(rootDir, 'data', 'questions_2008_2014.js')) ? fs.readFileSync(path.join(rootDir, 'data', 'questions_2008_2014.js'), 'utf8') : '';
 
   let embeddedFontFace = '';
-  const hindSpecs = [
-    { file: 'hind-siliguri-400-bengali.woff2', weight: 400, range: 'U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1' },
-    { file: 'hind-siliguri-400-latin.woff2', weight: 400, range: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' },
-    { file: 'hind-siliguri-500-bengali.woff2', weight: 500, range: 'U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1' },
-    { file: 'hind-siliguri-500-latin.woff2', weight: 500, range: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' },
-    { file: 'hind-siliguri-700-bengali.woff2', weight: 700, range: 'U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1' },
-    { file: 'hind-siliguri-700-latin.woff2', weight: 700, range: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD' }
+  const solaimanSpecs = [
+    { file: 'solaimanlipi-thin-v1.0.woff2', weight: 100 },
+    { file: 'solaimanlipi-normal-v1.0.woff2', weight: 400 },
+    { file: 'solaimanlipi-bold-v1.0.woff2', weight: 700 }
   ];
-  for (const spec of hindSpecs) {
+  for (const spec of solaimanSpecs) {
     const fp = path.join(rootDir, 'assets/fonts', spec.file);
     if (fs.existsSync(fp)) {
       const b64 = fs.readFileSync(fp).toString('base64');
-      embeddedFontFace += `\n@font-face {\n  font-family: 'Hind Siliguri';\n  font-display: swap;\n  font-style: normal;\n  font-weight: ${spec.weight};\n  src: url('data:font/woff2;base64,${b64}') format('woff2');\n  unicode-range: ${spec.range};\n}\n`;
+      embeddedFontFace += `\n@font-face {\n  font-family: 'SolaimanLipi';\n  font-display: swap;\n  font-style: normal;\n  font-weight: ${spec.weight};\n  src: url('data:font/woff2;base64,${b64}') format('woff2');\n}\n`;
     }
   }
-  const adorshoPath = path.join(rootDir, 'assets/fonts/adorsho-lipi-v1.0.woff2');
-  if (fs.existsSync(adorshoPath)) {
-    const b64 = fs.readFileSync(adorshoPath).toString('base64');
-    embeddedFontFace += `\n@font-face {\n  font-family: 'AdorshoLipi';\n  font-display: swap;\n  font-style: normal;\n  font-weight: 400;\n  src: url('data:font/woff2;base64,${b64}') format('woff2');\n}\n@font-face {\n  font-family: 'Adorsho Lipi';\n  font-display: swap;\n  font-style: normal;\n  font-weight: 400;\n  src: url('data:font/woff2;base64,${b64}') format('woff2');\n}\n`;
-  }
+  const strippedCssPatch = cssPatch.replace(/@font-face\s*\{[^}]*SolaimanLipi[^}]*\}/g, '');
   let standaloneHtml = rawHtml.replace(
     '<link rel="stylesheet" href="css/style.css">',
-    () => '<style>\n' + embeddedFontFace + '\n' + cssPatch.replace(/url\((['"]?)\.\.\/assets\//g, 'url($1assets/') + '\n</style>'
+    () => '<style>\n' + embeddedFontFace + '\n' + strippedCssPatch.replace(/url\((['"]?)\.\.\/assets\//g, 'url($1assets/') + '\n</style>'
   );
   const creatorPhotoPath = path.join(rootDir, 'assets', 'images', 'hameem_mahmud.jpg');
   if (fs.existsSync(creatorPhotoPath)) {

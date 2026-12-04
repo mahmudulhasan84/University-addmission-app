@@ -282,7 +282,7 @@ async function runAllTests() {
     const swReq = await doRequest('GET', '/sw.js');
     assert.strictEqual(swReq.status, 200);
     assert.ok(swReq.raw.includes('du-admission-master-v'), 'Service Worker must have updated cache');
-    assert.ok(swReq.raw.includes('adorsho-lipi-v1.0.woff2'), 'Service worker must cache AdorshoLipi font');
+    assert.ok(swReq.raw.includes('solaimanlipi-normal-v1.0.woff2'), 'Service worker must cache SolaimanLipi font');
     console.log("✅ sw.js verified with complete PWA offline cache assets!");
 
     const manifestReq = await doRequest('GET', '/manifest.json');

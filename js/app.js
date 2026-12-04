@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.20",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 320,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.20",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 320,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.21",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 321,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.21",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 321,
       defaultBaseUrl: "https://du.admission-master.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -1106,7 +1106,7 @@ const App = (() => {
                 ${q.formulas.map(f => `
                   <div style="background: var(--bg-tertiary); padding: 10px 14px; border-radius: var(--radius-md); border-left: 4px solid var(--accent-primary);">
                     <div style="font-weight: 700; color: var(--accent-primary); font-size: 13.5px;">${f.name}</div>
-                    <div style="font-family: monospace; font-size: 13.5px; margin: 4px 0; font-weight: 700; color: var(--text-primary);">${f.rule}</div>
+                    <div style="font-family: var(--font-bangla); font-size: 13.5px; margin: 4px 0; font-weight: 700; color: var(--text-primary);">${f.rule}</div>
                     <div style="font-size: 12.5px; color: var(--text-secondary);"><strong>উদাহরণ:</strong> ${f.example}</div>
                   </div>
                 `).join("")}
@@ -3280,7 +3280,7 @@ const App = (() => {
                 ${enFormulas.map(f => `
                   <div style="background: var(--bg-tertiary); padding: 10px 14px; border-radius: var(--radius-md); border-left: 4px solid var(--accent-primary);">
                     <div style="font-weight: 700; color: var(--accent-primary); font-size: 13.5px;">${f.name}</div>
-                    <div style="font-family: monospace; font-size: 13.5px; margin: 4px 0; font-weight: 700; color: var(--text-primary);">${f.rule}</div>
+                    <div style="font-family: var(--font-bangla); font-size: 13.5px; margin: 4px 0; font-weight: 700; color: var(--text-primary);">${f.rule}</div>
                     <div style="font-size: 12px; color: var(--text-secondary);"><strong>উদাহরণ:</strong> ${f.example}</div>
                   </div>
                 `).join("")}

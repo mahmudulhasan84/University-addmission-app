@@ -11399,3 +11399,7 @@ const MEGA_BOOK_LIBRARY = {
     }
   ]
 };
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { MEGA_BOOK_LIBRARY };
+}
