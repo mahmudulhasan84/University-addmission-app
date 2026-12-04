@@ -268,7 +268,7 @@ async function runAllTests() {
     console.log(`✅ Library module pin priority verified: module ${libraryModules[0].id} is at index 0!`);
 
     // ------------------------------------------------------------------
-    // TEST 7: STATIC ASSETS & ADORSHOLIPI FONT EMBEDDING
+    // TEST 7: STATIC ASSETS & SOLAIMANLIPI FONT EMBEDDING
     // ------------------------------------------------------------------
     console.log("\n=== TEST 7: STATIC SERVER & PWA ASSET INTEGRITY ===");
     const htmlReq = await doRequest('GET', '/index.html');
@@ -307,11 +307,12 @@ async function runAllTests() {
     assert.ok(fs.existsSync(zipPath), 'DU_Admission_Master_App.zip must exist');
 
     const bundleContent = fs.readFileSync(bundlePath1, 'utf8');
-    assert.ok(bundleContent.includes('data:font/woff2;base64,'), 'Standalone bundle must embed AdorshoLipi font in Base64');
+    assert.ok(bundleContent.includes('data:font/woff2;base64,'), 'Standalone bundle must embed SolaimanLipi font in Base64');
+    assert.ok(bundleContent.includes('SolaimanLipi'), 'Standalone bundle must use SolaimanLipi font');
     assert.ok(bundleContent.includes('DUBankDB'), 'Standalone bundle must embed DUBankDB');
     assert.ok(bundleContent.includes('server-status-pill'), 'Standalone bundle must include new UX elements');
 
-    console.log(`✅ Standalone HTML Bundle 1 verified (${(fs.statSync(bundlePath1).size / 1024).toFixed(1)} KB) with Base64 AdorshoLipi font!`);
+    console.log(`✅ Standalone HTML Bundle 1 verified (${(fs.statSync(bundlePath1).size / 1024).toFixed(1)} KB) with Base64 SolaimanLipi font!`);
     console.log(`✅ Standalone HTML Bundle 2 verified (${(fs.statSync(bundlePath2).size / 1024).toFixed(1)} KB)!`);
     console.log(`✅ App directory verified: ${appDirPath}`);
     console.log(`✅ ZIP package verified (${(fs.statSync(zipPath).size / 1024).toFixed(1)} KB)!`);
