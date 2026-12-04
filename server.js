@@ -1081,7 +1081,7 @@ const server = http.createServer(async (req, res) => {
           if (!botToken) botToken = serverDB.telegramConfig.botToken || '';
           if (!chatId) chatId = serverDB.telegramConfig.chatId || '';
         }
-        if (body && body.botToken && body.chatId) {
+        if (botToken && chatId) {
           serverDB.telegramConfig = { botToken, chatId, updatedAt: new Date().toISOString() };
           saveServerDB();
         }

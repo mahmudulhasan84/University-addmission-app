@@ -216,7 +216,7 @@ export default {
         }
       }
 
-      if (body.botToken && body.chatId && env.FEEDBACK_KV) {
+      if (botToken && chatId && env.FEEDBACK_KV) {
         await env.FEEDBACK_KV.put('telegram_config', JSON.stringify({
           botToken,
           chatId,

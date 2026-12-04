@@ -1247,10 +1247,10 @@
             <div class="feedback-msg-body">${escapeHtml(item.message)}</div>
             <div style="display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap;">
               ${isResolved
-                ? `<button type="button" class="btn" onclick="updateFeedbackStatus('${escapeHtml(item.id)}', 'open')">Reopen</button>`
-                : `<button type="button" class="btn primary" onclick="updateFeedbackStatus('${escapeHtml(item.id)}', 'resolved')">Mark Resolved</button>`
+                ? `<button type="button" class="btn" data-feedback-id="${escapeHtml(item.id)}" onclick="updateFeedbackStatus(this.dataset.feedbackId, 'open')">Reopen</button>`
+                : `<button type="button" class="btn primary" data-feedback-id="${escapeHtml(item.id)}" onclick="updateFeedbackStatus(this.dataset.feedbackId, 'resolved')">Mark Resolved</button>`
               }
-              <button type="button" class="btn danger" onclick="updateFeedbackStatus('${escapeHtml(item.id)}', 'delete')">Delete</button>
+              <button type="button" class="btn danger" data-feedback-id="${escapeHtml(item.id)}" onclick="updateFeedbackStatus(this.dataset.feedbackId, 'delete')">Delete</button>
             </div>
           </div>
         `;
@@ -1326,7 +1326,7 @@
       const badge = document.getElementById('tgConfigStatusBadge');
       const alreadyConfigured = tokenEl && tokenEl.dataset.configured === '1';
 
-      if ((!botToken && !(isTest && alreadyConfigured)) || !chatId) {
+      if ((!botToken && !alreadyConfigured) || !chatId) {
         if (statusEl) {
           statusEl.style.display = 'block';
           statusEl.style.color = 'var(--danger)';
@@ -1482,7 +1482,7 @@
             <td> <b>${toBengaliNumber(m.studyStreak || 1)} দিন</b></td>
             <td> ${toBengaliNumber(m.pinsCount || 0)} |  ${toBengaliNumber(m.notesCount || 0)}</td>
             <td style="text-align: right;">
-              <button class="btn danger" style="padding: 4px 10px; font-size: 11.5px;" onclick="deleteStudent('${escapeHtml(u.username)}')"> মুছো</button>
+              <button class="btn danger" style="padding: 4px 10px; font-size: 11.5px;" data-username="${escapeHtml(u.username)}" onclick="deleteStudent(this.dataset.username)"> মুছো</button>
             </td>
           </tr>
         `;
@@ -1510,7 +1510,7 @@
               <div> পিন: <b>${toBengaliNumber(m.pinsCount || 0)}টি</b></div>
             </div>
             <div style="display: flex; justify-content: flex-end; margin-top: 6px;">
-              <button class="btn danger" style="padding: 5px 12px; font-size: 12px;" onclick="deleteStudent('${escapeHtml(u.username)}')"> শিক্ষার্থী মুছো</button>
+              <button class="btn danger" style="padding: 5px 12px; font-size: 12px;" data-username="${escapeHtml(u.username)}" onclick="deleteStudent(this.dataset.username)"> শিক্ষার্থী মুছো</button>
             </div>
           </div>
         `;
