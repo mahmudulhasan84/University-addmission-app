@@ -153,7 +153,7 @@ async function runTest() {
       })()
     `);
     console.log("Validation result:", validationTest);
-    if (!validationTest.errDisplayed || !validationTest.errText.includes("১১ ডিজিট")) {
+    if (!validationTest.errDisplayed || (!validationTest.errText.includes("11-digit") && !validationTest.errText.includes("১১ ডিজিট"))) {
       throw new Error("Validation check failed: " + JSON.stringify(validationTest));
     }
     console.log("  ✅ PASS: Phone number validation strictly enforces 11-digit Bangladeshi mobile format!");

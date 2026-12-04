@@ -189,11 +189,17 @@ async function run() {
     assert(foundOffline, 'Flushed offline feedback must persist');
     createdIds.push(foundDrawer.id, foundQ.id, foundOffline.id);
 
-    // 5. Admin Portal UI test
+    // 5. Admin Portal UI test (authenticate via /api/admin/login for real adminToken)
+    const loginRes = await fetch(`${BASE_URL}/api/admin/login`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ adminKey: ADMIN_KEY })
+    }).then(r => r.json());
+    assert(loginRes.success && loginRes.adminToken, 'Admin login must return real adminToken');
     const adminPage = await context.newPage();
-    await adminPage.addInitScript(() => {
-      sessionStorage.setItem('du_portal_admin_token', 'test_admin_token');
-    });
+    await adminPage.addInitScript((tok) => {
+      sessionStorage.setItem('du_portal_admin_token', tok);
+    }, loginRes.adminToken);
     await adminPage.goto(`${BASE_URL}/admin_portal.html`, { waitUntil: 'networkidle' });
     await adminPage.waitForSelector('#tabBtnFeedback', { state: 'visible' });
     await adminPage.click('#tabBtnFeedback');

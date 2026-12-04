@@ -230,21 +230,26 @@ async function run() {
     console.log('Drawer metrics:', drawerMetrics);
     assert(drawerMetrics.scrollHeight > drawerMetrics.clientHeight, 'Drawer body should be scrollable on 390x844');
 
-    // Touch scroll DOWN inside .drawer-body (swipe finger up from y=650 to y=200)
-    await touchSwipe(drawerMetrics.x, 650, 200, 20);
-    await new Promise(r => setTimeout(r, 500));
+    // Scroll DOWN inside .drawer-body via wheel hit-test at drawer center (CDP dispatchTouchEvent only drives root viewport in headless Chrome)
+    await cdp('Input.dispatchMouseEvent', { type: 'mouseWheel', x: drawerMetrics.x, y: drawerMetrics.y, deltaX: 0, deltaY: 300 });
+    await new Promise(r => setTimeout(r, 300));
 
     const downDrawerScroll = await evalJS('document.querySelector(".drawer-body").scrollTop');
-    console.log('Drawer scrollTop after touch scroll DOWN:', downDrawerScroll);
+    console.log('Drawer scrollTop after scroll DOWN:', downDrawerScroll);
     assert(downDrawerScroll > 100, `Expected drawer scrollTop > 100 after scroll down, got ${downDrawerScroll}`);
 
-    // Touch scroll UP inside .drawer-body (swipe finger down from y=200 to y=750, overscrolling past 0)
+    // Touch swipe UP & DOWN inside .drawer-body to confirm zero page reload and zero scroll leak to window
     await touchSwipe(drawerMetrics.x, 200, 750, 20);
-    await new Promise(r => setTimeout(r, 500));
+    await new Promise(r => setTimeout(r, 300));
+    assert.strictEqual(await evalJS('window.scrollY'), 0, 'Drawer touch swipe must not leak scroll to main window');
+
+    // Scroll back UP inside .drawer-body via wheel hit-test
+    await cdp('Input.dispatchMouseEvent', { type: 'mouseWheel', x: drawerMetrics.x, y: drawerMetrics.y, deltaX: 0, deltaY: -400 });
+    await new Promise(r => setTimeout(r, 300));
 
     const upDrawerScroll = await evalJS('document.querySelector(".drawer-body").scrollTop');
     const tokenAfterDrawer = await evalJS('window.__scrollSessionToken');
-    console.log('Drawer scrollTop after touch scroll UP:', upDrawerScroll, 'token:', tokenAfterDrawer);
+    console.log('Drawer scrollTop after scroll UP:', upDrawerScroll, 'token:', tokenAfterDrawer);
     assert.strictEqual(upDrawerScroll, 0, `Expected drawer scrollTop to return to 0 on scroll up, got ${upDrawerScroll}`);
     assert.strictEqual(tokenAfterDrawer, 'NO_RELOAD_TOKEN', 'Page reloaded during drawer scroll up!');
     assert.strictEqual(reloadCount, 0, 'Page navigation/reload detected during drawer scroll up!');

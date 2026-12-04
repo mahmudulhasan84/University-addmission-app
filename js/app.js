@@ -723,7 +723,6 @@ const App = (() => {
     updatePinnedCount();
     renderPinnedList();
     checkServerConnection();
-    setupPWA();
     setupServiceWorkerUpdate();
     const apkBtn = typeof document !== 'undefined' ? document.getElementById('drawerApkDownloadBtn') : null;
     if (apkBtn && typeof window !== 'undefined' && window.location && window.location.protocol !== 'file:') {
@@ -1685,8 +1684,8 @@ const App = (() => {
 
     if (!DOM.drawerAccountContent) return;
     if (state.auth.user) {
-      const displayName = state.auth.user.displayName || state.auth.user.username || '';
-      const phoneText = state.auth.user.phone || state.auth.user.username || '';
+      const displayName = escapeHtml(state.auth.user.displayName || state.auth.user.username || '');
+      const phoneText = escapeHtml(state.auth.user.phone || state.auth.user.username || '');
       DOM.drawerAccountContent.innerHTML = `
         <div class="account-card-box">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
@@ -1736,11 +1735,11 @@ const App = (() => {
         <div style="background: var(--bg-tertiary); padding: 16px; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-bottom: 16px;">
           <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
             <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--accent-primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800;">
-              ${(user.displayName || user.username || 'S')[0].toUpperCase()}
+              ${escapeHtml((user.displayName || user.username || 'S')[0].toUpperCase())}
             </div>
             <div>
-              <div style="font-size: 16px; font-weight: 800; color: var(--text-primary);">${user.displayName || user.username}</div>
-              <div style="font-size: 12px; color: var(--text-muted); font-weight: 600;">${user.phone || user.username}</div>
+              <div style="font-size: 16px; font-weight: 800; color: var(--text-primary);">${escapeHtml(user.displayName || user.username)}</div>
+              <div style="font-size: 12px; color: var(--text-muted); font-weight: 600;">${escapeHtml(user.phone || user.username)}</div>
             </div>
           </div>
 
@@ -5188,6 +5187,10 @@ const App = (() => {
       .replace(/'/g, '&#39;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;');
+  }
+
+  function escapeHtml(str) {
+    return escapeHtmlAttr(str);
   }
 
   function renderReportBtn(category, contextRef) {

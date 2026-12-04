@@ -119,9 +119,27 @@ function saveServerDB() {
   }
 }
 
-// Password Hashing
-function hashPassword(password, salt = 'du_master_default_salt_2026') {
-  return crypto.pbkdf2Sync(password, salt || 'du_master_default_salt_2026', 1000, 32, 'sha256').toString('hex');
+// Password Hashing (PBKDF2-SHA256, 100k iterations, per-record random salt)
+const PBKDF2_ITERATIONS = 100000;
+const LEGACY_PBKDF2_ITERATIONS = 1000;
+const LEGACY_DEFAULT_SALT = 'du_master_default_salt_2026';
+
+function hashPassword(password, salt, iterations = PBKDF2_ITERATIONS) {
+  const effectiveSalt = salt || crypto.randomBytes(16).toString('hex');
+  return crypto.pbkdf2Sync(password, effectiveSalt, iterations, 32, 'sha256').toString('hex');
+}
+
+function verifyPassword(password, storedHash, salt, iterations) {
+  if (!storedHash || !password) return false;
+  const effectiveSalt = salt || LEGACY_DEFAULT_SALT;
+  const primaryIter = iterations || PBKDF2_ITERATIONS;
+  const primaryHash = crypto.pbkdf2Sync(password, effectiveSalt, primaryIter, 32, 'sha256').toString('hex');
+  if (primaryHash === storedHash) return true;
+  if (!iterations) {
+    const legacyHash = crypto.pbkdf2Sync(password, effectiveSalt, LEGACY_PBKDF2_ITERATIONS, 32, 'sha256').toString('hex');
+    if (legacyHash === storedHash) return true;
+  }
+  return false;
 }
 
 function generateToken() {
@@ -358,7 +376,7 @@ const server = http.createServer(async (req, res) => {
         }
 
         const salt = crypto.randomBytes(16).toString('hex');
-        const passwordHash = hashPassword(password, salt);
+        const passwordHash = hashPassword(password, salt, PBKDF2_ITERATIONS);
         const token = generateToken();
 
         const newUser = {
@@ -368,6 +386,7 @@ const server = http.createServer(async (req, res) => {
           authProvider: 'standard',
           passwordHash,
           salt,
+          hashIterations: PBKDF2_ITERATIONS,
           createdAt: new Date().toISOString(),
           lastLogin: new Date().toISOString(),
           vault: createDefaultVault()
@@ -415,9 +434,14 @@ const server = http.createServer(async (req, res) => {
           });
         }
 
-        const inputHash = hashPassword(password, user.salt);
-        if (inputHash !== user.passwordHash) {
+        if (!verifyPassword(password, user.passwordHash, user.salt, user.hashIterations)) {
           return sendJSON(res, 401, { success: false, message: "ভুল পাসওয়ার্ড! আবার চেষ্টা করো।" });
+        }
+        if (!user.hashIterations || user.hashIterations < PBKDF2_ITERATIONS) {
+          const newSalt = user.salt || crypto.randomBytes(16).toString('hex');
+          user.salt = newSalt;
+          user.hashIterations = PBKDF2_ITERATIONS;
+          user.passwordHash = hashPassword(password, newSalt, PBKDF2_ITERATIONS);
         }
 
         const token = generateToken();
@@ -745,9 +769,12 @@ const server = http.createServer(async (req, res) => {
           return sendJSON(res, 400, { success: false, message: "পাসওয়ার্ড কমপক্ষে ৪ অক্ষরের হতে হবে।" });
         }
 
+        const adminSalt = crypto.randomBytes(16).toString('hex');
         serverDB.adminConfig = {
           username: (username || 'hameem').trim(),
-          passwordHash: hashPassword(password),
+          salt: adminSalt,
+          hashIterations: PBKDF2_ITERATIONS,
+          passwordHash: hashPassword(password, adminSalt, PBKDF2_ITERATIONS),
           updatedAt: new Date().toISOString()
         };
         saveServerDB();
@@ -786,19 +813,29 @@ const server = http.createServer(async (req, res) => {
         if (username && password) {
           if (serverDB.adminConfig && serverDB.adminConfig.passwordHash) {
             if (serverDB.adminConfig.username.toLowerCase() === username.trim().toLowerCase() &&
-                serverDB.adminConfig.passwordHash === hashPassword(password)) {
+                verifyPassword(password, serverDB.adminConfig.passwordHash, serverDB.adminConfig.salt, serverDB.adminConfig.hashIterations)) {
               isValid = true;
               adminUsername = serverDB.adminConfig.username;
+              if (!serverDB.adminConfig.salt || !serverDB.adminConfig.hashIterations || serverDB.adminConfig.hashIterations < PBKDF2_ITERATIONS) {
+                const newSalt = crypto.randomBytes(16).toString('hex');
+                serverDB.adminConfig.salt = newSalt;
+                serverDB.adminConfig.hashIterations = PBKDF2_ITERATIONS;
+                serverDB.adminConfig.passwordHash = hashPassword(password, newSalt, PBKDF2_ITERATIONS);
+                saveServerDB();
+              }
             }
           } else {
             // First time fallback before setup: only master key as password
             if (password === ADMIN_SECRET_KEY) {
               isValid = true;
               adminUsername = username.trim();
+              const adminSalt = crypto.randomBytes(16).toString('hex');
               // Auto initialize adminConfig
               serverDB.adminConfig = {
                 username: username.trim(),
-                passwordHash: hashPassword(password),
+                salt: adminSalt,
+                hashIterations: PBKDF2_ITERATIONS,
+                passwordHash: hashPassword(password, adminSalt, PBKDF2_ITERATIONS),
                 updatedAt: new Date().toISOString()
               };
               saveServerDB();
@@ -1026,7 +1063,8 @@ const server = http.createServer(async (req, res) => {
         return sendJSON(res, 200, {
           success: true,
           configured: Boolean(cfg && cfg.botToken && cfg.chatId),
-          botToken: (cfg && cfg.botToken) || '',
+          hasBotToken: Boolean(cfg && cfg.botToken),
+          botTokenMasked: (cfg && cfg.botToken) ? ('••••' + String(cfg.botToken).slice(-4)) : '',
           chatId: (cfg && cfg.chatId) || '',
           updatedAt: (cfg && cfg.updatedAt) || null
         });

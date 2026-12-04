@@ -9,12 +9,13 @@ const fs = require('fs');
 const assert = require('assert');
 
 // Load datasets into globals before loading DUBankDB
-global.ROUTINE_DATA = require('./data/routine_data.js').ROUTINE_DATA;
-global.MEGA_BOOK_LIBRARY = require('./data/mega_book_library.js').MEGA_BOOK_LIBRARY;
-global.MASTER_CONCEPT_SLIDES = require('./data/master_slides.js').MASTER_CONCEPT_SLIDES;
-global.QUESTIONS_2020_2025 = require('./data/questions_2020_2025.js').QUESTIONS_2020_2025;
-global.QUESTIONS_2015_2019 = require('./data/questions_2015_2019.js').QUESTIONS_2015_2019;
-global.QUESTIONS_2008_2014 = require('./data/questions_2008_2014.js').QUESTIONS_2008_2014;
+global.window = global;
+global.ROUTINE_DATA = require('./data/routine_data.js').ROUTINE_DATA || global.ROUTINE_DATA;
+require('vm').runInThisContext(fs.readFileSync('./data/mega_book_library.js', 'utf8').replace(/^const MEGA_BOOK_LIBRARY\s*=/m, 'global.MEGA_BOOK_LIBRARY ='));
+global.MASTER_CONCEPT_SLIDES = require('./data/master_slides.js').MASTER_CONCEPT_SLIDES || global.MASTER_CONCEPT_SLIDES;
+global.QUESTIONS_2020_2025 = require('./data/questions_2020_2025.js').QUESTIONS_2020_2025 || global.QUESTIONS_2020_2025;
+global.QUESTIONS_2015_2019 = require('./data/questions_2015_2019.js').QUESTIONS_2015_2019 || global.QUESTIONS_2015_2019;
+global.QUESTIONS_2008_2014 = require('./data/questions_2008_2014.js').QUESTIONS_2008_2014 || global.QUESTIONS_2008_2014;
 
 global.localStorage = {
   _data: {},

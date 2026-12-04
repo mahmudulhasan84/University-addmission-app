@@ -171,30 +171,46 @@ async function runVerification() {
     assert.strictEqual(loggedInUser.authProvider, 'phone');
     console.log('✅ Direct Phone Login without OTP verified successfully!\n');
 
-    // 4. Verify Standalone Admin Portal
+    // 4. Verify Standalone Admin Portal (with live backend server)
     console.log('--- TEST 4: Standalone Admin Portal Verification ---');
+    const { server: adminTestServer } = require('./server.js');
+    await new Promise((r, rej) => {
+      if (adminTestServer.listening) return r();
+      adminTestServer.once('error', rej);
+      adminTestServer.listen(0, '127.0.0.1', r);
+    });
+    const adminPort = adminTestServer.address().port;
+
     // Navigate page to standalone admin portal
     await sendCmd('Page.navigate', { url: 'file:///' + adminHtmlPath.replace(/\\/g, '/') });
     await delay(2500);
+
+    // Point admin portal API_BASE to local test server & reload
+    await evalCode(`localStorage.setItem('du_api_base', 'http://127.0.0.1:${adminPort}')`);
+    await sendCmd('Page.reload');
+    await delay(2000);
 
     // Check login gate
     const gateVisible = await evalCode('window.getComputedStyle(document.getElementById("adminLoginGate")).display !== "none" || window.getComputedStyle(document.getElementById("adminSetupGate")).display !== "none"');
     console.log('Admin gate visible on load:', gateVisible);
     assert.ok(gateVisible, 'Admin setup or login gate must be displayed on portal entry');
 
-    // Submit admin login
+    // Submit admin setup or login depending on which gate is visible
     await evalCode(`
-      if (document.getElementById("loginUsername")) {
-        document.getElementById("loginUsername").value = "du_admin_2026_master_key";
+      if (window.getComputedStyle(document.getElementById("adminLoginGate")).display !== "none") {
+        document.getElementById("loginUsername").value = "hameem";
         document.getElementById("loginPassword").value = "du_admin_2026_master_key";
         document.querySelector("#adminLoginGate form").dispatchEvent(new Event('submit', { cancelable: true }));
       } else {
-        document.getElementById("setupPassword").value = "admin2026";
-        document.getElementById("setupConfirmPassword").value = "admin2026";
+        document.getElementById("setupUsername").value = "hameem";
+        document.getElementById("setupMasterKey").value = "du_admin_2026_master_key";
+        document.getElementById("setupPassword").value = "du_admin_2026_master_key";
+        document.getElementById("setupConfirmPassword").value = "du_admin_2026_master_key";
         document.querySelector("#adminSetupGate form").dispatchEvent(new Event('submit', { cancelable: true }));
       }
     `);
-    await delay(1200);
+    await delay(1500);
+    adminTestServer.close();
 
     const portalUnlocked = await evalCode('window.getComputedStyle(document.getElementById("adminMainContent")).display !== "none"');
     console.log('Portal dashboard unlocked:', portalUnlocked);

@@ -4,13 +4,19 @@ const path = require('path');
 const srcDir = __dirname;
 
 // Load all datasets
-global.ROUTINE_DATA = require(path.join(srcDir, 'data', 'routine_data.js')).ROUTINE_DATA;
-global.MEGA_BOOK_LIBRARY = require(path.join(srcDir, 'data', 'mega_book_library.js')).MEGA_BOOK_LIBRARY;
-global.BANGLA_FULL_TEXTS = require(path.join(srcDir, 'data', 'bangla_full_texts.js')).BANGLA_FULL_TEXTS;
-global.MASTER_CONCEPT_SLIDES = require(path.join(srcDir, 'data', 'master_slides.js')).MASTER_CONCEPT_SLIDES;
-global.QUESTIONS_2020_2025 = require(path.join(srcDir, 'data', 'questions_2020_2025.js')).QUESTIONS_2020_2025;
-global.QUESTIONS_2015_2019 = require(path.join(srcDir, 'data', 'questions_2015_2019.js')).QUESTIONS_2015_2019;
-global.QUESTIONS_2008_2014 = require(path.join(srcDir, 'data', 'questions_2008_2014.js')).QUESTIONS_2008_2014;
+global.window = global;
+const vm = require('vm');
+function loadDataGlobal(relPath) {
+  const code = fs.readFileSync(path.join(srcDir, relPath), 'utf8').replace(/^(const|let)\s+([A-Z0-9_]+)\s*=/gm, 'global.$2 =');
+  vm.runInThisContext(code, { filename: relPath });
+}
+loadDataGlobal('data/routine_data.js');
+loadDataGlobal('data/mega_book_library.js');
+loadDataGlobal('data/bangla_full_texts.js');
+loadDataGlobal('data/master_slides.js');
+loadDataGlobal('data/questions_2020_2025.js');
+loadDataGlobal('data/questions_2015_2019.js');
+loadDataGlobal('data/questions_2008_2014.js');
 
 // Mock localStorage
 global.localStorage = {

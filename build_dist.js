@@ -158,37 +158,13 @@ function buildDist() {
     }
   }
   const strippedCssPatch = cssPatch.replace(/@font-face\s*\{[^}]*SolaimanLipi[^}]*\}/g, '');
-  let standaloneHtml = rawHtml.replace(
-    '<link rel="stylesheet" href="css/style.css">',
-    () => '<style>\n' + embeddedFontFace + '\n' + strippedCssPatch.replace(/url\((['"]?)\.\.\/assets\//g, 'url($1assets/') + '\n</style>'
-  );
+  const otaCssPatch = embeddedFontFace + '\n' + strippedCssPatch;
+  let otaHtml = rawHtml;
   const creatorPhotoPath = path.join(rootDir, 'assets', 'images', 'hameem_mahmud.jpg');
   if (fs.existsSync(creatorPhotoPath)) {
     const photoBase64 = fs.readFileSync(creatorPhotoPath).toString('base64');
-    standaloneHtml = standaloneHtml.replace('assets/images/hameem_mahmud.jpg', `data:image/jpeg;base64,${photoBase64}`);
+    otaHtml = otaHtml.replace('assets/images/hameem_mahmud.jpg', `data:image/jpeg;base64,${photoBase64}`);
   }
-  const otaScriptsBundle = [
-    '<script>',
-    toVarTopLevel(sRoutine),
-    toVarTopLevel(sLibrary),
-    toVarTopLevel(sFullTexts),
-    toVarTopLevel(sDrills),
-    toVarTopLevel(sMaster),
-    toVarTopLevel(s2025),
-    toVarTopLevel(s2019),
-    toVarTopLevel(s2014),
-    toVarTopLevel(dbJs),
-    toVarTopLevel(appJs),
-    '</script>'
-  ].join('\n');
-  standaloneHtml = standaloneHtml.replace(
-    /<script src="data\/routine_data\.js"><\/script>[\s\S]*?<script src="js\/app\.js"><\/script>/,
-    () => otaScriptsBundle
-  );
-  standaloneHtml = standaloneHtml.replace(
-    /(id="drawerAppVersionText"[^>]*>DU Admission Master · v)[^<]+(<\/div>)/,
-    `$1${versionInfo.version}$2`
-  );
 
   const otaBundle = {
     version: versionInfo.version,
@@ -197,8 +173,10 @@ function buildDist() {
     releaseSubtitle: versionInfo.releaseSubtitle,
     releaseNotes: versionInfo.releaseNotes,
     updatedAt: versionInfo.updatedAt || new Date().toISOString(),
-    standaloneHtml,
-    cssPatch,
+    html: otaHtml,
+    cssPatch: otaCssPatch,
+    dbJs,
+    appJs,
     data: dataPayload
   };
 

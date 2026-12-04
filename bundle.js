@@ -565,11 +565,12 @@ async function generateAndroidApk() {
     console.log("✅ Replaced launcher icons and splash screens with DU Master badge!");
   }
 
-  // Inject standalone HTML assets + offline font/image assets for OTA-updated HTML/CSS
+  // Inject standalone HTML asset + lightweight fallback redirects + offline font/image assets
   const standaloneHtml = Buffer.from(html, 'utf8');
+  const redirectStub = Buffer.from('<!DOCTYPE html><html><head><meta charset="utf-8"><script>location.replace("file:///android_asset/index.html");<\/script></head><body></body></html>', 'utf8');
   zip.addFile('assets/index.html', standaloneHtml);
-  zip.addFile('assets/web/index.html', standaloneHtml);
-  zip.addFile('assets/web/offline.html', standaloneHtml);
+  zip.addFile('assets/web/index.html', redirectStub);
+  zip.addFile('assets/web/offline.html', redirectStub);
   for (const spec of solaimanSpecs) {
     const fp = path.join(srcDir, 'assets/fonts', spec.file);
     if (fs.existsSync(fp)) {
@@ -586,7 +587,7 @@ async function generateAndroidApk() {
     'app.url=file:///android_asset/index.html',
     'offline.url=file:///android_asset/index.html',
     'search.url=',
-    'external.url.exception.list=',
+    'external.url.exception.list=wa.me',
     'feature.uploads=true',
     'feature.camera.uploads=true',
     'feature.multiple.uploads=true',
@@ -595,11 +596,11 @@ async function generateAndroidApk() {
     'feature.progress.bar=false',
     'feature.zoom=false',
     'feature.save.form=true',
-    'feature.open.external.urls=false',
+    'feature.open.external.urls=true',
     'feature.chrome.tabs=false',
     'feature.exit.dialog=false',
     'permissions.on.launch=',
-    'security.verify.ssl=false',
+    'security.verify.ssl=true',
     'ui.orientation=1',
     'ui.layout=0',
     'ui.drawer.header=false',
@@ -641,6 +642,7 @@ async function generateAndroidApk() {
   const { signedApk } = await signer.sign(new Uint8Array(unsignedApkBuffer));
 
   const apkDests = [
+    path.join(homeDir, 'Desktop', 'DU_Admission_Master.apk'),
     path.join(localDownloads, 'DU_Admission_Master.apk'),
     path.join(localDownloads, 'ঢাকা_বিশ্ববিদ্যালয়_মেগা_ভর্তি_সহায়িকা.apk'),
     path.join(localDownloads, 'New folder/DU_Admission_Master.apk'),

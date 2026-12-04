@@ -188,7 +188,8 @@ export default {
       return jsonResponse({
         success: true,
         configured: Boolean(cfg && cfg.botToken && cfg.chatId),
-        botToken: (cfg && cfg.botToken) || '',
+        hasBotToken: Boolean(cfg && cfg.botToken),
+        botTokenMasked: (cfg && cfg.botToken) ? ('••••' + String(cfg.botToken).slice(-4)) : '',
         chatId: (cfg && cfg.chatId) || '',
         updatedAt: (cfg && cfg.updatedAt) || null
       });

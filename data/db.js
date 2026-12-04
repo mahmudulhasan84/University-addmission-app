@@ -117,7 +117,7 @@ const DUBankDB = (() => {
       if (!userVault.pins.concepts) userVault.pins.concepts = [];
       if (!userVault.settings) userVault.settings = {};
       if (!userVault.settings.sortBy) userVault.settings.sortBy = "pin_priority";
-      if (!userVault.settings.theme || userVault.settings.theme === "dark") {
+      if (!userVault.settings.theme) {
         userVault.settings.theme = "crimson";
       }
     } catch (e) {
