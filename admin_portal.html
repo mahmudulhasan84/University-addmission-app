@@ -905,13 +905,16 @@
 
   <script>
     // State
+    const LIVE_CLOUDFLARE_API = 'https://du.admission-master.workers.dev';
     let API_BASE = (window.location.protocol.startsWith('http'))
       ? window.location.origin
-      : (localStorage.getItem('du_api_base') || 'http://127.0.0.1:3000');
-    const LIVE_CLOUDFLARE_API = 'https://du.admission-master.workers.dev';
+      : (localStorage.getItem('du_api_base') || sessionStorage.getItem('du_portal_api_base') || 'http://127.0.0.1:3000');
     let adminToken = sessionStorage.getItem('du_portal_admin_token') || null;
     let registeredUsers = [];
     let platformStats = null;
+    let livePollTimer = null;
+    let knownFeedbackIds = new Set();
+    let feedbackBaselineLoaded = false;
 
     function toBengaliNumber(num) {
       if (num === null || num === undefined) return "০";
@@ -965,6 +968,7 @@
         document.getElementById('adminLoginGate').style.display = 'none';
         document.getElementById('adminMainContent').style.display = 'block';
         refreshAdminData();
+        startLivePolling();
       }
     }
 
@@ -985,6 +989,7 @@
           const cloudRes = await fetch(`${LIVE_CLOUDFLARE_API}/api/admin/status`).then(r => r.ok ? r.json() : null).catch(() => null);
           if (cloudRes) {
             API_BASE = LIVE_CLOUDFLARE_API;
+            sessionStorage.setItem('du_portal_api_base', LIVE_CLOUDFLARE_API);
             res = cloudRes;
           }
         }
@@ -1025,7 +1030,7 @@
       // Server-verified setup only (no client-side bypass or plaintext credential storage)
       localStorage.removeItem('du_admin_credentials');
       try {
-        const res = await fetch(`${API_BASE}/api/admin/setup`, {
+        const doSetup = async (baseUrl) => fetch(`${baseUrl}/api/admin/setup`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -1033,6 +1038,15 @@
           },
           body: JSON.stringify({ username, password })
         }).then(r => r.json()).catch(() => null);
+
+        let res = await doSetup(API_BASE);
+        if (!res && !window.location.protocol.startsWith('http') && API_BASE !== LIVE_CLOUDFLARE_API) {
+          res = await doSetup(LIVE_CLOUDFLARE_API);
+          if (res) {
+            API_BASE = LIVE_CLOUDFLARE_API;
+            sessionStorage.setItem('du_portal_api_base', LIVE_CLOUDFLARE_API);
+          }
+        }
 
         if (res && res.success && res.adminToken) {
           adminToken = res.adminToken;
@@ -1064,11 +1078,20 @@
       // Server-side verification only (no client-side bypass)
       let isValid = false;
       try {
-        const sRes = await fetch(`${API_BASE}/api/admin/login`, {
+        const doLogin = async (baseUrl) => fetch(`${baseUrl}/api/admin/login`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ username: userInp, password: passInp, adminKey: passInp })
         }).then(r => r.json()).catch(() => null);
+
+        let sRes = await doLogin(API_BASE);
+        if (!sRes && !window.location.protocol.startsWith('http') && API_BASE !== LIVE_CLOUDFLARE_API) {
+          sRes = await doLogin(LIVE_CLOUDFLARE_API);
+          if (sRes) {
+            API_BASE = LIVE_CLOUDFLARE_API;
+            sessionStorage.setItem('du_portal_api_base', LIVE_CLOUDFLARE_API);
+          }
+        }
 
         if (sRes && sRes.success && sRes.adminToken) {
           isValid = true;
@@ -1094,13 +1117,13 @@
 
     function openPasswordChangeModal() {
       if (confirm("তুমি কি অ্যাডমিন পাসওয়ার্ড পরিবর্তন করতে চাও?")) {
-        sessionStorage.removeItem('du_portal_admin_token');
-        adminToken = null;
+        stopLivePolling();
         switchGateToSetup();
       }
     }
 
     function handleAdminLogout() {
+      stopLivePolling();
       sessionStorage.removeItem('du_portal_admin_token');
       adminToken = null;
       showToast("লগআউট সম্পন্ন হয়েছে।", "");
@@ -1112,29 +1135,40 @@
       showToast("ডেটাবেজ রিফ্রেশ হচ্ছে...", "");
       let users = [];
       let stats = null;
+      let serverResponded = false;
 
       // 1. Try server fetch if online
       try {
-        const uRes = await fetch(`${API_BASE}/api/admin/users`, {
-          headers: {
-            'x-admin-key': 'du_admin_2026_master_key',
-            'Authorization': adminToken ? `Bearer ${adminToken}` : ''
-          }
-        }).then(r => r.json()).catch(() => null);
+        const headers = {
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        };
+        const [uRaw, sRaw] = await Promise.all([
+          fetch(`${API_BASE}/api/admin/users`, { headers }).catch(() => null),
+          fetch(`${API_BASE}/api/admin/stats`, { headers }).catch(() => null)
+        ]);
+        if ((uRaw && uRaw.status === 401) || (sRaw && sRaw.status === 401)) {
+          stopLivePolling();
+          sessionStorage.removeItem('du_portal_admin_token');
+          adminToken = null;
+          showToast("সেশন মেয়াদ শেষ হয়েছে, আবার লগইন করো।", "");
+          checkAdminAuth();
+          return;
+        }
+        const uRes = uRaw ? await uRaw.json().catch(() => null) : null;
+        const sRes = sRaw ? await sRaw.json().catch(() => null) : null;
 
-        const sRes = await fetch(`${API_BASE}/api/admin/stats`, {
-          headers: {
-            'x-admin-key': 'du_admin_2026_master_key',
-            'Authorization': adminToken ? `Bearer ${adminToken}` : ''
-          }
-        }).then(r => r.json()).catch(() => null);
-
-        if (uRes && uRes.success && Array.isArray(uRes.users)) users = uRes.users;
-        if (sRes && sRes.success) stats = sRes;
+        if (uRes && uRes.success && Array.isArray(uRes.users)) {
+          users = uRes.users;
+          serverResponded = true;
+        }
+        if (sRes && sRes.success) {
+          stats = sRes;
+          serverResponded = true;
+        }
       } catch (err) {}
 
-      // 2. Dual mode offline / local fallback
-      if (!users || users.length === 0) {
+      // 2. Dual mode offline / local fallback ONLY if server was unreachable
+      if (!serverResponded && (!users || users.length === 0)) {
         const localVaultStr = localStorage.getItem('du_user_vault');
         const localVault = localVaultStr ? JSON.parse(localVaultStr) : {};
         const localUsers = localVault.localUsers || [];
@@ -1223,7 +1257,7 @@
         .replace(/"/g, '&quot;');
     }
 
-    async function loadFeedbackItems() {
+    async function loadFeedbackItems(silent = false) {
       try {
         const res = await fetch(`${API_BASE}/api/admin/feedback`, {
           headers: {
@@ -1233,11 +1267,74 @@
         }).then(r => r.json()).catch(() => null);
 
         if (res && res.success && Array.isArray(res.items)) {
+          const newItems = feedbackBaselineLoaded
+            ? res.items.filter(item => item && item.id && !knownFeedbackIds.has(item.id))
+            : [];
           feedbackItems = res.items;
+          knownFeedbackIds = new Set(res.items.map(i => i.id).filter(Boolean));
+          feedbackBaselineLoaded = true;
+
+          if (newItems.length > 0 && silent) {
+            showToast(`নতুন রিপোর্ট/ফিডব্যাক এসেছে! (${toBengaliNumber(newItems.length)}টি)`, "🔔");
+          }
         }
       } catch (e) {}
       renderFeedbackList();
     }
+
+    async function pollAdminUpdates() {
+      if (!adminToken) return;
+      if (document.visibilityState && document.visibilityState !== 'visible') return;
+      try {
+        const headers = {
+          'Authorization': `Bearer ${adminToken}`
+        };
+        const [uRaw, sRaw] = await Promise.all([
+          fetch(`${API_BASE}/api/admin/users`, { headers }).catch(() => null),
+          fetch(`${API_BASE}/api/admin/stats`, { headers }).catch(() => null)
+        ]);
+        if ((uRaw && uRaw.status === 401) || (sRaw && sRaw.status === 401)) {
+          stopLivePolling();
+          sessionStorage.removeItem('du_portal_admin_token');
+          adminToken = null;
+          showToast("সেশন মেয়াদ শেষ হয়েছে, আবার লগইন করো।", "");
+          checkAdminAuth();
+          return;
+        }
+        const uRes = (uRaw && uRaw.ok) ? await uRaw.json().catch(() => null) : null;
+        const sRes = (sRaw && sRaw.ok) ? await sRaw.json().catch(() => null) : null;
+        if (uRes && uRes.success && Array.isArray(uRes.users)) {
+          registeredUsers = uRes.users;
+          filterAdminUsers();
+        }
+        if (sRes && sRes.success) {
+          platformStats = sRes;
+          renderKPIs(sRes);
+        }
+        await loadFeedbackItems(true);
+      } catch (e) {}
+    }
+
+    function startLivePolling() {
+      stopLivePolling();
+      livePollTimer = setInterval(pollAdminUpdates, 3000);
+    }
+
+    function stopLivePolling() {
+      if (livePollTimer) {
+        clearInterval(livePollTimer);
+        livePollTimer = null;
+      }
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && adminToken) {
+        pollAdminUpdates();
+      }
+    });
+    window.addEventListener('focus', () => {
+      if (adminToken) pollAdminUpdates();
+    });
 
     function renderFeedbackList() {
       const container = document.getElementById('adminFeedbackList');
@@ -1559,7 +1656,6 @@
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
-            'x-admin-key': 'du_admin_2026_master_key',
             'Authorization': adminToken ? `Bearer ${adminToken}` : ''
           },
           body: JSON.stringify({ username })

@@ -878,6 +878,21 @@ const DUBankDB = (() => {
       return { success: true, user };
     },
 
+    setLocalUser: (user) => {
+      if (!user || !user.username) return null;
+      if (!userVault.localUsers) userVault.localUsers = [];
+      const idx = userVault.localUsers.findIndex(u => u.username === user.username);
+      const normalized = { ...user };
+      if (idx > -1) {
+        userVault.localUsers[idx] = { ...userVault.localUsers[idx], ...normalized };
+      } else {
+        userVault.localUsers.push(normalized);
+      }
+      userVault.activeUser = userVault.localUsers[idx > -1 ? idx : userVault.localUsers.length - 1];
+      saveVault();
+      return userVault.activeUser;
+    },
+
     logoutLocalUser: () => {
       userVault.activeUser = null;
       saveVault();
@@ -912,6 +927,9 @@ const DUBankDB = (() => {
       if (Array.isArray(serverVault.completedDays)) {
         userVault.completedDays = Array.from(new Set([...userVault.completedDays, ...serverVault.completedDays]));
       }
+      if (serverVault.completedQuestions && typeof serverVault.completedQuestions === 'object') {
+        userVault.completedQuestions = Object.assign({}, serverVault.completedQuestions, userVault.completedQuestions || {});
+      }
       if (Array.isArray(serverVault.examHistory)) {
         const examMap = new Map();
         userVault.examHistory.forEach(e => examMap.set(e.id || e.date, e));
@@ -920,6 +938,16 @@ const DUBankDB = (() => {
           if (!examMap.has(key)) examMap.set(key, e);
         });
         userVault.examHistory = Array.from(examMap.values());
+      }
+      if (serverVault.stats && typeof serverVault.stats === 'object') {
+        if (!userVault.stats) userVault.stats = {};
+        userVault.stats = {
+          totalAnswered: Math.max(userVault.stats.totalAnswered || 0, serverVault.stats.totalAnswered || 0),
+          totalCorrect: Math.max(userVault.stats.totalCorrect || 0, serverVault.stats.totalCorrect || 0),
+          totalWrong: Math.max(userVault.stats.totalWrong || 0, serverVault.stats.totalWrong || 0),
+          studyStreak: Math.max(userVault.stats.studyStreak || 1, serverVault.stats.studyStreak || 1),
+          lastStudyDate: userVault.stats.lastStudyDate || serverVault.stats.lastStudyDate || new Date().toISOString().split('T')[0]
+        };
       }
       if (serverVault.settings) {
         userVault.settings = Object.assign({}, userVault.settings, serverVault.settings);

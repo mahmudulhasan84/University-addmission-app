@@ -880,11 +880,15 @@ const App = (() => {
 
     SoundFX.playClick();
 
-    // Authenticate through Vault and Server if connected
+    // Authenticate through Vault and Server if online
     let res = null;
-    if (state.auth.isOnline) {
+    if (state.auth.isOnline || (typeof navigator === 'undefined' || navigator.onLine !== false)) {
       try {
         res = await apiCall('/api/auth/phone', 'POST', { phone: cleanPhone, displayName: name });
+        if (res && res.success) {
+          state.auth.isOnline = true;
+          updateServerStatusBadge(true);
+        }
       } catch (e) {
         res = null;
       }
@@ -902,6 +906,9 @@ const App = (() => {
 
     state.auth.token = res.token;
     state.auth.user = res.user;
+    if (typeof DUBankDB !== 'undefined' && DUBankDB.setLocalUser) {
+      DUBankDB.setLocalUser(res.user);
+    }
     if (typeof localStorage !== 'undefined') {
       localStorage.setItem('du_auth_token', res.token);
       localStorage.setItem('du_auth_user', JSON.stringify(res.user));
@@ -1564,11 +1571,21 @@ const App = (() => {
   // ==========================================================================
   // BACKEND API CLIENT & REALTIME SYNC ENGINE
   // ==========================================================================
-  const API_BASE = (typeof window !== 'undefined' && window.location && window.location.origin && window.location.origin.startsWith('http'))
-    ? window.location.origin
-    : 'http://localhost:3000';
+  function resolveApiBase() {
+    try {
+      if (typeof localStorage !== 'undefined') {
+        const override = localStorage.getItem('du_ota_base_url');
+        if (override !== null && override !== '') return override.replace(/\/+$/, '');
+      }
+    } catch (e) {}
+    if (typeof window !== 'undefined' && window.location && window.location.protocol && window.location.protocol.startsWith('http') && window.location.origin && window.location.origin.startsWith('http')) {
+      return window.location.origin;
+    }
+    return (state.ota && state.ota.defaultBaseUrl ? state.ota.defaultBaseUrl : 'https://du.admission-master.workers.dev').replace(/\/+$/, '');
+  }
+  const API_BASE = resolveApiBase();
 
-  async function apiCall(endpoint, method = 'GET', data = null, timeoutMs = 2500) {
+  async function apiCall(endpoint, method = 'GET', data = null, timeoutMs = 5000) {
     try {
       const headers = { 'Content-Type': 'application/json' };
       if (state.auth.token) {
@@ -1599,18 +1616,84 @@ const App = (() => {
 
         // Auto-login from saved token
         const savedToken = (typeof localStorage !== 'undefined') ? localStorage.getItem('du_auth_token') : null;
-        if (savedToken) {
+        let syncedFromProfile = false;
+        if (savedToken && !String(savedToken).startsWith('vault_local_')) {
           state.auth.token = savedToken;
           const prof = await apiCall('/api/profile');
           if (prof && prof.success) {
+            syncedFromProfile = true;
             state.auth.user = prof.user;
+            if (typeof DUBankDB !== 'undefined' && DUBankDB.setLocalUser) {
+              DUBankDB.setLocalUser(prof.user);
+            }
+            if (typeof localStorage !== 'undefined') {
+              localStorage.setItem('du_auth_user', JSON.stringify(prof.user));
+            }
             if (prof.vault) {
               DUBankDB.mergeVault(prof.vault);
             }
-          } else {
-            // Local vault user session fallback
-            const localUser = DUBankDB.getLocalUser();
-            if (localUser) state.auth.user = localUser;
+            // Push any offline local progress back to server
+            const localVault = DUBankDB.getUserVault();
+            if (localVault) {
+              const syncRes = await apiCall('/api/sync', 'POST', { vault: localVault });
+              if (syncRes && syncRes.success && syncRes.vault) {
+                DUBankDB.mergeVault(syncRes.vault);
+              }
+            }
+          }
+        }
+
+        if (!syncedFromProfile) {
+          // Migrate/sync local-only or expired-token user to server once online
+          let localUser = DUBankDB.getLocalUser();
+          if (!localUser && typeof localStorage !== 'undefined') {
+            try {
+              const raw = localStorage.getItem('du_auth_user');
+              if (raw) localUser = JSON.parse(raw);
+            } catch (e) {}
+          }
+          if (localUser) {
+            state.auth.user = localUser;
+            let reauthRes = null;
+            if (localUser.authProvider === 'phone' && localUser.phone) {
+              reauthRes = await apiCall('/api/auth/phone', 'POST', {
+                phone: localUser.phone,
+                displayName: localUser.displayName || localUser.username
+              });
+            } else if (localUser.authProvider === 'google' && (localUser.email || localUser.googleId)) {
+              reauthRes = await apiCall('/api/auth/google', 'POST', {
+                email: localUser.email,
+                name: localUser.displayName,
+                googleId: localUser.googleId,
+                picture: localUser.picture
+              });
+            } else if (localUser.authProvider === 'facebook' && (localUser.facebookId || localUser.email)) {
+              reauthRes = await apiCall('/api/auth/facebook', 'POST', {
+                name: localUser.displayName,
+                facebookId: localUser.facebookId,
+                email: localUser.email,
+                picture: localUser.picture
+              });
+            }
+
+            if (reauthRes && reauthRes.success && reauthRes.token) {
+              state.auth.token = reauthRes.token;
+              state.auth.user = reauthRes.user;
+              if (typeof DUBankDB !== 'undefined' && DUBankDB.setLocalUser) {
+                DUBankDB.setLocalUser(reauthRes.user);
+              }
+              if (typeof localStorage !== 'undefined') {
+                localStorage.setItem('du_auth_token', reauthRes.token);
+                localStorage.setItem('du_auth_user', JSON.stringify(reauthRes.user));
+              }
+              const localVault = DUBankDB.getUserVault();
+              if (localVault) {
+                const syncRes = await apiCall('/api/sync', 'POST', { vault: localVault });
+                if (syncRes && syncRes.success && syncRes.vault) {
+                  DUBankDB.mergeVault(syncRes.vault);
+                }
+              }
+            }
           }
         }
         updateAuthUI();
@@ -1919,7 +2002,7 @@ const App = (() => {
     const isLogin = state.authModalTab === 'login';
     let res = null;
 
-    if (state.auth.isOnline) {
+    if (state.auth.isOnline || (typeof navigator === 'undefined' || navigator.onLine !== false)) {
       try {
         if (isLogin) {
           res = await apiCall('/api/login', 'POST', { username, password });
@@ -1932,6 +2015,10 @@ const App = (() => {
           }
         } else {
           res = await apiCall('/api/register', 'POST', { username, password, displayName: displayName || username });
+        }
+        if (res && res.success) {
+          state.auth.isOnline = true;
+          updateServerStatusBadge(true);
         }
       } catch (e) {
         res = null;
@@ -1972,6 +2059,9 @@ const App = (() => {
     // Success!
     state.auth.token = res.token;
     state.auth.user = res.user;
+    if (typeof DUBankDB !== 'undefined' && DUBankDB.setLocalUser) {
+      DUBankDB.setLocalUser(res.user);
+    }
     if (typeof localStorage !== 'undefined') {
       localStorage.setItem('du_auth_token', res.token);
       localStorage.setItem('du_auth_user', JSON.stringify(res.user));
@@ -2055,8 +2145,12 @@ const App = (() => {
 
   async function completeSocialAuth(provider, profile) {
     let res = null;
-    if (state.auth.isOnline) {
+    if (state.auth.isOnline || (typeof navigator === 'undefined' || navigator.onLine !== false)) {
       res = await apiCall(`/api/auth/${provider}`, 'POST', profile);
+      if (res && res.success) {
+        state.auth.isOnline = true;
+        updateServerStatusBadge(true);
+      }
     }
 
     if (!res || !res.success) {
@@ -2071,6 +2165,9 @@ const App = (() => {
 
     state.auth.token = res.token;
     state.auth.user = res.user;
+    if (typeof DUBankDB !== 'undefined' && DUBankDB.setLocalUser) {
+      DUBankDB.setLocalUser(res.user);
+    }
     if (typeof localStorage !== 'undefined') {
       localStorage.setItem('du_auth_token', res.token);
       localStorage.setItem('du_auth_user', JSON.stringify(res.user));
@@ -2367,9 +2464,13 @@ const App = (() => {
     showToast("মোবাইল নাম্বার দিয়ে অ্যাকাউন্ট প্রস্তুত হচ্ছে...", "");
 
     let res = null;
-    if (state.auth.isOnline) {
+    if (state.auth.isOnline || (typeof navigator === 'undefined' || navigator.onLine !== false)) {
       try {
         res = await apiCall('/api/auth/phone', 'POST', { phone: cleanPhone, displayName });
+        if (res && res.success) {
+          state.auth.isOnline = true;
+          updateServerStatusBadge(true);
+        }
       } catch (e) {
         res = null;
       }
@@ -2387,6 +2488,9 @@ const App = (() => {
 
     state.auth.token = res.token;
     state.auth.user = res.user;
+    if (typeof DUBankDB !== 'undefined' && DUBankDB.setLocalUser) {
+      DUBankDB.setLocalUser(res.user);
+    }
     if (typeof localStorage !== 'undefined') {
       localStorage.setItem('du_auth_token', res.token);
       localStorage.setItem('du_auth_user', JSON.stringify(res.user));
@@ -4530,6 +4634,10 @@ const App = (() => {
       subject: state.currentFilters.subject,
       reviewItems
     });
+
+    if (state.auth.isOnline && state.auth.token && !String(state.auth.token).startsWith('vault_local_')) {
+      apiCall('/api/sync', 'POST', { vault: DUBankDB.getUserVault() }).catch(() => {});
+    }
 
     state.exam.activeReviewFilter = 'all';
 
