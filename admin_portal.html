@@ -865,6 +865,11 @@
         <button type="submit" class="btn primary" style="width: 100%; justify-content: center; padding: 12px; font-size: 14px; margin-top: 10px;">
           <span>পাসওয়ার্ড সংরক্ষণ ও পোর্টাল আনলক করো</span> <span></span>
         </button>
+        <div style="text-align: center; margin-top: 14px;">
+          <a href="#" onclick="switchGateToLogin(); return false;" style="font-size: 12px; color: var(--accent-primary); text-decoration: none; font-weight: 600;">
+            ইতিমধ্যে পাসওয়ার্ড সেট করা আছে? লগইন করো
+          </a>
+        </div>
       </form>
     </div>
   </div>
@@ -904,9 +909,10 @@
 
   <script>
     // State
-    const API_BASE = (window.location.protocol.startsWith('http'))
+    let API_BASE = (window.location.protocol.startsWith('http'))
       ? window.location.origin
       : (localStorage.getItem('du_api_base') || 'http://127.0.0.1:3000');
+    const LIVE_CLOUDFLARE_API = 'https://du.admission-master.workers.dev';
     let adminToken = sessionStorage.getItem('du_portal_admin_token') || null;
     let registeredUsers = [];
     let platformStats = null;
@@ -957,6 +963,7 @@
           document.getElementById('adminLoginGate').style.display = 'flex';
         }
         document.getElementById('adminMainContent').style.display = 'none';
+        syncAdminGateFromServer();
       } else {
         document.getElementById('adminSetupGate').style.display = 'none';
         document.getElementById('adminLoginGate').style.display = 'none';
@@ -968,6 +975,28 @@
     function switchGateToSetup() {
       document.getElementById('adminLoginGate').style.display = 'none';
       document.getElementById('adminSetupGate').style.display = 'flex';
+    }
+
+    function switchGateToLogin() {
+      document.getElementById('adminSetupGate').style.display = 'none';
+      document.getElementById('adminLoginGate').style.display = 'flex';
+    }
+
+    async function syncAdminGateFromServer() {
+      try {
+        let res = await fetch(`${API_BASE}/api/admin/status`).then(r => r.ok ? r.json() : null).catch(() => null);
+        if (!res && !window.location.protocol.startsWith('http') && API_BASE !== LIVE_CLOUDFLARE_API) {
+          const cloudRes = await fetch(`${LIVE_CLOUDFLARE_API}/api/admin/status`).then(r => r.ok ? r.json() : null).catch(() => null);
+          if (cloudRes) {
+            API_BASE = LIVE_CLOUDFLARE_API;
+            res = cloudRes;
+          }
+        }
+        if (res && res.success && res.configured && !adminToken) {
+          localStorage.setItem('du_admin_configured', 'true');
+          switchGateToLogin();
+        }
+      } catch (e) {}
     }
 
     async function handleAdminSetupSubmit(e) {

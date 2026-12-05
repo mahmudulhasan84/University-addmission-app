@@ -24,10 +24,84 @@ function jsonResponse(data, status = 200) {
   });
 }
 
-function isAuthorizedAdmin(request, env) {
+async function isAuthorizedAdmin(request, env) {
   const headerKey = (request.headers.get('x-admin-key') || '').trim();
   const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
-  return Boolean(headerKey && headerKey === expectedKey);
+  if (headerKey && headerKey === expectedKey) return true;
+
+  const authHeader = (request.headers.get('Authorization') || '').trim();
+  if (authHeader.startsWith('Bearer ')) {
+    const token = authHeader.slice(7).trim();
+    if (token && token === expectedKey) return true;
+    if (token && env.FEEDBACK_KV) {
+      const sess = await env.FEEDBACK_KV.get(`admin_sess:${token}`, 'json').catch(() => null);
+      if (sess && sess.username) return true;
+    }
+  }
+  return false;
+}
+
+function toHex(buf) {
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+function randomHex(byteLen = 16) {
+  const arr = new Uint8Array(byteLen);
+  crypto.getRandomValues(arr);
+  return toHex(arr);
+}
+
+async function hashPasswordWorker(password, salt) {
+  const enc = new TextEncoder();
+  const keyMaterial = await crypto.subtle.importKey(
+    'raw',
+    enc.encode(String(password || '')),
+    { name: 'PBKDF2' },
+    false,
+    ['deriveBits']
+  );
+  const bits = await crypto.subtle.deriveBits(
+    {
+      name: 'PBKDF2',
+      salt: enc.encode(String(salt || '')),
+      iterations: 10000,
+      hash: 'SHA-256'
+    },
+    keyMaterial,
+    256
+  );
+  return toHex(bits);
+}
+
+async function issueAdminSession(kv, username) {
+  const token = `adm_cf_${randomHex(24)}`;
+  if (kv) {
+    await kv.put(`admin_sess:${token}`, JSON.stringify({
+      username: username || 'admin',
+      createdAt: new Date().toISOString()
+    }), { expirationTtl: 86400 });
+  }
+  return token;
+}
+
+async function listKvUsers(kv) {
+  if (!kv) return [];
+  const users = [];
+  let cursor = undefined;
+  do {
+    const page = await kv.list({ prefix: 'user:', cursor, limit: 1000 });
+    const values = await Promise.all(
+      page.keys.map(k => kv.get(k.name, 'json').catch(() => null))
+    );
+    for (const u of values) {
+      if (u && u.username) {
+        const { passwordHash, passwordSalt, ...safeUser } = u;
+        users.push(safeUser);
+      }
+    }
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  return users;
 }
 
 function escapeTelegramHtml(str) {
@@ -97,6 +171,110 @@ export default {
       return new Response(null, { status: 204, headers: getCorsHeaders() });
     }
 
+    // 0. Admin Portal Auth & Status
+    if (pathname === '/api/admin/status' && request.method === 'GET') {
+      const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
+      return jsonResponse({ success: true, configured: Boolean(creds && creds.username && creds.hash) });
+    }
+
+    if (pathname === '/api/admin/setup' && request.method === 'POST') {
+      const body = await request.json().catch(() => null);
+      if (!body || typeof body !== 'object') {
+        return jsonResponse({ success: false, message: 'Invalid JSON payload' }, 400);
+      }
+      const username = String(body.username || 'admin').trim().slice(0, 64);
+      const password = String(body.password || '');
+      const masterKey = String(body.masterKey || '').trim();
+      const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
+
+      if (!masterKey || masterKey !== expectedKey) {
+        return jsonResponse({ success: false, message: 'ভুল মাস্টার এক্সেস কী! সঠিক মাস্টার কী প্রদান করো।' }, 403);
+      }
+      if (!username || password.length < 4) {
+        return jsonResponse({ success: false, message: 'ইউজারনেম ও কমপক্ষে ৪ অক্ষরের পাসওয়ার্ড প্রয়োজন।' }, 400);
+      }
+
+      const salt = randomHex(16);
+      const hash = await hashPasswordWorker(password, salt);
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('admin_credentials', JSON.stringify({
+          username,
+          salt,
+          hash,
+          updatedAt: new Date().toISOString()
+        }));
+      }
+      const adminToken = await issueAdminSession(env.FEEDBACK_KV, username);
+      return jsonResponse({ success: true, adminToken, username });
+    }
+
+    if (pathname === '/api/admin/login' && request.method === 'POST') {
+      const body = await request.json().catch(() => null);
+      if (!body || typeof body !== 'object') {
+        return jsonResponse({ success: false, message: 'Invalid JSON payload' }, 400);
+      }
+      const username = String(body.username || '').trim();
+      const password = String(body.password || '');
+      const adminKey = String(body.adminKey || '').trim();
+      const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
+
+      if (adminKey && adminKey === expectedKey) {
+        const adminToken = await issueAdminSession(env.FEEDBACK_KV, username || 'admin');
+        return jsonResponse({ success: true, adminToken, username: username || 'admin' });
+      }
+
+      const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
+      if (creds && creds.username && creds.hash && creds.salt) {
+        const checkHash = await hashPasswordWorker(password, creds.salt);
+        if (username === creds.username && checkHash === creds.hash) {
+          const adminToken = await issueAdminSession(env.FEEDBACK_KV, creds.username);
+          return jsonResponse({ success: true, adminToken, username: creds.username });
+        }
+      }
+
+      return jsonResponse({ success: false, message: 'ভুল ইউজারনেম বা পাসওয়ার্ড! সঠিক তথ্য প্রদান করো।' }, 401);
+    }
+
+    if (pathname === '/api/admin/users' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const users = await listKvUsers(env.FEEDBACK_KV);
+      return jsonResponse({ success: true, users });
+    }
+
+    if (pathname === '/api/admin/stats' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const users = await listKvUsers(env.FEEDBACK_KV);
+      const feedback = await listAllFeedback(env.FEEDBACK_KV);
+      const today = new Date().toISOString().slice(0, 10);
+      const activeToday = users.filter(u => String(u.lastLogin || u.updatedAt || '').startsWith(today)).length;
+      return jsonResponse({
+        success: true,
+        totalUsers: users.length,
+        activeToday,
+        totalFeedback: feedback.length,
+        openFeedback: feedback.filter(f => f.status !== 'resolved').length
+      });
+    }
+
+    if (pathname === '/api/admin/user/delete' && (request.method === 'POST' || request.method === 'DELETE')) {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      const username = String((body && body.username) || '').trim();
+      if (!username) {
+        return jsonResponse({ success: false, message: 'Username is required' }, 400);
+      }
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.delete(`user:${username}`);
+      }
+      return jsonResponse({ success: true, deleted: true, username });
+    }
+
     // 1. Public: Submit Feedback / Report
     if (pathname === '/api/feedback' && request.method === 'POST') {
       try {
@@ -146,7 +324,7 @@ export default {
 
     // 2. Admin: Get All Feedback
     if (pathname === '/api/admin/feedback' && request.method === 'GET') {
-      if (!isAuthorizedAdmin(request, env)) {
+      if (!(await isAuthorizedAdmin(request, env))) {
         return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
       }
       const items = await listAllFeedback(env.FEEDBACK_KV);
@@ -155,7 +333,7 @@ export default {
 
     // 3. Admin: Update (resolve/reopen) or Delete Feedback
     if (pathname === '/api/admin/feedback' && request.method === 'PATCH') {
-      if (!isAuthorizedAdmin(request, env)) {
+      if (!(await isAuthorizedAdmin(request, env))) {
         return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
       }
       const body = await request.json().catch(() => null);
@@ -181,7 +359,7 @@ export default {
 
     // 4. Admin: Get Telegram Config
     if (pathname === '/api/admin/telegram-config' && request.method === 'GET') {
-      if (!isAuthorizedAdmin(request, env)) {
+      if (!(await isAuthorizedAdmin(request, env))) {
         return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
       }
       const cfg = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('telegram_config', 'json') : null;
@@ -197,7 +375,7 @@ export default {
 
     // 5. Admin: Save / Test Telegram Config
     if (pathname === '/api/admin/telegram-config' && request.method === 'POST') {
-      if (!isAuthorizedAdmin(request, env)) {
+      if (!(await isAuthorizedAdmin(request, env))) {
         return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
       }
       const body = await request.json().catch(() => null);
