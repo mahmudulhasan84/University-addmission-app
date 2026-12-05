@@ -992,9 +992,15 @@
             res = cloudRes;
           }
         }
-        if (res && res.success && res.configured && !adminToken) {
-          localStorage.setItem('du_admin_configured', 'true');
-          switchGateToLogin();
+        if (res && res.success && !adminToken) {
+          if (res.configured) {
+            localStorage.setItem('du_admin_configured', 'true');
+            switchGateToLogin();
+          } else {
+            localStorage.removeItem('du_admin_configured');
+            localStorage.removeItem('du_admin_credentials');
+            switchGateToSetup();
+          }
         }
       } catch (e) {}
     }

@@ -224,12 +224,13 @@ export default {
       }
 
       const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
-      if (creds && creds.username && creds.hash && creds.salt) {
-        const checkHash = await hashPasswordWorker(password, creds.salt);
-        if (username === creds.username && checkHash === creds.hash) {
-          const adminToken = await issueAdminSession(env.FEEDBACK_KV, creds.username);
-          return jsonResponse({ success: true, adminToken, username: creds.username });
-        }
+      if (!creds || !creds.username || !creds.hash || !creds.salt) {
+        return jsonResponse({ success: false, message: 'সার্ভারে এখনো অ্যাডমিন পাসওয়ার্ড সেট করা হয়নি! নিচের সেটআপ লিংকে ক্লিক করে নতুন পাসওয়ার্ড সেট করো।' }, 401);
+      }
+      const checkHash = await hashPasswordWorker(password, creds.salt);
+      if (username === creds.username && checkHash === creds.hash) {
+        const adminToken = await issueAdminSession(env.FEEDBACK_KV, creds.username);
+        return jsonResponse({ success: true, adminToken, username: creds.username });
       }
 
       return jsonResponse({ success: false, message: 'ভুল ইউজারনেম বা পাসওয়ার্ড! সঠিক তথ্য প্রদান করো।' }, 401);
