@@ -203,7 +203,6 @@ async function runVerification() {
         document.querySelector("#adminLoginGate form").dispatchEvent(new Event('submit', { cancelable: true }));
       } else {
         document.getElementById("setupUsername").value = "hameem";
-        document.getElementById("setupMasterKey").value = "du_admin_2026_master_key";
         document.getElementById("setupPassword").value = "du_admin_2026_master_key";
         document.getElementById("setupConfirmPassword").value = "du_admin_2026_master_key";
         document.querySelector("#adminSetupGate form").dispatchEvent(new Event('submit', { cancelable: true }));

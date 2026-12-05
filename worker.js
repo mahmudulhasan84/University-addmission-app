@@ -184,12 +184,7 @@ export default {
       }
       const username = String(body.username || 'admin').trim().slice(0, 64);
       const password = String(body.password || '');
-      const masterKey = String(body.masterKey || '').trim();
-      const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
 
-      if (!masterKey || masterKey !== expectedKey) {
-        return jsonResponse({ success: false, message: 'ভুল মাস্টার এক্সেস কী! সঠিক মাস্টার কী প্রদান করো।' }, 403);
-      }
       if (!username || password.length < 4) {
         return jsonResponse({ success: false, message: 'ইউজারনেম ও কমপক্ষে ৪ অক্ষরের পাসওয়ার্ড প্রয়োজন।' }, 400);
       }

@@ -850,10 +850,6 @@
           <input type="text" id="setupUsername" class="form-input" value="hameem" required>
         </div>
         <div class="form-group">
-          <label class="form-label">মাস্টার এক্সেস কী (Master Secret Key):</label>
-          <input type="password" id="setupMasterKey" class="form-input" value="du_admin_2026_master_key" required>
-        </div>
-        <div class="form-group">
           <label class="form-label">নতুন পাসওয়ার্ড (New Admin Password):</label>
           <input type="password" id="setupPassword" class="form-input" placeholder="কমপক্ষে ৪ অক্ষরের পাসওয়ার্ড" required>
         </div>
@@ -887,7 +883,7 @@
 
       <form onsubmit="handleAdminLoginSubmit(event)">
         <div class="form-group">
-          <label class="form-label">অ্যাডমিন ইউজারনেম বা মাস্টার কী:</label>
+          <label class="form-label">অ্যাডমিন ইউজারনেম:</label>
           <input type="text" id="loginUsername" class="form-input" placeholder="e.g. hameem or admin" required>
         </div>
         <div class="form-group">
@@ -1008,7 +1004,6 @@
     async function handleAdminSetupSubmit(e) {
       e.preventDefault();
       const username = document.getElementById('setupUsername').value.trim();
-      const masterKey = document.getElementById('setupMasterKey').value.trim();
       const password = document.getElementById('setupPassword').value;
       const confirmPassword = document.getElementById('setupConfirmPassword').value;
       const errEl = document.getElementById('setupError');
@@ -1032,15 +1027,18 @@
       try {
         const res = await fetch(`${API_BASE}/api/admin/setup`, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ username, password, masterKey })
+          headers: {
+            'Content-Type': 'application/json',
+            ...(adminToken ? { 'Authorization': `Bearer ${adminToken}` } : {})
+          },
+          body: JSON.stringify({ username, password })
         }).then(r => r.json()).catch(() => null);
 
         if (res && res.success && res.adminToken) {
           adminToken = res.adminToken;
           localStorage.setItem('du_admin_configured', 'true');
         } else {
-          errEl.innerText = (res && res.message) ? res.message : "সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে! মাস্টার কী যাচাই করা যায়নি।";
+          errEl.innerText = (res && res.message) ? res.message : "সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে!";
           errEl.style.display = 'block';
           return;
         }

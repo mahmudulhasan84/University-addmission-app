@@ -756,17 +756,17 @@ const server = http.createServer(async (req, res) => {
       // 8. ADMIN DASHBOARD & DATABASE VIEWER ENDPOINTS
       // ======================================================================
       if (pathname === '/api/admin/status' && req.method === 'GET') {
-        const db = loadDB();
-        const creds = db.adminCredentials;
-        return sendJSON(res, 200, { success: true, configured: Boolean(creds && creds.username && creds.hash) });
+        const creds = serverDB.adminConfig;
+        return sendJSON(res, 200, { success: true, configured: Boolean(creds && creds.username && creds.passwordHash) });
       }
 
       // Admin Setup Endpoint: Allows creator/admin to initialize or change their credentials
       if (pathname === '/api/admin/setup' && req.method === 'POST') {
         const body = await parseBody(req);
         const { username, password, masterKey } = body;
+        const isFirstSetup = !(serverDB.adminConfig && serverDB.adminConfig.passwordHash);
 
-        const isAuth = masterKey && masterKey.trim() === ADMIN_SECRET_KEY;
+        const isAuth = isFirstSetup || (masterKey && masterKey.trim() === ADMIN_SECRET_KEY);
         if (!isAuth) {
           return sendJSON(res, 403, { success: false, message: "অননুমোদিত! মাস্টার কী যাচাইকরণ প্রয়োজন।" });
         }
