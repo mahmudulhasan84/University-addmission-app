@@ -796,14 +796,14 @@ export default {
       const masterKey = String(body.masterKey || '').trim();
       const authorized = isFirstSetup || (masterKey && masterKey === expectedKey) || (await isAuthorizedAdmin(request, env));
       if (!authorized) {
-        return jsonResponse({ success: false, message: 'অননুমোদিত! মাস্টার কী বা অ্যাডমিন সেশন যাচাইকরণ প্রয়োজন।' }, 403);
+        return jsonResponse({ success: false, message: 'Unauthorized! Admin session or master key verification required.' }, 403);
       }
 
       const username = String(body.username || 'admin').trim().slice(0, 64);
       const password = String(body.password || '');
 
       if (!username || password.length < 4) {
-        return jsonResponse({ success: false, message: 'ইউজারনেম ও কমপক্ষে ৪ অক্ষরের পাসওয়ার্ড প্রয়োজন।' }, 400);
+        return jsonResponse({ success: false, message: 'Username and at least a 4-character password are required.' }, 400);
       }
 
       const salt = randomHex(16);
@@ -837,7 +837,7 @@ export default {
 
       const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
       if (!creds || !creds.username || !creds.hash || !creds.salt) {
-        return jsonResponse({ success: false, message: 'সার্ভারে এখনো অ্যাডমিন পাসওয়ার্ড সেট করা হয়নি! নিচের সেটআপ লিংকে ক্লিক করে নতুন পাসওয়ার্ড সেট করো।' }, 401);
+        return jsonResponse({ success: false, message: 'No admin password is configured on the server yet! Click the setup link below to set a new password.' }, 401);
       }
       const checkHash = await hashPasswordWorker(password, creds.salt);
       if (username === creds.username && checkHash === creds.hash) {
@@ -845,7 +845,7 @@ export default {
         return jsonResponse({ success: true, adminToken, username: creds.username });
       }
 
-      return jsonResponse({ success: false, message: 'ভুল ইউজারনেম বা পাসওয়ার্ড! সঠিক তথ্য প্রদান করো।' }, 401);
+      return jsonResponse({ success: false, message: 'Invalid username or password! Please try again.' }, 401);
     }
 
     if (pathname === '/api/admin/users' && request.method === 'GET') {

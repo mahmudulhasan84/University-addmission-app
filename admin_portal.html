@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>DU Admission Master — Admin Portal & Database Manager (অ্যাডমিন পোর্টাল)</title>
+  <title>DU Admission Master — Admin Portal & Database Manager</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%238b0000%22/><text x=%2250%22 y=%2265%22 font-family=%22sans-serif%22 font-size=%2245%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22>AD</text></svg>">
   
   <!-- Local SolaimanLipi Font -->
@@ -703,26 +703,26 @@
     <!-- Live Analytics Cards -->
     <section class="stats-grid" id="statsGrid">
       <div class="stat-card">
-        <span class="stat-title"> মোট নিবন্ধিত শিক্ষার্থী</span>
-        <span class="stat-value" id="kpiTotalUsers">০ জন</span>
-        <span class="stat-sub">সরাসরি ডাটাবেজে সংরক্ষিত</span>
+        <span class="stat-title">Total Registered Students</span>
+        <span class="stat-value" id="kpiTotalUsers">0</span>
+        <span class="stat-sub">Stored directly in database</span>
       </div>
       <div class="stat-card orange">
-        <span class="stat-title"> সম্পন্ন মডেল টেস্ট</span>
-        <span class="stat-value" id="kpiTotalExams">০টি</span>
-        <span class="stat-sub">শিক্ষার্থীদের পরীক্ষা রেকর্ড</span>
+        <span class="stat-title">Completed Model Tests</span>
+        <span class="stat-value" id="kpiTotalExams">0</span>
+        <span class="stat-sub">Student exam records</span>
       </div>
       <div class="stat-card green">
-        <span class="stat-title"> সমাধানকৃত প্রশ্ন</span>
-        <span class="stat-value" id="kpiTotalSolved">০টি</span>
-        <span class="stat-sub" id="kpiAccuracy">গড় নির্ভুলতা: ০%</span>
+        <span class="stat-title">Questions Solved</span>
+        <span class="stat-value" id="kpiTotalSolved">0</span>
+        <span class="stat-sub" id="kpiAccuracy">Average Accuracy: 0%</span>
       </div>
       <div class="stat-card blue">
-        <span class="stat-title"> অথেন্টিকেশন মাধ্যম বণ্টন</span>
+        <span class="stat-title">Auth Provider Distribution</span>
         <span class="stat-value" style="font-size: 16px; margin-top: 4px;" id="kpiProviders">
-           Google: ০ •  FB: ০ •  Phone: ০
+           Google: 0 •  FB: 0 •  Phone: 0
         </span>
-        <span class="stat-sub">রিয়েল সামাজিক ও মোবাইল লগইন</span>
+        <span class="stat-sub">Real social &amp; mobile logins</span>
       </div>
     </section>
 
@@ -730,23 +730,23 @@
     <section class="toolbar-bar">
       <div class="search-box">
         <span class="search-icon"></span>
-        <input type="text" id="adminSearchInput" placeholder="শিক্ষার্থীর নাম, ইউজারনেম, ফোন বা ইমেইল দিয়ে খোঁজো..." oninput="filterAdminUsers()">
+        <input type="text" id="adminSearchInput" placeholder="Search by student name, username, phone, or email..." oninput="filterAdminUsers()">
       </div>
       <div class="filter-group">
         <select class="select-dropdown" id="adminProviderSelect" onchange="filterAdminUsers()">
-          <option value="all">সব মাধ্যম (All Providers)</option>
-          <option value="google"> Google</option>
-          <option value="facebook"> Facebook</option>
-          <option value="phone"> Mobile</option>
-          <option value="standard"> Standard Account</option>
+          <option value="all">All Providers</option>
+          <option value="google">Google</option>
+          <option value="facebook">Facebook</option>
+          <option value="phone">Mobile</option>
+          <option value="standard">Standard Account</option>
         </select>
         <select class="select-dropdown" id="adminSortSelect" onchange="filterAdminUsers()">
-          <option value="date_desc">নতুন যুক্ত শিক্ষার্থী আগে</option>
-          <option value="date_asc">পুরোনো শিক্ষার্থী আগে</option>
-          <option value="solved_desc">সর্বোচ্চ প্রশ্ন সমাধানকারী</option>
-          <option value="streak_desc">সর্বোচ্চ পড়ার ধারাবাহিকতা (Streak)</option>
+          <option value="date_desc">Newest Students First</option>
+          <option value="date_asc">Oldest Students First</option>
+          <option value="solved_desc">Most Questions Solved</option>
+          <option value="streak_desc">Highest Study Streak</option>
         </select>
-        <button class="btn primary" onclick="addMockStudentPrompt()"> শিক্ষার্থী যোগ করো</button>
+        <button class="btn primary" onclick="addMockStudentPrompt()">Add Student</button>
       </div>
     </section>
 
@@ -756,15 +756,15 @@
         <table class="user-table">
           <thead>
             <tr>
-              <th>শিক্ষার্থী</th>
-              <th>লগইন মাধ্যম</th>
-              <th>যোগাযোগ</th>
-              <th>নিবন্ধন ও সক্রিয়তা</th>
-              <th>রুটিন অগ্রগতি</th>
-              <th>সমাধানকৃত প্রশ্ন</th>
-              <th>স্টাডি স্ট্রিক</th>
-              <th>পিন ও নোটস</th>
-              <th style="text-align: right;">অ্যাকশন</th>
+              <th>Student</th>
+              <th>Auth Provider</th>
+              <th>Contact</th>
+              <th>Registered</th>
+              <th>Routine Progress</th>
+              <th>Questions Solved</th>
+              <th>Study Streak</th>
+              <th>Pins &amp; Notes</th>
+              <th style="text-align: right;">Actions</th>
             </tr>
           </thead>
           <tbody id="adminTableBody">
@@ -838,32 +838,32 @@
     <div class="gate-card">
       <div style="text-align: center; margin-bottom: 20px;">
         <div style="font-size: 38px; margin-bottom: 6px;"></div>
-        <h2 style="font-size: 20px; font-weight: 800; color: var(--accent-primary);">অ্যাডমিন পোর্টাল সেটআপ</h2>
+        <h2 style="font-size: 20px; font-weight: 800; color: var(--accent-primary);">Admin Portal Setup</h2>
         <p style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;">
-          স্বাগতম <b>Hameem Mahmud</b>! এই পোর্টালে প্রবেশের জন্য তোমার নিজস্ব অ্যাডমিন ইউজারনেম ও পাসওয়ার্ড তৈরি করো।
+          Welcome <b>Hameem Mahmud</b>! Create your admin username and password to access this portal.
         </p>
       </div>
 
       <form onsubmit="handleAdminSetupSubmit(event)">
         <div class="form-group">
-          <label class="form-label">অ্যাডমিন ইউজারনেম (Admin Username):</label>
+          <label class="form-label">Admin Username:</label>
           <input type="text" id="setupUsername" class="form-input" value="hameem" required>
         </div>
         <div class="form-group">
-          <label class="form-label">নতুন পাসওয়ার্ড (New Admin Password):</label>
-          <input type="password" id="setupPassword" class="form-input" placeholder="কমপক্ষে ৪ অক্ষরের পাসওয়ার্ড" required>
+          <label class="form-label">New Admin Password:</label>
+          <input type="password" id="setupPassword" class="form-input" placeholder="Minimum 4 characters" required>
         </div>
         <div class="form-group">
-          <label class="form-label">পাসওয়ার্ড নিশ্চিতকরণ (Confirm Password):</label>
-          <input type="password" id="setupConfirmPassword" class="form-input" placeholder="পাসওয়ার্ড পুনরায় লেখো" required>
+          <label class="form-label">Confirm Password:</label>
+          <input type="password" id="setupConfirmPassword" class="form-input" placeholder="Re-enter password" required>
         </div>
         <div id="setupError" class="err-msg"></div>
         <button type="submit" class="btn primary" style="width: 100%; justify-content: center; padding: 12px; font-size: 14px; margin-top: 10px;">
-          <span>পাসওয়ার্ড সংরক্ষণ ও পোর্টাল আনলক করো</span> <span></span>
+          <span>Save Password &amp; Unlock Portal</span> <span></span>
         </button>
         <div style="text-align: center; margin-top: 14px;">
           <a href="#" onclick="switchGateToLogin(); return false;" style="font-size: 12px; color: var(--accent-primary); text-decoration: none; font-weight: 600;">
-            ইতিমধ্যে পাসওয়ার্ড সেট করা আছে? লগইন করো
+            Already have a password? Sign in
           </a>
         </div>
       </form>
@@ -875,7 +875,7 @@
     <div class="gate-card">
       <div style="text-align: center; margin-bottom: 20px;">
         <div style="font-size: 38px; margin-bottom: 6px;"></div>
-        <h2 style="font-size: 20px; font-weight: 800; color: var(--accent-primary);">অ্যাডমিন পোর্টাল লগইন</h2>
+        <h2 style="font-size: 20px; font-weight: 800; color: var(--accent-primary);">Admin Portal Login</h2>
         <p style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;">
           DU Admission Master | Administrator: <b>Hameem Mahmud</b>
         </p>
@@ -883,20 +883,20 @@
 
       <form onsubmit="handleAdminLoginSubmit(event)">
         <div class="form-group">
-          <label class="form-label">অ্যাডমিন ইউজারনেম:</label>
+          <label class="form-label">Admin Username:</label>
           <input type="text" id="loginUsername" class="form-input" placeholder="e.g. hameem or admin" required>
         </div>
         <div class="form-group">
-          <label class="form-label">গোপন পাসওয়ার্ড:</label>
-          <input type="password" id="loginPassword" class="form-input" placeholder="তোমার অ্যাডমিন পাসওয়ার্ড" required>
+          <label class="form-label">Password:</label>
+          <input type="password" id="loginPassword" class="form-input" placeholder="Enter your admin password" required>
         </div>
         <div id="loginError" class="err-msg"></div>
         <button type="submit" class="btn primary" style="width: 100%; justify-content: center; padding: 12px; font-size: 14px; margin-top: 10px;">
-          <span>লগইন করো</span> <span></span>
+          <span>Sign In</span> <span></span>
         </button>
         <div style="text-align: center; margin-top: 14px;">
           <a href="#" onclick="switchGateToSetup(); return false;" style="font-size: 12px; color: var(--accent-primary); text-decoration: none; font-weight: 600;">
-            পাসওয়ার্ড পরিবর্তন বা রিসেট করতে চাও?
+            Need to change or reset your password?
           </a>
         </div>
       </form>
@@ -1016,13 +1016,13 @@
       errEl.style.display = 'none';
 
       if (password !== confirmPassword) {
-        errEl.innerText = "উভয় পাসওয়ার্ড হুবহু এক হতে হবে!";
+        errEl.innerText = "Both passwords must match!";
         errEl.style.display = 'block';
         return;
       }
 
       if (password.length < 4) {
-        errEl.innerText = "পাসওয়ার্ড কমপক্ষে ৪ অক্ষরের হতে হবে!";
+        errEl.innerText = "Password must be at least 4 characters long!";
         errEl.style.display = 'block';
         return;
       }
@@ -1052,18 +1052,18 @@
           adminToken = res.adminToken;
           localStorage.setItem('du_admin_configured', 'true');
         } else {
-          errEl.innerText = (res && res.message) ? res.message : "সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে!";
+          errEl.innerText = (res && res.message) ? res.message : "Failed to connect to the server!";
           errEl.style.display = 'block';
           return;
         }
       } catch (err) {
-        errEl.innerText = "সার্ভারের সাথে সংযোগ ব্যর্থ হয়েছে! আবার চেষ্টা করো।";
+        errEl.innerText = "Failed to connect to the server! Please try again.";
         errEl.style.display = 'block';
         return;
       }
 
       sessionStorage.setItem('du_portal_admin_token', adminToken);
-      showToast("অ্যাডমিন পাসওয়ার্ড সফলভাবে সংরক্ষিত হয়েছে!", "");
+      showToast("Admin password saved successfully!", "");
       checkAdminAuth();
     }
 
@@ -1104,19 +1104,19 @@
 
       if (!isValid) {
         if (!errEl.innerText) {
-          errEl.innerText = "ভুল ইউজারনেম বা পাসওয়ার্ড! সঠিক তথ্য প্রদান করো।";
+          errEl.innerText = "Invalid username or password! Please try again.";
         }
         errEl.style.display = 'block';
         return;
       }
 
       sessionStorage.setItem('du_portal_admin_token', adminToken);
-      showToast("অ্যাডমিন পোর্টালে স্বাগতম, Hameem Mahmud!", "");
+      showToast("Welcome to Admin Portal, Hameem Mahmud!", "");
       checkAdminAuth();
     }
 
     function openPasswordChangeModal() {
-      if (confirm("তুমি কি অ্যাডমিন পাসওয়ার্ড পরিবর্তন করতে চাও?")) {
+      if (confirm("Do you want to change the admin password?")) {
         stopLivePolling();
         switchGateToSetup();
       }
@@ -1126,13 +1126,13 @@
       stopLivePolling();
       sessionStorage.removeItem('du_portal_admin_token');
       adminToken = null;
-      showToast("লগআউট সম্পন্ন হয়েছে।", "");
+      showToast("Logged out successfully.", "");
       checkAdminAuth();
     }
 
     // Data Engine
     async function refreshAdminData() {
-      showToast("ডেটাবেজ রিফ্রেশ হচ্ছে...", "");
+      showToast("Refreshing database...", "");
       let users = [];
       let stats = null;
       let serverResponded = false;
@@ -1150,7 +1150,7 @@
           stopLivePolling();
           sessionStorage.removeItem('du_portal_admin_token');
           adminToken = null;
-          showToast("সেশন মেয়াদ শেষ হয়েছে, আবার লগইন করো।", "");
+          showToast("Session expired, please log in again.", "");
           checkAdminAuth();
           return;
         }
@@ -1181,7 +1181,7 @@
         users = allLocals.map(u => ({
           id: u.id || 'usr_local',
           username: u.username || 'student',
-          displayName: u.displayName || u.username || 'শিক্ষার্থী',
+          displayName: u.displayName || u.username || 'Student',
           email: u.email || null,
           phone: u.phone || null,
           authProvider: u.authProvider || 'standard',
@@ -1224,7 +1224,7 @@
       filterAdminUsers();
       await loadFeedbackItems();
       await loadTelegramConfig();
-      showToast("ডাটাবেজ সফলভাবে আপডেট হয়েছে!", "");
+      showToast("Database updated successfully!", "");
     }
 
     function getAdminKey() {
@@ -1275,7 +1275,7 @@
           feedbackBaselineLoaded = true;
 
           if (newItems.length > 0 && silent) {
-            showToast(`নতুন রিপোর্ট/ফিডব্যাক এসেছে! (${toBengaliNumber(newItems.length)}টি)`, "🔔");
+            showToast(`New report/feedback received! (${newItems.length})`, "🔔");
           }
         }
       } catch (e) {}
@@ -1297,7 +1297,7 @@
           stopLivePolling();
           sessionStorage.removeItem('du_portal_admin_token');
           adminToken = null;
-          showToast("সেশন মেয়াদ শেষ হয়েছে, আবার লগইন করো।", "");
+          showToast("Session expired, please log in again.", "");
           checkAdminAuth();
           return;
         }
@@ -1510,17 +1510,17 @@
 
     function renderKPIs(stats) {
       if (!stats) return;
-      document.getElementById('kpiTotalUsers').innerText = `${toBengaliNumber(stats.totalUsers || 0)} জন`;
-      document.getElementById('kpiTotalExams').innerText = `${toBengaliNumber(stats.totalExams || 0)}টি`;
-      document.getElementById('kpiTotalSolved').innerText = `${toBengaliNumber(stats.totalAnswered || 0)}টি`;
-      document.getElementById('kpiAccuracy').innerText = `গড় নির্ভুলতা: ${toBengaliNumber(stats.overallAccuracy || 0)}%`;
+      document.getElementById('kpiTotalUsers').innerText = `${stats.totalUsers || 0}`;
+      document.getElementById('kpiTotalExams').innerText = `${stats.totalExams || 0}`;
+      document.getElementById('kpiTotalSolved').innerText = `${stats.totalAnswered || 0}`;
+      document.getElementById('kpiAccuracy').innerText = `Average Accuracy: ${stats.overallAccuracy || 0}%`;
 
       const dist = stats.providerDistribution || {};
       document.getElementById('kpiProviders').innerHTML = `
-         Google: ${toBengaliNumber(dist.google || 0)} •
-         FB: ${toBengaliNumber(dist.facebook || 0)} •
-         Phone: ${toBengaliNumber(dist.phone || 0)} •
-         Std: ${toBengaliNumber(dist.standard || 0)}
+         Google: ${dist.google || 0} •
+         FB: ${dist.facebook || 0} •
+         Phone: ${dist.phone || 0} •
+         Std: ${dist.standard || 0}
       `;
     }
 
@@ -1563,8 +1563,8 @@
       const mobileCards = document.getElementById('adminCardsMobile');
 
       if (!users || users.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="9" style="text-align: center; padding: 28px; color: var(--text-muted);">কোনো শিক্ষার্থী পাওয়া যায়নি।</td></tr>`;
-        mobileCards.innerHTML = `<div style="text-align: center; padding: 24px; color: var(--text-muted);">কোনো শিক্ষার্থী পাওয়া যায়নি।</div>`;
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align: center; padding: 28px; color: var(--text-muted);">No students found.</td></tr>`;
+        mobileCards.innerHTML = `<div style="text-align: center; padding: 24px; color: var(--text-muted);">No students found.</div>`;
         return;
       }
 
@@ -1600,19 +1600,19 @@
               <div>${escapeHtml(u.createdAt ? u.createdAt.split('T')[0] : 'N/A')}</div>
             </td>
             <td>
-              <div style="font-weight: 700; font-size: 12px;">${toBengaliNumber(m.completedDaysCount || 0)} / ২০ দিন</div>
+              <div style="font-weight: 700; font-size: 12px;">${m.completedDaysCount || 0} / 20 days</div>
               <div class="progress-bar-wrap">
                 <div class="progress-bar-fill" style="width: ${routinePercent}%;"></div>
               </div>
             </td>
             <td>
-              <b>${toBengaliNumber(m.totalAnswered || 0)}টি</b>
-              <span style="font-size: 11px; color: var(--text-muted);">(${toBengaliNumber(m.accuracyPercent || 0)}% সঠিক)</span>
+              <b>${m.totalAnswered || 0}</b>
+              <span style="font-size: 11px; color: var(--text-muted);">(${m.accuracyPercent || 0}% correct)</span>
             </td>
-            <td> <b>${toBengaliNumber(m.studyStreak || 1)} দিন</b></td>
-            <td> ${toBengaliNumber(m.pinsCount || 0)} |  ${toBengaliNumber(m.notesCount || 0)}</td>
+            <td> <b>${m.studyStreak || 1} days</b></td>
+            <td> ${m.pinsCount || 0} |  ${m.notesCount || 0}</td>
             <td style="text-align: right;">
-              <button class="btn danger" style="padding: 4px 10px; font-size: 11.5px;" data-username="${escapeHtml(u.username)}" onclick="deleteStudent(this.dataset.username)"> মুছো</button>
+              <button class="btn danger" style="padding: 4px 10px; font-size: 11.5px;" data-username="${escapeHtml(u.username)}" onclick="deleteStudent(this.dataset.username)">Delete</button>
             </td>
           </tr>
         `;
@@ -1631,16 +1631,16 @@
               <span class="provider-pill ${escapeHtml(p)}">${escapeHtml(provLabels[p] || p)}</span>
             </div>
             <div style="font-size: 12px; color: var(--text-secondary);">
-              যোগাযোগ: <b>${escapeHtml(u.email || u.phone || 'N/A')}</b> • নিবন্ধন: ${escapeHtml(u.createdAt ? u.createdAt.split('T')[0] : 'N/A')}
+              Contact: <b>${escapeHtml(u.email || u.phone || 'N/A')}</b> • Joined: ${escapeHtml(u.createdAt ? u.createdAt.split('T')[0] : 'N/A')}
             </div>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 12px; margin-top: 4px;">
-              <div> রুটিন: <b>${toBengaliNumber(m.completedDaysCount || 0)}/২০ দিন</b></div>
-              <div> সমাধান: <b>${toBengaliNumber(m.totalAnswered || 0)}টি (${toBengaliNumber(m.accuracyPercent || 0)}%)</b></div>
-              <div> ধারাবাহিকতা: <b>${toBengaliNumber(m.studyStreak || 1)} দিন</b></div>
-              <div> পিন: <b>${toBengaliNumber(m.pinsCount || 0)}টি</b></div>
+              <div> Routine: <b>${m.completedDaysCount || 0}/20 days</b></div>
+              <div> Solved: <b>${m.totalAnswered || 0} (${m.accuracyPercent || 0}%)</b></div>
+              <div> Streak: <b>${m.studyStreak || 1} days</b></div>
+              <div> Pins: <b>${m.pinsCount || 0}</b></div>
             </div>
             <div style="display: flex; justify-content: flex-end; margin-top: 6px;">
-              <button class="btn danger" style="padding: 5px 12px; font-size: 12px;" data-username="${escapeHtml(u.username)}" onclick="deleteStudent(this.dataset.username)"> শিক্ষার্থী মুছো</button>
+              <button class="btn danger" style="padding: 5px 12px; font-size: 12px;" data-username="${escapeHtml(u.username)}" onclick="deleteStudent(this.dataset.username)">Delete Student</button>
             </div>
           </div>
         `;
@@ -1648,7 +1648,7 @@
     }
 
     async function deleteStudent(username) {
-      if (!confirm(`তুমি কি নিশ্চিতভাবে শিক্ষার্থী @${username} কে ডাটাবেজ থেকে মুছে ফেলতে চাও?`)) return;
+      if (!confirm(`Are you sure you want to permanently delete student @${username} from the database?`)) return;
 
       // Server delete if online
       try {
@@ -1678,14 +1678,14 @@
       } catch(e) {}
 
       registeredUsers = registeredUsers.filter(u => u.username !== username);
-      showToast(`শিক্ষার্থী @${username} সফলভাবে ডাটাবেজ থেকে মোছা হয়েছে!`, "");
+      showToast(`Student @${username} deleted from the database!`, "");
       filterAdminUsers();
     }
 
     function exportAdminUsersCSV() {
       const users = registeredUsers || [];
       if (users.length === 0) {
-        showToast("এক্সপোর্ট করার জন্য কোনো শিক্ষার্থী ডেটা পাওয়া যায়নি!", "");
+        showToast("No student data available to export!", "");
         return;
       }
 
@@ -1713,13 +1713,13 @@
       link.href = URL.createObjectURL(blob);
       link.download = `du_admission_students_database_${new Date().toISOString().split('T')[0]}.csv`;
       link.click();
-      showToast("শিক্ষার্থী ডেটাবেজ CSV সফলভাবে ডাউনলোড হয়েছে!", "");
+      showToast("Student database CSV downloaded successfully!", "");
     }
 
     function addMockStudentPrompt() {
-      const name = prompt("শিক্ষার্থীর পূর্ণ নাম লেখো:", "মাহমুদ হাসান");
+      const name = prompt("Enter student's full name:", "Mahmud Hasan");
       if (!name) return;
-      const phone = prompt("মোবাইল নাম্বার লেখো:", "017" + Math.floor(10000000 + Math.random() * 90000000));
+      const phone = prompt("Enter mobile number:", "017" + Math.floor(10000000 + Math.random() * 90000000));
       if (!phone) return;
 
       const newUser = {
@@ -1760,7 +1760,7 @@
         }
       } catch(e) {}
 
-      showToast(`শিক্ষার্থী ${name} যুক্ত হয়েছে!`, "");
+      showToast(`Student ${name} added!`, "");
       filterAdminUsers();
     }
 
