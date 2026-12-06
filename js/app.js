@@ -1139,7 +1139,7 @@ const App = (() => {
 
           ${q.traps && q.traps.length > 0 ? `
             <div class="warning-card" style="margin-bottom: 14px;">
-              <h4 style="font-size: 14px; font-weight: 700; margin-bottom: 6px;"> ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষার শীর্ষ ফাঁদ ও সতর্কতা:</h4>
+              <h4 style="font-size: 14px; font-weight: 700; margin-bottom: 6px;"> ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষার শীর্ষ পয়েন্ট ও সতর্কতা:</h4>
               <ul style="padding-left: 20px; font-size: 13px; line-height: 1.6;">
                 ${q.traps.map(t => `<li>${t}</li>`).join("")}
               </ul>
@@ -4156,11 +4156,11 @@ const App = (() => {
                   </div>
                 ` : ''}
 
-                <!-- 3. শীর্ষ ফাঁদ ও কনফিউশন ব্লাস্টার -->
+                <!-- 3. শীর্ষ পয়েন্ট ও কনফিউশন ব্লাস্টার -->
                 ${activeModule.slides && activeModule.slides[2] && activeModule.slides[2].traps && activeModule.slides[2].traps.length > 0 ? `
                   <div class="warning-card" style="margin-bottom: 14px;">
                     <h4 style="display: flex; align-items: center; gap: 6px; font-size: 15px; margin-bottom: 8px;">
-                      <span>ভর্তি পরীক্ষার শীর্ষ ফাঁদ ও কনফিউশন এড়ানোর উপায়:</span>
+                      <span>ভর্তি পরীক্ষার শীর্ষ পয়েন্ট ও কনফিউশন এড়ানোর উপায়:</span>
                     </h4>
                     <ul style="margin: 0; padding-left: 20px;">
                       ${activeModule.slides[2].traps.map(t => `<li style="font-size: 13px; margin-bottom: 4px;">${t}</li>`).join('')}

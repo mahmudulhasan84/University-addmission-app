@@ -181,7 +181,7 @@ console.log('✅ Slide 2 (Character analysis) verified!');
 
 // Slide 3: Traps
 App.nextSlide();
-if (!domElements.slideCard.innerHTML.includes('ফাঁদ') && !domElements.slideCard.innerHTML.includes('কনফিউশন')) {
+if (!domElements.slideCard.innerHTML.includes('পয়েন্ট') && !domElements.slideCard.innerHTML.includes('কনফিউশন')) {
   throw new Error('Slide 3 failed to render traps!');
 }
 console.log('✅ Slide 3 (Traps and confusion) verified!');

@@ -90,16 +90,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_01_s3",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি কনফিউশন ও ফাঁদ",
+          "badgeText": "ভর্তি কনফিউশন ও পয়েন্ট",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা (১ম পত্র)",
           "topic": "অপরিচিতা (রবীন্দ্রনাথ ঠাকুর)",
-          "title": "অপরিচিতা: ভর্তি পরীক্ষার শীর্ষ ফাঁদ ও কনফিউশন",
+          "title": "অপরিচিতা: ভর্তি পরীক্ষার শীর্ষ পয়েন্ট ও কনফিউশন",
           "subtitle": "ভুল উত্তর এড়াতে এই পার্থক্যগুলো মুখস্থ রাখো",
           "traps": [
-            "ফাঁদ ১: অনুপমের বয়স নিয়ে বিভ্রান্তি। বর্তমান বয়স ২৭ বছর, কিন্তু বিয়ের সময় বয়স ছিল ২৩ বছর।",
-            "ফাঁদ ২: কল্যাণীর বয়স ছিল ১৫ বছর। তৎকালীন সময়ে ১৫ বছর মেয়েদের বয়সের আধিক্য বলে বিবেচিত হতো।",
-            "ফাঁদ ৩: অনুপম নিজেকে তুলনা করেছে 'মাকাল ফল' ও 'গজানন'-এর সাথে, আর শম্ভুনাথ সেনকে তুলনা করা হয়েছে গোকুলের ষাঁড়ের সাথে নয়, নির্ভীক সুপুরুষ হিসেবে।"
+            "পয়েন্ট ১: অনুপমের বয়স নিয়ে বিভ্রান্তি। বর্তমান বয়স ২৭ বছর, কিন্তু বিয়ের সময় বয়স ছিল ২৩ বছর।",
+            "পয়েন্ট ২: কল্যাণীর বয়স ছিল ১৫ বছর। তৎকালীন সময়ে ১৫ বছর মেয়েদের বয়সের আধিক্য বলে বিবেচিত হতো।",
+            "পয়েন্ট ৩: অনুপম নিজেকে তুলনা করেছে 'মাকাল ফল' ও 'গজানন'-এর সাথে, আর শম্ভুনাথ সেনকে তুলনা করা হয়েছে গোকুলের ষাঁড়ের সাথে নয়, নির্ভীক সুপুরুষ হিসেবে।"
           ],
           "tips": "শর্টকাট মেমোরি: ২৩ এ বিয়ে ভাঙল, ২৭ এ গল্প লিখল, কল্যাণীর বয়স ছিল ১৫ বছর।"
         },
@@ -236,16 +236,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_02_s3",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি কনফিউশন ও ফাঁদ",
+          "badgeText": "ভর্তি কনফিউশন ও পয়েন্ট",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা (১ম পত্র)",
           "topic": "বিলাসী (শরৎচন্দ্র চট্টোপাধ্যায়)",
-          "title": "বিলাসী: শীর্ষ কনফিউশন ও ঢাবির ফাঁদ",
+          "title": "বিলাসী: শীর্ষ কনফিউশন ও ঢাবির পয়েন্ট",
           "subtitle": "পরীক্ষায় বারবার ভুল হওয়া তথ্যসমূহ",
           "traps": [
-            "ফাঁদ ১: মৃত্যুঞ্জয় জাত হারায় অন্ন পাপের কারণে (বিলাসীর হাতের ভাত খাওয়ায়), সাপের খেলা দেখানোয় নয়।",
-            "ফাঁদ ২: বিলাসী খুন হয়নি, সে স্বেচ্ছায় বিষ খেয়ে আত্মহত্যা করেছিল স্বামীর মৃত্যুর পর।",
-            "ফাঁদ ৩: মৃত্যুঞ্জয়কে সাপে কেটেছিল খরিশ (গোখরো) সাপে, ঢোড়া সাপে নয়।"
+            "পয়েন্ট ১: মৃত্যুঞ্জয় জাত হারায় অন্ন পাপের কারণে (বিলাসীর হাতের ভাত খাওয়ায়), সাপের খেলা দেখানোয় নয়।",
+            "পয়েন্ট ২: বিলাসী খুন হয়নি, সে স্বেচ্ছায় বিষ খেয়ে আত্মহত্যা করেছিল স্বামীর মৃত্যুর পর।",
+            "পয়েন্ট ৩: মৃত্যুঞ্জয়কে সাপে কেটেছিল খরিশ (গোখরো) সাপে, ঢোড়া সাপে নয়।"
           ],
           "tips": "মনে রাখবে: গল্পে মৃত্যুঞ্জয়ের বাগানের আম গাছগুলোর প্রতি খুড়ার লোভই ছিল জাত বিসর্জনের আসল ষড়যন্ত্র।"
         },
@@ -670,16 +670,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_05_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 5 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "মাসি-পিসি (মানিক বন্দ্যোপাধ্যায়)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: আহ্লাদীর বাবা-মা মহামারীতে (কলেরা/মহামারীতে) মারা গিয়েছিল, দুর্ভিক্ষের কারণে নয়।",
-            "ফাঁদ ২: 'সালতি' কী? সালতি হলো তালগাছের তৈরি সরু ছোট ডোঙা বা নৌকা।"
+            "পয়েন্ট ১: আহ্লাদীর বাবা-মা মহামারীতে (কলেরা/মহামারীতে) মারা গিয়েছিল, দুর্ভিক্ষের কারণে নয়।",
+            "পয়েন্ট ২: 'সালতি' কী? সালতি হলো তালগাছের তৈরি সরু ছোট ডোঙা বা নৌকা।"
           ],
           "tips": "মনে রাখবে: আহ্লাদীর শ্বশুরবাড়ি যাওয়ার ভয়ে আতঙ্কের কারণ ছিল জগুর শারীরিক নির্যাতন ও উপোস রাখা।"
         },
@@ -959,16 +959,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_07_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 7 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "রেইনকোট (আখতারুজ্জামান ইলিয়াস)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: নুরুল হুদা কলেজের রসায়ন (Chemistry) বিভাগের প্রভাষক ছিলেন (ভূগোল বা বাংলার নয়)।",
-            "ফাঁদ ২: মিলিটারি তাকে চাবুক দিয়ে ঝুলিয়ে মারলেও তিনি মুক্তিযোদ্ধাদের ঠিকানা ফাঁস করেননি।"
+            "পয়েন্ট ১: নুরুল হুদা কলেজের রসায়ন (Chemistry) বিভাগের প্রভাষক ছিলেন (ভূগোল বা বাংলার নয়)।",
+            "পয়েন্ট ২: মিলিটারি তাকে চাবুক দিয়ে ঝুলিয়ে মারলেও তিনি মুক্তিযোদ্ধাদের ঠিকানা ফাঁস করেননি।"
           ],
           "tips": "রূপক অর্থ: 'রেইনকোট' এখানে নিছক বর্ষাতি নয়, এটি মুক্তিযুদ্ধের চেতনা, সাহস ও দেশপ্রেমের রূপক প্রতীক।"
         },
@@ -1821,16 +1821,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_08_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 8 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "সোনার তরী (রবীন্দ্রনাথ ঠাকুর)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: তরী ছোট হয়েছিল কেন? কারণ মহাকাল কর্মকে জায়গা দিতে পারে কিন্তু ব্যক্তিগত রক্ত-মাংসের মানুষকে অমরত্ব দেয় না।",
-            "ফাঁদ ২: 'ঠাঁই নাই, ঠাঁই নাই—ছোট সে তরী'—এটি মাঝির বা কৃষকের চরম উপলব্ধির চরণ।"
+            "পয়েন্ট ১: তরী ছোট হয়েছিল কেন? কারণ মহাকাল কর্মকে জায়গা দিতে পারে কিন্তু ব্যক্তিগত রক্ত-মাংসের মানুষকে অমরত্ব দেয় না।",
+            "পয়েন্ট ২: 'ঠাঁই নাই, ঠাঁই নাই—ছোট সে তরী'—এটি মাঝির বা কৃষকের চরম উপলব্ধির চরণ।"
           ],
           "tips": "মনে রাখবে: সোনার তরী কবিতাটি রূপকধর্মী (Allegorical) কবিতা।"
         },
@@ -1970,16 +1970,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_09_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 9 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "বিদ্রোহী (কাজী নজরুল ইসলাম)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: নজরুল শান্ত হবেন কখন? উত্তর: 'যবে উৎপীড়িতের ক্রন্দন-রোল আকাশে বাতাসে ধ্বনিবে না' এবং 'অত্যাচারীর খড়্গ কৃপাণ ভীম রণ-ভূমে রণিবে না'—তখনই বিদ্রোহী কবি শান্ত হবেন।",
-            "ফাঁদ ২: 'অগ্নি-বীণা' কাব্যে মোট ১২টি কবিতা রয়েছে, যার প্রথমটি 'প্রলয়োল্লাস' এবং দ্বিতীয়টি 'বিদ্রোহী'। (সতর্কতা: কাব্য শুরু প্রলয়োল্লাস দিয়ে)।"
+            "পয়েন্ট ১: নজরুল শান্ত হবেন কখন? উত্তর: 'যবে উৎপীড়িতের ক্রন্দন-রোল আকাশে বাতাসে ধ্বনিবে না' এবং 'অত্যাচারীর খড়্গ কৃপাণ ভীম রণ-ভূমে রণিবে না'—তখনই বিদ্রোহী কবি শান্ত হবেন।",
+            "পয়েন্ট ২: 'অগ্নি-বীণা' কাব্যে মোট ১২টি কবিতা রয়েছে, যার প্রথমটি 'প্রলয়োল্লাস' এবং দ্বিতীয়টি 'বিদ্রোহী'। (সতর্কতা: কাব্য শুরু প্রলয়োল্লাস দিয়ে)।"
           ],
           "tips": "মনে রাখবে: 'বিদ্রোহী' কবিতাটি মাত্রাবৃত্ত ছন্দে রচিত।"
         },
@@ -2691,16 +2691,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_12_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 12 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "আমি কিংবদন্তির কথা বলছি (আবু জাফর ওবায়দুল্লাহ)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'কিংবদন্তি' শব্দের অর্থ প্রচলিত লোকগাথা বা অবিস্মরণীয় ঐতিহাসিক চরিত্র।",
-            "ফাঁদ ২: কবিতা এখানে নিছক ছন্দোবদ্ধ রচনা নয়, এটি স্বাধীনতা ও শৃঙ্খলমুক্তির চূড়ান্ত প্রতীক।"
+            "পয়েন্ট ১: 'কিংবদন্তি' শব্দের অর্থ প্রচলিত লোকগাথা বা অবিস্মরণীয় ঐতিহাসিক চরিত্র।",
+            "পয়েন্ট ২: কবিতা এখানে নিছক ছন্দোবদ্ধ রচনা নয়, এটি স্বাধীনতা ও শৃঙ্খলমুক্তির চূড়ান্ত প্রতীক।"
           ],
           "tips": "মনে রাখবে: কবি আবু জাফর ওবায়দুল্লাহ উচ্চপদস্থ সরকারি কর্মকর্তা ও রাষ্ট্রদূত ছিলেন।"
         },
@@ -3558,16 +3558,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_14_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 17 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "লালসালু উপন্যাস সমগ্র (সৈয়দ ওয়ালীউল্লাহ)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: মাজারটি আসলে কার ছিল? উত্তর: কারো নয়, এটি ছিল কাল্পনিক 'মোদাচ্ছের' (অর্থ অজ্ঞাত/নাম না জানা) পীরের মাজার।",
-            "ফাঁদ ২: জমিলা মজিদের মুখে থুতু দিয়েছিল এবং মজিদ তাকে শাস্তি দিতে রাতে ঝড়ের সময় মাজারে বেঁধে রেখেছিল।"
+            "পয়েন্ট ১: মাজারটি আসলে কার ছিল? উত্তর: কারো নয়, এটি ছিল কাল্পনিক 'মোদাচ্ছের' (অর্থ অজ্ঞাত/নাম না জানা) পীরের মাজার।",
+            "পয়েন্ট ২: জমিলা মজিদের মুখে থুতু দিয়েছিল এবং মজিদ তাকে শাস্তি দিতে রাতে ঝড়ের সময় মাজারে বেঁধে রেখেছিল।"
           ],
           "tips": "মনে রাখবে: 'শস্যের চেয়ে টুপি বেশি, ধর্মের আগাছা বেশি'—উপন্যাসের শুরুর অবিস্মরণীয় সামাজিক চিত্র।"
         },
@@ -3709,17 +3709,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_13_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 15 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "সিরাজউদ্দৌলা নাটক সমগ্র (সিকান্দার আবু জাফর)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: পলাশীর যুদ্ধ সংঘটিত হয়েছিল ১৭৫৭ সালের ২৩ জুন ভাগীরথী নদীর তীরে।",
-            "ফাঁদ ২: সিরাজউদ্দৌলাকে হত্যা করা হয় ১৭৫৭ সালের ২ জুলাই মীরনের নির্দেশে মোহাম্মদী বেগ কর্তৃক।",
-            "ফাঁদ ৩: নাটকের প্রথম দৃশ্য শুরু হয় ফোর্ট উইলিয়াম দুর্গ জয়ের ঘটনার মধ্য দিয়ে।"
+            "পয়েন্ট ১: পলাশীর যুদ্ধ সংঘটিত হয়েছিল ১৭৫৭ সালের ২৩ জুন ভাগীরথী নদীর তীরে।",
+            "পয়েন্ট ২: সিরাজউদ্দৌলাকে হত্যা করা হয় ১৭৫৭ সালের ২ জুলাই মীরনের নির্দেশে মোহাম্মদী বেগ কর্তৃক।",
+            "পয়েন্ট ৩: নাটকের প্রথম দৃশ্য শুরু হয় ফোর্ট উইলিয়াম দুর্গ জয়ের ঘটনার মধ্য দিয়ে।"
           ],
           "tips": "মনে রাখবে: সিরাজউদ্দৌলার নানার নাম ছিল নবাব আলীবর্দী খাঁ।"
         },
@@ -3880,16 +3880,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_15_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 1 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "ধ্বনিতত্ত্ব ও বাংলা উচ্চারণ রীতি (ব্যাকরণ মাস্টার)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: সংবৃত 'অ' বনাম বিবৃত 'অ'। সংবৃত 'অ' এর উচ্চারণ 'ও'-এর মতো হয় (যেমন: অতীত -> ওতীত, মন -> মোন, নদী -> নোদি)।",
-            "ফাঁদ ২: শব্দের শুরুতে 'অ'-এর পর যদি য-ফলা থাকে, তবে তার উচ্চারণ 'অ্যা'-এর মতো বিবৃত হয় (যেমন: ব্যক্ত -> ব্যাক্ তো, কিন্তু ব্যতীত -> ব্যথিত/বেতিত)।"
+            "পয়েন্ট ১: সংবৃত 'অ' বনাম বিবৃত 'অ'। সংবৃত 'অ' এর উচ্চারণ 'ও'-এর মতো হয় (যেমন: অতীত -> ওতীত, মন -> মোন, নদী -> নোদি)।",
+            "পয়েন্ট ২: শব্দের শুরুতে 'অ'-এর পর যদি য-ফলা থাকে, তবে তার উচ্চারণ 'অ্যা'-এর মতো বিবৃত হয় (যেমন: ব্যক্ত -> ব্যাক্ তো, কিন্তু ব্যতীত -> ব্যথিত/বেতিত)।"
           ],
           "tips": "গোল্ডেন রুল: ক্ষ = ক্ + ষ; হ্ম = হ্ + ম; ষ্ণ = ষ্ + ণ; জ্ঞ = জ্ + ঞ।"
         },
@@ -3985,7 +3985,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "ট-বর্গীয় নিয়ম, সমাসবদ্ধ ব্যতিক্রম এবং স্বভাবতই মূর্ধন্য ণ ও ষ শব্দসমূহ",
       "icon": "",
       "tag": "বাংলা ২য় পত্র",
-      "content": "<div class=\"library-content-block\">\n <h3>ণ-ত্ব ও ষ-ত্ব বিধানের চূড়ান্ত গাইড</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> সাধারণ নিয়মাবলী:</h4>\n <ul>\n <li>ঋ, র, ষ-এর পর মূর্ধন্য 'ণ' এবং মূর্ধন্য 'ষ' হয় (ঋণ, বর্ণ, কৃষ্ণ, বর্ষা)।</li>\n <li>ট-বর্গের সাথে যুক্ত ব্যঞ্জনে সর্বদা মূর্ধন্য 'ণ' ও 'ষ' হয় (ঘণ্টা, কণ্টক, কাষ্ঠ, কষ্ট)।</li>\n <li>ই-কারান্ত ও উ-কারান্ত উপসর্গের পর কতিপয় ধাতুতে মূর্ধন্য 'ষ' হয় (অভিষেক, সুষম, বিষাদ)।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> ব্যতিক্রম ও ঢাবি ফাঁদ:</h4>\n <ul>\n <li><strong>সমাসবদ্ধ পদে ণ-ত্ব বিধান খাটে না:</strong> দুর্নীতি, ত্রিনয়ন, সর্বনাম, অগ্রনায়ক (সর্বদা দন্ত্য 'ন')।</li>\n <li><strong>বিদেশি শব্দে ণ ও ষ নিষিদ্ধ:</strong> স্টেশন, পোস্ট, স্টার, মাস্টার, কর্নার, কুরআন।</li>\n <li><strong>স্বভাবতই ণ:</strong> চাণক্য মাণিক্য কাণ্ড তূণ কঙ্কণ মণি... লবণ, পণ্য, বিপণি, বীণা।</li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>ণ-ত্ব ও ষ-ত্ব বিধানের চূড়ান্ত গাইড</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> সাধারণ নিয়মাবলী:</h4>\n <ul>\n <li>ঋ, র, ষ-এর পর মূর্ধন্য 'ণ' এবং মূর্ধন্য 'ষ' হয় (ঋণ, বর্ণ, কৃষ্ণ, বর্ষা)।</li>\n <li>ট-বর্গের সাথে যুক্ত ব্যঞ্জনে সর্বদা মূর্ধন্য 'ণ' ও 'ষ' হয় (ঘণ্টা, কণ্টক, কাষ্ঠ, কষ্ট)।</li>\n <li>ই-কারান্ত ও উ-কারান্ত উপসর্গের পর কতিপয় ধাতুতে মূর্ধন্য 'ষ' হয় (অভিষেক, সুষম, বিষাদ)।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> ব্যতিক্রম ও ঢাবি পয়েন্ট:</h4>\n <ul>\n <li><strong>সমাসবদ্ধ পদে ণ-ত্ব বিধান খাটে না:</strong> দুর্নীতি, ত্রিনয়ন, সর্বনাম, অগ্রনায়ক (সর্বদা দন্ত্য 'ন')।</li>\n <li><strong>বিদেশি শব্দে ণ ও ষ নিষিদ্ধ:</strong> স্টেশন, পোস্ট, স্টার, মাস্টার, কর্নার, কুরআন।</li>\n <li><strong>স্বভাবতই ণ:</strong> চাণক্য মাণিক্য কাণ্ড তূণ কঙ্কণ মণি... লবণ, পণ্য, বিপণি, বীণা।</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_bn_16_s1_theory",
@@ -4030,16 +4030,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_16_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 2 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "ণ-ত্ব ও ষ-ত্ব বিধান সমগ্র (ব্যাকরণ মাস্টার)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১ (ত-বর্গীয় নিয়ম): ত-বর্গের সাথে যুক্ত ব্যঞ্জনে কখনই মূর্ধন্য 'ণ' বা 'ষ' হয় না, সর্বদা দন্ত্য 'ন' ও 'স' হয় (অন্ত, গ্রন্থ, ক্রন্দন, বৃন্ত)।",
-            "ফাঁদ ২ (বিদেশি শব্দ): বিদেশি শব্দের বানানে কখনোই মূর্ধন্য 'ষ' বা 'ণ' হয় না (পোস্ট, স্টেশন, কর্নার, ফটোস্ট্যাট—সব 'স' ও 'ন')।"
+            "পয়েন্ট ১ (ত-বর্গীয় নিয়ম): ত-বর্গের সাথে যুক্ত ব্যঞ্জনে কখনই মূর্ধন্য 'ণ' বা 'ষ' হয় না, সর্বদা দন্ত্য 'ন' ও 'স' হয় (অন্ত, গ্রন্থ, ক্রন্দন, বৃন্ত)।",
+            "পয়েন্ট ২ (বিদেশি শব্দ): বিদেশি শব্দের বানানে কখনোই মূর্ধন্য 'ষ' বা 'ণ' হয় না (পোস্ট, স্টেশন, কর্নার, ফটোস্ট্যাট—সব 'স' ও 'ন')।"
           ],
           "tips": "মনে রাখবে: সমাসবদ্ধ পদে ণ-ত্ব বিধান খাটে না (যেমন: ত্রিনয়ন, সর্বনাম, দুর্নাম, অগ্রনায়ক)।"
         },
@@ -4178,16 +4178,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_17_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 3 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "সন্ধি ও বিচ্ছেদ সমগ্র (ব্যাকরণ মাস্টার)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১ (ব্যঞ্জনসন্ধির ব্যতিক্রম): দিক্ + অন্ত = দিগন্ত; জগৎ + নাথ = জগন্নাথ; পদ + হতি = পদ্ধতি; তৎ + হিত = তদ্ধিত।",
-            "ফাঁদ ২ (বিসর্গ সন্ধি): মনঃ + কষ্ট = মনঃকষ্ট; নিঃ + চয় = নিশ্চয়; ধনুঃ + টঙ্কার = ধনুষ্টঙ্কার; নমঃ + কার = নমস্কার।"
+            "পয়েন্ট ১ (ব্যঞ্জনসন্ধির ব্যতিক্রম): দিক্ + অন্ত = দিগন্ত; জগৎ + নাথ = জগন্নাথ; পদ + হতি = পদ্ধতি; তৎ + হিত = তদ্ধিত।",
+            "পয়েন্ট ২ (বিসর্গ সন্ধি): মনঃ + কষ্ট = মনঃকষ্ট; নিঃ + চয় = নিশ্চয়; ধনুঃ + টঙ্কার = ধনুষ্টঙ্কার; নমঃ + কার = নমস্কার।"
           ],
           "tips": "নিপাতনে সিদ্ধ সন্ধি (কোনো নিয়ম মানে না): কুলটা, গবাক্ষ, মার্তণ্ড, অন্যান্য, বনস্পতি, তস্কর, একাদশ, গোস্পদ, ষোড়শ।"
         },
@@ -4331,16 +4331,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_18_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 6 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "সমাস সমগ্র (দ্বন্দ্ব, কর্মধারয়, তৎপুরুষ, বহুব্রীহি, দ্বিগু ও অব্যয়ীভাব)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: ব্যাসবাক্যে 'ন্যায়' কোথায় বসে? উপমানে মাঝে বসে (কাজলের ন্যায় কালো); উপমিত-তে শেষে বসে (মুখ চন্দ্রের ন্যায়)।",
-            "ফাঁদ ২: রূপক কর্মধারয়: উপমান ও উপমেয়ের মধ্যে অভেদ কল্পনা করা হয় (ক্রোধানল, মনমাঝি, বিষাদসিন্ধু)।"
+            "পয়েন্ট ১: ব্যাসবাক্যে 'ন্যায়' কোথায় বসে? উপমানে মাঝে বসে (কাজলের ন্যায় কালো); উপমিত-তে শেষে বসে (মুখ চন্দ্রের ন্যায়)।",
+            "পয়েন্ট ২: রূপক কর্মধারয়: উপমান ও উপমেয়ের মধ্যে অভেদ কল্পনা করা হয় (ক্রোধানল, মনমাঝি, বিষাদসিন্ধু)।"
           ],
           "tips": "বহুব্রীহির ট্রিক: সংখ্যাবাচক শব্দ পূর্বে বসে সমাহার বোঝালে 'দ্বিগু' (তেমাথা, চৌরাস্তা); কিন্তু অন্য ব্যক্তি বোঝালে 'বহুব্রীহি' (দশ আনন যার = দশানন, সেতার)।"
         },
@@ -4481,16 +4481,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_19_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 8 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "প্রত্যয় সমগ্র (কৃৎ ও তদ্ধিত প্রত্যয় এবং বৃদ্ধি-গুণ সূত্র)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: ষ্ণ (অ) প্রত্যয় যুক্ত হলে আদিস্বরের বৃদ্ধি হয় এবং শেষে 'ব' বা 'অ' যুক্ত হয় (যদু + ষ্ণ = যাদব; রঘু + ষ্ণ = রাঘব)।",
-            "ফাঁদ ২: ষ্ণ্য (য) প্রত্যয় যুক্ত হলে শব্দের উত্তর বৃদ্ধি ঘটে (সুন্দর + ষ্ণ্য = সৌন্দর্য; ধীর + ষ্ণ্য = ধৈর্য)।"
+            "পয়েন্ট ১: ষ্ণ (অ) প্রত্যয় যুক্ত হলে আদিস্বরের বৃদ্ধি হয় এবং শেষে 'ব' বা 'অ' যুক্ত হয় (যদু + ষ্ণ = যাদব; রঘু + ষ্ণ = রাঘব)।",
+            "পয়েন্ট ২: ষ্ণ্য (য) প্রত্যয় যুক্ত হলে শব্দের উত্তর বৃদ্ধি ঘটে (সুন্দর + ষ্ণ্য = সৌন্দর্য; ধীর + ষ্ণ্য = ধৈর্য)।"
           ],
           "tips": "মনে রাখবে: 'পাঠক' = পট্ + অক; 'কারক' = কৃ + অক; 'কর্তব্য' = কৃ + তব্য।"
         },
@@ -4632,17 +4632,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_20_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 13 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "প্রমিত বাংলা বানান ও নিয়মাবলী (বাংলা একাডেমি)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'সান্ত্বনা' বানানে ন্ত্ব (ন+ত+ব-ফলা) রয়েছে; 'উজ্জ্বল' বানানে জ্জ্ব (জ+জ+ব-ফলা)।",
-            "ফাঁদ ২: 'মুমূর্ষু' বানানটি মুখস্থ রাখো: হ্রস্ব উ + দীর্ঘ ঊ + হ্রস্ব উ (মু + মূ + র্ষু)।",
-            "ফাঁদ ৩: 'মরীচিকা' এবং 'বিভীষিকা': হ্রস্ব ই ও দীর্ঘ ঈ-কার ক্রমান্বয়ে মনে রাখো।"
+            "পয়েন্ট ১: 'সান্ত্বনা' বানানে ন্ত্ব (ন+ত+ব-ফলা) রয়েছে; 'উজ্জ্বল' বানানে জ্জ্ব (জ+জ+ব-ফলা)।",
+            "পয়েন্ট ২: 'মুমূর্ষু' বানানটি মুখস্থ রাখো: হ্রস্ব উ + দীর্ঘ ঊ + হ্রস্ব উ (মু + মূ + র্ষু)।",
+            "পয়েন্ট ৩: 'মরীচিকা' এবং 'বিভীষিকা': হ্রস্ব ই ও দীর্ঘ ঈ-কার ক্রমান্বয়ে মনে রাখো।"
           ],
           "tips": "মনে রাখবে: 'শহিদ' ও 'ঈদ' বানানে একাডেমি বর্তমানে হ্রস্ব ই-কার গ্রহণের নিয়ম দিয়েছে, তবে পারিভাষিক ক্ষেত্রে প্রচলিত রূপও দেখা যায়।"
         },
@@ -4786,16 +4786,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_21_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 14 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "প্রয়োগ-অপপ্রয়োগের শীর্ষ ৫০টি মারাত্মক ভুল",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১ (-তা ও -ত্ব প্রত্যয়জনিত ভুল): 'দৈন্য' অথবা 'দীনতা' শুদ্ধ; কিন্তু 'দৈন্যতা' চরম অপপ্রয়োগ। অনুরূপ: 'উৎকর্ষ' শুদ্ধ, কিন্তু 'উৎকর্ষতা' ভুল। 'ধৈর্য' শুদ্ধ, কিন্তু 'ধৈর্যতা' ভুল।",
-            "ফাঁদ ২ (সস্ত্রীক): 'তিনি সস্ত্রীক এসেছেন' শুদ্ধ; কিন্তু 'তিনি সস্ত্রীকসহ এসেছেন' ভুল (সস্ত্রীক মানেই স্ত্রীসহ)।"
+            "পয়েন্ট ১ (-তা ও -ত্ব প্রত্যয়জনিত ভুল): 'দৈন্য' অথবা 'দীনতা' শুদ্ধ; কিন্তু 'দৈন্যতা' চরম অপপ্রয়োগ। অনুরূপ: 'উৎকর্ষ' শুদ্ধ, কিন্তু 'উৎকর্ষতা' ভুল। 'ধৈর্য' শুদ্ধ, কিন্তু 'ধৈর্যতা' ভুল।",
+            "পয়েন্ট ২ (সস্ত্রীক): 'তিনি সস্ত্রীক এসেছেন' শুদ্ধ; কিন্তু 'তিনি সস্ত্রীকসহ এসেছেন' ভুল (সস্ত্রীক মানেই স্ত্রীসহ)।"
           ],
           "tips": "মনে রাখবে: 'অহোরাত্র' শুদ্ধ, 'অহোরাত্রি' ভুল; 'অহর্নিশ' শুদ্ধ, 'অহর্নিশি' ভুল।"
         },
@@ -4940,15 +4940,15 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_bn_22_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 19 • ট্র্যাপ সমাধান",
           "subject": "bangla",
           "subjectBn": "জয়কলি বাংলা বিচিত্রা সমগ্র",
           "topic": "পারিভাষিক শব্দ, বাগধারা ও এককথায় প্রকাশ",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১ (বিভ্রান্তিকর বাগধারা):",
+            "পয়েন্ট ১ (বিভ্রান্তিকর বাগধারা):",
             "• ঊনপাঁজুরে = হতভাগ্য / দুর্বল",
             "• গোপখেজুর = নিতান্ত অলস",
             "• বকধার্মিক / বিড়াল তপস্বী = ভণ্ড সাধু",
@@ -5066,7 +5066,7 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Noun Classification & Uncountable Noun Matrix",
           "title": "Noun Classification & Uncountable Noun Matrix: মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Proper, Common, Collective, Material, Abstract Nouns এবং Uncountable Noun-এর ফাঁদ",
+          "subtitle": "Proper, Common, Collective, Material, Abstract Nouns এবং Uncountable Noun-এর পয়েন্ট",
           "highlights": [
             "Noun-এর ৫টি মূল প্রকার: Proper (নির্দিষ্ট নাম), Common (সাধারণ শ্রেণি), Collective (সমষ্টিবাচক — একক বা বহুবচন হতে পারে), Material (বস্তুবাচক), Abstract (গুণ, ভাব বা অবস্থা)।",
             "গোল্ডেন Uncountable রুল: Uncountable Noun সংখ্যা দিয়ে গোনা যায় না, শেষে -s/-es যুক্ত হয় না, আগে 'a/an' বসে না এবং সর্বদা Singular Verb গ্রহণ করে।",
@@ -5110,17 +5110,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_01_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 1 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Noun Classification & Uncountable Noun Matrix",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'The sceneries of Cox's Bazar are charming' বাক্যটি ভুল। সঠিক: 'The scenery of Cox's Bazar is charming.' (Scenery-এর plural হয় না)।",
-            "ফাঁদ ২: 'Poetries' শব্দটি ভুল; বলতে হবে 'poems' অথবা 'poetry'।",
-            "ফাঁদ ৩: 'Few' মানে প্রায় নেই বললেই চলে (নেতিবাচক); আর 'A few' মানে অল্প কিছু আছে (ইতিবাচক)।"
+            "পয়েন্ট ১: 'The sceneries of Cox's Bazar are charming' বাক্যটি ভুল। সঠিক: 'The scenery of Cox's Bazar is charming.' (Scenery-এর plural হয় না)।",
+            "পয়েন্ট ২: 'Poetries' শব্দটি ভুল; বলতে হবে 'poems' অথবা 'poetry'।",
+            "পয়েন্ট ৩: 'Few' মানে প্রায় নেই বললেই চলে (নেতিবাচক); আর 'A few' মানে অল্প কিছু আছে (ইতিবাচক)।"
           ],
           "tips": "Pro-Tip: News, Physics, Mathematics, Gallows, Innings দেখতে '-s' যুক্ত Plural মনে হলেও এগুলো আসলে Singular Uncountable Noun!"
         },
@@ -5216,7 +5216,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "Who vs Whom, Reflexive Pronouns এবং Each other vs One another",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>Relative Pronouns & Case Agreements</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Who বনাম Whom ফর্মুলা:</h4>\n <ul>\n <li><strong>WHO</strong> = Subject Pronoun (এর ঠিক পরেই Verb বসে)। পরীক্ষা: 'he/they' বসিয়ে দেখো।</li>\n <li><strong>WHOM</strong> = Object Pronoun (এর পরে Subject + Verb বসে)। পরীক্ষা: 'him/them' বসিয়ে দেখো।</li>\n <li><em>The man WHO called you is my uncle.</em> (He called you — Subject তাই WHO)।</li>\n <li><em>The man WHOM you called is my uncle.</em> (You called him — Object তাই WHOM)।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> ঢাবির শীর্ষ ফাঁদ (Top Trap Rules):</h4>\n <ul>\n <li>Preposition-এর পর সবসময় OBJECT Pronoun বসে: <em>Between you and ME</em> ('I' নয়)।</li>\n <li>Antecedent Agreement: <em>It is I who AM</em> ('is' নয়, কারণ 'who'-এর আগে 'I' আছে)।</li>\n <li>Each other (২ জনের মধ্যে) বনাম One another (২ জনের বেশির মধ্যে)।</li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>Relative Pronouns & Case Agreements</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> Who বনাম Whom ফর্মুলা:</h4>\n <ul>\n <li><strong>WHO</strong> = Subject Pronoun (এর ঠিক পরেই Verb বসে)। পরীক্ষা: 'he/they' বসিয়ে দেখো।</li>\n <li><strong>WHOM</strong> = Object Pronoun (এর পরে Subject + Verb বসে)। পরীক্ষা: 'him/them' বসিয়ে দেখো।</li>\n <li><em>The man WHO called you is my uncle.</em> (He called you — Subject তাই WHO)।</li>\n <li><em>The man WHOM you called is my uncle.</em> (You called him — Object তাই WHOM)।</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> ঢাবির শীর্ষ পয়েন্ট (Top Trap Rules):</h4>\n <ul>\n <li>Preposition-এর পর সবসময় OBJECT Pronoun বসে: <em>Between you and ME</em> ('I' নয়)।</li>\n <li>Antecedent Agreement: <em>It is I who AM</em> ('is' নয়, কারণ 'who'-এর আগে 'I' আছে)।</li>\n <li>Each other (২ জনের মধ্যে) বনাম One another (২ জনের বেশির মধ্যে)।</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_02_s1_theory",
@@ -5263,17 +5263,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_02_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 2 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Pronouns Masterclass: Antecedents & Relative Pronouns",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'One should do his duty' ভুল! সঠিক: 'One should do one's duty.' (One থাকলে Possessive সবসময় one's হয়)।",
-            "ফাঁদ ২: 'Each', 'Every', 'Everyone', 'Neither', 'Either' সর্বদা SINGULAR Pronoun (his/her) গ্রহণ করে, 'their' নয়।",
-            "ফাঁদ ৩: 'Between you and I' ভুল! Preposition-এর পরে Objective Pronoun বসে: 'Between you and me'।"
+            "পয়েন্ট ১: 'One should do his duty' ভুল! সঠিক: 'One should do one's duty.' (One থাকলে Possessive সবসময় one's হয়)।",
+            "পয়েন্ট ২: 'Each', 'Every', 'Everyone', 'Neither', 'Either' সর্বদা SINGULAR Pronoun (his/her) গ্রহণ করে, 'their' নয়।",
+            "পয়েন্ট ৩: 'Between you and I' ভুল! Preposition-এর পরে Objective Pronoun বসে: 'Between you and me'।"
           ],
           "tips": "Pro-Tip: Linking Verb (it is / it was)-এর পরে সবসময় Subjective Case বসে: 'It was I who called you' ('me' নয়)।"
         },
@@ -5416,17 +5416,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_03_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 3 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Verbs: Finite, Linking & Gerund vs Present Participle",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'A rolling stone gathers no moss' -> এখানে 'Rolling' হলো PARTICIPLE (পাথরটি নিজেই গড়িয়ে যাচ্ছে)।",
-            "ফাঁদ ২: 'A reading room' -> এখানে 'Reading' হলো GERUND (পড়ার জন্য কক্ষ — কক্ষ নিজে পড়ে না!)।",
-            "ফাঁদ ৩: Gerund-এর আগে Possessive Case বসে: 'I dislike his going there' ('him going' ভুল)।"
+            "পয়েন্ট ১: 'A rolling stone gathers no moss' -> এখানে 'Rolling' হলো PARTICIPLE (পাথরটি নিজেই গড়িয়ে যাচ্ছে)।",
+            "পয়েন্ট ২: 'A reading room' -> এখানে 'Reading' হলো GERUND (পড়ার জন্য কক্ষ — কক্ষ নিজে পড়ে না!)।",
+            "পয়েন্ট ৩: Gerund-এর আগে Possessive Case বসে: 'I dislike his going there' ('him going' ভুল)।"
           ],
           "tips": "ফর্মুলা: কোনো বস্তুর উদ্দেশ্য বোঝানো Compound Noun = Gerund (Walking stick = হাঁটার জন্য লাঠি)।"
         },
@@ -5541,7 +5541,7 @@ const MEGA_BOOK_LIBRARY = {
             "• রুল ১: Present Indefinite/Perfect + SINCE + Past Indefinite (It has been ten years since I met you)।",
             "• রুল ২: Past Indefinite + SINCE + Past Perfect (It was long since I had seen her)।"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Sequence of Tenses ভালোভাবে আয়ত্ত করলে ঢাবির জটিল সময়ের ফাঁদগুলোতে আর কখনো ভুল হবে না।</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Sequence of Tenses ভালোভাবে আয়ত্ত করলে ঢাবির জটিল সময়ের পয়েন্টগুলোতে আর কখনো ভুল হবে না।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -5569,17 +5569,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_04_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 4 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Tense Masterclass: The 'Since' Bridge & Time Signals",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'No sooner had ... than' ('when' বা 'then' নয়!)। আর Scarcely/Hardly-এর সাথে 'when' বসে।",
-            "ফাঁদ ২: চিরন্তন সত্য (Universal Truth) Indirect Speech-এ কখনো Past Tense হয় না: 'The teacher said that the earth moves around the sun.'",
-            "ফাঁদ ৩: By the time + Present -> Future Perfect (By next month, he will have completed his degree)।"
+            "পয়েন্ট ১: 'No sooner had ... than' ('when' বা 'then' নয়!)। আর Scarcely/Hardly-এর সাথে 'when' বসে।",
+            "পয়েন্ট ২: চিরন্তন সত্য (Universal Truth) Indirect Speech-এ কখনো Past Tense হয় না: 'The teacher said that the earth moves around the sun.'",
+            "পয়েন্ট ৩: By the time + Present -> Future Perfect (By next month, he will have completed his degree)।"
           ],
           "tips": "Pro-Tip: Conjunction হিসেবে 'Since' সময়ের ঘড়ি পেছনে নেয়: আগের Clause Present হলে পরেরটি Past, আর আগেরটি Past হলে পরেরটি Past Perfect!"
         },
@@ -5675,7 +5675,7 @@ const MEGA_BOOK_LIBRARY = {
       "subtitle": "As well as, Either... or, The Number vs A Number, Fractions & Collective Nouns",
       "icon": "",
       "tag": "English Grammar",
-      "content": "<div class=\"library-content-block\">\n <h3>25 Golden Rules of Subject-Verb Agreement</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> ১ম Subject বনাম নিকটবর্তী Subject:</h4>\n <ul>\n <li><strong>১ম Subject অনুযায়ী:</strong> As well as, along with, together with, accompanied by, in addition to, with যুক্ত থাকলে Verb বসবে <strong>Subject 1</strong> অনুযায়ী! (<em>The captain, along with all his players, WAS present.</em>)</li>\n <li><strong>নিকটবর্তী Subject অনুযায়ী (Proximity Rule):</strong> Either... or, Neither... nor, Not only... but also থাকলে Verb বসবে নিকটবর্তী <strong>Subject 2</strong> অনুযায়ী! (<em>Neither the teacher nor the students WERE present.</em>)</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> The Number বনাম A Number ফাঁদ:</h4>\n <ul>\n <li><strong>The number of</strong> + Plural Noun + <strong>SINGULAR VERB</strong> (<em>The number of applicants IS huge.</em> — আবেদনকারীর সংখ্যা)</li>\n <li><strong>A number of</strong> + Plural Noun + <strong>PLURAL VERB</strong> (<em>A number of students HAVE passed.</em> — অনেক শিক্ষার্থী)</li>\n <li><strong>One of the boys:</strong> <em>One of the boys IS present</em>, কিন্তু <em>He is one of the boys who ARE present!</em> ('who'-এর আগে 'boys' থাকায় Plural!)</li>\n </ul>\n </div>\n </div>\n </div>",
+      "content": "<div class=\"library-content-block\">\n <h3>25 Golden Rules of Subject-Verb Agreement</h3>\n <div class=\"card-grid-2\">\n <div class=\"highlight-card\">\n <h4> ১ম Subject বনাম নিকটবর্তী Subject:</h4>\n <ul>\n <li><strong>১ম Subject অনুযায়ী:</strong> As well as, along with, together with, accompanied by, in addition to, with যুক্ত থাকলে Verb বসবে <strong>Subject 1</strong> অনুযায়ী! (<em>The captain, along with all his players, WAS present.</em>)</li>\n <li><strong>নিকটবর্তী Subject অনুযায়ী (Proximity Rule):</strong> Either... or, Neither... nor, Not only... but also থাকলে Verb বসবে নিকটবর্তী <strong>Subject 2</strong> অনুযায়ী! (<em>Neither the teacher nor the students WERE present.</em>)</li>\n </ul>\n </div>\n <div class=\"warning-card\">\n <h4> The Number বনাম A Number পয়েন্ট:</h4>\n <ul>\n <li><strong>The number of</strong> + Plural Noun + <strong>SINGULAR VERB</strong> (<em>The number of applicants IS huge.</em> — আবেদনকারীর সংখ্যা)</li>\n <li><strong>A number of</strong> + Plural Noun + <strong>PLURAL VERB</strong> (<em>A number of students HAVE passed.</em> — অনেক শিক্ষার্থী)</li>\n <li><strong>One of the boys:</strong> <em>One of the boys IS present</em>, কিন্তু <em>He is one of the boys who ARE present!</em> ('who'-এর আগে 'boys' থাকায় Plural!)</li>\n </ul>\n </div>\n </div>\n </div>",
       "slides": [
         {
           "id": "mod_en_05_s1_theory",
@@ -5722,17 +5722,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_05_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 5 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Subject-Verb Agreement: 25 Golden Rules Matrix",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: ভগ্নাংশ বা শতকরা হারের পর 'of'-এর পরের Noun অনুযায়ী Verb বসে: 'Two-thirds of the money IS spent' (money Uncountable); কিন্তু 'Two-thirds of the apples ARE rotten.'",
-            "ফাঁদ ২: বই বা সিনেমার নামের শেষে -s থাকলেও Verb Singular হয়: 'Gulliver's Travels IS an interesting novel.'",
-            "ফাঁদ ৩: নির্দিষ্ট দূরত্ব, টাকা বা সময়ের পরিমাণ বোঝালে Verb Singular হয়: 'Fifty miles IS a long distance.'"
+            "পয়েন্ট ১: ভগ্নাংশ বা শতকরা হারের পর 'of'-এর পরের Noun অনুযায়ী Verb বসে: 'Two-thirds of the money IS spent' (money Uncountable); কিন্তু 'Two-thirds of the apples ARE rotten.'",
+            "পয়েন্ট ২: বই বা সিনেমার নামের শেষে -s থাকলেও Verb Singular হয়: 'Gulliver's Travels IS an interesting novel.'",
+            "পয়েন্ট ৩: নির্দিষ্ট দূরত্ব, টাকা বা সময়ের পরিমাণ বোঝালে Verb Singular হয়: 'Fifty miles IS a long distance.'"
           ],
           "tips": "Pro-Tip: 'Each', 'Every', 'Everyone', 'Nobody'-এর পর 'of the + plural noun' থাকলেও Verb সবসময় Singular হয়!"
         },
@@ -5870,17 +5870,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_06_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 6 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Right Form of Verbs Master Formulas",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'As if / As though': প্রথম Clause Present হলে পরেরটি 'were/V2' (He talks as if he were mad)। প্রথমটি Past হলে পরেরটি 'had been/had+V3' (He talked as if he had been mad)।",
-            "ফাঁদ ২: 'Lest ... should': Lest-এর পর সবসময় 'should + V1' বসে। Lest নিজেই নেতিবাচক হওয়ায় কখনো 'not' বসাবে না!",
-            "ফাঁদ ৩: Mind, worth, cannot help-এর পর সবসময় [V+ing] বসে (It is not worth buying)।"
+            "পয়েন্ট ১: 'As if / As though': প্রথম Clause Present হলে পরেরটি 'were/V2' (He talks as if he were mad)। প্রথমটি Past হলে পরেরটি 'had been/had+V3' (He talked as if he had been mad)।",
+            "পয়েন্ট ২: 'Lest ... should': Lest-এর পর সবসময় 'should + V1' বসে। Lest নিজেই নেতিবাচক হওয়ায় কখনো 'not' বসাবে না!",
+            "পয়েন্ট ৩: Mind, worth, cannot help-এর পর সবসময় [V+ing] বসে (It is not worth buying)।"
           ],
           "tips": "Pro-Tip: শুধু 'Used to'-এর পর V1 বসে (He used to smoke); কিন্তু আগে Be/Get থাকলে (Be/Get used to) তার পর V-ing বসে (He is used to smoking)!"
         },
@@ -6024,17 +6024,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_07_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 7 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Conditionals Master Matrix (1st, 2nd, 3rd & Inversions)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: কখনোই 'if' Clause-এর ভেতরে 'would have' বসাবে না! ভুল: 'If I would have known' -> সঠিক: 'If I had known'।",
-            "ফাঁদ ২: 'Unless' মানেই 'If ... not'। তাই Unless-যুক্ত অংশে কখনোই 'not' বসাবে না! ভুল: 'Unless you do not come' -> সঠিক: 'Unless you come'।",
-            "ফাঁদ ৩: 'Had' মূল Verb হিসেবে থাকলে সেটি 2nd Conditional: 'If I had a car' (এখানে had = V2, তাই 'would drive' হবে, 'would have driven' নয়)।"
+            "পয়েন্ট ১: কখনোই 'if' Clause-এর ভেতরে 'would have' বসাবে না! ভুল: 'If I would have known' -> সঠিক: 'If I had known'।",
+            "পয়েন্ট ২: 'Unless' মানেই 'If ... not'। তাই Unless-যুক্ত অংশে কখনোই 'not' বসাবে না! ভুল: 'Unless you do not come' -> সঠিক: 'Unless you come'।",
+            "পয়েন্ট ৩: 'Had' মূল Verb হিসেবে থাকলে সেটি 2nd Conditional: 'If I had a car' (এখানে had = V2, তাই 'would drive' হবে, 'would have driven' নয়)।"
           ],
           "tips": "Pro-Tip: 'had'-এর পর V3 থাকলে 3rd Conditional (would have + V3); আর 'had'-এর পর শুধু Noun থাকলে 2nd Conditional (would + V1)!"
         },
@@ -6171,12 +6171,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_08_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 8 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Subjunctive Mood & Causative Verbs Toolkit",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "Causative Verbs Active ফর্মুলা:",
@@ -6199,7 +6199,7 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "ঢাবির Subjunctive ও Causative ফাঁদ প্রশ্নসমূহ:",
+            "ঢাবির Subjunctive ও Causative পয়েন্ট প্রশ্নসমূহ:",
             "• 'The judge ordered that the prisoner be released.'",
             "• 'The teacher made the students rewrite the essay.'",
             "• 'She got her brother to clean her room.'"
@@ -6324,17 +6324,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_09_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 9 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Negative Inversion & Modifiers (Dangling & Misplaced)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'Not only ... but also' Inversion: 'Not only did he pass the exam, but he also won a prize.'",
-            "ফাঁদ ২: Parallelism রুল: and/or/but দিয়ে যুক্ত পদগুলো একই ব্যাকরণিক রূপে থাকবে (She likes swimming, hiking, and reading — সবগুলোই Gerund!)।",
-            "ফাঁদ ৩: 'Under no circumstances should you open this door.' (Subject-এর আগে 'should')।"
+            "পয়েন্ট ১: 'Not only ... but also' Inversion: 'Not only did he pass the exam, but he also won a prize.'",
+            "পয়েন্ট ২: Parallelism রুল: and/or/but দিয়ে যুক্ত পদগুলো একই ব্যাকরণিক রূপে থাকবে (She likes swimming, hiking, and reading — সবগুলোই Gerund!)।",
+            "পয়েন্ট ৩: 'Under no circumstances should you open this door.' (Subject-এর আগে 'should')।"
           ],
           "tips": "Pro-Tip: কমার দিকে তাকাও! শুরুর Phrase-এ যে ব্যক্তি বা বস্তু কাজটি করছে, কমার ঠিক পরপরই তাকে বসাতে হবে!"
         },
@@ -6350,7 +6350,7 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "ঢাবিতে পরীক্ষিত Inversion ও Modifier ফাঁদ:",
+            "ঢাবিতে পরীক্ষিত Inversion ও Modifier পয়েন্ট:",
             "• 'Seldom have I seen such an amazing sight.'",
             "• 'Having finished the assignment, the TV was turned on' (ভুল -> সঠিক: Having finished the assignment, he turned on the TV)।"
           ],
@@ -6471,17 +6471,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_10_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 10 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Voice Change & Indirect Narration Transformations",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: Interrogative Narration: 'He asked me where I lived' (বাক্য Assertive হয়ে Subject + Verb ক্রমে বসবে, 'where did I live' নয়!)।",
-            "ফাঁদ ২: Reporting-এ 'Yes' থাকলে 'replied in the affirmative' এবং 'No' থাকলে 'replied in the negative' বসে।",
-            "ফাঁদ ৩: Reflexive Verb-কে সরাসরি Passive করা যায় না: 'He killed himself' -> 'He was killed by himself' ভুল।"
+            "পয়েন্ট ১: Interrogative Narration: 'He asked me where I lived' (বাক্য Assertive হয়ে Subject + Verb ক্রমে বসবে, 'where did I live' নয়!)।",
+            "পয়েন্ট ২: Reporting-এ 'Yes' থাকলে 'replied in the affirmative' এবং 'No' থাকলে 'replied in the negative' বসে।",
+            "পয়েন্ট ৩: Reflexive Verb-কে সরাসরি Passive করা যায় না: 'He killed himself' -> 'He was killed by himself' ভুল।"
           ],
           "tips": "Pro-Tip: Indirect Question-এ Auxiliary 'did/do' বাদ দিয়ে দেবে এবং শেষে কখনোই প্রশ্নবোধক চিহ্ন (?) বসাবে না!"
         },
@@ -6629,17 +6629,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_11_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 12 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "High-Frequency Idioms & Phrases Top 150",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'Cock and bull story' = গাঁজাখুরি বা অবিশ্বাস্য গল্প (Absurd, unbelievable tale — সত্য গল্প নয়)।",
-            "ফাঁদ ২: 'In a nutshell' = সংক্ষেপে বা অল্প কথায় (Briefly and concisely)।",
-            "ফাঁদ ৩: 'A snake in the grass' = গোপন বা বিশ্বাসঘাতক শত্রু (A hidden, treacherous enemy)।"
+            "পয়েন্ট ১: 'Cock and bull story' = গাঁজাখুরি বা অবিশ্বাস্য গল্প (Absurd, unbelievable tale — সত্য গল্প নয়)।",
+            "পয়েন্ট ২: 'In a nutshell' = সংক্ষেপে বা অল্প কথায় (Briefly and concisely)।",
+            "পয়েন্ট ৩: 'A snake in the grass' = গোপন বা বিশ্বাসঘাতক শত্রু (A hidden, treacherous enemy)।"
           ],
           "tips": "Pro-Tip: ইংরেজি মূল অর্থের জোড়াগুলো ভালোভাবে পড়ো; ঢাবির অপশনগুলোতে প্রায়ই সরাসরি Oxford ডিকশনারির ইংরেজি সংজ্ঞা তুলে দেয়!"
         },
@@ -6747,10 +6747,10 @@ const MEGA_BOOK_LIBRARY = {
           "subjectBn": "English For Competitive Exam",
           "topic": "Appropriate Prepositions Master Bank (Top 120)",
           "title": "Appropriate Prepositions Master Bank (Top 120): মূল বিষয়বস্তু ও সারসংক্ষেপ",
-          "subtitle": "Fixed Prepositions তালিকা, Die Of/From/For-এর ফাঁদ এবং হাই-ইয়েল্ড জোড়া",
+          "subtitle": "Fixed Prepositions তালিকা, Die Of/From/For-এর পয়েন্ট এবং হাই-ইয়েল্ড জোড়া",
           "highlights": [
             "Appropriate Preposition-গুলো তাদের নির্দিষ্ট প্রাসঙ্গিক অর্থসহ মুখস্থ রাখতে হয়।",
-            "বিখ্যাত 'DIE' Preposition-এর ফাঁদ:",
+            "বিখ্যাত 'DIE' Preposition-এর পয়েন্ট:",
             "• Die OF = রোগে মারা যাওয়া (He died of cholera / cancer)।",
             "• Die FROM = বাহ্যিক কারণ/অতিরিক্ত খাওয়া বা পরিশ্রমে (He died from overwork / hunger)।",
             "• Die FOR = মহৎ উদ্দেশ্য বা দেশের জন্য (He died for his motherland)।",
@@ -6786,17 +6786,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_12_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 13 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Appropriate Prepositions Master Bank (Top 120)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: 'Accused of' (অভিযুক্ত) হয় — 'accused for' ভুল! (তবে 'Charged with' হয়)।",
-            "ফাঁদ ২: 'Comply with' rules, কিন্তু 'Adhere to' regulations।",
-            "ফাঁদ ৩: 'Differ with' (কারো মতের সাথে ভিন্নমত হওয়া) বনাম 'Differ from' (চেহারা বা বৈশিষ্ট্যে আলাদা হওয়া)।"
+            "পয়েন্ট ১: 'Accused of' (অভিযুক্ত) হয় — 'accused for' ভুল! (তবে 'Charged with' হয়)।",
+            "পয়েন্ট ২: 'Comply with' rules, কিন্তু 'Adhere to' regulations।",
+            "পয়েন্ট ৩: 'Differ with' (কারো মতের সাথে ভিন্নমত হওয়া) বনাম 'Differ from' (চেহারা বা বৈশিষ্ট্যে আলাদা হওয়া)।"
           ],
           "tips": "Pro-Tip: যে Active Verb-গুলোর পর সরাসরি Object বসে এবং কোনো Preposition লাগে না: discuss, describe, enter, marry, resemble (যেমন: 'He discussed the matter', 'discussed about' ভুল!)।"
         },
@@ -6910,7 +6910,7 @@ const MEGA_BOOK_LIBRARY = {
             "• Millennium (ডাবল l, ডাবল n: M-I-L-L-E-N-N-I-U-M)",
             "• Accommodation (ডাবল c, ডাবল m: A-C-C-O-M-M-O-D-A-T-I-O-N)"
           ],
-          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ডাবল Consonant-এর ফাঁদগুলো জানা থাকলে মাত্র ৫ সেকেন্ডেই Spelling-এর প্রশ্নের সঠিক উত্তর দেওয়া সম্ভব।</p></div>",
+          "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ডাবল Consonant-এর পয়েন্টগুলো জানা থাকলে মাত্র ৫ সেকেন্ডেই Spelling-এর প্রশ্নের সঠিক উত্তর দেওয়া সম্ভব।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
         },
         {
@@ -6940,17 +6940,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_13_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 14 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Tricky Spellings & Confusing Words (Top Traps)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: Diarrhoea (D-I-A-R-R-H-O-E-A — ডাবল r ও hoea)।",
-            "ফাঁদ ২: Embarrassment (ডাবল r, ডাবল s: E-M-B-A-R-R-A-S-S-M-E-N-T)।",
-            "ফাঁদ ৩: Complement (যা পূর্ণতা দেয়/পরিপূরক) বনাম Compliment (প্রশংসা)।"
+            "পয়েন্ট ১: Diarrhoea (D-I-A-R-R-H-O-E-A — ডাবল r ও hoea)।",
+            "পয়েন্ট ২: Embarrassment (ডাবল r, ডাবল s: E-M-B-A-R-R-A-S-S-M-E-N-T)।",
+            "পয়েন্ট ৩: Complement (যা পূর্ণতা দেয়/পরিপূরক) বনাম Compliment (প্রশংসা)।"
           ],
           "tips": "মনে রাখার ট্রিক: StationERy-তে 'ER' আছে যেমন PapER ও LettER-এ থাকে; আর StationARy-তে 'AR' আছে যেমন cAR স্থির দাঁড়িয়ে থাকে!"
         },
@@ -6966,7 +6966,7 @@ const MEGA_BOOK_LIBRARY = {
           "title": "বিগত ২০ বছরের মোস্ট রিপিটেড তথ্য ও লাইন",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
-            "ঢাবিতে পরীক্ষিত Spelling ফাঁদসমূহ:",
+            "ঢাবিতে পরীক্ষিত Spelling পয়েন্টসমূহ:",
             "• Maintenance (M-A-I-N-T-E-N-A-N-C-E; খেয়াল রাখবে 'maintainance' নয়!)।",
             "• Privilege (P-R-I-V-I-L-E-G-E; কোনো 'd' নেই!)।",
             "• Occurrence (O-C-C-U-R-R-E-N-C-E; ডাবল c, ডাবল r)।"
@@ -7089,17 +7089,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_14_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 16 • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Figures of Speech & Literary Devices (DU Special)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: Alliteration (অনুপ্রাস): কাছাকাছি শব্দের শুরুতে একই ব্যঞ্জনধ্বনির পুনরাবৃত্তি (Peter Piper picked a peck of pickled peppers)।",
-            "ফাঁদ ২: Onomatopoeia (ধ্বন্যাত্মক শব্দ): প্রকৃতির শব্দ অনুকরণ করা শব্দ (buzz, hiss, murmur, splash)।",
-            "ফাঁদ ৩: Synecdoche (অংশ দিয়ে পুরোটা বোঝানো: 'All hands on deck' = নাবিকরা) বনাম Metonymy (সংশ্লিষ্ট প্রতীক: 'The pen is mightier than the sword')।"
+            "পয়েন্ট ১: Alliteration (অনুপ্রাস): কাছাকাছি শব্দের শুরুতে একই ব্যঞ্জনধ্বনির পুনরাবৃত্তি (Peter Piper picked a peck of pickled peppers)।",
+            "পয়েন্ট ২: Onomatopoeia (ধ্বন্যাত্মক শব্দ): প্রকৃতির শব্দ অনুকরণ করা শব্দ (buzz, hiss, murmur, splash)।",
+            "পয়েন্ট ৩: Synecdoche (অংশ দিয়ে পুরোটা বোঝানো: 'All hands on deck' = নাবিকরা) বনাম Metonymy (সংশ্লিষ্ট প্রতীক: 'The pen is mightier than the sword')।"
           ],
           "tips": "Pro-Tip: দুটি ভিন্ন জিনিসের তুলনায় 'like' বা 'as' দেখলেই ১০০% Simile! আর 'like/as' না থাকলে -> Metaphor!"
         },
@@ -7252,17 +7252,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_15_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১১ • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Clauses & Parallelism Rules",
-          "title": "Clauses & Parallelism: শীর্ষ ভর্তি ফাঁদ",
+          "title": "Clauses & Parallelism: শীর্ষ ভর্তি পয়েন্ট",
           "subtitle": "যেসব ভুলে শিক্ষার্থীরা নেগেটিভ মার্কিং খায়",
           "traps": [
-            "ফাঁদ ১: 'Give the prize to whoever / whomever wins'. এখানে 'whoever' হবে! কারণ 'whoever' ক্লজটির Subject হিসেবে কাজ করে ('wins' ভার্বের Subject)। 'to' প্রিপজিশন দেখে 'whomever' দাগানো মারাত্মক ভুল!",
-            "ফাঁদ ২: Faulty Parallelism: 'She likes swimming, dancing, and to cook' (ভুল) → 'swimming, dancing, and cooking' (শুদ্ধ)।",
-            "ফাঁদ ৩: 'Because' (Adverbial Clause of Reason) বনাম 'Because of' (Prepositional Phrase followed by Noun/Gerund)।"
+            "পয়েন্ট ১: 'Give the prize to whoever / whomever wins'. এখানে 'whoever' হবে! কারণ 'whoever' ক্লজটির Subject হিসেবে কাজ করে ('wins' ভার্বের Subject)। 'to' প্রিপজিশন দেখে 'whomever' দাগানো মারাত্মক ভুল!",
+            "পয়েন্ট ২: Faulty Parallelism: 'She likes swimming, dancing, and to cook' (ভুল) → 'swimming, dancing, and cooking' (শুদ্ধ)।",
+            "পয়েন্ট ৩: 'Because' (Adverbial Clause of Reason) বনাম 'Because of' (Prepositional Phrase followed by Noun/Gerund)।"
           ],
           "tips": "মনে রাখবে: Preposition-এর পরে ক্লজ বসলে পুরো ক্লজটিই Noun Clause হিসেবে Preposition-এর Object হয়।"
         },
@@ -7413,17 +7413,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_16_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৫ • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "One Word Substitution & Group Verbs",
-          "title": "Group Verbs & Vocabulary: শীর্ষ ফাঁদ",
+          "title": "Group Verbs & Vocabulary: শীর্ষ পয়েন্ট",
           "subtitle": "কনফিউজিং প্রিমিয়াম ট্র্যাপসমূহ",
           "traps": [
-            "ফাঁদ ১: 'Look forward to', 'with a view to', 'accustomed to', 'object to'-এর পর মূল Verb নয়, সর্বদা Verb+ing বসে! (e.g. 'I am looking forward to seeing you', NOT see).",
-            "ফাঁদ ২: 'Break into' (জোরপূর্বক প্রবেশ করা) বনাম 'Break out' (হঠাৎ ছড়িয়ে পড়া, যেমন মহামারী বা আগুন)।",
-            "ফাঁদ ৩: 'Bring up' (লালনপালন করা) বনাম 'Bring about' (ঘটানো/কারণ হওয়া)।"
+            "পয়েন্ট ১: 'Look forward to', 'with a view to', 'accustomed to', 'object to'-এর পর মূল Verb নয়, সর্বদা Verb+ing বসে! (e.g. 'I am looking forward to seeing you', NOT see).",
+            "পয়েন্ট ২: 'Break into' (জোরপূর্বক প্রবেশ করা) বনাম 'Break out' (হঠাৎ ছড়িয়ে পড়া, যেমন মহামারী বা আগুন)।",
+            "পয়েন্ট ৩: 'Bring up' (লালনপালন করা) বনাম 'Bring about' (ঘটানো/কারণ হওয়া)।"
           ],
           "tips": "'A person who hates women' হলো 'Misogynist', আর 'A person who hates marriage' হলো 'Misogamist'।"
         },
@@ -7575,17 +7575,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_17_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৭ • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Reading Comprehension & Cloze Test",
-          "title": "Reading Comprehension: শীর্ষ ফাঁদ",
+          "title": "Reading Comprehension: শীর্ষ পয়েন্ট",
           "subtitle": "যেসব কৌশলে শিক্ষার্থীকে বিভ্রান্ত করা হয়",
           "traps": [
-            "ফাঁদ ১: হুবহু লাইনের ফাঁদ (Verbatim Trap) — প্যাসেজের একটি লাইন অবিকল অপশনে তুলে দেওয়া হয়, কিন্তু প্রশ্নটি হয়তো চেয়েছে বিপরীত কথা বা অনুমান!",
-            "ফাঁদ ২: 'Except' বা 'NOT' নজর এড়িয়ে যাওয়া — প্রশ্নে 'Which of the following is NOT true?' থাকলে অনেকেই সত্য বাক্যটিই দাগিয়ে ফেলে!",
-            "ফাঁদ ৩: নিজের ব্যক্তিগত মতামত চাপিয়ে দেওয়া — প্যাসেজে লেখক যা বলেছেন ঠিক সেটাই সত্য; নিজের বাস্তব জ্ঞানের ভিত্তিতে উত্তর দেওয়া যাবে না।"
+            "পয়েন্ট ১: হুবহু লাইনের পয়েন্ট (Verbatim Trap) — প্যাসেজের একটি লাইন অবিকল অপশনে তুলে দেওয়া হয়, কিন্তু প্রশ্নটি হয়তো চেয়েছে বিপরীত কথা বা অনুমান!",
+            "পয়েন্ট ২: 'Except' বা 'NOT' নজর এড়িয়ে যাওয়া — প্রশ্নে 'Which of the following is NOT true?' থাকলে অনেকেই সত্য বাক্যটিই দাগিয়ে ফেলে!",
+            "পয়েন্ট ৩: নিজের ব্যক্তিগত মতামত চাপিয়ে দেওয়া — প্যাসেজে লেখক যা বলেছেন ঠিক সেটাই সত্য; নিজের বাস্তব জ্ঞানের ভিত্তিতে উত্তর দেওয়া যাবে না।"
           ],
           "tips": "প্রশ্নে 'NOT', 'EXCEPT', 'LEAST' শব্দগুলোকে পেন্সিল দিয়ে গোল দাগ দিয়ে নাও।"
         },
@@ -7740,17 +7740,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_18_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৮ • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Synonyms & Antonyms Master Matrix",
-          "title": "Vocabulary: শীর্ষ ভর্তি ফাঁদ ও সতর্কতা",
+          "title": "Vocabulary: শীর্ষ ভর্তি পয়েন্ট ও সতর্কতা",
           "subtitle": "ভুল উত্তর দাগানো এড়াতে এই পার্থক্যগুলো মনে রাখো",
           "traps": [
-            "ফাঁদ ১: প্রশ্নে Antonym চেয়েছে কিন্তু অপশনে প্রথম শব্দটিই দেওয়া থাকে Synonym—তাড়াহুড়ায় শিক্ষার্থী সমার্থক শব্দ দাগিয়ে ফেলে!",
-            "ফাঁদ ২: একই বানান কিন্তু ভিন্ন অর্থ (Homonyms): 'Table' মানে টেবিল, কিন্তু Verb হিসেবে 'to table a proposal' মানে প্রস্তাব স্থগিত রাখা!",
-            "ফাঁদ ৩: 'Spurious' (নকল/কৃত্রিম) বনাম 'Authentic' (খাঁটি); 'Spurious'-এর বিপরীত হলো 'Genuine/Authentic'।"
+            "পয়েন্ট ১: প্রশ্নে Antonym চেয়েছে কিন্তু অপশনে প্রথম শব্দটিই দেওয়া থাকে Synonym—তাড়াহুড়ায় শিক্ষার্থী সমার্থক শব্দ দাগিয়ে ফেলে!",
+            "পয়েন্ট ২: একই বানান কিন্তু ভিন্ন অর্থ (Homonyms): 'Table' মানে টেবিল, কিন্তু Verb হিসেবে 'to table a proposal' মানে প্রস্তাব স্থগিত রাখা!",
+            "পয়েন্ট ৩: 'Spurious' (নকল/কৃত্রিম) বনাম 'Authentic' (খাঁটি); 'Spurious'-এর বিপরীত হলো 'Genuine/Authentic'।"
           ],
           "tips": "পরীক্ষার খাতায় 'Synonym' চেয়েছে নাকি 'Antonym' চেয়েছে তা প্রশ্নের পাশে বড় করে লক্ষ্য করো।"
         },
@@ -7843,7 +7843,7 @@ const MEGA_BOOK_LIBRARY = {
       "bookId": "book_english",
       "day": 19,
       "title": "Adjectives, Adverbs & Comparison of Degree Masterclass",
-      "subtitle": "ডিগ্রি অব কম্প্যারিজনের ফাঁদ, ডাবল কম্প্যারেটিভ ও অর্ডার অব এডজেক্টিভ",
+      "subtitle": "ডিগ্রি অব কম্প্যারিজনের পয়েন্ট, ডাবল কম্প্যারেটিভ ও অর্ডার অব এডজেক্টিভ",
       "icon": "",
       "tag": "English Masterclass",
       "content": "<div class=\"library-content-block\">\n <h3>Adjectives, Adverbs & Degrees of Comparison</h3>\n <p>ভর্তি পরীক্ষায় Adjective ও Adverb-এর পার্থক্য এবং Comparative/Superlative-এর বিশেষ গঠনগুলো থেকে নিয়মিত প্রশ্ন আসে।</p>\n <div class=\"highlight-card\">\n <h4> একাধিক Adjective বসার ক্রম (OSASCOMP):</h4>\n <p>একটি Noun-এর আগে একাধিক Adjective বসলে এই নির্দিষ্ট ক্রম অনুসরণ করে:</p>\n <ul>\n <li><strong>O</strong>pinion (মতামত: beautiful, lovely)</li>\n <li><strong>S</strong>ize (আকার: large, tiny)</li>\n <li><strong>A</strong>ge (বয়স: old, antique)</li>\n <li><strong>S</strong>hape (আকৃতি: round, square)</li>\n <li><strong>C</strong>olor (রং: black, blue)</li>\n <li><strong>O</strong>rigin (উৎস/দেশ: Bangladeshi, Italian)</li>\n <li><strong>M</strong>aterial (উপাদান: wooden, leather)</li>\n <li><strong>P</strong>urpose (উদ্দেশ্য: sleeping [bag], wedding [ring])</li>\n </ul>\n </div>\n <div class=\"highlight-card\">\n <h4> Double Comparative ও Latin Comparative:</h4>\n <ul>\n <li><strong>The + comparative..., the + comparative... (যত... তত...):</strong> The more you study, the higher marks you score.</li>\n <li><strong>Prefer... to ('than' নয়):</strong> I prefer reading books to watching television.</li>\n <li><strong>'-ior' যুক্ত Latin Adjectives:</strong> Senior, Junior, Superior, Inferior, Prior, Posterior-এর পরে সবসময় <strong>to</strong> বসে (কখনোই 'than' নয়)!</li>\n </ul>\n </div>\n </div>",
@@ -7902,17 +7902,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_19_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৯ • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Adjectives, Adverbs & Degrees",
-          "title": "Adjectives & Adverbs: শীর্ষ ফাঁদ",
+          "title": "Adjectives & Adverbs: শীর্ষ পয়েন্ট",
           "subtitle": "কনফিউজিং ডিগ্রি ও এডভার্ব ট্র্যাপসমূহ",
           "traps": [
-            "ফাঁদ ১: 'He works hard' (Hard এখানে Adverb, অর্থ কঠোরভাবে) বনাম 'He hardly works' (Hardly এখানে নেতিবাচক Adverb, অর্থ সে কদাচিৎ কাজ করে না বললেই চলে)।",
-            "ফাঁদ ২: 'Farther' (শারীরিক দূরত্ব: Chittagong is farther than Comilla) বনাম 'Further' (অতিরিক্ত/পরবর্তী: Without further delay)।",
-            "ফাঁদ ৩: 'Elder/Eldest' কেবল একই পরিবারের রক্তের সম্পর্কের ক্ষেত্রে বসে এবং এর পর 'than' বসে না; অন্য সবার জন্য 'Older/Oldest + than'।"
+            "পয়েন্ট ১: 'He works hard' (Hard এখানে Adverb, অর্থ কঠোরভাবে) বনাম 'He hardly works' (Hardly এখানে নেতিবাচক Adverb, অর্থ সে কদাচিৎ কাজ করে না বললেই চলে)।",
+            "পয়েন্ট ২: 'Farther' (শারীরিক দূরত্ব: Chittagong is farther than Comilla) বনাম 'Further' (অতিরিক্ত/পরবর্তী: Without further delay)।",
+            "পয়েন্ট ৩: 'Elder/Eldest' কেবল একই পরিবারের রক্তের সম্পর্কের ক্ষেত্রে বসে এবং এর পর 'than' বসে না; অন্য সবার জন্য 'Older/Oldest + than'।"
           ],
           "tips": "Fast, Late, Hard, High—শব্দগুলো Adjective ও Adverb উভয় রূপেই অপরিবর্তিত থাকে (Fastly কোনো শব্দ নেই!)।"
         },
@@ -8064,17 +8064,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_en_20_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ২০ • ট্র্যাপ সমাধান",
           "subject": "english",
           "subjectBn": "English For Competitive Exam",
           "topic": "Conjunctions & Transformations",
-          "title": "Conjunctions & Connectors: শীর্ষ ফাঁদ",
+          "title": "Conjunctions & Connectors: শীর্ষ পয়েন্ট",
           "subtitle": "কনজাংশনের মারাত্মক ভুলগুলো এড়িয়ে চলো",
           "traps": [
-            "ফাঁদ ১: 'Unless'-এর ক্লজে 'not' ব্যবহার করা মারাত্মক ভুল! কারণ 'Unless' নিজেই নেতিবাচক (Unless you work hard, NOT Unless you do not work hard)।",
-            "ফাঁদ ২: 'Although' এবং 'But' একই বাক্যে একসাথে ব্যবহার করা ভুল! 'Although he was ill, but he attended' (ভুল) → 'Although he was ill, he attended' (শুদ্ধ)।",
-            "ফাঁদ ৩: 'Lest'-এর পরে সর্বদা 'should' বা 'might' বসে এবং এর ক্লজে 'not' বসে না! (e.g. 'Walk fast lest you should miss the train')।"
+            "পয়েন্ট ১: 'Unless'-এর ক্লজে 'not' ব্যবহার করা মারাত্মক ভুল! কারণ 'Unless' নিজেই নেতিবাচক (Unless you work hard, NOT Unless you do not work hard)।",
+            "পয়েন্ট ২: 'Although' এবং 'But' একই বাক্যে একসাথে ব্যবহার করা ভুল! 'Although he was ill, but he attended' (ভুল) → 'Although he was ill, he attended' (শুদ্ধ)।",
+            "পয়েন্ট ৩: 'Lest'-এর পরে সর্বদা 'should' বা 'might' বসে এবং এর ক্লজে 'not' বসে না! (e.g. 'Walk fast lest you should miss the train')।"
           ],
           "tips": "'Lest' যুক্ত বাক্যের গঠন: Lest + Subject + should / might + Base Form of Verb (কখনোই not বা will বসবে না)।"
         },
@@ -8236,16 +8236,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_01_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 1 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "প্রাচীন বাংলার ইতিহাস, ভূপ্রকৃতি ও বঙ্গ জনপদ সমগ্র",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: সমতট বনাম হরিকেল: সমতট হলো কুমিল্লা-নোয়াখালী; আর হরিকেল হলো সিলেট-চট্টগ্রাম।",
-            "ফাঁদ ২: শশাঙ্কের মৃত্যুর পর বাংলায় ১০০ বছর ধরে যে অরাজকতা ও গৃহযুদ্ধ চলেছিল তাকে 'মাৎস্যন্যায়' (বড় মাছ কর্তৃক ছোট মাছ ভক্ষণ) বলা হয়।"
+            "পয়েন্ট ১: সমতট বনাম হরিকেল: সমতট হলো কুমিল্লা-নোয়াখালী; আর হরিকেল হলো সিলেট-চট্টগ্রাম।",
+            "পয়েন্ট ২: শশাঙ্কের মৃত্যুর পর বাংলায় ১০০ বছর ধরে যে অরাজকতা ও গৃহযুদ্ধ চলেছিল তাকে 'মাৎস্যন্যায়' (বড় মাছ কর্তৃক ছোট মাছ ভক্ষণ) বলা হয়।"
           ],
           "tips": "মনে রাখবে: 'বাঙালী' জাতির প্রধান অংশ গড়ে উঠেছে 'অস্ট্রিক' নৃগোষ্ঠী থেকে।"
         },
@@ -8384,16 +8384,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_02_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 2 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "মৌর্য, গুপ্ত, পাল ও সেন রাজবংশ (প্রাচীন সাম্রাজ্য)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: সেন বংশ দক্ষিণ ভারতের কর্ণাটক থেকে বাংলায় এসে শাসন প্রতিষ্ঠা করে (ব্রাহ্মণ্য হিন্দু ধর্মে বিশ্বাসী)।",
-            "ফাঁদ ২: সেন বংশের প্রতিষ্ঠাতা সামন্ত সেন; কিন্তু প্রকৃত প্রতিষ্ঠাতা বিজয় সেন। সেন বংশের শেষ রাজা ছিলেন লক্ষণ সেন, যাকে পরাজিত করেন বখতিয়ার খলজি (১২০৪ খ্রি.)।"
+            "পয়েন্ট ১: সেন বংশ দক্ষিণ ভারতের কর্ণাটক থেকে বাংলায় এসে শাসন প্রতিষ্ঠা করে (ব্রাহ্মণ্য হিন্দু ধর্মে বিশ্বাসী)।",
+            "পয়েন্ট ২: সেন বংশের প্রতিষ্ঠাতা সামন্ত সেন; কিন্তু প্রকৃত প্রতিষ্ঠাতা বিজয় সেন। সেন বংশের শেষ রাজা ছিলেন লক্ষণ সেন, যাকে পরাজিত করেন বখতিয়ার খলজি (১২০৪ খ্রি.)।"
           ],
           "tips": "চীনা পরিব্রাজক হিউয়েন সাং বাংলায় এসেছিলেন রাজা হর্ষবর্ধনের রাজত্বকালে।"
         },
@@ -8531,16 +8531,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_03_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 3 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "বাংলার স্বাধীন সুলতানি আমল ও বারো ভূঁইয়া",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: বারো ভূঁইয়া কারা? মোঘল সম্রাট আকবরের আমলে বাংলার যে স্বাধীন জমিদাররা মোঘল বশ্যতা মানেননি তাদের বারো ভূঁইয়া বলা হয়।",
-            "ফাঁদ ২: বারো ভূঁইয়াদের নেতা ছিলেন ঈসা খাঁ (সোনারগাঁও)। তাঁর মৃত্যুর পর নেতৃত্ব দেন তাঁর পুত্র মুসা খাঁ।"
+            "পয়েন্ট ১: বারো ভূঁইয়া কারা? মোঘল সম্রাট আকবরের আমলে বাংলার যে স্বাধীন জমিদাররা মোঘল বশ্যতা মানেননি তাদের বারো ভূঁইয়া বলা হয়।",
+            "পয়েন্ট ২: বারো ভূঁইয়াদের নেতা ছিলেন ঈসা খাঁ (সোনারগাঁও)। তাঁর মৃত্যুর পর নেতৃত্ব দেন তাঁর পুত্র মুসা খাঁ।"
           ],
           "tips": "মনে রাখবে: সম্রাট জাহাঙ্গীরের সুবাহদার ইসলাম খাঁ ১৬১০ সালে বারো ভূঁইয়াদের চূড়ান্তভাবে দমন করেন।"
         },
@@ -8679,16 +8679,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_04_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 4 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "মোঘল আমল ও ব্রিটিশ শাসনের সূচনা (১৭৫৭-১৮৫৭)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: ঢাকায় প্রথম রাজধানী ১৬১০ সালে (ইসলাম খাঁ); আর রাজধানী ঢাকা থেকে মুর্শিদাবাদ স্থানান্তর করেন মুর্শিদ কুলি খাঁ ১৭০৪ সালে।",
-            "ফাঁদ ২: সিপাহী বিদ্রোহ শুরু হয় ১৮৫৭ সালে ব্যারাকপুরে মঙ্গল পাণ্ডের নেতৃত্বে এবং ঢাকায় বাহাদুর শাহ পার্কে বিদ্রোহীদের ফাঁসি দেওয়া হয়।"
+            "পয়েন্ট ১: ঢাকায় প্রথম রাজধানী ১৬১০ সালে (ইসলাম খাঁ); আর রাজধানী ঢাকা থেকে মুর্শিদাবাদ স্থানান্তর করেন মুর্শিদ কুলি খাঁ ১৭০৪ সালে।",
+            "পয়েন্ট ২: সিপাহী বিদ্রোহ শুরু হয় ১৮৫৭ সালে ব্যারাকপুরে মঙ্গল পাণ্ডের নেতৃত্বে এবং ঢাকায় বাহাদুর শাহ পার্কে বিদ্রোহীদের ফাঁসি দেওয়া হয়।"
           ],
           "tips": "মনে রাখবে: ১৮৫৮ সালে ভারত শাসন আইনের মাধ্যমে কোম্পানির শাসনের অবসান ঘটে এবং শাসনভার সরাসরি ব্রিটিশ রানির হাতে যায়।"
         },
@@ -8827,16 +8827,16 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_05_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 5 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "স্বাধিকার আন্দোলন: ১৯০৫ বঙ্গভঙ্গ থেকে ১৯৫২ ভাষা আন্দোলন",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
-            "ফাঁদ ১: শহিদদের তালিকা: রফিকউদ্দিন (প্রথম শহিদ), বরকত, সালাম, জব্বার এবং শফিউর রহমান (২২ ফেব্রুয়ারি শহিদ হন)।",
-            "ফাঁদ ২: ইউনেস্কো ১৭ নভেম্বর ১৯৯৯ সালে ২১ ফেব্রুয়ারিকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি দেয় (উদ্যোক্তা: রফিকুল ইসলাম ও আব্দুস সালাম, কানাডা প্রবাসী)।"
+            "পয়েন্ট ১: শহিদদের তালিকা: রফিকউদ্দিন (প্রথম শহিদ), বরকত, সালাম, জব্বার এবং শফিউর রহমান (২২ ফেব্রুয়ারি শহিদ হন)।",
+            "পয়েন্ট ২: ইউনেস্কো ১৭ নভেম্বর ১৯৯৯ সালে ২১ ফেব্রুয়ারিকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি দেয় (উদ্যোক্তা: রফিকুল ইসলাম ও আব্দুস সালাম, কানাডা প্রবাসী)।"
           ],
           "tips": "প্রথম আন্তর্জাতিক মাতৃভাষা দিবস পালিত হয় ২০০০ সালের ২১ ফেব্রুয়ারি থেকে সারা বিশ্বে।"
         },
@@ -8973,12 +8973,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_06_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 6 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "যুক্তফ্রন্ট ১৯৫৪, ৬ দফা ১৯৬৬ ও ১৯৬৯ গণঅভ্যুত্থান",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "১৯৬৯-এর গণঅভ্যুত্থানের শহিদগণ:",
@@ -9125,12 +9125,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_07_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 7 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "১৯৭০ নির্বাচন, ৭ মার্চের ভাষণ ও অপারেশন সার্চলাইট",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "অপারেশন সার্চলাইট (২৫ মার্চ ১৯৭১):",
@@ -9280,12 +9280,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_08_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 8 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "মুজিবনগর সরকার গঠন ও ১১টি সেক্টর কমান্ডার সমগ্র",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "১১টি সামরিক সেক্টর ও কমান্ডার চার্ট:",
@@ -9436,12 +9436,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_09_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 9 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "বীরশ্রেষ্ঠ ৭ জন (সম্পূর্ণ জীবনী ও সমাধি) এবং ১৬ ডিসেম্বর",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "১৬ ডিসেম্বর ১৯৭১ বিজয় দিবস:",
@@ -9819,12 +9819,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_11_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 12 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "বাংলাদেশের জাতীয় মেগা প্রকল্প ও অর্থনৈতিক মাইলফলক",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "অর্থনৈতিক মাইলফলক ও উত্তরণ:",
@@ -9971,12 +9971,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_12_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 14 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "জাতিসংঘ সমগ্র, নিরাপত্তা পরিষদ (ভেটো) ও আন্তর্জাতিক আদালত",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "বাংলাদেশ ও জাতিসংঘ:",
@@ -10120,12 +10120,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_13_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 15 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "আন্তর্জাতিক ও আঞ্চলিক সংস্থা (SAARC, ASEAN, BRICS, NATO, EU)",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "সদর দপ্তর শর্টকাট ট্রিক:",
@@ -10272,12 +10272,12 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_14_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন 16 • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "আন্তর্জাতিক সীমারেখা ও বিশ্বের বিখ্যাত প্রণালীসমূহ",
-          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার ফাঁদ",
+          "title": "শীর্ষ কনফিউশন ও ভর্তি পরীক্ষার পয়েন্ট",
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "বিখ্যাত আন্তর্জাতিক সীমারেখাসমূহ:",
@@ -10444,17 +10444,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_15_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১১ • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "শাসনব্যবস্থা, সংসদ ও বিচার বিভাগ",
-          "title": "শাসনব্যবস্থা ও প্রতীক: শীর্ষ ভর্তি ফাঁদ",
+          "title": "শাসনব্যবস্থা ও প্রতীক: শীর্ষ ভর্তি পয়েন্ট",
           "subtitle": "যেসব তথ্যে শিক্ষার্থীরা কনফিউজড হয়",
           "traps": [
-            "ফাঁদ ১: জাতীয় পতাকার নকশাকার নিয়ে বিভ্রান্তি — ১৯৭১ সালের প্রথম মানচিত্রখচিত পতাকার নকশাকার ছিলেন শিব নারায়ণ দাস; আর বর্তমান পরিমার্জিত পতাকার নকশাকার কামরুল হাসান।",
-            "ফাঁদ ২: সংসদ ভবনের স্থপতি লুই আই কান (আমেরিকান), কিন্তু সহকারী ছিলেন হেনরি পামব্লাম। স্মৃতিসৌধের স্থপতি সৈয়দ মাইনুল হোসেন।",
-            "ফাঁদ ৩: সংসদের প্রথম স্পিকার শাহ আব্দুল হামিদ (গণপরিষদ) এবং জাতীয় সংসদের প্রথম স্পিকার মোহাম্মদ উল্লাহ।"
+            "পয়েন্ট ১: জাতীয় পতাকার নকশাকার নিয়ে বিভ্রান্তি — ১৯৭১ সালের প্রথম মানচিত্রখচিত পতাকার নকশাকার ছিলেন শিব নারায়ণ দাস; আর বর্তমান পরিমার্জিত পতাকার নকশাকার কামরুল হাসান।",
+            "পয়েন্ট ২: সংসদ ভবনের স্থপতি লুই আই কান (আমেরিকান), কিন্তু সহকারী ছিলেন হেনরি পামব্লাম। স্মৃতিসৌধের স্থপতি সৈয়দ মাইনুল হোসেন।",
+            "পয়েন্ট ৩: সংসদের প্রথম স্পিকার শাহ আব্দুল হামিদ (গণপরিষদ) এবং জাতীয় সংসদের প্রথম স্পিকার মোহাম্মদ উল্লাহ।"
           ],
           "tips": "জাতীয় প্রতীক ও জাতীয় পতাকার বর্তমান রূপ দুটোরই নকশাকার শিল্পী কামরুল হাসান।"
         },
@@ -10615,17 +10615,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_16_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৩ • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "নদ-নদী, উপজাতি ও সমুদ্রসীমা",
-          "title": "নদ-নদী ও উপজাতি: শীর্ষ ভর্তি ফাঁদ",
+          "title": "নদ-নদী ও উপজাতি: শীর্ষ ভর্তি পয়েন্ট",
           "subtitle": "ভুল উত্তর এড়াতে এই পার্থক্যগুলো মুখস্থ রাখো",
           "traps": [
-            "ফাঁদ ১: পদ্মা ও মেঘনা মিলিত হয়ে কিন্তু 'মেঘনা' নামেই সমুদ্রে যায়, পদ্মা নামে নয়!",
-            "ফাঁদ ২: নাফ নদী বাংলাদেশ ও মায়ানমারকে বিভক্তকারী সীমান্ত নদী, যার দৈর্ঘ্য ৫৬ কিলোমিটার।",
-            "ফাঁদ ৩: গারোদের ঐতিহ্যবাহী প্রধান উৎসব হলো 'ওয়ানগালা' (সূর্য দেবতা সালজং-এর প্রতি কৃতজ্ঞতা), আর মারমাদের উৎসব 'সাংগ্রাই'।"
+            "পয়েন্ট ১: পদ্মা ও মেঘনা মিলিত হয়ে কিন্তু 'মেঘনা' নামেই সমুদ্রে যায়, পদ্মা নামে নয়!",
+            "পয়েন্ট ২: নাফ নদী বাংলাদেশ ও মায়ানমারকে বিভক্তকারী সীমান্ত নদী, যার দৈর্ঘ্য ৫৬ কিলোমিটার।",
+            "পয়েন্ট ৩: গারোদের ঐতিহ্যবাহী প্রধান উৎসব হলো 'ওয়ানগালা' (সূর্য দেবতা সালজং-এর প্রতি কৃতজ্ঞতা), আর মারমাদের উৎসব 'সাংগ্রাই'।"
           ],
           "tips": "১ নটিক্যাল মাইল = ১.১৫ মাইল = ১.৮৫২ কিলোমিটার (ঢাবি ভর্তি পরীক্ষায় কনভারশন আসে)।"
         },
@@ -10786,17 +10786,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_17_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৭ • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "প্রধান বিপ্লবসমূহ ও বিশ্বযুদ্ধ",
-          "title": "বিশ্ব ইতিহাস: শীর্ষ ভর্তি ফাঁদ",
+          "title": "বিশ্ব ইতিহাস: শীর্ষ ভর্তি পয়েন্ট",
           "subtitle": "যেসব তথ্যে ভুল হওয়ার ঝুঁকি সবচেয়ে বেশি",
           "traps": [
-            "ফাঁদ ১: হিরোশিমায় ফেলা বোমার নাম 'Little Boy' (ইউরেনিয়াম ভিত্তিক), আর নাগাসাকিতে ফেলা বোমার নাম 'Fat Man' (প্লুটোনিয়াম ভিত্তিক)। উল্টাপাল্টা করা যাবে না!",
-            "ফাঁদ ২: ওয়াটারলু যুদ্ধ (১৮১৫) বেলজিয়ামে সংঘটিত হয়, যেখানে ফরাসি সম্রাট নেপোলিয়ন বোনাপার্ট ডিউক অব ওয়েলিংটনের কাছে চূড়ান্তভাবে পরাজিত হন।",
-            "ফাঁদ ৩: ভার্সাই চুক্তি স্বাক্ষরিত হয়েছিল ১৯১৯ সালে ফ্রান্সের ভার্সাই রাজপ্রাসাদে, যা ১ম বিশ্বযুদ্ধের আনুষ্ঠানিক সমাপ্তি টানে।"
+            "পয়েন্ট ১: হিরোশিমায় ফেলা বোমার নাম 'Little Boy' (ইউরেনিয়াম ভিত্তিক), আর নাগাসাকিতে ফেলা বোমার নাম 'Fat Man' (প্লুটোনিয়াম ভিত্তিক)। উল্টাপাল্টা করা যাবে না!",
+            "পয়েন্ট ২: ওয়াটারলু যুদ্ধ (১৮১৫) বেলজিয়ামে সংঘটিত হয়, যেখানে ফরাসি সম্রাট নেপোলিয়ন বোনাপার্ট ডিউক অব ওয়েলিংটনের কাছে চূড়ান্তভাবে পরাজিত হন।",
+            "পয়েন্ট ৩: ভার্সাই চুক্তি স্বাক্ষরিত হয়েছিল ১৯১৯ সালে ফ্রান্সের ভার্সাই রাজপ্রাসাদে, যা ১ম বিশ্বযুদ্ধের আনুষ্ঠানিক সমাপ্তি টানে।"
           ],
           "tips": "নেপোলিয়নকে পরাজিত করার পর সেন্ট হেলেনা দ্বীপে নির্বাসন দেওয়া হয়েছিল।"
         },
@@ -10957,17 +10957,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_18_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৮ • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "নোবেল পুরস্কার ও পরিবেশ চুক্তি",
-          "title": "নোবেল ও পরিবেশ: শীর্ষ ভর্তি ফাঁদ",
+          "title": "নোবেল ও পরিবেশ: শীর্ষ ভর্তি পয়েন্ট",
           "subtitle": "যেসব তথ্যে ভুল উত্তর দাগানোর ঝুঁকি বেশি",
           "traps": [
-            "ফাঁদ ১: নোবেল পুরস্কার মরণোত্তর দেওয়া হয় না (১৯৭৪ সালের নিয়ম অনুযায়ী)। তবে ঘোষণার পর মারা গেলে পুরস্কার বাতিল হয় না।",
-            "ফাঁদ ২: গণিতে কোনো নোবেল পুরস্কার নেই! গণিতের সর্বোচ্চ সম্মাননা হলো 'ফিল্ডস মেডেল' (Fields Medal) ও 'অ্যাবেল প্রাইজ' (Abel Prize)।",
-            "ফাঁদ ৩: কিয়োটো প্রোটোকল স্বাক্ষরিত হয় জাপানের কিয়োটো শহরে (১৯৯৭), কিন্তু কার্যকর হয় ১৬ ফেব্রুয়ারি ২০০৫।"
+            "পয়েন্ট ১: নোবেল পুরস্কার মরণোত্তর দেওয়া হয় না (১৯৭৪ সালের নিয়ম অনুযায়ী)। তবে ঘোষণার পর মারা গেলে পুরস্কার বাতিল হয় না।",
+            "পয়েন্ট ২: গণিতে কোনো নোবেল পুরস্কার নেই! গণিতের সর্বোচ্চ সম্মাননা হলো 'ফিল্ডস মেডেল' (Fields Medal) ও 'অ্যাবেল প্রাইজ' (Abel Prize)।",
+            "পয়েন্ট ৩: কিয়োটো প্রোটোকল স্বাক্ষরিত হয় জাপানের কিয়োটো শহরে (১৯৯৭), কিন্তু কার্যকর হয় ১৬ ফেব্রুয়ারি ২০০৫।"
           ],
           "tips": "সাহিত্যে নোবেল প্রত্যাখ্যান করেছিলেন জঁ-পল সার্ত্র (১৯৬৪)।"
         },
@@ -11128,17 +11128,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_19_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ১৯ • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "রাজধানী, মুদ্রা ও পার্লামেন্ট",
-          "title": "রাজধানী ও মুদ্রা: শীর্ষ ভর্তি ফাঁদ",
+          "title": "রাজধানী ও মুদ্রা: শীর্ষ ভর্তি পয়েন্ট",
           "subtitle": "যেসব অপশনে শিক্ষার্থীরা ভুল দাগিয়ে আসে",
           "traps": [
-            "ফাঁদ ১: তুরস্কের রাজধানী ইস্তাম্বুল নয়, আঙ্কারা! ইস্তাম্বুল শুধু দেশটির বৃহত্তম শহর।",
-            "ফাঁদ ২: সংযুক্ত আরব আমিরাতের রাজধানী দুবাই নয়, আবুধাবি! (মুদ্রা: দিরহাম)।",
-            "ফাঁদ ৩: চীনের মুদ্রার প্রাতিষ্ঠানিক নাম 'রেনমিনবি' (RMB), যার একক হলো 'ইউয়ান'।"
+            "পয়েন্ট ১: তুরস্কের রাজধানী ইস্তাম্বুল নয়, আঙ্কারা! ইস্তাম্বুল শুধু দেশটির বৃহত্তম শহর।",
+            "পয়েন্ট ২: সংযুক্ত আরব আমিরাতের রাজধানী দুবাই নয়, আবুধাবি! (মুদ্রা: দিরহাম)।",
+            "পয়েন্ট ৩: চীনের মুদ্রার প্রাতিষ্ঠানিক নাম 'রেনমিনবি' (RMB), যার একক হলো 'ইউয়ান'।"
           ],
           "tips": "অস্ট্রেলিয়ার রাজধানী মনে রাখার ট্রিকস: 'অস্ট্রেলিয়ার ক্যাঙারু ক্যানবেরায় থাকে'।"
         },
@@ -11299,17 +11299,17 @@ const MEGA_BOOK_LIBRARY = {
           "id": "mod_gk_20_s3_traps",
           "type": "lecture",
           "badgeIcon": "",
-          "badgeText": "ভর্তি পরীক্ষার ফাঁদ ও সতর্কতা",
+          "badgeText": "ভর্তি পরীক্ষার পয়েন্ট ও সতর্কতা",
           "dayTag": "দিন ২০ • ট্র্যাপ সমাধান",
           "subject": "gk",
           "subjectBn": "DU GK Master / Jubayer's GK",
           "topic": "মেগা প্রকল্প ও বিজ্ঞান-প্রযুক্তি",
-          "title": "সাম্প্রতিক বিষয়াবলি: শীর্ষ ভর্তি ফাঁদ",
+          "title": "সাম্প্রতিক বিষয়াবলি: শীর্ষ ভর্তি পয়েন্ট",
           "subtitle": "ভুল উত্তর এড়াতে এই পার্থক্যগুলো মুখস্থ রাখো",
           "traps": [
-            "ফাঁদ ১: পদ্মা সেতুর ভায়াডাক্টসহ মোট দৈর্ঘ্য কিন্তু ৯.৩০ কিমি, তবে মূল সেতুর দৈর্ঘ্য ৬.১৫ কিমি। প্রশ্নে 'মূল সেতু' চাইলে ৬.১৫ কিমি দাগাতে হবে।",
-            "ফাঁদ ২: কর্ণফুলী টানেল কিন্তু নদীর ওপরের সেতু নয়, এটি নদীর তলদেশের টানেল (Shield Tunneling পদ্ধতিতে নির্মিত)।",
-            "ফাঁদ ৩: বঙ্গবন্ধু স্যাটেলাইট-১ তৈরি করেছে ফ্রান্সের থ্যালেস অ্যালেনিয়া স্পেস, কিন্তু উৎক্ষেপণ করেছে যুক্তরাষ্ট্রের স্পেসএক্স (ফ্যালকন-৯ রকেটে)।"
+            "পয়েন্ট ১: পদ্মা সেতুর ভায়াডাক্টসহ মোট দৈর্ঘ্য কিন্তু ৯.৩০ কিমি, তবে মূল সেতুর দৈর্ঘ্য ৬.১৫ কিমি। প্রশ্নে 'মূল সেতু' চাইলে ৬.১৫ কিমি দাগাতে হবে।",
+            "পয়েন্ট ২: কর্ণফুলী টানেল কিন্তু নদীর ওপরের সেতু নয়, এটি নদীর তলদেশের টানেল (Shield Tunneling পদ্ধতিতে নির্মিত)।",
+            "পয়েন্ট ৩: বঙ্গবন্ধু স্যাটেলাইট-১ তৈরি করেছে ফ্রান্সের থ্যালেস অ্যালেনিয়া স্পেস, কিন্তু উৎক্ষেপণ করেছে যুক্তরাষ্ট্রের স্পেসএক্স (ফ্যালকন-৯ রকেটে)।"
           ],
           "tips": "নির্মাতা দেশ ফ্রান্স, কিন্তু উৎক্ষেপণকারী দেশ যুক্তরাষ্ট্র।"
         },

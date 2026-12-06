@@ -49,7 +49,7 @@ const ROUTINE_DATA = [
         }
       ],
       "duTraps": [
-        "Sentence Transformation এবং Preposition Collocation-এর সাধারণ ফাঁদ এড়িয়ে চলো — যেমন 'The Parrot's Tale'-এ ব্যঙ্গার্থ (Satire) বোঝা।"
+        "Sentence Transformation এবং Preposition Collocation-এর সাধারণ পয়েন্ট এড়িয়ে চলো — যেমন 'The Parrot's Tale'-এ ব্যঙ্গার্থ (Satire) বোঝা।"
       ],
       "highlights": [
         "The Parrot's Tale (রবীন্দ্রনাথ ঠাকুর): তোতাকাহিনী ও মুখস্থ শিক্ষার অন্ধ কুফল নিয়ে ব্যঙ্গাত্মক রূপক।",
@@ -1137,7 +1137,7 @@ const ROUTINE_DATA = [
         {
           "ruleName": "Parts of Speech: Nouns & Determiners Matrix",
           "formula": "Countable vs Uncountable, Collective & Abstract Nouns",
-          "explanation": "Noun-এর শ্রেণিবিভাগ, Uncountable Noun-এর ফাঁদ (advice, information, furniture, scenery) এবং Quantifier (few, little, a lot of, number of)-এর সঠিক ব্যবহার।",
+          "explanation": "Noun-এর শ্রেণিবিভাগ, Uncountable Noun-এর পয়েন্ট (advice, information, furniture, scenery) এবং Quantifier (few, little, a lot of, number of)-এর সঠিক ব্যবহার।",
           "example": "All the information provided by the registrar was accurate. (রেজিস্ট্রারের দেওয়া সব তথ্য সঠিক ছিল — Singular Verb)"
         }
       ],

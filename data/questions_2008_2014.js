@@ -343,7 +343,7 @@ const QUESTIONS_2008_2014 = [
     ],
     "answer": 2,
     "explanation": "ই-কারের পর দীর্ঘ 'ঊ' থাকলে য-ফলা এবং দীর্ঘ 'ঊ'-কার হয়। প্রতি + ঊষ = প্রত্যূষ (ভোরবেলা)। মনে রাখবে 'ঊষ' বানানে দীর্ঘ-ঊ (ঊ)।",
-    "confusion": "বানান ফাঁদ: প্রতি + উষ (হ্রস্ব উ) নয়, সঠিক হবে প্রতি + ঊষ (দীর্ঘ ঊ)!"
+    "confusion": "বানান পয়েন্ট: প্রতি + উষ (হ্রস্ব উ) নয়, সঠিক হবে প্রতি + ঊষ (দীর্ঘ ঊ)!"
   },
   {
     "id": "du_b_2013_en_01",
@@ -451,7 +451,7 @@ const QUESTIONS_2008_2014 = [
     ],
     "answer": 1,
     "explanation": "বিদ্রোহী কবি কাজী নজরুল ইসলামের নির্বাচিত শ্রেষ্ঠ কবিতা ও গানের সংকলনের নাম 'সঞ্চিতা'। এটি তিনি বিশ্বকবি রবীন্দ্রনাথ ঠাকুরকে উৎসর্গ করেছিলেন।",
-    "confusion": "চরম কনফিউশন ফাঁদ: 'সঞ্চয়িতা' রবীন্দ্রনাথ ঠাকুরের কাব্য সংকলন; আর 'সঞ্চিতা' কাজী নজরুল ইসলামের কাব্য সংকলন! বানানটি তীক্ষ্ণভাবে খেয়াল করো।"
+    "confusion": "চরম কনফিউশন পয়েন্ট: 'সঞ্চয়িতা' রবীন্দ্রনাথ ঠাকুরের কাব্য সংকলন; আর 'সঞ্চিতা' কাজী নজরুল ইসলামের কাব্য সংকলন! বানানটি তীক্ষ্ণভাবে খেয়াল করো।"
   },
   {
     "id": "du_b_2012_en_01",
@@ -469,7 +469,7 @@ const QUESTIONS_2008_2014 = [
     ],
     "answer": 1,
     "explanation": "Phrases ending with preposition 'to' (such as looking forward to, with a view to, addicted to, accustomed to, be used to) are followed by a Gerund (Verb + ing), not base form.",
-    "confusion": "ইনফিনিটিভ ফাঁদ: সাধারণ 'to'-র পর V1 বসে, কিন্তু 'looking forward to' বা 'with a view to'-র পর অবশ্যই V-ing (meeting) বসবে।"
+    "confusion": "ইনফিনিটিভ পয়েন্ট: সাধারণ 'to'-র পর V1 বসে, কিন্তু 'looking forward to' বা 'with a view to'-র পর অবশ্যই V-ing (meeting) বসবে।"
   },
   {
     "id": "du_b_2012_gk_01",
@@ -757,7 +757,7 @@ const QUESTIONS_2008_2014 = [
     ],
     "answer": 1,
     "explanation": "The correct spelling is 'Census' (C-E-N-S-U-S, আদমশুমারি বা জনশুমারি)।",
-    "confusion": "বানান ফাঁদ: Census = জনশুমারি; Consensus = সর্বসম্মত মতৈক্য; Censor = সেন্সর বা কাটছাঁট করা।"
+    "confusion": "বানান পয়েন্ট: Census = জনশুমারি; Consensus = সর্বসম্মত মতৈক্য; Censor = সেন্সর বা কাটছাঁট করা।"
   },
   {
     "id": "du_b_2008_gk_01",
