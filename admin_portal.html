@@ -71,6 +71,73 @@
       --success-light: rgba(34, 197, 94, 0.2);
     }
 
+    [data-theme="light"] {
+      --bg-primary: #f8fafc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f1f5f9;
+      --accent-primary: #1e40af;
+      --accent-hover: #1d4ed8;
+      --accent-light: #dbeafe;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border-color: #cbd5e1;
+      --card-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      --danger: #dc2626;
+      --danger-light: #fee2e2;
+      --success: #16a34a;
+      --success-light: #dcfce7;
+    }
+
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .chart-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--card-shadow);
+    }
+    .chart-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .settings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+    }
+    .settings-grid .telegram-settings-card {
+      max-width: none;
+    }
+    .cms-subtabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .badge-pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--accent-light);
+      color: var(--accent-primary);
+    }
+    .badge-pill.urgent { background: var(--danger-light); color: var(--danger); }
+    .badge-pill.important { background: #fef3c7; color: #b45309; }
+    .badge-pill.info { background: #dbeafe; color: #1d4ed8; }
+
     * {
       box-sizing: border-box;
       margin: 0;
@@ -675,11 +742,11 @@
       </div>
     </div>
     <div class="nav-actions">
-      <button class="btn" id="themeBtn" onclick="toggleTheme()" title="Toggle Theme"></button>
-      <button class="btn primary" onclick="refreshAdminData()"> Refresh</button>
-      <button class="btn" onclick="exportAdminUsersCSV()"> Export CSV</button>
-      <button class="btn" onclick="openPasswordChangeModal()"> Password</button>
-      <button class="btn danger" onclick="handleAdminLogout()"> Logout</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()" title="Toggle Theme">Theme: Crimson</button>
+      <button class="btn primary" onclick="refreshAdminData()">Refresh</button>
+      <button class="btn" onclick="exportAdminUsersCSV()">Export CSV</button>
+      <button class="btn" onclick="openPasswordChangeModal()">Password</button>
+      <button class="btn danger" onclick="handleAdminLogout()">Logout</button>
     </div>
   </header>
 
@@ -688,14 +755,23 @@
     <!-- Section Tabs -->
     <nav class="admin-tabs-bar">
       <button type="button" class="admin-tab-btn active" id="tabBtnStudents" onclick="switchAdminTab('students')">
-        <span>Students & Analytics</span>
+        <span>Students &amp; Analytics</span>
+      </button>
+      <button type="button" class="admin-tab-btn" id="tabBtnCms" onclick="switchAdminTab('cms')">
+        <span>CMS Content</span>
+      </button>
+      <button type="button" class="admin-tab-btn" id="tabBtnNotices" onclick="switchAdminTab('notices')">
+        <span>Notice Board</span>
       </button>
       <button type="button" class="admin-tab-btn" id="tabBtnFeedback" onclick="switchAdminTab('feedback')">
-        <span>Feedback & Complaints</span>
+        <span>Feedback &amp; Complaints</span>
         <span class="tab-badge" id="feedbackOpenBadge">0</span>
       </button>
+      <button type="button" class="admin-tab-btn" id="tabBtnBackup" onclick="switchAdminTab('backup')">
+        <span>Backup &amp; Audit</span>
+      </button>
       <button type="button" class="admin-tab-btn" id="tabBtnTelegram" onclick="switchAdminTab('telegram')">
-        <span>Telegram Alerts Settings</span>
+        <span>Settings &amp; Security</span>
       </button>
     </nav>
 
@@ -720,9 +796,25 @@
       <div class="stat-card blue">
         <span class="stat-title">Auth Provider Distribution</span>
         <span class="stat-value" style="font-size: 16px; margin-top: 4px;" id="kpiProviders">
-           Google: 0 •  FB: 0 •  Phone: 0
+           Google: 0 • FB: 0 • Phone: 0
         </span>
         <span class="stat-sub">Real social &amp; mobile logins</span>
+      </div>
+    </section>
+
+    <!-- Visual Analytics Charts (Offline SVG) -->
+    <section class="charts-grid" id="analyticsChartsRow">
+      <div class="chart-card">
+        <div class="chart-title"><span>7-Day Activity &amp; Registrations</span><span class="badge-pill info">Daily</span></div>
+        <div id="chartDailyUsers"></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title"><span>Exam Pass / Fail &amp; Accuracy</span><span class="badge-pill">Performance</span></div>
+        <div id="chartExamAccuracy"></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title"><span>Auth Providers &amp; Solved Volume</span><span class="badge-pill">Breakdown</span></div>
+        <div id="chartProviderBreakdown"></div>
       </div>
     </section>
 
@@ -780,6 +872,109 @@
     </section>
     </div>
 
+    <!-- Dynamic CMS Content Manager Tab -->
+    <section id="adminCmsTab" style="display: none;">
+      <div class="toolbar-bar">
+        <div>
+          <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary);">Dynamic CMS Content Manager</h2>
+          <p style="font-size: 12.5px; color: var(--text-secondary);">Add, edit, or delete Questions, Book Modules, Routine Days, and Concept Slides live without touching code.</p>
+        </div>
+        <button class="btn primary" onclick="loadCmsData()">Refresh CMS</button>
+      </div>
+      <div class="cms-subtabs">
+        <button type="button" class="btn primary" id="cmsSubBtnQuestions" onclick="switchCmsSubTab('questions')">Questions (<span id="cmsCountQuestions">0</span>)</button>
+        <button type="button" class="btn" id="cmsSubBtnBooks" onclick="switchCmsSubTab('books')">Book Modules (<span id="cmsCountBooks">0</span>)</button>
+        <button type="button" class="btn" id="cmsSubBtnRoutine" onclick="switchCmsSubTab('routine')">Routine Days (<span id="cmsCountRoutine">0</span>)</button>
+        <button type="button" class="btn" id="cmsSubBtnSlides" onclick="switchCmsSubTab('slides')">Concept Slides (<span id="cmsCountSlides">0</span>)</button>
+      </div>
+      <div class="settings-grid">
+        <div class="telegram-settings-card">
+          <h3 style="font-size: 15px; font-weight: 800; margin-bottom: 12px;" id="cmsFormTitle">Add / Edit CMS Item</h3>
+          <input type="hidden" id="cmsEditId">
+          <div id="cmsDynamicFields"></div>
+          <div style="display: flex; gap: 10px; margin-top: 12px;">
+            <button type="button" class="btn primary" onclick="saveCmsItem()">Save CMS Item</button>
+            <button type="button" class="btn" onclick="resetCmsForm()">Clear Form</button>
+          </div>
+        </div>
+        <div class="telegram-settings-card">
+          <h3 style="font-size: 15px; font-weight: 800; margin-bottom: 12px;">Published CMS Overrides</h3>
+          <div id="cmsItemsList" style="max-height: 440px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notice Board Tab -->
+    <section id="adminNoticesTab" style="display: none;">
+      <div class="settings-grid">
+        <div class="telegram-settings-card">
+          <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary); margin-bottom: 10px;">Publish Live Notice</h2>
+          <p style="font-size: 12.5px; color: var(--text-secondary); margin-bottom: 14px;">Published notices appear immediately in the student app Notice Board and trigger browser/PWA notifications.</p>
+          <div class="form-group">
+            <label class="form-label" for="noticeTitleInput">Notice Title:</label>
+            <input type="text" id="noticeTitleInput" class="form-input" placeholder="e.g. DU B-Unit Model Test Schedule">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="noticePriorityInput">Priority:</label>
+            <select id="noticePriorityInput" class="form-input">
+              <option value="info">Info (Standard)</option>
+              <option value="important">Important</option>
+              <option value="urgent">Urgent Alert</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="noticeBodyInput">Message:</label>
+            <textarea id="noticeBodyInput" class="form-input" rows="4" placeholder="Write announcement details..."></textarea>
+          </div>
+          <button type="button" class="btn primary" onclick="publishNotice()">Publish Notice</button>
+        </div>
+        <div class="telegram-settings-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+            <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary);">Active Notices (<span id="noticesTotalCount">0</span>)</h2>
+            <button type="button" class="btn" onclick="loadAdminNotices()">Refresh</button>
+          </div>
+          <div id="adminNoticesList" style="max-height: 440px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Backup, Restore & Audit Log Tab -->
+    <section id="adminBackupTab" style="display: none;">
+      <div class="settings-grid" style="margin-bottom: 18px;">
+        <div class="telegram-settings-card">
+          <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary); margin-bottom: 8px;">Full Database Backup</h2>
+          <p style="font-size: 12.5px; color: var(--text-secondary); margin-bottom: 14px;">Download a complete JSON snapshot of all students, vaults, feedback, CMS overrides, notices, and OAuth config.</p>
+          <button type="button" class="btn primary" onclick="exportFullDatabaseBackup()">Download Full JSON Backup</button>
+        </div>
+        <div class="telegram-settings-card">
+          <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary); margin-bottom: 8px;">Restore Database from JSON</h2>
+          <p style="font-size: 12.5px; color: var(--text-secondary); margin-bottom: 10px;">Upload a previously exported backup JSON file. Your current admin login session will be preserved.</p>
+          <input type="file" id="restoreBackupFile" accept=".json,application/json" class="form-input" style="margin-bottom: 10px;">
+          <button type="button" class="btn danger" onclick="restoreFullDatabaseBackup()">Restore Database</button>
+        </div>
+      </div>
+      <div class="table-container" style="padding: 18px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
+          <h3 style="font-size: 16px; font-weight: 800; color: var(--accent-primary);">Admin Audit Log</h3>
+          <button type="button" class="btn" onclick="loadAuditLogs()">Refresh Logs</button>
+        </div>
+        <div class="table-responsive">
+          <table class="user-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Actor</th>
+                <th>Action</th>
+                <th>Target</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody id="auditLogsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
     <!-- Feedback & Complaints Tab -->
     <section id="adminFeedbackTab" style="display: none;">
       <div class="toolbar-bar">
@@ -801,33 +996,65 @@
       </div>
     </section>
 
-    <!-- Telegram Alerts Settings Tab -->
+    <!-- Settings & Security Tab (Telegram + OAuth + Sessions + Student Recovery) -->
     <section id="adminTelegramTab" style="display: none;">
-      <div class="telegram-settings-card">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
-          <h2 style="font-size: 18px; font-weight: 800; color: var(--accent-primary);">Telegram Alerts Settings</h2>
-          <span id="tgConfigStatusBadge" class="feedback-status-pill open">Not Configured</span>
+      <div class="settings-grid">
+        <div class="telegram-settings-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+            <h2 style="font-size: 18px; font-weight: 800; color: var(--accent-primary);">Telegram Alerts Settings</h2>
+            <span id="tgConfigStatusBadge" class="feedback-status-pill open">Not Configured</span>
+          </div>
+          <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.55; margin-bottom: 16px;">
+            Receive instant Telegram notifications for feedback reports and password reset OTPs.
+          </p>
+          <div class="form-group">
+            <label class="form-label" for="tgBotToken">Telegram Bot Token:</label>
+            <input type="text" id="tgBotToken" class="form-input" placeholder="e.g. 123456789:ABCdefGHIjklMNOpqrsTUVwxyz">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="tgChatId">Telegram Chat ID:</label>
+            <input type="text" id="tgChatId" class="form-input" placeholder="e.g. 987654321 or -1001234567890">
+          </div>
+          <div id="tgSettingsStatusMsg" style="font-size: 12.5px; font-weight: 700; margin-bottom: 12px; display: none;"></div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button type="button" class="btn primary" onclick="saveTelegramConfig(false)">Save Settings</button>
+            <button type="button" class="btn" onclick="saveTelegramConfig(true)">Test Telegram Alert</button>
+          </div>
         </div>
-        <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.55; margin-bottom: 16px;">
-          Receive instant Telegram notifications whenever a student submits a complaint, mistake report, or suggestion.
-          Create a bot via <b>@BotFather</b>, paste the Bot Token and your numeric Chat ID below, then save &amp; test.
-        </p>
 
-        <div class="form-group">
-          <label class="form-label" for="tgBotToken">Telegram Bot Token:</label>
-          <input type="text" id="tgBotToken" class="form-input" placeholder="e.g. 123456789:ABCdefGHIjklMNOpqrsTUVwxyz">
+        <div class="telegram-settings-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+            <h2 style="font-size: 18px; font-weight: 800; color: var(--accent-primary);">Google &amp; Facebook OAuth Settings</h2>
+            <span id="oauthConfigStatusBadge" class="feedback-status-pill open">Optional / Unconfigured</span>
+          </div>
+          <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.55; margin-bottom: 16px;">
+            Paste your real Google OAuth Client ID and Facebook App ID here. Leave blank to use the built-in interactive fallback modal.
+          </p>
+          <div class="form-group">
+            <label class="form-label" for="oauthGoogleClientId">Google Client ID:</label>
+            <input type="text" id="oauthGoogleClientId" class="form-input" placeholder="e.g. 12345-abcde.apps.googleusercontent.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="oauthFacebookAppId">Facebook App ID:</label>
+            <input type="text" id="oauthFacebookAppId" class="form-input" placeholder="e.g. 1092837465928374">
+          </div>
+          <button type="button" class="btn primary" onclick="saveOAuthConfig()">Save OAuth Settings</button>
         </div>
 
-        <div class="form-group">
-          <label class="form-label" for="tgChatId">Telegram Chat ID:</label>
-          <input type="text" id="tgChatId" class="form-input" placeholder="e.g. 987654321 or -1001234567890">
+        <div class="telegram-settings-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+            <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary);">Active Admin Sessions &amp; Devices</h2>
+            <button type="button" class="btn" onclick="loadAdminSessions()">Refresh</button>
+          </div>
+          <div id="adminSessionsList" style="display: flex; flex-direction: column; gap: 8px; max-height: 280px; overflow-y: auto;"></div>
         </div>
 
-        <div id="tgSettingsStatusMsg" style="font-size: 12.5px; font-weight: 700; margin-bottom: 12px; display: none;"></div>
-
-        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-          <button type="button" class="btn primary" onclick="saveTelegramConfig(false)">Save Settings</button>
-          <button type="button" class="btn" onclick="saveTelegramConfig(true)">Test Telegram Alert</button>
+        <div class="telegram-settings-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+            <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary);">Pending Student Reset OTPs</h2>
+            <button type="button" class="btn" onclick="loadStudentRecoveryRequests()">Refresh</button>
+          </div>
+          <div id="studentRecoveryList" style="display: flex; flex-direction: column; gap: 8px; max-height: 280px; overflow-y: auto;"></div>
         </div>
       </div>
     </section>
@@ -894,12 +1121,32 @@
         <button type="submit" class="btn primary" style="width: 100%; justify-content: center; padding: 12px; font-size: 14px; margin-top: 10px;">
           <span>Sign In</span> <span></span>
         </button>
-        <div style="text-align: center; margin-top: 14px;">
-          <a href="#" onclick="switchGateToSetup(); return false;" style="font-size: 12px; color: var(--accent-primary); text-decoration: none; font-weight: 600;">
-            Need to change or reset your password?
+        <div style="text-align: center; margin-top: 14px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" onclick="openAdminRecoveryPanel(); return false;" style="font-size: 12px; color: var(--accent-primary); text-decoration: none; font-weight: 700;">
+            Forgot Admin Password? Recover via 6-Digit OTP
+          </a>
+          <a href="#" onclick="switchGateToSetup(); return false;" style="font-size: 12px; color: var(--text-secondary); text-decoration: none; font-weight: 600;">
+            First-time setup? Create admin password
           </a>
         </div>
       </form>
+      <div id="adminRecoveryBox" style="display: none; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-color);">
+        <h3 style="font-size: 14px; font-weight: 800; color: var(--accent-primary); margin-bottom: 8px;">Admin Password Recovery</h3>
+        <div class="form-group">
+          <label class="form-label">Admin Username:</label>
+          <input type="text" id="recAdminUsername" class="form-input" value="hameem" placeholder="Enter admin username">
+        </div>
+        <button type="button" class="btn" style="width:100%; justify-content:center; margin-bottom:10px;" onclick="requestAdminRecoveryOtp()">Send 6-Digit OTP to Telegram</button>
+        <div class="form-group">
+          <label class="form-label">6-Digit OTP:</label>
+          <input type="text" id="recAdminOtp" class="form-input" placeholder="6-digit code">
+        </div>
+        <div class="form-group">
+          <label class="form-label">New Password:</label>
+          <input type="password" id="recAdminNewPass" class="form-input" placeholder="Min 4 characters">
+        </div>
+        <button type="button" class="btn primary" style="width:100%; justify-content:center;" onclick="verifyAdminRecoveryOtp()">Verify OTP &amp; Reset Password</button>
+      </div>
     </div>
   </div>
 
@@ -933,19 +1180,30 @@
       setTimeout(() => toast.remove(), 3500);
     }
 
+    function updateThemeButton(theme) {
+      const btn = document.getElementById('themeBtn');
+      if (!btn) return;
+      const labels = {
+        crimson: 'Theme: Crimson',
+        dark: 'Theme: Dark',
+        light: 'Theme: Light'
+      };
+      btn.textContent = labels[theme] || 'Theme: Crimson';
+    }
+
     function toggleTheme() {
       const current = document.documentElement.getAttribute('data-theme') || 'crimson';
       const next = current === 'crimson' ? 'dark' : (current === 'dark' ? 'light' : 'crimson');
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem('du_admin_theme', next);
-      document.getElementById('themeBtn').innerText = next === 'dark' ? '' : '';
+      updateThemeButton(next);
     }
 
     // Gate Manager
     function checkAdminAuth() {
       const savedTheme = localStorage.getItem('du_admin_theme') || 'crimson';
       document.documentElement.setAttribute('data-theme', savedTheme);
-      document.getElementById('themeBtn').innerText = savedTheme === 'dark' ? '' : '';
+      updateThemeButton(savedTheme);
 
       if (adminToken && String(adminToken).startsWith('adm_local_')) {
         sessionStorage.removeItem('du_portal_admin_token');
@@ -1122,8 +1380,16 @@
       }
     }
 
-    function handleAdminLogout() {
+    async function handleAdminLogout() {
       stopLivePolling();
+      try {
+        if (adminToken) {
+          await fetch(`${API_BASE}/api/admin/logout`, {
+            method: 'POST',
+            headers: { 'Authorization': `Bearer ${adminToken}` }
+          }).catch(() => {});
+        }
+      } catch (e) {}
       sessionStorage.removeItem('du_portal_admin_token');
       adminToken = null;
       showToast("Logged out successfully.", "");
@@ -1236,7 +1502,10 @@
     function switchAdminTab(tab) {
       const tabs = {
         students: { panel: 'adminStudentsTab', btn: 'tabBtnStudents' },
+        cms: { panel: 'adminCmsTab', btn: 'tabBtnCms' },
+        notices: { panel: 'adminNoticesTab', btn: 'tabBtnNotices' },
         feedback: { panel: 'adminFeedbackTab', btn: 'tabBtnFeedback' },
+        backup: { panel: 'adminBackupTab', btn: 'tabBtnBackup' },
         telegram: { panel: 'adminTelegramTab', btn: 'tabBtnTelegram' }
       };
       for (const [key, cfg] of Object.entries(tabs)) {
@@ -1245,8 +1514,16 @@
         if (p) p.style.display = key === tab ? 'block' : 'none';
         if (b) b.classList.toggle('active', key === tab);
       }
+      if (tab === 'cms') loadCmsData();
+      if (tab === 'notices') loadAdminNotices();
       if (tab === 'feedback') loadFeedbackItems();
-      if (tab === 'telegram') loadTelegramConfig();
+      if (tab === 'backup') loadAuditLogs();
+      if (tab === 'telegram') {
+        loadTelegramConfig();
+        loadOAuthConfig();
+        loadAdminSessions();
+        loadStudentRecoveryRequests();
+      }
     }
 
     function escapeHtml(str) {
@@ -1522,6 +1799,92 @@
          Phone: ${dist.phone || 0} •
          Std: ${dist.standard || 0}
       `;
+      renderAnalyticsCharts(stats);
+    }
+
+    function renderAnalyticsCharts(stats) {
+      if (!stats) return;
+      // 1. 7-Day Activity & Registrations SVG Bar Chart
+      const dailyEl = document.getElementById('chartDailyUsers');
+      if (dailyEl) {
+        const series = Array.isArray(stats.dailySeries) && stats.dailySeries.length
+          ? stats.dailySeries
+          : [{ date: new Date().toISOString().slice(0, 10), registrations: stats.totalUsers || 0, active: stats.activeToday || 0 }];
+        const maxVal = Math.max(1, ...series.map(d => Math.max(d.registrations || 0, d.active || 0)));
+        const barW = 240 / series.length;
+        const bars = series.map((d, i) => {
+          const x = 10 + i * barW;
+          const hAct = Math.round(((d.active || 0) / maxVal) * 70);
+          const hReg = Math.round(((d.registrations || 0) / maxVal) * 70);
+          const lbl = String(d.date || '').slice(5);
+          return `
+            <rect x="${x + 2}" y="${82 - hAct}" width="${Math.max(6, barW * 0.35)}" height="${hAct}" rx="2" fill="var(--accent-primary)" opacity="0.85"></rect>
+            <rect x="${x + 2 + Math.max(6, barW * 0.35) + 2}" y="${82 - hReg}" width="${Math.max(6, barW * 0.35)}" height="${hReg}" rx="2" fill="#2563eb" opacity="0.85"></rect>
+            <text x="${x + barW * 0.4}" y="96" font-size="8" fill="var(--text-muted)" text-anchor="middle">${escapeHtml(lbl)}</text>
+          `;
+        }).join('');
+        dailyEl.innerHTML = `
+          <svg viewBox="0 0 260 105" style="width:100%; height:120px;">
+            <line x1="8" y1="82" x2="252" y2="82" stroke="var(--border-color)" stroke-width="1"/>
+            ${bars}
+          </svg>
+          <div style="display:flex; gap:14px; font-size:11px; color:var(--text-secondary); margin-top:4px;">
+            <span><b style="color:var(--accent-primary);">■</b> Active Users</span>
+            <span><b style="color:#2563eb;">■</b> New Registrations</span>
+          </div>
+        `;
+      }
+
+      // 2. Exam Pass / Fail & Accuracy Ring Chart
+      const examEl = document.getElementById('chartExamAccuracy');
+      if (examEl) {
+        const pf = stats.passFailStats || { passed: 0, failed: 0 };
+        const totalEx = (pf.passed || 0) + (pf.failed || 0);
+        const acc = stats.overallAccuracy || 0;
+        const circ = 2 * Math.PI * 34;
+        const dash = Math.round((acc / 100) * circ);
+        examEl.innerHTML = `
+          <div style="display:flex; align-items:center; gap:18px;">
+            <svg viewBox="0 0 90 90" style="width:96px; height:96px; flex-shrink:0;">
+              <circle cx="45" cy="45" r="34" fill="none" stroke="var(--border-color)" stroke-width="10"/>
+              <circle cx="45" cy="45" r="34" fill="none" stroke="var(--success)" stroke-width="10"
+                stroke-dasharray="${dash} ${circ}" stroke-linecap="round" transform="rotate(-90 45 45)"/>
+              <text x="45" y="49" font-size="14" font-weight="800" fill="var(--text-primary)" text-anchor="middle">${acc}%</text>
+            </svg>
+            <div style="font-size:12.5px; color:var(--text-secondary); line-height:1.7;">
+              <div>Total Exams: <b>${stats.totalExams || totalEx}</b></div>
+              <div>Passed (&ge;40%): <b style="color:var(--success);">${pf.passed || 0}</b></div>
+              <div>Below Pass (&lt;40%): <b style="color:var(--danger);">${pf.failed || 0}</b></div>
+            </div>
+          </div>
+        `;
+      }
+
+      // 3. Auth Providers & Questions Solved Breakdown
+      const provEl = document.getElementById('chartProviderBreakdown');
+      if (provEl) {
+        const dist = stats.providerDistribution || {};
+        const items = [
+          { label: 'Google', val: dist.google || 0, color: '#4285F4' },
+          { label: 'Facebook', val: dist.facebook || 0, color: '#1877F2' },
+          { label: 'Phone', val: dist.phone || 0, color: '#059669' },
+          { label: 'Standard', val: dist.standard || 0, color: 'var(--accent-primary)' }
+        ];
+        const maxP = Math.max(1, ...items.map(i => i.val));
+        provEl.innerHTML = items.map(it => {
+          const w = Math.round((it.val / maxP) * 100);
+          return `
+            <div style="margin-bottom:7px;">
+              <div style="display:flex; justify-content:space-between; font-size:11.5px; margin-bottom:2px;">
+                <span>${it.label}</span><b>${it.val}</b>
+              </div>
+              <div style="height:7px; background:var(--bg-tertiary); border-radius:99px; overflow:hidden;">
+                <div style="height:100%; width:${w}%; background:${it.color}; border-radius:99px;"></div>
+              </div>
+            </div>
+          `;
+        }).join('') + `<div style="font-size:11px; color:var(--text-muted); margin-top:6px;">Total Solved: <b>${stats.totalAnswered || 0}</b> (${stats.totalCorrect || 0} correct)</div>`;
+      }
     }
 
     function filterAdminUsers() {
@@ -1762,6 +2125,477 @@
 
       showToast(`Student ${name} added!`, "");
       filterAdminUsers();
+    }
+
+    // ======================================================================
+    // Dynamic CMS Manager
+    // ======================================================================
+    let cmsState = { questions: [], books: [], routine: [], slides: [], deletedIds: {} };
+    let currentCmsTab = 'questions';
+
+    async function loadCmsData() {
+      try {
+        const res = await fetch(`${API_BASE}/api/admin/cms`, {
+          headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+        }).then(r => r.json()).catch(() => null);
+        if (res && res.success && res.cms) {
+          cmsState = res.cms;
+        }
+      } catch (e) {}
+      document.getElementById('cmsCountQuestions').textContent = (cmsState.questions || []).length;
+      document.getElementById('cmsCountBooks').textContent = (cmsState.books || []).length;
+      document.getElementById('cmsCountRoutine').textContent = (cmsState.routine || []).length;
+      document.getElementById('cmsCountSlides').textContent = (cmsState.slides || []).length;
+      renderCmsFormFields();
+      renderCmsItemsList();
+    }
+
+    function switchCmsSubTab(type) {
+      currentCmsTab = type;
+      ['questions', 'books', 'routine', 'slides'].forEach(t => {
+        const b = document.getElementById('cmsSubBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (b) b.className = t === type ? 'btn primary' : 'btn';
+      });
+      resetCmsForm();
+      renderCmsFormFields();
+      renderCmsItemsList();
+    }
+
+    function renderCmsFormFields() {
+      const box = document.getElementById('cmsDynamicFields');
+      if (!box) return;
+      if (currentCmsTab === 'questions') {
+        box.innerHTML = `
+          <div class="form-group"><label class="form-label">Subject:</label>
+            <select id="cms_subject" class="form-input"><option value="bangla">Bangla</option><option value="english">English</option><option value="gk">General Knowledge</option></select>
+          </div>
+          <div class="form-group"><label class="form-label">Year:</label><input id="cms_year" class="form-input" value="2024-2025"></div>
+          <div class="form-group"><label class="form-label">Question Text:</label><textarea id="cms_question" class="form-input" rows="2" placeholder="Enter question..."></textarea></div>
+          <div class="form-group"><label class="form-label">Options (comma-separated, 4 options):</label><input id="cms_options" class="form-input" placeholder="Opt A, Opt B, Opt C, Opt D"></div>
+          <div class="form-group"><label class="form-label">Correct Option Index (0-3):</label><input id="cms_answer" type="number" min="0" max="3" class="form-input" value="0"></div>
+          <div class="form-group"><label class="form-label">Explanation:</label><textarea id="cms_explanation" class="form-input" rows="2" placeholder="Explanation..."></textarea></div>
+        `;
+      } else if (currentCmsTab === 'books') {
+        box.innerHTML = `
+          <div class="form-group"><label class="form-label">Subject:</label>
+            <select id="cms_subject" class="form-input"><option value="bangla">Bangla</option><option value="english">English</option><option value="gk">General Knowledge</option></select>
+          </div>
+          <div class="form-group"><label class="form-label">Module Title:</label><input id="cms_title" class="form-input" placeholder="e.g. Bangla Grammar Special"></div>
+          <div class="form-group"><label class="form-label">Content / Notes (HTML or Text):</label><textarea id="cms_content" class="form-input" rows="5" placeholder="Detailed study note..."></textarea></div>
+        `;
+      } else if (currentCmsTab === 'routine') {
+        box.innerHTML = `
+          <div class="form-group"><label class="form-label">Day Number:</label><input id="cms_day" type="number" class="form-input" value="1"></div>
+          <div class="form-group"><label class="form-label">Topic / Title:</label><input id="cms_topic" class="form-input" placeholder="e.g. Day 1: Prose + Tense"></div>
+          <div class="form-group"><label class="form-label">Tasks (comma-separated):</label><textarea id="cms_tasks" class="form-input" rows="3" placeholder="Task 1, Task 2"></textarea></div>
+        `;
+      } else {
+        box.innerHTML = `
+          <div class="form-group"><label class="form-label">Slide Title:</label><input id="cms_title" class="form-input" placeholder="e.g. Metaphor vs Simile"></div>
+          <div class="form-group"><label class="form-label">Subject:</label><input id="cms_subject" class="form-input" value="bangla"></div>
+          <div class="form-group"><label class="form-label">Slide Body:</label><textarea id="cms_body" class="form-input" rows="4" placeholder="Concept summary..."></textarea></div>
+        `;
+      }
+    }
+
+    function resetCmsForm() {
+      const idEl = document.getElementById('cmsEditId');
+      if (idEl) idEl.value = '';
+      renderCmsFormFields();
+    }
+
+    async function saveCmsItem() {
+      const id = (document.getElementById('cmsEditId')?.value || '').trim();
+      let item = id ? { id } : {};
+      if (currentCmsTab === 'questions') {
+        const opts = (document.getElementById('cms_options')?.value || '').split(',').map(s => s.trim()).filter(Boolean);
+        item = {
+          ...item,
+          subject: document.getElementById('cms_subject')?.value || 'bangla',
+          year: document.getElementById('cms_year')?.value || '2024-2025',
+          type: 'mcq',
+          question: document.getElementById('cms_question')?.value.trim(),
+          options: opts.length ? opts : ['Option A', 'Option B', 'Option C', 'Option D'],
+          answer: parseInt(document.getElementById('cms_answer')?.value || '0', 10) || 0,
+          explanation: document.getElementById('cms_explanation')?.value.trim()
+        };
+        if (!item.question) return showToast('Question text is required.', '');
+      } else if (currentCmsTab === 'books') {
+        item = {
+          ...item,
+          subject: document.getElementById('cms_subject')?.value || 'bangla',
+          title: document.getElementById('cms_title')?.value.trim(),
+          content: document.getElementById('cms_content')?.value.trim()
+        };
+        if (!item.title) return showToast('Module title is required.', '');
+      } else if (currentCmsTab === 'routine') {
+        item = {
+          ...item,
+          day: parseInt(document.getElementById('cms_day')?.value || '1', 10) || 1,
+          topic: document.getElementById('cms_topic')?.value.trim(),
+          tasks: (document.getElementById('cms_tasks')?.value || '').split(',').map(s => s.trim()).filter(Boolean)
+        };
+        if (!item.topic) return showToast('Routine topic is required.', '');
+      } else {
+        item = {
+          ...item,
+          title: document.getElementById('cms_title')?.value.trim(),
+          subject: document.getElementById('cms_subject')?.value.trim() || 'bangla',
+          body: document.getElementById('cms_body')?.value.trim()
+        };
+        if (!item.title) return showToast('Slide title is required.', '');
+      }
+
+      const res = await fetch(`${API_BASE}/api/admin/cms`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        },
+        body: JSON.stringify({ type: currentCmsTab, item })
+      }).then(r => r.json()).catch(() => null);
+
+      if (res && res.success) {
+        cmsState = res.cms;
+        resetCmsForm();
+        loadCmsData();
+        showToast('CMS item saved & synced!', '');
+      } else {
+        showToast((res && res.message) || 'Failed to save CMS item.', '');
+      }
+    }
+
+    function editCmsItem(id) {
+      const list = cmsState[currentCmsTab] || [];
+      const item = list.find(x => String(x.id) === String(id));
+      if (!item) return;
+      document.getElementById('cmsEditId').value = item.id;
+      if (currentCmsTab === 'questions') {
+        document.getElementById('cms_subject').value = item.subject || 'bangla';
+        document.getElementById('cms_year').value = item.year || '2024-2025';
+        document.getElementById('cms_question').value = item.question || '';
+        document.getElementById('cms_options').value = (item.options || []).join(', ');
+        document.getElementById('cms_answer').value = item.answer || 0;
+        document.getElementById('cms_explanation').value = item.explanation || '';
+      } else if (currentCmsTab === 'books') {
+        document.getElementById('cms_subject').value = item.subject || 'bangla';
+        document.getElementById('cms_title').value = item.title || '';
+        document.getElementById('cms_content').value = item.content || '';
+      } else if (currentCmsTab === 'routine') {
+        document.getElementById('cms_day').value = item.day || 1;
+        document.getElementById('cms_topic').value = item.topic || '';
+        document.getElementById('cms_tasks').value = (item.tasks || []).join(', ');
+      } else {
+        document.getElementById('cms_title').value = item.title || '';
+        document.getElementById('cms_subject').value = item.subject || 'bangla';
+        document.getElementById('cms_body').value = item.body || '';
+      }
+    }
+
+    async function deleteCmsItem(id) {
+      if (!confirm('Delete this CMS item?')) return;
+      const res = await fetch(`${API_BASE}/api/admin/cms`, {
+        method: 'DELETE',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        },
+        body: JSON.stringify({ type: currentCmsTab, id })
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        cmsState = res.cms;
+        loadCmsData();
+        showToast('CMS item deleted.', '');
+      }
+    }
+
+    function renderCmsItemsList() {
+      const listEl = document.getElementById('cmsItemsList');
+      if (!listEl) return;
+      const items = cmsState[currentCmsTab] || [];
+      if (items.length === 0) {
+        listEl.innerHTML = `<div style="padding:20px; text-align:center; color:var(--text-muted);">No custom ${currentCmsTab} added yet.</div>`;
+        return;
+      }
+      listEl.innerHTML = items.map(it => {
+        const title = it.question || it.title || it.topic || it.id;
+        return `
+          <div style="padding:12px; border:1px solid var(--border-color); border-radius:10px; background:var(--bg-tertiary);">
+            <div style="font-weight:700; font-size:13px; margin-bottom:4px;">${escapeHtml(title)}</div>
+            <div style="font-size:11px; color:var(--text-muted); margin-bottom:8px;">ID: ${escapeHtml(it.id)}</div>
+            <div style="display:flex; gap:8px;">
+              <button type="button" class="btn" style="padding:4px 10px; font-size:11.5px;" onclick="editCmsItem('${escapeHtml(it.id)}')">Edit</button>
+              <button type="button" class="btn danger" style="padding:4px 10px; font-size:11.5px;" onclick="deleteCmsItem('${escapeHtml(it.id)}')">Delete</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ======================================================================
+    // Notice Board Manager
+    // ======================================================================
+    async function loadAdminNotices() {
+      const listEl = document.getElementById('adminNoticesList');
+      const countEl = document.getElementById('noticesTotalCount');
+      const res = await fetch(`${API_BASE}/api/admin/notices`, {
+        headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+      }).then(r => r.json()).catch(() => null);
+      const notices = (res && res.success && Array.isArray(res.notices)) ? res.notices : [];
+      if (countEl) countEl.textContent = String(notices.length);
+      if (!listEl) return;
+      if (notices.length === 0) {
+        listEl.innerHTML = `<div style="padding:20px; text-align:center; color:var(--text-muted);">No notices published yet.</div>`;
+        return;
+      }
+      listEl.innerHTML = notices.map(n => `
+        <div style="padding:12px; border:1px solid var(--border-color); border-radius:10px; background:var(--bg-tertiary);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+            <strong style="font-size:13.5px;">${escapeHtml(n.title)}</strong>
+            <span class="badge-pill ${escapeHtml(n.priority || 'info')}">${escapeHtml((n.priority || 'info').toUpperCase())}</span>
+          </div>
+          <div style="font-size:12.5px; color:var(--text-secondary); margin-bottom:6px;">${escapeHtml(n.body)}</div>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:11px; color:var(--text-muted);">
+            <span>${n.createdAt ? new Date(n.createdAt).toLocaleString() : ''}</span>
+            <button type="button" class="btn danger" style="padding:4px 10px; font-size:11px;" onclick="deleteNotice('${escapeHtml(n.id)}')">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    async function publishNotice() {
+      const title = (document.getElementById('noticeTitleInput')?.value || '').trim();
+      const body = (document.getElementById('noticeBodyInput')?.value || '').trim();
+      const priority = document.getElementById('noticePriorityInput')?.value || 'info';
+      if (!title || !body) return showToast('Notice title and message are required.', '');
+      const res = await fetch(`${API_BASE}/api/admin/notices`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        },
+        body: JSON.stringify({ title, body, priority })
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        document.getElementById('noticeTitleInput').value = '';
+        document.getElementById('noticeBodyInput').value = '';
+        loadAdminNotices();
+        showToast('Notice published live!', '');
+      } else {
+        showToast((res && res.message) || 'Failed to publish notice.', '');
+      }
+    }
+
+    async function deleteNotice(id) {
+      if (!confirm('Delete this notice?')) return;
+      const res = await fetch(`${API_BASE}/api/admin/notices`, {
+        method: 'DELETE',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        },
+        body: JSON.stringify({ id })
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        loadAdminNotices();
+        showToast('Notice deleted.', '');
+      }
+    }
+
+    // ======================================================================
+    // Backup, Restore & Audit Logs
+    // ======================================================================
+    async function exportFullDatabaseBackup() {
+      const res = await fetch(`${API_BASE}/api/admin/backup`, {
+        headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+      }).then(r => r.json()).catch(() => null);
+      if (!res || !res.success || !res.backup) return showToast('Failed to export backup.', '');
+      const blob = new Blob([JSON.stringify(res.backup, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `du-admission-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      showToast('Full JSON database backup downloaded!', '');
+      loadAuditLogs();
+    }
+
+    async function restoreFullDatabaseBackup() {
+      const fileEl = document.getElementById('restoreBackupFile');
+      const file = fileEl && fileEl.files && fileEl.files[0];
+      if (!file) return showToast('Please select a JSON backup file first.', '');
+      if (!confirm('Restore database from this JSON backup? Existing matching records will be updated.')) return;
+      try {
+        const text = await file.text();
+        const parsed = JSON.parse(text);
+        const res = await fetch(`${API_BASE}/api/admin/restore`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+          },
+          body: JSON.stringify({ backup: parsed })
+        }).then(r => r.json()).catch(() => null);
+        if (res && res.success) {
+          showToast(`Restored ${res.restoredUsers || 0} users and ${res.restoredFeedback || 0} feedback items!`, '');
+          refreshAdminData();
+          loadAuditLogs();
+        } else {
+          showToast((res && res.message) || 'Restore failed.', '');
+        }
+      } catch (e) {
+        showToast('Invalid JSON backup file.', '');
+      }
+    }
+
+    async function loadAuditLogs() {
+      const tbody = document.getElementById('auditLogsTableBody');
+      if (!tbody) return;
+      const res = await fetch(`${API_BASE}/api/admin/audit-logs`, {
+        headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+      }).then(r => r.json()).catch(() => null);
+      const logs = (res && res.success && Array.isArray(res.logs)) ? res.logs : [];
+      if (logs.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; color:var(--text-muted); padding:20px;">No audit logs recorded yet.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = logs.map(l => `
+        <tr>
+          <td style="font-size:11.5px;">${l.timestamp ? new Date(l.timestamp).toLocaleString() : ''}</td>
+          <td><b>${escapeHtml(l.actor)}</b></td>
+          <td><span class="badge-pill info">${escapeHtml(l.action)}</span></td>
+          <td style="font-size:12px;">${escapeHtml(l.target)}</td>
+          <td style="font-size:12px; color:var(--text-secondary);">${escapeHtml(l.details)}</td>
+        </tr>
+      `).join('');
+    }
+
+    // ======================================================================
+    // OAuth Settings, Admin Sessions & Recovery
+    // ======================================================================
+    async function loadOAuthConfig() {
+      const res = await fetch(`${API_BASE}/api/admin/oauth-config`, {
+        headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        const gEl = document.getElementById('oauthGoogleClientId');
+        const fEl = document.getElementById('oauthFacebookAppId');
+        const bEl = document.getElementById('oauthConfigStatusBadge');
+        if (gEl) gEl.value = res.googleClientId || '';
+        if (fEl) fEl.value = res.facebookAppId || '';
+        if (bEl) {
+          const hasAny = Boolean(res.googleClientId || res.facebookAppId);
+          bEl.textContent = hasAny ? 'Configured' : 'Unconfigured (Fallback Active)';
+          bEl.className = `feedback-status-pill ${hasAny ? 'resolved' : 'open'}`;
+        }
+      }
+    }
+
+    async function saveOAuthConfig() {
+      const googleClientId = (document.getElementById('oauthGoogleClientId')?.value || '').trim();
+      const facebookAppId = (document.getElementById('oauthFacebookAppId')?.value || '').trim();
+      const res = await fetch(`${API_BASE}/api/admin/oauth-config`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        },
+        body: JSON.stringify({ googleClientId, facebookAppId })
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        loadOAuthConfig();
+        showToast('OAuth settings saved!', '');
+      } else {
+        showToast((res && res.message) || 'Failed to save OAuth settings.', '');
+      }
+    }
+
+    async function loadAdminSessions() {
+      const el = document.getElementById('adminSessionsList');
+      if (!el) return;
+      const res = await fetch(`${API_BASE}/api/admin/sessions`, {
+        headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+      }).then(r => r.json()).catch(() => null);
+      const list = (res && res.success && Array.isArray(res.sessions)) ? res.sessions : [];
+      if (list.length === 0) {
+        el.innerHTML = `<div style="color:var(--text-muted); font-size:12.5px;">No active sessions found.</div>`;
+        return;
+      }
+      el.innerHTML = list.map(s => `
+        <div style="padding:10px; border:1px solid var(--border-color); border-radius:8px; display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <div style="font-size:12px;">
+            <div><b>${escapeHtml(s.device || 'Browser')}</b> ${s.isCurrent ? '<span class="badge-pill info">Current</span>' : ''}</div>
+            <div style="color:var(--text-muted);">IP: ${escapeHtml(s.ip || 'unknown')} • ${s.createdAt ? new Date(s.createdAt).toLocaleString() : ''}</div>
+          </div>
+          ${s.isCurrent ? '' : `<button type="button" class="btn danger" style="padding:4px 10px; font-size:11px;" onclick="revokeAdminSession('${escapeHtml(s.sessionId)}')">Revoke</button>`}
+        </div>
+      `).join('');
+    }
+
+    async function revokeAdminSession(sessionId) {
+      const res = await fetch(`${API_BASE}/api/admin/sessions/revoke`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        },
+        body: JSON.stringify({ sessionId })
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        loadAdminSessions();
+        showToast('Session revoked.', '');
+      }
+    }
+
+    async function loadStudentRecoveryRequests() {
+      const el = document.getElementById('studentRecoveryList');
+      if (!el) return;
+      const res = await fetch(`${API_BASE}/api/admin/recovery-requests`, {
+        headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+      }).then(r => r.json()).catch(() => null);
+      const list = (res && res.success && Array.isArray(res.requests)) ? res.requests : [];
+      if (list.length === 0) {
+        el.innerHTML = `<div style="color:var(--text-muted); font-size:12.5px;">No pending student password reset requests.</div>`;
+        return;
+      }
+      el.innerHTML = list.map(r => `
+        <div style="padding:10px; border:1px solid var(--border-color); border-radius:8px; font-size:12px;">
+          <div><b>@${escapeHtml(r.username)}</b> • OTP: <code style="font-size:13px; font-weight:800; color:var(--accent-primary);">${escapeHtml(r.otp)}</code></div>
+          <div style="color:var(--text-muted);">Expires: ${r.expiresAt ? new Date(r.expiresAt).toLocaleTimeString() : ''}</div>
+        </div>
+      `).join('');
+    }
+
+    function openAdminRecoveryPanel() {
+      const box = document.getElementById('adminRecoveryBox');
+      if (box) box.style.display = box.style.display === 'none' ? 'block' : 'none';
+    }
+
+    async function requestAdminRecoveryOtp() {
+      const identifier = (document.getElementById('recAdminUsername')?.value || '').trim();
+      if (!identifier) return showToast('Enter admin username.', '');
+      const res = await fetch(`${API_BASE}/api/recovery/request`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ accountType: 'admin', identifier })
+      }).then(r => r.json()).catch(() => null);
+      showToast((res && res.message) || 'Recovery request sent.', '');
+    }
+
+    async function verifyAdminRecoveryOtp() {
+      const identifier = (document.getElementById('recAdminUsername')?.value || '').trim();
+      const otp = (document.getElementById('recAdminOtp')?.value || '').trim();
+      const newPassword = document.getElementById('recAdminNewPass')?.value || '';
+      const res = await fetch(`${API_BASE}/api/recovery/verify-reset`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ accountType: 'admin', identifier, otp, newPassword })
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        showToast('Admin password reset! Please sign in with your new password.', '');
+        document.getElementById('adminRecoveryBox').style.display = 'none';
+      } else {
+        showToast((res && res.message) || 'Invalid OTP or password.', '');
+      }
     }
 
     // Initialize on page load

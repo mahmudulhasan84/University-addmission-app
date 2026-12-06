@@ -2,8 +2,6 @@
 // DU Admission Master — Cloudflare Worker (Static Assets + KV Database + Telegram)
 // ==========================================================================
 
-const DEFAULT_ADMIN_KEY = 'du_admin_2026_master_key';
-
 function getCorsHeaders() {
   return {
     'Access-Control-Allow-Origin': '*',
@@ -13,32 +11,129 @@ function getCorsHeaders() {
   };
 }
 
-function jsonResponse(data, status = 200) {
+function jsonResponse(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
     status,
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
       'Cache-Control': 'no-store',
-      ...getCorsHeaders()
+      ...getCorsHeaders(),
+      ...extraHeaders
     }
   });
 }
 
+function getClientIp(request) {
+  return (
+    request.headers.get('CF-Connecting-IP') ||
+    request.headers.get('X-Forwarded-For')?.split(',')[0]?.trim() ||
+    'unknown'
+  );
+}
+
+function getDeviceSummary(request) {
+  const ua = (request.headers.get('User-Agent') || 'Unknown Device').slice(0, 180);
+  let label = 'Web Browser';
+  if (/Android/i.test(ua)) label = 'Android Device';
+  else if (/iPhone|iPad|iPod/i.test(ua)) label = 'iOS Device';
+  else if (/Windows/i.test(ua)) label = 'Windows PC';
+  else if (/Macintosh|Mac OS/i.test(ua)) label = 'Mac';
+  else if (/Linux/i.test(ua)) label = 'Linux PC';
+  if (/Edg\//i.test(ua)) label += ' (Edge)';
+  else if (/Chrome\//i.test(ua)) label += ' (Chrome)';
+  else if (/Firefox\//i.test(ua)) label += ' (Firefox)';
+  else if (/Safari\//i.test(ua)) label += ' (Safari)';
+  return { ua, label };
+}
+
+async function checkRateLimitKV(env, bucket, ip, maxRequests, windowSeconds) {
+  if (!env.FEEDBACK_KV) return { allowed: true, retryAfter: 0 };
+  const nowSec = Math.floor(Date.now() / 1000);
+  const windowId = Math.floor(nowSec / windowSeconds);
+  const kvKey = `rl:${bucket}:${ip}:${windowId}`;
+  const current = parseInt((await env.FEEDBACK_KV.get(kvKey).catch(() => null)) || '0', 10) || 0;
+  if (current >= maxRequests) {
+    const retryAfter = Math.max(1, (windowId + 1) * windowSeconds - nowSec);
+    return { allowed: false, retryAfter };
+  }
+  await env.FEEDBACK_KV.put(kvKey, String(current + 1), { expirationTtl: Math.max(60, windowSeconds + 30) }).catch(() => {});
+  return { allowed: true, retryAfter: 0 };
+}
+
+async function isLockedOutKV(env, key) {
+  if (!env.FEEDBACK_KV) return { locked: false, retryAfter: 0 };
+  const rec = await env.FEEDBACK_KV.get(`lock:${key}`, 'json').catch(() => null);
+  if (!rec || !rec.lockedUntil) return { locked: false, retryAfter: 0 };
+  const now = Date.now();
+  if (now < rec.lockedUntil) {
+    return { locked: true, retryAfter: Math.ceil((rec.lockedUntil - now) / 1000) };
+  }
+  return { locked: false, retryAfter: 0 };
+}
+
+async function recordAuthFailureKV(env, key, maxAttempts = 5, lockSeconds = 900) {
+  if (!env.FEEDBACK_KV) return;
+  const kvKey = `fail:${key}`;
+  const rec = (await env.FEEDBACK_KV.get(kvKey, 'json').catch(() => null)) || { count: 0 };
+  rec.count = (rec.count || 0) + 1;
+  if (rec.count >= maxAttempts) {
+    await env.FEEDBACK_KV.put(`lock:${key}`, JSON.stringify({
+      lockedUntil: Date.now() + lockSeconds * 1000
+    }), { expirationTtl: Math.max(60, lockSeconds + 30) }).catch(() => {});
+    await env.FEEDBACK_KV.delete(kvKey).catch(() => {});
+  } else {
+    await env.FEEDBACK_KV.put(kvKey, JSON.stringify(rec), { expirationTtl: 900 }).catch(() => {});
+  }
+}
+
+async function clearAuthFailureKV(env, key) {
+  if (!env.FEEDBACK_KV) return;
+  await env.FEEDBACK_KV.delete(`fail:${key}`).catch(() => {});
+  await env.FEEDBACK_KV.delete(`lock:${key}`).catch(() => {});
+}
+
+async function addAuditLogKV(env, actor, action, target, details = '') {
+  if (!env.FEEDBACK_KV) return;
+  const logs = (await env.FEEDBACK_KV.get('audit_logs', 'json').catch(() => null)) || [];
+  logs.unshift({
+    id: `aud_${Date.now()}_${randomHex(3)}`,
+    timestamp: new Date().toISOString(),
+    actor: String(actor || 'admin').slice(0, 64),
+    action: String(action || '').slice(0, 80),
+    target: String(target || '').slice(0, 120),
+    details: String(details || '').slice(0, 240)
+  });
+  if (logs.length > 250) logs.length = 250;
+  await env.FEEDBACK_KV.put('audit_logs', JSON.stringify(logs)).catch(() => {});
+}
+
 async function isAuthorizedAdmin(request, env) {
+  const envKey = String(env.ADMIN_SECRET_KEY || '').trim();
   const headerKey = (request.headers.get('x-admin-key') || '').trim();
-  const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
-  if (headerKey && headerKey === expectedKey) return true;
+  if (envKey && headerKey && headerKey === envKey) return true;
 
   const authHeader = (request.headers.get('Authorization') || '').trim();
   if (authHeader.startsWith('Bearer ')) {
     const token = authHeader.slice(7).trim();
-    if (token && token === expectedKey) return true;
+    if (envKey && token && token === envKey) return true;
     if (token && env.FEEDBACK_KV) {
       const sess = await env.FEEDBACK_KV.get(`admin_sess:${token}`, 'json').catch(() => null);
       if (sess && sess.username) return true;
     }
   }
   return false;
+}
+
+async function getAdminSessionInfo(request, env) {
+  const authHeader = (request.headers.get('Authorization') || '').trim();
+  if (authHeader.startsWith('Bearer ') && env.FEEDBACK_KV) {
+    const token = authHeader.slice(7).trim();
+    if (token) {
+      const sess = await env.FEEDBACK_KV.get(`admin_sess:${token}`, 'json').catch(() => null);
+      if (sess && sess.username) return { token, ...sess };
+    }
+  }
+  return null;
 }
 
 function toHex(buf) {
@@ -73,13 +168,37 @@ async function hashPasswordWorker(password, salt) {
   return toHex(bits);
 }
 
-async function issueAdminSession(kv, username) {
+async function issueAdminSession(kv, username, request = null) {
   const token = `adm_cf_${randomHex(24)}`;
+  const sessionId = `asid_${randomHex(8)}`;
+  const dev = request ? getDeviceSummary(request) : { ua: 'Unknown', label: 'Web Browser' };
+  const ip = request ? getClientIp(request) : 'unknown';
+  const nowIso = new Date().toISOString();
   if (kv) {
     await kv.put(`admin_sess:${token}`, JSON.stringify({
+      sessionId,
       username: username || 'admin',
-      createdAt: new Date().toISOString()
+      device: dev.label,
+      userAgent: dev.ua,
+      ip,
+      createdAt: nowIso,
+      lastActiveAt: nowIso
     }), { expirationTtl: 86400 });
+
+    const list = (await kv.get('admin_sessions_list', 'json').catch(() => null)) || [];
+    const filtered = list.filter(s => s && s.expiresAt > Date.now()).slice(0, 29);
+    filtered.unshift({
+      sessionId,
+      token,
+      username: username || 'admin',
+      device: dev.label,
+      userAgent: dev.ua,
+      ip,
+      createdAt: nowIso,
+      lastActiveAt: nowIso,
+      expiresAt: Date.now() + 86400 * 1000
+    });
+    await kv.put('admin_sessions_list', JSON.stringify(filtered)).catch(() => {});
   }
   return token;
 }
@@ -156,15 +275,45 @@ function computeUserMetrics(u) {
   };
 }
 
-async function issueUserToken(kv, username) {
+async function issueUserToken(kv, username, request = null) {
   const token = `usr_cf_${randomHex(24)}`;
+  const sessionId = `usid_${randomHex(8)}`;
+  const dev = request ? getDeviceSummary(request) : { ua: 'Unknown', label: 'Web Browser' };
+  const ip = request ? getClientIp(request) : 'unknown';
+  const nowIso = new Date().toISOString();
   if (kv) {
     await kv.put(`tok:${token}`, JSON.stringify({
+      sessionId,
       username,
-      createdAt: new Date().toISOString()
+      device: dev.label,
+      userAgent: dev.ua,
+      ip,
+      createdAt: nowIso,
+      lastActiveAt: nowIso
     }), { expirationTtl: 60 * 60 * 24 * 30 }); // 30 days
+
+    const listKey = `user_sessions:${username}`;
+    const list = (await kv.get(listKey, 'json').catch(() => null)) || [];
+    const filtered = list.filter(s => s && s.expiresAt > Date.now()).slice(0, 19);
+    filtered.unshift({
+      sessionId,
+      token,
+      device: dev.label,
+      userAgent: dev.ua,
+      ip,
+      createdAt: nowIso,
+      lastActiveAt: nowIso,
+      expiresAt: Date.now() + 60 * 60 * 24 * 30 * 1000
+    });
+    await kv.put(listKey, JSON.stringify(filtered)).catch(() => {});
   }
   return token;
+}
+
+function getBearerToken(request) {
+  const authHeader = (request.headers.get('Authorization') || '').trim();
+  if (!authHeader.startsWith('Bearer ')) return null;
+  return authHeader.slice(7).trim() || null;
 }
 
 async function getAuthUser(request, env) {
@@ -231,6 +380,24 @@ function escapeTelegramHtml(str) {
     .replace(/>/g, '&gt;');
 }
 
+async function sendTelegramRawText(botToken, chatId, htmlText) {
+  if (!botToken || !chatId) {
+    return { ok: false, skipped: true, description: 'Telegram not configured' };
+  }
+  const url = `https://api.telegram.org/bot${encodeURIComponent(botToken)}/sendMessage`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      chat_id: chatId,
+      text: htmlText,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true
+    })
+  });
+  return res.json().catch(() => ({ ok: false, description: `HTTP ${res.status}` }));
+}
+
 async function sendTelegramAlert(botToken, chatId, item) {
   if (!botToken || !chatId) {
     return { ok: false, skipped: true, description: 'Telegram not configured' };
@@ -247,19 +414,7 @@ async function sendTelegramAlert(botToken, chatId, item) {
     `<i>ID: ${escapeTelegramHtml(item.id)} • ${escapeTelegramHtml(item.createdAt)}</i>`
   ].join('\n');
 
-  const url = `https://api.telegram.org/bot${encodeURIComponent(botToken)}/sendMessage`;
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      chat_id: chatId,
-      text,
-      parse_mode: 'HTML',
-      disable_web_page_preview: true
-    })
-  });
-  const data = await res.json().catch(() => ({ ok: false, description: `HTTP ${res.status}` }));
-  return data;
+  return sendTelegramRawText(botToken, chatId, text);
 }
 
 async function listAllFeedback(kv) {
@@ -308,6 +463,35 @@ export default {
     // Handle CORS preflight for API routes
     if (request.method === 'OPTIONS' && pathname.startsWith('/api/')) {
       return new Response(null, { status: 204, headers: getCorsHeaders() });
+    }
+
+    // ----------------------------------------------------------------------
+    // Rate Limiting & Brute-Force Guard for Sensitive Endpoints
+    // ----------------------------------------------------------------------
+    if (pathname.startsWith('/api/') && request.method === 'POST') {
+      const clientIp = getClientIp(request);
+      let rlRule = null;
+      if (pathname === '/api/admin/login') rlRule = { bucket: 'adm_login', max: 10, win: 300 };
+      else if (pathname === '/api/login') rlRule = { bucket: 'stu_login', max: 15, win: 300 };
+      else if (pathname === '/api/register') rlRule = { bucket: 'stu_reg', max: 10, win: 600 };
+      else if (pathname.startsWith('/api/auth/')) rlRule = { bucket: 'soc_auth', max: 20, win: 300 };
+      else if (pathname.startsWith('/api/recovery/')) rlRule = { bucket: 'recovery', max: 6, win: 600 };
+      else if (pathname === '/api/feedback') rlRule = { bucket: 'feedback', max: 10, win: 300 };
+
+      if (rlRule) {
+        const rl = await checkRateLimitKV(env, rlRule.bucket, clientIp, rlRule.max, rlRule.win);
+        if (!rl.allowed) {
+          return jsonResponse(
+            {
+              success: false,
+              message: `Too many requests. Please wait ${rl.retryAfter} seconds and try again.`,
+              retryAfter: rl.retryAfter
+            },
+            429,
+            { 'Retry-After': String(rl.retryAfter) }
+          );
+        }
+      }
     }
 
     // ----------------------------------------------------------------------
@@ -372,7 +556,7 @@ export default {
       };
 
       await env.FEEDBACK_KV.put(`user:${cleanUsername}`, JSON.stringify(newUser));
-      const token = await issueUserToken(env.FEEDBACK_KV, cleanUsername);
+      const token = await issueUserToken(env.FEEDBACK_KV, cleanUsername, request);
 
       return jsonResponse({
         success: true,
@@ -416,7 +600,7 @@ export default {
       user.lastLogin = new Date().toISOString();
       ensureUserVault(user);
       await env.FEEDBACK_KV.put(`user:${cleanUsername}`, JSON.stringify(user));
-      const token = await issueUserToken(env.FEEDBACK_KV, cleanUsername);
+      const token = await issueUserToken(env.FEEDBACK_KV, cleanUsername, request);
 
       return jsonResponse({
         success: true,
@@ -473,7 +657,7 @@ export default {
       }
 
       await env.FEEDBACK_KV.put(`user:${username}`, JSON.stringify(user));
-      const token = await issueUserToken(env.FEEDBACK_KV, username);
+      const token = await issueUserToken(env.FEEDBACK_KV, username, request);
 
       return jsonResponse({
         success: true,
@@ -523,7 +707,7 @@ export default {
       }
 
       await env.FEEDBACK_KV.put(`user:${username}`, JSON.stringify(user));
-      const token = await issueUserToken(env.FEEDBACK_KV, username);
+      const token = await issueUserToken(env.FEEDBACK_KV, username, request);
 
       return jsonResponse({
         success: true,
@@ -575,7 +759,7 @@ export default {
       }
 
       await env.FEEDBACK_KV.put(`user:${username}`, JSON.stringify(user));
-      const token = await issueUserToken(env.FEEDBACK_KV, username);
+      const token = await issueUserToken(env.FEEDBACK_KV, username, request);
 
       return jsonResponse({
         success: true,
@@ -792,11 +976,11 @@ export default {
       }
       const existingCreds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
       const isFirstSetup = !(existingCreds && existingCreds.hash);
-      const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
+      const envKey = String(env.ADMIN_SECRET_KEY || '').trim();
       const masterKey = String(body.masterKey || '').trim();
-      const authorized = isFirstSetup || (masterKey && masterKey === expectedKey) || (await isAuthorizedAdmin(request, env));
+      const authorized = isFirstSetup || (envKey && masterKey && masterKey === envKey) || (await isAuthorizedAdmin(request, env));
       if (!authorized) {
-        return jsonResponse({ success: false, message: 'Unauthorized! Admin session or master key verification required.' }, 403);
+        return jsonResponse({ success: false, message: 'Unauthorized! Active admin session required to update credentials.' }, 403);
       }
 
       const username = String(body.username || 'admin').trim().slice(0, 64);
@@ -816,11 +1000,22 @@ export default {
           updatedAt: new Date().toISOString()
         }));
       }
-      const adminToken = await issueAdminSession(env.FEEDBACK_KV, username);
+      const adminToken = await issueAdminSession(env.FEEDBACK_KV, username, request);
+      await addAuditLogKV(env, username, isFirstSetup ? 'ADMIN_SETUP' : 'ADMIN_PASSWORD_CHANGE', username, 'Admin credentials configured');
       return jsonResponse({ success: true, adminToken, username });
     }
 
     if (pathname === '/api/admin/login' && request.method === 'POST') {
+      const clientIp = getClientIp(request);
+      const lockCheck = await isLockedOutKV(env, `adm:${clientIp}`);
+      if (lockCheck.locked) {
+        return jsonResponse(
+          { success: false, message: `Too many failed login attempts. Locked for ${lockCheck.retryAfter} seconds.`, retryAfter: lockCheck.retryAfter },
+          429,
+          { 'Retry-After': String(lockCheck.retryAfter) }
+        );
+      }
+
       const body = await request.json().catch(() => null);
       if (!body || typeof body !== 'object') {
         return jsonResponse({ success: false, message: 'Invalid JSON payload' }, 400);
@@ -828,10 +1023,12 @@ export default {
       const username = String(body.username || '').trim();
       const password = String(body.password || '');
       const adminKey = String(body.adminKey || '').trim();
-      const expectedKey = (env.ADMIN_SECRET_KEY || DEFAULT_ADMIN_KEY).trim();
+      const envKey = String(env.ADMIN_SECRET_KEY || '').trim();
 
-      if (adminKey && adminKey === expectedKey) {
-        const adminToken = await issueAdminSession(env.FEEDBACK_KV, username || 'admin');
+      if (envKey && adminKey && adminKey === envKey) {
+        await clearAuthFailureKV(env, `adm:${clientIp}`);
+        const adminToken = await issueAdminSession(env.FEEDBACK_KV, username || 'admin', request);
+        await addAuditLogKV(env, username || 'admin', 'ADMIN_LOGIN', 'Admin Portal', 'Authenticated via environment key');
         return jsonResponse({ success: true, adminToken, username: username || 'admin' });
       }
 
@@ -841,10 +1038,13 @@ export default {
       }
       const checkHash = await hashPasswordWorker(password, creds.salt);
       if (username === creds.username && checkHash === creds.hash) {
-        const adminToken = await issueAdminSession(env.FEEDBACK_KV, creds.username);
+        await clearAuthFailureKV(env, `adm:${clientIp}`);
+        const adminToken = await issueAdminSession(env.FEEDBACK_KV, creds.username, request);
+        await addAuditLogKV(env, creds.username, 'ADMIN_LOGIN', 'Admin Portal', `IP: ${clientIp}`);
         return jsonResponse({ success: true, adminToken, username: creds.username });
       }
 
+      await recordAuthFailureKV(env, `adm:${clientIp}`, 5, 900);
       return jsonResponse({ success: false, message: 'Invalid username or password! Please try again.' }, 401);
     }
 
@@ -868,15 +1068,32 @@ export default {
       let totalCorrect = 0;
       let totalExams = 0;
       let activeToday = 0;
+      let passExams = 0;
+      let failExams = 0;
       const providerDistribution = { standard: 0, google: 0, facebook: 0, phone: 0 };
+      const dailyMap = {};
+      for (let d = 6; d >= 0; d--) {
+        const dt = new Date(Date.now() - d * 86400000).toISOString().slice(0, 10);
+        dailyMap[dt] = { date: dt, registrations: 0, active: 0 };
+      }
 
       for (const u of rawUsers) {
         const v = u.vault || {};
         const s = v.stats || {};
         totalAnswered += (s.totalAnswered || 0);
         totalCorrect += (s.totalCorrect || 0);
-        totalExams += (v.examHistory || []).length;
-        if (String(u.lastLogin || u.updatedAt || '').startsWith(today)) {
+        const exams = v.examHistory || [];
+        totalExams += exams.length;
+        for (const ex of exams) {
+          const pct = ex.total > 0 ? ((ex.score || ex.correct || 0) / ex.total) * 100 : 0;
+          if (pct >= 40) passExams++;
+          else failExams++;
+        }
+        const regDay = String(u.createdAt || '').slice(0, 10);
+        if (dailyMap[regDay]) dailyMap[regDay].registrations++;
+        const actDay = String(u.lastLogin || u.updatedAt || '').slice(0, 10);
+        if (dailyMap[actDay]) dailyMap[actDay].active++;
+        if (actDay === today) {
           activeToday++;
         }
         const p = u.authProvider || 'standard';
@@ -891,6 +1108,8 @@ export default {
         totalAnswered,
         totalCorrect,
         overallAccuracy: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
+        passFailStats: { passed: passExams, failed: failExams },
+        dailySeries: Object.values(dailyMap),
         providerDistribution,
         totalFeedback: feedback.length,
         openFeedback: feedback.filter(f => f.status !== 'resolved').length
@@ -908,7 +1127,10 @@ export default {
       }
       if (env.FEEDBACK_KV) {
         await env.FEEDBACK_KV.delete(`user:${username}`);
+        await env.FEEDBACK_KV.delete(`user_sessions:${username}`);
       }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'USER_DELETE', username, 'Deleted student account');
       return jsonResponse({ success: true, deleted: true, username });
     }
 
@@ -980,6 +1202,8 @@ export default {
       const key = `fb:${body.id}`;
       if (body.action === 'delete') {
         if (env.FEEDBACK_KV) await env.FEEDBACK_KV.delete(key);
+        const sessInfo = await getAdminSessionInfo(request, env);
+        await addAuditLogKV(env, sessInfo?.username || 'admin', 'FEEDBACK_DELETE', body.id, 'Deleted feedback item');
         return jsonResponse({ success: true, deleted: true, id: body.id });
       }
       const existing = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get(key, 'json') : null;
@@ -991,6 +1215,8 @@ export default {
       if (env.FEEDBACK_KV) {
         await env.FEEDBACK_KV.put(key, JSON.stringify(existing));
       }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'FEEDBACK_STATUS', body.id, `Marked as ${existing.status}`);
       return jsonResponse({ success: true, item: existing });
     }
 
@@ -1035,6 +1261,8 @@ export default {
           chatId,
           updatedAt: new Date().toISOString()
         }));
+        const sessInfo = await getAdminSessionInfo(request, env);
+        await addAuditLogKV(env, sessInfo?.username || 'admin', 'TELEGRAM_CONFIG_UPDATE', chatId, 'Updated Telegram bot settings');
       }
 
       let testResult = null;
@@ -1065,6 +1293,575 @@ export default {
         configured: Boolean(botToken && chatId),
         testResult
       });
+    }
+
+    // ----------------------------------------------------------------------
+    // F. Dynamic CMS (Questions, Book Modules, Routine Days, Concept Slides)
+    // ----------------------------------------------------------------------
+    if (pathname === '/api/cms' && request.method === 'GET') {
+      const cms = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('cms_data', 'json').catch(() => null) : null) || {
+        questions: [],
+        books: [],
+        routine: [],
+        slides: [],
+        deletedIds: { questions: [], books: [], routine: [], slides: [] },
+        updatedAt: null
+      };
+      return jsonResponse({ success: true, cms });
+    }
+
+    if (pathname === '/api/admin/cms' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const cms = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('cms_data', 'json').catch(() => null) : null) || {
+        questions: [],
+        books: [],
+        routine: [],
+        slides: [],
+        deletedIds: { questions: [], books: [], routine: [], slides: [] },
+        updatedAt: null
+      };
+      return jsonResponse({ success: true, cms });
+    }
+
+    if (pathname === '/api/admin/cms' && request.method === 'POST') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      const validTypes = ['questions', 'books', 'routine', 'slides'];
+      if (!body || !validTypes.includes(body.type) || !body.item || typeof body.item !== 'object') {
+        return jsonResponse({ success: false, message: 'Valid CMS type and item object are required.' }, 400);
+      }
+      const cms = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('cms_data', 'json').catch(() => null) : null) || {
+        questions: [],
+        books: [],
+        routine: [],
+        slides: [],
+        deletedIds: { questions: [], books: [], routine: [], slides: [] },
+        updatedAt: null
+      };
+      if (!Array.isArray(cms[body.type])) cms[body.type] = [];
+      if (!cms.deletedIds) cms.deletedIds = { questions: [], books: [], routine: [], slides: [] };
+
+      const item = Object.assign({}, body.item);
+      if (!item.id) item.id = `cms_${body.type}_${Date.now()}_${randomHex(3)}`;
+      item.cmsUpdatedAt = new Date().toISOString();
+
+      const idx = cms[body.type].findIndex(x => String(x.id) === String(item.id));
+      if (idx >= 0) cms[body.type][idx] = item;
+      else cms[body.type].unshift(item);
+
+      if (Array.isArray(cms.deletedIds[body.type])) {
+        cms.deletedIds[body.type] = cms.deletedIds[body.type].filter(d => String(d) !== String(item.id));
+      }
+      cms.updatedAt = new Date().toISOString();
+
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('cms_data', JSON.stringify(cms));
+      }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', idx >= 0 ? 'CMS_EDIT' : 'CMS_ADD', `${body.type}:${item.id}`, item.title || item.question || item.topic || '');
+      return jsonResponse({ success: true, item, cms });
+    }
+
+    if (pathname === '/api/admin/cms' && request.method === 'DELETE') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      const validTypes = ['questions', 'books', 'routine', 'slides'];
+      if (!body || !validTypes.includes(body.type) || !body.id) {
+        return jsonResponse({ success: false, message: 'Valid CMS type and id are required.' }, 400);
+      }
+      const cms = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('cms_data', 'json').catch(() => null) : null) || {
+        questions: [],
+        books: [],
+        routine: [],
+        slides: [],
+        deletedIds: { questions: [], books: [], routine: [], slides: [] },
+        updatedAt: null
+      };
+      if (!cms.deletedIds) cms.deletedIds = { questions: [], books: [], routine: [], slides: [] };
+      if (!Array.isArray(cms.deletedIds[body.type])) cms.deletedIds[body.type] = [];
+
+      const beforeLen = (cms[body.type] || []).length;
+      cms[body.type] = (cms[body.type] || []).filter(x => String(x.id) !== String(body.id));
+      if (cms[body.type].length === beforeLen && !cms.deletedIds[body.type].includes(String(body.id))) {
+        cms.deletedIds[body.type].push(String(body.id));
+      }
+      cms.updatedAt = new Date().toISOString();
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('cms_data', JSON.stringify(cms));
+      }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'CMS_DELETE', `${body.type}:${body.id}`, 'Removed/hidden CMS item');
+      return jsonResponse({ success: true, cms });
+    }
+
+    // ----------------------------------------------------------------------
+    // G. Notice Board & Push Notifications
+    // ----------------------------------------------------------------------
+    if (pathname === '/api/notices' && request.method === 'GET') {
+      const notices = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('notices_list', 'json').catch(() => null) : null) || [];
+      return jsonResponse({ success: true, notices });
+    }
+
+    if (pathname === '/api/admin/notices' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const notices = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('notices_list', 'json').catch(() => null) : null) || [];
+      return jsonResponse({ success: true, notices });
+    }
+
+    if (pathname === '/api/admin/notices' && request.method === 'POST') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      const title = String((body && body.title) || '').trim().slice(0, 140);
+      const message = String((body && (body.body || body.message)) || '').trim().slice(0, 2000);
+      const priority = ['info', 'important', 'urgent'].includes(body && body.priority) ? body.priority : 'info';
+      if (!title || !message) {
+        return jsonResponse({ success: false, message: 'Notice title and body are required.' }, 400);
+      }
+      const notices = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('notices_list', 'json').catch(() => null) : null) || [];
+      const notice = {
+        id: `ntc_${Date.now()}_${randomHex(3)}`,
+        title,
+        body: message,
+        priority,
+        createdAt: new Date().toISOString()
+      };
+      notices.unshift(notice);
+      if (notices.length > 50) notices.length = 50;
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('notices_list', JSON.stringify(notices));
+      }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'NOTICE_PUBLISH', notice.id, title);
+      return jsonResponse({ success: true, notice, notices }, 201);
+    }
+
+    if (pathname === '/api/admin/notices' && request.method === 'DELETE') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      const id = String((body && body.id) || '').trim();
+      if (!id) return jsonResponse({ success: false, message: 'Notice ID is required.' }, 400);
+      let notices = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('notices_list', 'json').catch(() => null) : null) || [];
+      notices = notices.filter(n => String(n.id) !== id);
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('notices_list', JSON.stringify(notices));
+      }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'NOTICE_DELETE', id, 'Deleted notice');
+      return jsonResponse({ success: true, notices });
+    }
+
+    // ----------------------------------------------------------------------
+    // H. OAuth Settings (Google Client ID & Facebook App ID)
+    // ----------------------------------------------------------------------
+    if (pathname === '/api/oauth-config' && request.method === 'GET') {
+      const cfg = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('oauth_config', 'json').catch(() => null) : null) || {};
+      return jsonResponse({
+        success: true,
+        googleClientId: cfg.googleClientId || '',
+        facebookAppId: cfg.facebookAppId || ''
+      });
+    }
+
+    if (pathname === '/api/admin/oauth-config' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const cfg = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('oauth_config', 'json').catch(() => null) : null) || {};
+      return jsonResponse({
+        success: true,
+        googleClientId: cfg.googleClientId || '',
+        facebookAppId: cfg.facebookAppId || '',
+        updatedAt: cfg.updatedAt || null
+      });
+    }
+
+    if (pathname === '/api/admin/oauth-config' && request.method === 'POST') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      if (!body || typeof body !== 'object') {
+        return jsonResponse({ success: false, message: 'Invalid JSON payload' }, 400);
+      }
+      const googleClientId = String(body.googleClientId || '').trim().slice(0, 200);
+      const facebookAppId = String(body.facebookAppId || '').trim().slice(0, 100);
+      const cfg = {
+        googleClientId,
+        facebookAppId,
+        updatedAt: new Date().toISOString()
+      };
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('oauth_config', JSON.stringify(cfg));
+      }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'OAUTH_CONFIG_UPDATE', 'OAuth', `Google: ${googleClientId ? 'set' : 'cleared'}, FB: ${facebookAppId ? 'set' : 'cleared'}`);
+      return jsonResponse({ success: true, ...cfg });
+    }
+
+    // ----------------------------------------------------------------------
+    // I. Account Recovery (6-Digit OTP via Telegram & Admin Portal)
+    // ----------------------------------------------------------------------
+    if (pathname === '/api/recovery/request' && request.method === 'POST') {
+      const body = await request.json().catch(() => null);
+      const accountType = (body && body.accountType === 'admin') ? 'admin' : 'student';
+      const identifier = String((body && body.identifier) || '').trim();
+      if (!identifier) {
+        return jsonResponse({ success: false, message: 'Username, email, or phone is required.' }, 400);
+      }
+
+      let targetUsername = null;
+      if (accountType === 'admin') {
+        const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
+        if (creds && (creds.username === identifier || identifier.toLowerCase() === 'admin')) {
+          targetUsername = creds.username;
+        }
+      } else {
+        const rawUsers = await listKvUsersRaw(env.FEEDBACK_KV);
+        const found = rawUsers.find(u =>
+          u.username === identifier.toLowerCase() ||
+          (u.email && u.email.toLowerCase() === identifier.toLowerCase()) ||
+          (u.phone && u.phone === identifier)
+        );
+        if (found) targetUsername = found.username;
+      }
+
+      if (!targetUsername) {
+        return jsonResponse({ success: false, message: 'No matching account found.' }, 404);
+      }
+
+      const otpArr = new Uint32Array(1);
+      crypto.getRandomValues(otpArr);
+      const otp = String(100000 + (otpArr[0] % 900000));
+      const expiresAt = new Date(Date.now() + 10 * 60 * 1000).toISOString();
+
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put(`recovery:${accountType}:${targetUsername}`, JSON.stringify({
+          accountType,
+          username: targetUsername,
+          identifier,
+          otp,
+          attempts: 0,
+          createdAt: new Date().toISOString(),
+          expiresAt
+        }), { expirationTtl: 600 });
+
+        if (accountType === 'student') {
+          const reqs = (await env.FEEDBACK_KV.get('recovery_requests_list', 'json').catch(() => null)) || [];
+          const filtered = reqs.filter(r => r && new Date(r.expiresAt).getTime() > Date.now() && r.username !== targetUsername).slice(0, 29);
+          filtered.unshift({
+            username: targetUsername,
+            identifier,
+            otp,
+            createdAt: new Date().toISOString(),
+            expiresAt
+          });
+          await env.FEEDBACK_KV.put('recovery_requests_list', JSON.stringify(filtered)).catch(() => {});
+        }
+
+        const tgCfg = await env.FEEDBACK_KV.get('telegram_config', 'json').catch(() => null);
+        if (tgCfg && tgCfg.botToken && tgCfg.chatId) {
+          const tgText = [
+            `<b>DU Admission Master — Password Reset OTP (${accountType.toUpperCase()})</b>`,
+            '',
+            `<b>Account:</b> ${escapeTelegramHtml(targetUsername)}`,
+            `<b>Identifier:</b> ${escapeTelegramHtml(identifier)}`,
+            `<b>6-Digit OTP:</b> <code>${otp}</code>`,
+            `<i>Expires in 10 minutes (${escapeTelegramHtml(expiresAt)})</i>`
+          ].join('\n');
+          await sendTelegramRawText(tgCfg.botToken, tgCfg.chatId, tgText).catch(() => {});
+        }
+      }
+
+      return jsonResponse({
+        success: true,
+        accountType,
+        username: targetUsername,
+        message: '6-digit recovery code generated and dispatched to Admin Telegram / Portal. Valid for 10 minutes.'
+      });
+    }
+
+    if (pathname === '/api/recovery/verify-reset' && request.method === 'POST') {
+      const body = await request.json().catch(() => null);
+      const accountType = (body && body.accountType === 'admin') ? 'admin' : 'student';
+      const identifier = String((body && body.identifier) || '').trim();
+      const otp = String((body && body.otp) || '').trim();
+      const newPassword = String((body && body.newPassword) || '');
+
+      if (!identifier || !otp || newPassword.length < 4) {
+        return jsonResponse({ success: false, message: 'Identifier, 6-digit OTP, and a new password (min 4 chars) are required.' }, 400);
+      }
+
+      let targetUsername = identifier;
+      if (accountType === 'admin') {
+        const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
+        if (creds && (creds.username === identifier || identifier.toLowerCase() === 'admin')) {
+          targetUsername = creds.username;
+        } else {
+          return jsonResponse({ success: false, message: 'No matching account found.' }, 404);
+        }
+      } else {
+        const rawUsers = await listKvUsersRaw(env.FEEDBACK_KV);
+        const found = rawUsers.find(u =>
+          u.username === identifier.toLowerCase() ||
+          (u.email && u.email.toLowerCase() === identifier.toLowerCase()) ||
+          (u.phone && u.phone === identifier)
+        );
+        if (found) targetUsername = found.username;
+      }
+
+      const recKey = `recovery:${accountType}:${targetUsername}`;
+      const rec = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get(recKey, 'json').catch(() => null) : null;
+      if (!rec || new Date(rec.expiresAt).getTime() < Date.now()) {
+        return jsonResponse({ success: false, message: 'Recovery code expired or not found.' }, 400);
+      }
+      if ((rec.attempts || 0) >= 5) {
+        await env.FEEDBACK_KV.delete(recKey).catch(() => {});
+        return jsonResponse({ success: false, message: 'Too many invalid OTP attempts. Please request a new code.' }, 429);
+      }
+      if (rec.otp !== otp) {
+        rec.attempts = (rec.attempts || 0) + 1;
+        await env.FEEDBACK_KV.put(recKey, JSON.stringify(rec), { expirationTtl: 600 }).catch(() => {});
+        return jsonResponse({ success: false, message: 'Invalid 6-digit recovery code.' }, 400);
+      }
+
+      const salt = randomHex(16);
+      const hash = await hashPasswordWorker(newPassword, salt);
+      if (accountType === 'admin') {
+        const creds = await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null);
+        await env.FEEDBACK_KV.put('admin_credentials', JSON.stringify({
+          username: (creds && creds.username) || targetUsername,
+          salt,
+          hash,
+          updatedAt: new Date().toISOString()
+        }));
+        await addAuditLogKV(env, targetUsername, 'ADMIN_RECOVERY_RESET', targetUsername, 'Admin password reset via 6-digit OTP');
+      } else {
+        const user = await env.FEEDBACK_KV.get(`user:${targetUsername}`, 'json').catch(() => null);
+        if (!user) return jsonResponse({ success: false, message: 'User not found.' }, 404);
+        user.salt = salt;
+        user.passwordHash = hash;
+        user.updatedAt = new Date().toISOString();
+        await env.FEEDBACK_KV.put(`user:${targetUsername}`, JSON.stringify(user));
+        const reqs = (await env.FEEDBACK_KV.get('recovery_requests_list', 'json').catch(() => null)) || [];
+        await env.FEEDBACK_KV.put('recovery_requests_list', JSON.stringify(reqs.filter(r => r.username !== targetUsername))).catch(() => {});
+        await addAuditLogKV(env, targetUsername, 'STUDENT_RECOVERY_RESET', targetUsername, 'Student password reset via 6-digit OTP');
+      }
+
+      await env.FEEDBACK_KV.delete(recKey).catch(() => {});
+      return jsonResponse({ success: true, message: 'Password reset successfully! You can now log in.' });
+    }
+
+    if (pathname === '/api/admin/recovery-requests' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const reqs = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('recovery_requests_list', 'json').catch(() => null) : null) || [];
+      const active = reqs.filter(r => r && new Date(r.expiresAt).getTime() > Date.now());
+      return jsonResponse({ success: true, requests: active });
+    }
+
+    // ----------------------------------------------------------------------
+    // J. Session & Device Management (Student & Admin)
+    // ----------------------------------------------------------------------
+    if (pathname === '/api/sessions' && request.method === 'GET') {
+      const user = await getAuthUser(request, env);
+      if (!user) return jsonResponse({ success: false, message: 'Unauthorized' }, 401);
+      const currentToken = getBearerToken(request);
+      const list = (await env.FEEDBACK_KV.get(`user_sessions:${user.username}`, 'json').catch(() => null)) || [];
+      const active = list.filter(s => s && s.expiresAt > Date.now()).map(s => ({
+        sessionId: s.sessionId,
+        device: s.device,
+        userAgent: s.userAgent,
+        ip: s.ip,
+        createdAt: s.createdAt,
+        lastActiveAt: s.lastActiveAt,
+        isCurrent: s.token === currentToken
+      }));
+      return jsonResponse({ success: true, sessions: active });
+    }
+
+    if (pathname === '/api/sessions/revoke' && request.method === 'POST') {
+      const user = await getAuthUser(request, env);
+      if (!user) return jsonResponse({ success: false, message: 'Unauthorized' }, 401);
+      const body = await request.json().catch(() => null);
+      const sessionId = String((body && body.sessionId) || '').trim();
+      if (!sessionId) return jsonResponse({ success: false, message: 'sessionId is required' }, 400);
+      const listKey = `user_sessions:${user.username}`;
+      const list = (await env.FEEDBACK_KV.get(listKey, 'json').catch(() => null)) || [];
+      const target = list.find(s => s.sessionId === sessionId);
+      if (target && target.token) {
+        await env.FEEDBACK_KV.delete(`tok:${target.token}`).catch(() => {});
+      }
+      await env.FEEDBACK_KV.put(listKey, JSON.stringify(list.filter(s => s.sessionId !== sessionId)));
+      return jsonResponse({ success: true, revoked: sessionId });
+    }
+
+    if (pathname === '/api/sessions/revoke-all' && request.method === 'POST') {
+      const user = await getAuthUser(request, env);
+      if (!user) return jsonResponse({ success: false, message: 'Unauthorized' }, 401);
+      const currentToken = getBearerToken(request);
+      const listKey = `user_sessions:${user.username}`;
+      const list = (await env.FEEDBACK_KV.get(listKey, 'json').catch(() => null)) || [];
+      for (const s of list) {
+        if (s.token && s.token !== currentToken) {
+          await env.FEEDBACK_KV.delete(`tok:${s.token}`).catch(() => {});
+        }
+      }
+      await env.FEEDBACK_KV.put(listKey, JSON.stringify(list.filter(s => s.token === currentToken)));
+      return jsonResponse({ success: true, message: 'All other devices logged out.' });
+    }
+
+    if (pathname === '/api/logout' && request.method === 'POST') {
+      const currentToken = getBearerToken(request);
+      if (currentToken && env.FEEDBACK_KV) {
+        const tokRec = await env.FEEDBACK_KV.get(`tok:${currentToken}`, 'json').catch(() => null);
+        await env.FEEDBACK_KV.delete(`tok:${currentToken}`).catch(() => {});
+        if (tokRec && tokRec.username) {
+          const listKey = `user_sessions:${tokRec.username}`;
+          const list = (await env.FEEDBACK_KV.get(listKey, 'json').catch(() => null)) || [];
+          await env.FEEDBACK_KV.put(listKey, JSON.stringify(list.filter(s => s.token !== currentToken))).catch(() => {});
+        }
+      }
+      return jsonResponse({ success: true });
+    }
+
+    if (pathname === '/api/admin/sessions' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const currentToken = getBearerToken(request);
+      const list = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_sessions_list', 'json').catch(() => null) : null) || [];
+      const active = list.filter(s => s && s.expiresAt > Date.now()).map(s => ({
+        sessionId: s.sessionId,
+        username: s.username,
+        device: s.device,
+        userAgent: s.userAgent,
+        ip: s.ip,
+        createdAt: s.createdAt,
+        lastActiveAt: s.lastActiveAt,
+        isCurrent: s.token === currentToken
+      }));
+      return jsonResponse({ success: true, sessions: active });
+    }
+
+    if (pathname === '/api/admin/sessions/revoke' && request.method === 'POST') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      const sessionId = String((body && body.sessionId) || '').trim();
+      const list = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_sessions_list', 'json').catch(() => null) : null) || [];
+      const target = list.find(s => s.sessionId === sessionId);
+      if (target && target.token && env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.delete(`admin_sess:${target.token}`).catch(() => {});
+      }
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('admin_sessions_list', JSON.stringify(list.filter(s => s.sessionId !== sessionId)));
+      }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'ADMIN_SESSION_REVOKE', sessionId, 'Revoked admin session');
+      return jsonResponse({ success: true, revoked: sessionId });
+    }
+
+    if (pathname === '/api/admin/logout' && request.method === 'POST') {
+      const currentToken = getBearerToken(request);
+      if (currentToken && env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.delete(`admin_sess:${currentToken}`).catch(() => {});
+        const list = (await env.FEEDBACK_KV.get('admin_sessions_list', 'json').catch(() => null)) || [];
+        await env.FEEDBACK_KV.put('admin_sessions_list', JSON.stringify(list.filter(s => s.token !== currentToken))).catch(() => {});
+      }
+      return jsonResponse({ success: true });
+    }
+
+    // ----------------------------------------------------------------------
+    // K. Audit Logs & Full Database Backup / Restore
+    // ----------------------------------------------------------------------
+    if (pathname === '/api/admin/audit-logs' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const logs = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('audit_logs', 'json').catch(() => null) : null) || [];
+      return jsonResponse({ success: true, logs });
+    }
+
+    if (pathname === '/api/admin/backup' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const users = await listKvUsersRaw(env.FEEDBACK_KV);
+      const feedback = await listAllFeedback(env.FEEDBACK_KV);
+      const cms = (await env.FEEDBACK_KV.get('cms_data', 'json').catch(() => null)) || {};
+      const notices = (await env.FEEDBACK_KV.get('notices_list', 'json').catch(() => null)) || [];
+      const oauthConfig = (await env.FEEDBACK_KV.get('oauth_config', 'json').catch(() => null)) || {};
+      const auditLogs = (await env.FEEDBACK_KV.get('audit_logs', 'json').catch(() => null)) || [];
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'DB_BACKUP_EXPORT', 'Full Database', `Users: ${users.length}, Feedback: ${feedback.length}`);
+      return jsonResponse({
+        success: true,
+        backup: {
+          schema: 'du-admission-master-backup-v1',
+          exportedAt: new Date().toISOString(),
+          users,
+          feedback,
+          cms,
+          notices,
+          oauthConfig,
+          auditLogs
+        }
+      });
+    }
+
+    if (pathname === '/api/admin/restore' && request.method === 'POST') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      const data = (body && body.backup) ? body.backup : body;
+      if (!data || typeof data !== 'object' || (!Array.isArray(data.users) && !Array.isArray(data.feedback) && !data.cms)) {
+        return jsonResponse({ success: false, message: 'Invalid backup JSON payload.' }, 400);
+      }
+      let restoredUsers = 0;
+      if (Array.isArray(data.users) && env.FEEDBACK_KV) {
+        for (const u of data.users) {
+          if (u && u.username) {
+            await env.FEEDBACK_KV.put(`user:${u.username}`, JSON.stringify(u));
+            restoredUsers++;
+          }
+        }
+      }
+      let restoredFeedback = 0;
+      if (Array.isArray(data.feedback) && env.FEEDBACK_KV) {
+        for (const fb of data.feedback) {
+          if (fb && fb.id) {
+            await env.FEEDBACK_KV.put(`fb:${fb.id}`, JSON.stringify(fb));
+            restoredFeedback++;
+          }
+        }
+      }
+      if (data.cms && typeof data.cms === 'object' && env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('cms_data', JSON.stringify(data.cms));
+      }
+      if (Array.isArray(data.notices) && env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('notices_list', JSON.stringify(data.notices));
+      }
+      if (data.oauthConfig && typeof data.oauthConfig === 'object' && env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('oauth_config', JSON.stringify(data.oauthConfig));
+      }
+      const sessInfo = await getAdminSessionInfo(request, env);
+      await addAuditLogKV(env, sessInfo?.username || 'admin', 'DB_RESTORE', 'Full Database', `Restored ${restoredUsers} users, ${restoredFeedback} feedback`);
+      return jsonResponse({ success: true, restoredUsers, restoredFeedback });
     }
 
     // Serve Static Assets for all non-API requests

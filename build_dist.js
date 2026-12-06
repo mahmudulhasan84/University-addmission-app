@@ -224,8 +224,7 @@ function buildDist() {
     },
     env: {
       ASSETS: { type: 'assets' },
-      FEEDBACK_KV: { type: 'kv', id: 'edda8b051c0e442597ef057c9006593c' },
-      ADMIN_SECRET_KEY: { type: 'text', value: 'du_admin_2026_master_key' }
+      FEEDBACK_KV: { type: 'kv', id: 'edda8b051c0e442597ef057c9006593c' }
     },
     manifest: {
       type: 'complete',

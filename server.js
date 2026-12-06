@@ -14,7 +14,7 @@ const url = require('url');
 const PORT = process.env.PORT || 3000;
 const ROOT_DIR = path.resolve(__dirname);
 const DB_FILE = path.join(ROOT_DIR, 'data', 'server_db.json');
-const ADMIN_SECRET_KEY = process.env.ADMIN_SECRET_KEY || 'du_admin_2026_master_key';
+const ADMIN_SECRET_KEY = (process.env.ADMIN_SECRET_KEY || '').trim();
 
 // MIME types dictionary
 const MIME_TYPES = {
@@ -38,9 +38,63 @@ const MIME_TYPES = {
 let serverDB = {
   users: {},
   tokens: {},
+  userSessions: {},
   otpStore: {},
-  adminTokens: {}
+  adminTokens: {},
+  cms: { questions: [], books: [], routine: [], slides: [], deletedIds: { questions: [], books: [], routine: [], slides: [] }, updatedAt: null },
+  notices: [],
+  oauthConfig: { googleClientId: '', facebookAppId: '', updatedAt: null },
+  auditLogs: [],
+  recoveryStore: {}
 };
+
+const adminLockoutMap = new Map();
+
+function getDeviceSummary(req) {
+  const ua = String((req && req.headers && req.headers['user-agent']) || 'Unknown Device').slice(0, 180);
+  let label = 'Web Browser';
+  if (/Android/i.test(ua)) label = 'Android Device';
+  else if (/iPhone|iPad|iPod/i.test(ua)) label = 'iOS Device';
+  else if (/Windows/i.test(ua)) label = 'Windows PC';
+  else if (/Macintosh|Mac OS/i.test(ua)) label = 'Mac';
+  else if (/Linux/i.test(ua)) label = 'Linux PC';
+  if (/Edg\//i.test(ua)) label += ' (Edge)';
+  else if (/Chrome\//i.test(ua)) label += ' (Chrome)';
+  else if (/Firefox\//i.test(ua)) label += ' (Firefox)';
+  else if (/Safari\//i.test(ua)) label += ' (Safari)';
+  return { ua, label };
+}
+
+function recordUserSession(req, token, username) {
+  if (!serverDB.userSessions) serverDB.userSessions = {};
+  if (!Array.isArray(serverDB.userSessions[username])) serverDB.userSessions[username] = [];
+  const dev = getDeviceSummary(req);
+  const ip = (req && (req.headers['x-forwarded-for'] || (req.socket && req.socket.remoteAddress))) || '127.0.0.1';
+  const nowIso = new Date().toISOString();
+  serverDB.userSessions[username] = serverDB.userSessions[username].slice(0, 19);
+  serverDB.userSessions[username].unshift({
+    sessionId: 'usid_' + crypto.randomBytes(8).toString('hex'),
+    token,
+    device: dev.label,
+    userAgent: dev.ua,
+    ip: String(ip),
+    createdAt: nowIso,
+    lastActiveAt: nowIso
+  });
+}
+
+function addAuditLog(actor, action, target, details = '') {
+  if (!Array.isArray(serverDB.auditLogs)) serverDB.auditLogs = [];
+  serverDB.auditLogs.unshift({
+    id: `aud_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`,
+    timestamp: new Date().toISOString(),
+    actor: String(actor || 'admin').slice(0, 64),
+    action: String(action || '').slice(0, 80),
+    target: String(target || '').slice(0, 120),
+    details: String(details || '').slice(0, 240)
+  });
+  if (serverDB.auditLogs.length > 250) serverDB.auditLogs.length = 250;
+}
 
 // Rate Limiting Map (IP -> { count, resetTime, authCount, authResetTime })
 const rateLimitMap = new Map();
@@ -95,10 +149,16 @@ function loadServerDB() {
       serverDB = JSON.parse(raw);
       if (!serverDB.users) serverDB.users = {};
       if (!serverDB.tokens) serverDB.tokens = {};
+      if (!serverDB.userSessions) serverDB.userSessions = {};
       if (!serverDB.otpStore) serverDB.otpStore = {};
       if (!serverDB.adminTokens) serverDB.adminTokens = {};
       if (!Array.isArray(serverDB.feedback)) serverDB.feedback = [];
       if (!serverDB.telegramConfig) serverDB.telegramConfig = null;
+      if (!serverDB.cms) serverDB.cms = { questions: [], books: [], routine: [], slides: [], deletedIds: { questions: [], books: [], routine: [], slides: [] }, updatedAt: null };
+      if (!Array.isArray(serverDB.notices)) serverDB.notices = [];
+      if (!serverDB.oauthConfig) serverDB.oauthConfig = { googleClientId: '', facebookAppId: '', updatedAt: null };
+      if (!Array.isArray(serverDB.auditLogs)) serverDB.auditLogs = [];
+      if (!serverDB.recoveryStore) serverDB.recoveryStore = {};
     } else {
       saveServerDB();
     }
@@ -278,12 +338,13 @@ function getAuthenticatedUser(req, parsedUrl) {
 // Admin Auth Helper
 function isAuthorizedAdmin(req, parsedUrl) {
   const adminKeyHeader = req.headers['x-admin-key'];
-  if (adminKeyHeader && adminKeyHeader === ADMIN_SECRET_KEY) {
+  if (ADMIN_SECRET_KEY && adminKeyHeader && adminKeyHeader === ADMIN_SECRET_KEY) {
     return true;
   }
   const authHeader = req.headers['authorization'];
   if (authHeader && authHeader.startsWith('Bearer ')) {
     const token = authHeader.substring(7).trim();
+    if (ADMIN_SECRET_KEY && token === ADMIN_SECRET_KEY) return true;
     if (serverDB.adminTokens && serverDB.adminTokens[token]) {
       const adm = serverDB.adminTokens[token];
       if (adm.expiresAt && adm.expiresAt < Date.now()) {
@@ -294,11 +355,22 @@ function isAuthorizedAdmin(req, parsedUrl) {
       return true;
     }
   }
-  if (parsedUrl && parsedUrl.searchParams) {
+  if (ADMIN_SECRET_KEY && parsedUrl && parsedUrl.searchParams) {
     const key = parsedUrl.searchParams.get('adminKey');
     if (key && key === ADMIN_SECRET_KEY) return true;
   }
   return false;
+}
+
+function getAdminActor(req) {
+  const authHeader = req.headers['authorization'];
+  if (authHeader && authHeader.startsWith('Bearer ')) {
+    const token = authHeader.substring(7).trim();
+    if (serverDB.adminTokens && serverDB.adminTokens[token]) {
+      return serverDB.adminTokens[token].username || 'admin';
+    }
+  }
+  return 'admin';
 }
 
 // Create HTTP Server
@@ -318,10 +390,12 @@ const server = http.createServer(async (req, res) => {
   const pathname = reqUrl.pathname;
 
   // Rate limit check
-  const isAuth = pathname.startsWith('/api/login') || pathname.startsWith('/api/register') || pathname.startsWith('/api/auth/');
+  const isAuth = pathname.startsWith('/api/login') || pathname.startsWith('/api/register') || pathname.startsWith('/api/auth/') || pathname === '/api/admin/login' || pathname.startsWith('/api/recovery/') || pathname === '/api/feedback';
   if (!checkRateLimit(clientIp, isAuth)) {
+    res.setHeader('Retry-After', '60');
     return sendJSON(res, 429, {
       success: false,
+      retryAfter: 60,
       message: "অতিরিক্ত অনুরোধ পাঠানো হয়েছে। অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করো (Too Many Requests)।"
     });
   }
@@ -394,6 +468,7 @@ const server = http.createServer(async (req, res) => {
 
         serverDB.users[cleanUsername] = newUser;
         serverDB.tokens[token] = cleanUsername;
+        recordUserSession(req, token, cleanUsername);
         saveServerDB();
 
         return sendJSON(res, 201, {
@@ -446,6 +521,7 @@ const server = http.createServer(async (req, res) => {
 
         const token = generateToken();
         serverDB.tokens[token] = cleanUsername;
+        recordUserSession(req, token, cleanUsername);
         user.lastLogin = new Date().toISOString();
         saveServerDB();
 
@@ -521,6 +597,7 @@ const server = http.createServer(async (req, res) => {
 
         const token = generateToken();
         serverDB.tokens[token] = username;
+        recordUserSession(req, token, username);
         saveServerDB();
 
         return sendJSON(res, 200, {
@@ -575,6 +652,7 @@ const server = http.createServer(async (req, res) => {
 
         const token = generateToken();
         serverDB.tokens[token] = username;
+        recordUserSession(req, token, username);
         saveServerDB();
 
         return sendJSON(res, 200, {
@@ -630,6 +708,7 @@ const server = http.createServer(async (req, res) => {
 
         const token = generateToken();
         serverDB.tokens[token] = username;
+        recordUserSession(req, token, username);
         saveServerDB();
 
         return sendJSON(res, 200, {
@@ -735,6 +814,7 @@ const server = http.createServer(async (req, res) => {
 
         const token = generateToken();
         serverDB.tokens[token] = username;
+        recordUserSession(req, token, username);
         saveServerDB();
 
         return sendJSON(res, 200, {
@@ -766,9 +846,9 @@ const server = http.createServer(async (req, res) => {
         const { username, password, masterKey } = body;
         const isFirstSetup = !(serverDB.adminConfig && serverDB.adminConfig.passwordHash);
 
-        const isAuth = isFirstSetup || (masterKey && masterKey.trim() === ADMIN_SECRET_KEY);
+        const isAuth = isFirstSetup || (ADMIN_SECRET_KEY && masterKey && masterKey.trim() === ADMIN_SECRET_KEY) || isAuthorizedAdmin(req, reqUrl);
         if (!isAuth) {
-          return sendJSON(res, 403, { success: false, message: "অননুমোদিত! মাস্টার কী যাচাইকরণ প্রয়োজন।" });
+          return sendJSON(res, 403, { success: false, message: "অননুমোদিত! সক্রিয় অ্যাডমিন সেশন প্রয়োজন।" });
         }
 
         if (!password || password.length < 4) {
@@ -783,15 +863,22 @@ const server = http.createServer(async (req, res) => {
           passwordHash: hashPassword(password, adminSalt, PBKDF2_ITERATIONS),
           updatedAt: new Date().toISOString()
         };
-        saveServerDB();
 
         const adminToken = 'adm_' + generateToken();
+        const dev = getDeviceSummary(req);
+        const nowIso = new Date().toISOString();
         serverDB.adminTokens[adminToken] = {
+          sessionId: 'asid_' + crypto.randomBytes(8).toString('hex'),
           role: 'admin',
           username: serverDB.adminConfig.username,
-          createdAt: new Date().toISOString(),
+          device: dev.label,
+          userAgent: dev.ua,
+          ip: String(clientIp),
+          createdAt: nowIso,
+          lastActiveAt: nowIso,
           expiresAt: Date.now() + (24 * 60 * 60 * 1000)
         };
+        addAuditLog(serverDB.adminConfig.username, isFirstSetup ? 'ADMIN_SETUP' : 'ADMIN_PASSWORD_CHANGE', serverDB.adminConfig.username, 'Admin credentials configured');
         saveServerDB();
 
         return sendJSON(res, 200, {
@@ -804,19 +891,31 @@ const server = http.createServer(async (req, res) => {
       }
 
       if (pathname === '/api/admin/login' && req.method === 'POST') {
+        const lockRec = adminLockoutMap.get(clientIp);
+        if (lockRec && lockRec.lockedUntil && Date.now() < lockRec.lockedUntil) {
+          const retryAfter = Math.ceil((lockRec.lockedUntil - Date.now()) / 1000);
+          res.setHeader('Retry-After', String(retryAfter));
+          return sendJSON(res, 429, {
+            success: false,
+            retryAfter,
+            message: `Too many failed login attempts. Locked for ${retryAfter} seconds.`
+          });
+        }
+
         const body = await parseBody(req);
         const { adminKey, username, password } = body;
 
         let isValid = false;
-        let adminUsername = 'Hameem Mahmud (Admin)';
+        let adminUsername = 'admin';
 
-        // Option A: Admin Master Key Login
-        if (adminKey && adminKey.trim() === ADMIN_SECRET_KEY) {
+        // Option A: Environment Secret Key (only if explicitly set in env)
+        if (ADMIN_SECRET_KEY && adminKey && adminKey.trim() === ADMIN_SECRET_KEY) {
           isValid = true;
+          adminUsername = (username || 'admin').trim();
         }
 
-        // Option B: Username & Password Login
-        if (username && password) {
+        // Option B: Username & Password Login (PBKDF2)
+        if (!isValid && username && password) {
           if (serverDB.adminConfig && serverDB.adminConfig.passwordHash) {
             if (serverDB.adminConfig.username.toLowerCase() === username.trim().toLowerCase() &&
                 verifyPassword(password, serverDB.adminConfig.passwordHash, serverDB.adminConfig.salt, serverDB.adminConfig.hashIterations)) {
@@ -830,41 +929,41 @@ const server = http.createServer(async (req, res) => {
                 saveServerDB();
               }
             }
-          } else {
-            // First time fallback before setup: only master key as password
-            if (password === ADMIN_SECRET_KEY) {
-              isValid = true;
-              adminUsername = username.trim();
-              const adminSalt = crypto.randomBytes(16).toString('hex');
-              // Auto initialize adminConfig
-              serverDB.adminConfig = {
-                username: username.trim(),
-                salt: adminSalt,
-                hashIterations: PBKDF2_ITERATIONS,
-                passwordHash: hashPassword(password, adminSalt, PBKDF2_ITERATIONS),
-                updatedAt: new Date().toISOString()
-              };
-              saveServerDB();
-            }
           }
         }
 
         if (!isValid) {
-          return sendJSON(res, 401, { success: false, message: "ভুল অ্যাডমিন ইউজারনেম, পাসওয়ার্ড বা মাস্টার কী!" });
+          const rec = adminLockoutMap.get(clientIp) || { failures: 0, lockedUntil: 0 };
+          rec.failures += 1;
+          if (rec.failures >= 5) {
+            rec.lockedUntil = Date.now() + 15 * 60 * 1000;
+            rec.failures = 0;
+          }
+          adminLockoutMap.set(clientIp, rec);
+          return sendJSON(res, 401, { success: false, message: "Invalid admin username or password!" });
         }
 
+        adminLockoutMap.delete(clientIp);
         const adminToken = 'adm_' + generateToken();
+        const dev = getDeviceSummary(req);
+        const nowIso = new Date().toISOString();
         serverDB.adminTokens[adminToken] = {
+          sessionId: 'asid_' + crypto.randomBytes(8).toString('hex'),
           role: 'admin',
           username: adminUsername,
-          createdAt: new Date().toISOString(),
+          device: dev.label,
+          userAgent: dev.ua,
+          ip: String(clientIp),
+          createdAt: nowIso,
+          lastActiveAt: nowIso,
           expiresAt: Date.now() + (24 * 60 * 60 * 1000)
         };
+        addAuditLog(adminUsername, 'ADMIN_LOGIN', 'Admin Portal', `IP: ${clientIp}`);
         saveServerDB();
 
         return sendJSON(res, 200, {
           success: true,
-          message: "অ্যাডমিন প্যানেলে স্বাগতম!",
+          message: "Welcome to Admin Portal!",
           adminToken,
           username: adminUsername,
           role: 'admin'
@@ -933,17 +1032,38 @@ const server = http.createServer(async (req, res) => {
         }
 
         const users = Object.values(serverDB.users || {});
+        const feedback = serverDB.feedback || [];
+        const today = new Date().toISOString().slice(0, 10);
         let totalAnswered = 0;
         let totalCorrect = 0;
         let totalExams = 0;
+        let activeToday = 0;
+        let passExams = 0;
+        let failExams = 0;
         const providers = { standard: 0, google: 0, facebook: 0, phone: 0 };
+        const dailyMap = {};
+        for (let d = 6; d >= 0; d--) {
+          const dt = new Date(Date.now() - d * 86400000).toISOString().slice(0, 10);
+          dailyMap[dt] = { date: dt, registrations: 0, active: 0 };
+        }
 
         users.forEach(u => {
           const v = u.vault || {};
           const s = v.stats || {};
           totalAnswered += (s.totalAnswered || 0);
           totalCorrect += (s.totalCorrect || 0);
-          totalExams += (v.examHistory || []).length;
+          const exams = v.examHistory || [];
+          totalExams += exams.length;
+          exams.forEach(ex => {
+            const pct = ex.total > 0 ? ((ex.score || ex.correct || 0) / ex.total) * 100 : 0;
+            if (pct >= 40) passExams++;
+            else failExams++;
+          });
+          const regDay = String(u.createdAt || '').slice(0, 10);
+          if (dailyMap[regDay]) dailyMap[regDay].registrations++;
+          const actDay = String(u.lastLogin || u.updatedAt || '').slice(0, 10);
+          if (dailyMap[actDay]) dailyMap[actDay].active++;
+          if (actDay === today) activeToday++;
           const p = u.authProvider || 'standard';
           providers[p] = (providers[p] || 0) + 1;
         });
@@ -951,11 +1071,16 @@ const server = http.createServer(async (req, res) => {
         return sendJSON(res, 200, {
           success: true,
           totalUsers: users.length,
+          activeToday,
           totalExams,
           totalAnswered,
           totalCorrect,
           overallAccuracy: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
+          passFailStats: { passed: passExams, failed: failExams },
+          dailySeries: Object.values(dailyMap),
           providerDistribution: providers,
+          totalFeedback: feedback.length,
+          openFeedback: feedback.filter(f => f.status !== 'resolved').length,
           uptimeSeconds: process.uptime()
         });
       }
@@ -972,9 +1097,11 @@ const server = http.createServer(async (req, res) => {
         }
 
         delete serverDB.users[username];
+        if (serverDB.userSessions) delete serverDB.userSessions[username];
         for (const [t, u] of Object.entries(serverDB.tokens)) {
           if (u === username) delete serverDB.tokens[t];
         }
+        addAuditLog(getAdminActor(req), 'USER_DELETE', username, 'Deleted student account');
         saveServerDB();
 
         return sendJSON(res, 200, {
@@ -1119,6 +1246,444 @@ const server = http.createServer(async (req, res) => {
           configured: Boolean(botToken && chatId),
           testResult
         });
+      }
+
+      // ======================================================================
+      // 10. DYNAMIC CMS (Questions, Book Modules, Routine Days, Slides)
+      // ======================================================================
+      if (pathname === '/api/cms' && req.method === 'GET') {
+        const cms = serverDB.cms || { questions: [], books: [], routine: [], slides: [], deletedIds: { questions: [], books: [], routine: [], slides: [] }, updatedAt: null };
+        return sendJSON(res, 200, { success: true, cms });
+      }
+
+      if (pathname === '/api/admin/cms' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const cms = serverDB.cms || { questions: [], books: [], routine: [], slides: [], deletedIds: { questions: [], books: [], routine: [], slides: [] }, updatedAt: null };
+        return sendJSON(res, 200, { success: true, cms });
+      }
+
+      if (pathname === '/api/admin/cms' && req.method === 'POST') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const body = await parseBody(req);
+        const validTypes = ['questions', 'books', 'routine', 'slides'];
+        if (!body || !validTypes.includes(body.type) || !body.item || typeof body.item !== 'object') {
+          return sendJSON(res, 400, { success: false, message: 'Valid CMS type and item object are required.' });
+        }
+        if (!serverDB.cms) serverDB.cms = { questions: [], books: [], routine: [], slides: [], deletedIds: { questions: [], books: [], routine: [], slides: [] }, updatedAt: null };
+        const cms = serverDB.cms;
+        if (!Array.isArray(cms[body.type])) cms[body.type] = [];
+        if (!cms.deletedIds) cms.deletedIds = { questions: [], books: [], routine: [], slides: [] };
+
+        const item = Object.assign({}, body.item);
+        if (!item.id) item.id = `cms_${body.type}_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`;
+        item.cmsUpdatedAt = new Date().toISOString();
+
+        const idx = cms[body.type].findIndex(x => String(x.id) === String(item.id));
+        if (idx >= 0) cms[body.type][idx] = item;
+        else cms[body.type].unshift(item);
+
+        if (Array.isArray(cms.deletedIds[body.type])) {
+          cms.deletedIds[body.type] = cms.deletedIds[body.type].filter(d => String(d) !== String(item.id));
+        }
+        cms.updatedAt = new Date().toISOString();
+        addAuditLog(getAdminActor(req), idx >= 0 ? 'CMS_EDIT' : 'CMS_ADD', `${body.type}:${item.id}`, item.title || item.question || item.topic || '');
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, item, cms });
+      }
+
+      if (pathname === '/api/admin/cms' && req.method === 'DELETE') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const body = await parseBody(req);
+        const validTypes = ['questions', 'books', 'routine', 'slides'];
+        if (!body || !validTypes.includes(body.type) || !body.id) {
+          return sendJSON(res, 400, { success: false, message: 'Valid CMS type and id are required.' });
+        }
+        if (!serverDB.cms) serverDB.cms = { questions: [], books: [], routine: [], slides: [], deletedIds: { questions: [], books: [], routine: [], slides: [] }, updatedAt: null };
+        const cms = serverDB.cms;
+        if (!cms.deletedIds) cms.deletedIds = { questions: [], books: [], routine: [], slides: [] };
+        if (!Array.isArray(cms.deletedIds[body.type])) cms.deletedIds[body.type] = [];
+
+        const beforeLen = (cms[body.type] || []).length;
+        cms[body.type] = (cms[body.type] || []).filter(x => String(x.id) !== String(body.id));
+        if (cms[body.type].length === beforeLen && !cms.deletedIds[body.type].includes(String(body.id))) {
+          cms.deletedIds[body.type].push(String(body.id));
+        }
+        cms.updatedAt = new Date().toISOString();
+        addAuditLog(getAdminActor(req), 'CMS_DELETE', `${body.type}:${body.id}`, 'Removed/hidden CMS item');
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, cms });
+      }
+
+      // ======================================================================
+      // 11. NOTICE BOARD
+      // ======================================================================
+      if (pathname === '/api/notices' && req.method === 'GET') {
+        return sendJSON(res, 200, { success: true, notices: serverDB.notices || [] });
+      }
+
+      if (pathname === '/api/admin/notices' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        return sendJSON(res, 200, { success: true, notices: serverDB.notices || [] });
+      }
+
+      if (pathname === '/api/admin/notices' && req.method === 'POST') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const body = await parseBody(req);
+        const title = String((body && body.title) || '').trim().slice(0, 140);
+        const message = String((body && (body.body || body.message)) || '').trim().slice(0, 2000);
+        const priority = ['info', 'important', 'urgent'].includes(body && body.priority) ? body.priority : 'info';
+        if (!title || !message) return sendJSON(res, 400, { success: false, message: 'Notice title and body are required.' });
+        if (!Array.isArray(serverDB.notices)) serverDB.notices = [];
+        const notice = {
+          id: `ntc_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`,
+          title,
+          body: message,
+          priority,
+          createdAt: new Date().toISOString()
+        };
+        serverDB.notices.unshift(notice);
+        if (serverDB.notices.length > 50) serverDB.notices.length = 50;
+        addAuditLog(getAdminActor(req), 'NOTICE_PUBLISH', notice.id, title);
+        saveServerDB();
+        return sendJSON(res, 201, { success: true, notice, notices: serverDB.notices });
+      }
+
+      if (pathname === '/api/admin/notices' && req.method === 'DELETE') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const body = await parseBody(req);
+        const id = String((body && body.id) || '').trim();
+        if (!id) return sendJSON(res, 400, { success: false, message: 'Notice ID is required.' });
+        serverDB.notices = (serverDB.notices || []).filter(n => String(n.id) !== id);
+        addAuditLog(getAdminActor(req), 'NOTICE_DELETE', id, 'Deleted notice');
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, notices: serverDB.notices });
+      }
+
+      // ======================================================================
+      // 12. OAUTH CONFIG
+      // ======================================================================
+      if (pathname === '/api/oauth-config' && req.method === 'GET') {
+        const cfg = serverDB.oauthConfig || {};
+        return sendJSON(res, 200, {
+          success: true,
+          googleClientId: cfg.googleClientId || '',
+          facebookAppId: cfg.facebookAppId || ''
+        });
+      }
+
+      if (pathname === '/api/admin/oauth-config' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const cfg = serverDB.oauthConfig || {};
+        return sendJSON(res, 200, {
+          success: true,
+          googleClientId: cfg.googleClientId || '',
+          facebookAppId: cfg.facebookAppId || '',
+          updatedAt: cfg.updatedAt || null
+        });
+      }
+
+      if (pathname === '/api/admin/oauth-config' && req.method === 'POST') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const body = await parseBody(req);
+        const googleClientId = String((body && body.googleClientId) || '').trim().slice(0, 200);
+        const facebookAppId = String((body && body.facebookAppId) || '').trim().slice(0, 100);
+        serverDB.oauthConfig = { googleClientId, facebookAppId, updatedAt: new Date().toISOString() };
+        addAuditLog(getAdminActor(req), 'OAUTH_CONFIG_UPDATE', 'OAuth', `Google: ${googleClientId ? 'set' : 'cleared'}, FB: ${facebookAppId ? 'set' : 'cleared'}`);
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, ...serverDB.oauthConfig });
+      }
+
+      // ======================================================================
+      // 13. ACCOUNT RECOVERY (6-Digit OTP)
+      // ======================================================================
+      if (pathname === '/api/recovery/request' && req.method === 'POST') {
+        const body = await parseBody(req);
+        const accountType = (body && body.accountType === 'admin') ? 'admin' : 'student';
+        const identifier = String((body && body.identifier) || '').trim();
+        if (!identifier) return sendJSON(res, 400, { success: false, message: 'Username, email, or phone is required.' });
+
+        let targetUsername = null;
+        if (accountType === 'admin') {
+          if (serverDB.adminConfig && (serverDB.adminConfig.username === identifier || identifier.toLowerCase() === 'admin')) {
+            targetUsername = serverDB.adminConfig.username;
+          }
+        } else {
+          const found = Object.values(serverDB.users || {}).find(u =>
+            u.username === identifier.toLowerCase() ||
+            (u.email && u.email.toLowerCase() === identifier.toLowerCase()) ||
+            (u.phone && u.phone === identifier)
+          );
+          if (found) targetUsername = found.username;
+        }
+        if (!targetUsername) return sendJSON(res, 404, { success: false, message: 'No matching account found.' });
+
+        const otp = String(crypto.randomInt(100000, 1000000));
+        const expiresAt = new Date(Date.now() + 10 * 60 * 1000).toISOString();
+        if (!serverDB.recoveryStore) serverDB.recoveryStore = {};
+        serverDB.recoveryStore[`${accountType}:${targetUsername}`] = {
+          accountType,
+          username: targetUsername,
+          identifier,
+          otp,
+          attempts: 0,
+          createdAt: new Date().toISOString(),
+          expiresAt
+        };
+        saveServerDB();
+
+        if (serverDB.telegramConfig && serverDB.telegramConfig.botToken && serverDB.telegramConfig.chatId) {
+          const tgUrl = `https://api.telegram.org/bot${encodeURIComponent(serverDB.telegramConfig.botToken)}/sendMessage`;
+          fetch(tgUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              chat_id: serverDB.telegramConfig.chatId,
+              text: `<b>DU Admission Master — Password Reset OTP (${accountType.toUpperCase()})</b>\n<b>Account:</b> ${targetUsername}\n<b>6-Digit OTP:</b> <code>${otp}</code>\n<i>Expires in 10 mins</i>`,
+              parse_mode: 'HTML'
+            })
+          }).catch(() => {});
+        }
+
+        return sendJSON(res, 200, {
+          success: true,
+          accountType,
+          username: targetUsername,
+          message: '6-digit recovery code generated and dispatched to Admin Telegram / Portal. Valid for 10 minutes.'
+        });
+      }
+
+      if (pathname === '/api/recovery/verify-reset' && req.method === 'POST') {
+        const body = await parseBody(req);
+        const accountType = (body && body.accountType === 'admin') ? 'admin' : 'student';
+        const identifier = String((body && body.identifier) || '').trim();
+        const otp = String((body && body.otp) || '').trim();
+        const newPassword = String((body && body.newPassword) || '');
+        if (!identifier || !otp || newPassword.length < 4) {
+          return sendJSON(res, 400, { success: false, message: 'Identifier, 6-digit OTP, and a new password (min 4 chars) are required.' });
+        }
+
+        let targetUsername = identifier;
+        if (accountType === 'admin') {
+          if (serverDB.adminConfig) targetUsername = serverDB.adminConfig.username;
+        } else {
+          const found = Object.values(serverDB.users || {}).find(u =>
+            u.username === identifier.toLowerCase() ||
+            (u.email && u.email.toLowerCase() === identifier.toLowerCase()) ||
+            (u.phone && u.phone === identifier)
+          );
+          if (found) targetUsername = found.username;
+        }
+
+        const key = `${accountType}:${targetUsername}`;
+        const rec = serverDB.recoveryStore && serverDB.recoveryStore[key];
+        if (!rec || new Date(rec.expiresAt).getTime() < Date.now()) {
+          return sendJSON(res, 400, { success: false, message: 'Recovery code expired or not found.' });
+        }
+        if ((rec.attempts || 0) >= 5) {
+          delete serverDB.recoveryStore[key];
+          saveServerDB();
+          return sendJSON(res, 429, { success: false, message: 'Too many invalid OTP attempts.' });
+        }
+        if (rec.otp !== otp) {
+          rec.attempts = (rec.attempts || 0) + 1;
+          saveServerDB();
+          return sendJSON(res, 400, { success: false, message: 'Invalid 6-digit recovery code.' });
+        }
+
+        const newSalt = crypto.randomBytes(16).toString('hex');
+        const newHash = hashPassword(newPassword, newSalt, PBKDF2_ITERATIONS);
+        if (accountType === 'admin') {
+          serverDB.adminConfig = {
+            username: (serverDB.adminConfig && serverDB.adminConfig.username) || targetUsername,
+            salt: newSalt,
+            hashIterations: PBKDF2_ITERATIONS,
+            passwordHash: newHash,
+            updatedAt: new Date().toISOString()
+          };
+          addAuditLog(targetUsername, 'ADMIN_RECOVERY_RESET', targetUsername, 'Admin password reset via 6-digit OTP');
+        } else {
+          const user = serverDB.users[targetUsername];
+          if (!user) return sendJSON(res, 404, { success: false, message: 'User not found.' });
+          user.salt = newSalt;
+          user.hashIterations = PBKDF2_ITERATIONS;
+          user.passwordHash = newHash;
+          addAuditLog(targetUsername, 'STUDENT_RECOVERY_RESET', targetUsername, 'Student password reset via 6-digit OTP');
+        }
+        delete serverDB.recoveryStore[key];
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, message: 'Password reset successfully! You can now log in.' });
+      }
+
+      if (pathname === '/api/admin/recovery-requests' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const now = Date.now();
+        const requests = Object.values(serverDB.recoveryStore || {}).filter(r => r && r.accountType === 'student' && new Date(r.expiresAt).getTime() > now);
+        return sendJSON(res, 200, { success: true, requests });
+      }
+
+      // ======================================================================
+      // 14. SESSION & DEVICE MANAGEMENT
+      // ======================================================================
+      if (pathname === '/api/sessions' && req.method === 'GET') {
+        const auth = getAuthenticatedUser(req, reqUrl);
+        if (!auth) return sendJSON(res, 401, { success: false, message: 'Unauthorized' });
+        const list = (serverDB.userSessions && serverDB.userSessions[auth.user.username]) || [];
+        const active = list.filter(s => serverDB.tokens[s.token]).map(s => ({
+          sessionId: s.sessionId,
+          device: s.device,
+          userAgent: s.userAgent,
+          ip: s.ip,
+          createdAt: s.createdAt,
+          lastActiveAt: s.lastActiveAt,
+          isCurrent: s.token === auth.token
+        }));
+        return sendJSON(res, 200, { success: true, sessions: active });
+      }
+
+      if (pathname === '/api/sessions/revoke' && req.method === 'POST') {
+        const auth = getAuthenticatedUser(req, reqUrl);
+        if (!auth) return sendJSON(res, 401, { success: false, message: 'Unauthorized' });
+        const body = await parseBody(req);
+        const sessionId = String((body && body.sessionId) || '').trim();
+        if (!sessionId) return sendJSON(res, 400, { success: false, message: 'sessionId is required' });
+        const list = (serverDB.userSessions && serverDB.userSessions[auth.user.username]) || [];
+        const target = list.find(s => s.sessionId === sessionId);
+        if (target && target.token) delete serverDB.tokens[target.token];
+        if (serverDB.userSessions) {
+          serverDB.userSessions[auth.user.username] = list.filter(s => s.sessionId !== sessionId);
+        }
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, revoked: sessionId });
+      }
+
+      if (pathname === '/api/sessions/revoke-all' && req.method === 'POST') {
+        const auth = getAuthenticatedUser(req, reqUrl);
+        if (!auth) return sendJSON(res, 401, { success: false, message: 'Unauthorized' });
+        const list = (serverDB.userSessions && serverDB.userSessions[auth.user.username]) || [];
+        list.forEach(s => {
+          if (s.token && s.token !== auth.token) delete serverDB.tokens[s.token];
+        });
+        if (serverDB.userSessions) {
+          serverDB.userSessions[auth.user.username] = list.filter(s => s.token === auth.token);
+        }
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, message: 'All other devices logged out.' });
+      }
+
+      if (pathname === '/api/logout' && req.method === 'POST') {
+        const auth = getAuthenticatedUser(req, reqUrl);
+        if (auth) {
+          delete serverDB.tokens[auth.token];
+          if (serverDB.userSessions && serverDB.userSessions[auth.user.username]) {
+            serverDB.userSessions[auth.user.username] = serverDB.userSessions[auth.user.username].filter(s => s.token !== auth.token);
+          }
+          saveServerDB();
+        }
+        return sendJSON(res, 200, { success: true });
+      }
+
+      if (pathname === '/api/admin/sessions' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const authHeader = req.headers['authorization'] || '';
+        const currentToken = authHeader.startsWith('Bearer ') ? authHeader.substring(7).trim() : '';
+        const now = Date.now();
+        const active = Object.entries(serverDB.adminTokens || {})
+          .filter(([, s]) => !s.expiresAt || s.expiresAt > now)
+          .map(([tok, s]) => ({
+            sessionId: s.sessionId || tok.slice(0, 12),
+            username: s.username || 'admin',
+            device: s.device || 'Web Browser',
+            userAgent: s.userAgent || '',
+            ip: s.ip || '',
+            createdAt: s.createdAt,
+            lastActiveAt: s.lastActiveAt || s.createdAt,
+            isCurrent: tok === currentToken
+          }));
+        return sendJSON(res, 200, { success: true, sessions: active });
+      }
+
+      if (pathname === '/api/admin/sessions/revoke' && req.method === 'POST') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const body = await parseBody(req);
+        const sessionId = String((body && body.sessionId) || '').trim();
+        for (const [tok, s] of Object.entries(serverDB.adminTokens || {})) {
+          if ((s.sessionId || tok.slice(0, 12)) === sessionId) {
+            delete serverDB.adminTokens[tok];
+          }
+        }
+        addAuditLog(getAdminActor(req), 'ADMIN_SESSION_REVOKE', sessionId, 'Revoked admin session');
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, revoked: sessionId });
+      }
+
+      if (pathname === '/api/admin/logout' && req.method === 'POST') {
+        const authHeader = req.headers['authorization'] || '';
+        if (authHeader.startsWith('Bearer ')) {
+          const tok = authHeader.substring(7).trim();
+          if (serverDB.adminTokens && serverDB.adminTokens[tok]) {
+            delete serverDB.adminTokens[tok];
+            saveServerDB();
+          }
+        }
+        return sendJSON(res, 200, { success: true });
+      }
+
+      // ======================================================================
+      // 15. AUDIT LOGS & BACKUP / RESTORE
+      // ======================================================================
+      if (pathname === '/api/admin/audit-logs' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        return sendJSON(res, 200, { success: true, logs: serverDB.auditLogs || [] });
+      }
+
+      if (pathname === '/api/admin/backup' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const users = Object.values(serverDB.users || {});
+        const feedback = serverDB.feedback || [];
+        addAuditLog(getAdminActor(req), 'DB_BACKUP_EXPORT', 'Full Database', `Users: ${users.length}, Feedback: ${feedback.length}`);
+        saveServerDB();
+        return sendJSON(res, 200, {
+          success: true,
+          backup: {
+            schema: 'du-admission-master-backup-v1',
+            exportedAt: new Date().toISOString(),
+            users,
+            feedback,
+            cms: serverDB.cms || {},
+            notices: serverDB.notices || [],
+            oauthConfig: serverDB.oauthConfig || {},
+            auditLogs: serverDB.auditLogs || []
+          }
+        });
+      }
+
+      if (pathname === '/api/admin/restore' && req.method === 'POST') {
+        if (!isAuthorizedAdmin(req, reqUrl)) return sendJSON(res, 401, { success: false, message: 'Unauthorized admin access' });
+        const body = await parseBody(req);
+        const data = (body && body.backup) ? body.backup : body;
+        if (!data || typeof data !== 'object' || (!Array.isArray(data.users) && !Array.isArray(data.feedback) && !data.cms)) {
+          return sendJSON(res, 400, { success: false, message: 'Invalid backup JSON payload.' });
+        }
+        let restoredUsers = 0;
+        if (Array.isArray(data.users)) {
+          data.users.forEach(u => {
+            if (u && u.username) {
+              serverDB.users[u.username] = u;
+              restoredUsers++;
+            }
+          });
+        }
+        let restoredFeedback = 0;
+        if (Array.isArray(data.feedback)) {
+          serverDB.feedback = data.feedback;
+          restoredFeedback = data.feedback.length;
+        }
+        if (data.cms && typeof data.cms === 'object') serverDB.cms = data.cms;
+        if (Array.isArray(data.notices)) serverDB.notices = data.notices;
+        if (data.oauthConfig && typeof data.oauthConfig === 'object') serverDB.oauthConfig = data.oauthConfig;
+        addAuditLog(getAdminActor(req), 'DB_RESTORE', 'Full Database', `Restored ${restoredUsers} users, ${restoredFeedback} feedback`);
+        saveServerDB();
+        return sendJSON(res, 200, { success: true, restoredUsers, restoredFeedback });
       }
 
       // ======================================================================

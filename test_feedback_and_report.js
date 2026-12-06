@@ -6,7 +6,7 @@ const { chromium } = require('/home/hameem-mahmud/.npm-global/lib/node_modules/p
 const rootDir = path.resolve(__dirname);
 const TEST_PORT = 4899;
 const BASE_URL = `http://127.0.0.1:${TEST_PORT}`;
-const ADMIN_KEY = 'du_admin_2026_master_key';
+const ADMIN_KEY = process.env.TEST_ADMIN_ENV_KEY || 'test_env_admin_secret_2026';
 
 async function waitForServer(url, timeoutMs = 8000) {
   const start = Date.now();
@@ -28,7 +28,7 @@ async function run() {
   try {
     serverProc = spawn('node', ['server.js'], {
       cwd: rootDir,
-      env: { ...process.env, PORT: String(TEST_PORT) },
+      env: { ...process.env, PORT: String(TEST_PORT), ADMIN_SECRET_KEY: ADMIN_KEY },
       stdio: ['ignore', 'pipe', 'pipe']
     });
 

@@ -8,7 +8,7 @@ const path = require('path');
 const fs = require('fs');
 
 // Require server module
-const { server, serverDB, loadServerDB, saveServerDB, ADMIN_SECRET_KEY, checkRateLimit } = require('./server.js');
+const { server, serverDB, loadServerDB, saveServerDB, checkRateLimit } = require('./server.js');
 
 const TEST_PORT = 4125;
 
@@ -183,11 +183,20 @@ async function runTests() {
     assert.strictEqual(res.body.success, false);
   });
 
-  // 8. Admin Login with Master Key
+  // 8. Admin Setup & Login (PBKDF2 Username + Password, No Master Key)
   let adminToken = null;
-  await test("8. Admin Login with Master Key (/api/admin/login)", async () => {
+  await test("8. Admin Setup & Login with PBKDF2 (/api/admin/setup + /api/admin/login)", async () => {
+    serverDB.adminConfig = null;
+    const setupRes = await makeRequest('POST', '/api/admin/setup', {
+      username: 'hameem_test_admin',
+      password: 'TestAdminPassword2026!'
+    });
+    assert.strictEqual(setupRes.statusCode, 200);
+    assert.strictEqual(setupRes.body.success, true);
+
     const res = await makeRequest('POST', '/api/admin/login', {
-      adminKey: ADMIN_SECRET_KEY
+      username: 'hameem_test_admin',
+      password: 'TestAdminPassword2026!'
     });
     assert.strictEqual(res.statusCode, 200);
     assert.strictEqual(res.body.success, true);
@@ -215,7 +224,7 @@ async function runTests() {
   // 10. Admin Platform Stats (/api/admin/stats)
   await test("10. Admin Platform Stats Analytics (/api/admin/stats)", async () => {
     const res = await makeRequest('GET', '/api/admin/stats', null, {
-      'x-admin-key': ADMIN_SECRET_KEY
+      'Authorization': `Bearer ${adminToken}`
     });
     assert.strictEqual(res.statusCode, 200);
     assert.strictEqual(res.body.success, true);
@@ -231,14 +240,14 @@ async function runTests() {
     const delRes = await makeRequest('POST', '/api/admin/user/delete', {
       username: 'security_test_user'
     }, {
-      'x-admin-key': ADMIN_SECRET_KEY
+      'Authorization': `Bearer ${adminToken}`
     });
     assert.strictEqual(delRes.statusCode, 200);
     assert.strictEqual(delRes.body.success, true);
 
     // Verify it is gone
     const checkRes = await makeRequest('GET', '/api/admin/users', null, {
-      'x-admin-key': ADMIN_SECRET_KEY
+      'Authorization': `Bearer ${adminToken}`
     });
     const found = checkRes.body.users.find(u => u.username === 'security_test_user');
     assert.strictEqual(found, undefined, "User should be deleted from DB");

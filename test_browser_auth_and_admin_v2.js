@@ -173,7 +173,8 @@ async function runVerification() {
 
     // 4. Verify Standalone Admin Portal (with live backend server)
     console.log('--- TEST 4: Standalone Admin Portal Verification ---');
-    const { server: adminTestServer } = require('./server.js');
+    const { server: adminTestServer, serverDB: adminTestDB } = require('./server.js');
+    adminTestDB.adminConfig = null;
     await new Promise((r, rej) => {
       if (adminTestServer.listening) return r();
       adminTestServer.once('error', rej);
@@ -199,12 +200,12 @@ async function runVerification() {
     await evalCode(`
       if (window.getComputedStyle(document.getElementById("adminLoginGate")).display !== "none") {
         document.getElementById("loginUsername").value = "hameem";
-        document.getElementById("loginPassword").value = "du_admin_2026_master_key";
+        document.getElementById("loginPassword").value = "TestPortalPassword2026!";
         document.querySelector("#adminLoginGate form").dispatchEvent(new Event('submit', { cancelable: true }));
       } else {
         document.getElementById("setupUsername").value = "hameem";
-        document.getElementById("setupPassword").value = "du_admin_2026_master_key";
-        document.getElementById("setupConfirmPassword").value = "du_admin_2026_master_key";
+        document.getElementById("setupPassword").value = "TestPortalPassword2026!";
+        document.getElementById("setupConfirmPassword").value = "TestPortalPassword2026!";
         document.querySelector("#adminSetupGate form").dispatchEvent(new Event('submit', { cancelable: true }));
       }
     `);

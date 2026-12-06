@@ -33,6 +33,11 @@ const DUBankDB = (() => {
     masterConceptSlides = MASTER_CONCEPT_SLIDES;
   }
 
+  let baseQuestions = [...allQuestions];
+  let baseRoutineData = Array.isArray(routineData) ? [...routineData] : [];
+  let baseMegaModules = (megaLibrary && Array.isArray(megaLibrary.modules)) ? [...megaLibrary.modules] : [];
+  let baseMasterSlides = Array.isArray(masterConceptSlides) ? [...masterConceptSlides] : [];
+
   let chapterDrillsData = null;
   if (typeof CHAPTER_DRILLS !== 'undefined') {
     chapterDrillsData = CHAPTER_DRILLS;
@@ -1006,11 +1011,150 @@ const DUBankDB = (() => {
           banglaFullTexts = d.BANGLA_FULL_TEXTS;
           if (typeof window !== 'undefined') window.BANGLA_FULL_TEXTS = d.BANGLA_FULL_TEXTS;
         }
+        baseQuestions = [...allQuestions];
+        baseRoutineData = Array.isArray(routineData) ? [...routineData] : [];
+        baseMegaModules = (megaLibrary && Array.isArray(megaLibrary.modules)) ? [...megaLibrary.modules] : [];
+        baseMasterSlides = Array.isArray(masterConceptSlides) ? [...masterConceptSlides] : [];
         return true;
       } catch (e) {
         console.warn("Failed to apply OTA bundle:", e);
         return false;
       }
+    },
+
+    applyCmsOverlay: (cms) => {
+      if (!cms || typeof cms !== 'object') return false;
+      const deleted = cms.deletedIds || {};
+
+      // 1. Questions
+      const delQ = new Set((deleted.questions || []).map(String));
+      let nextQuestions = baseQuestions.filter(q => q && !delQ.has(String(q.id)));
+      if (Array.isArray(cms.questions)) {
+        cms.questions.forEach(cq => {
+          if (!cq || !cq.id) return;
+          const normQ = {
+            unit: 'B',
+            type: 'mcq',
+            ...cq
+          };
+          const idx = nextQuestions.findIndex(q => String(q.id) === String(normQ.id));
+          if (idx >= 0) nextQuestions[idx] = normQ;
+          else nextQuestions.unshift(normQ);
+        });
+      }
+      allQuestions = nextQuestions;
+
+      // 2. Book Notes / Modules
+      const delB = new Set((deleted.books || []).map(String));
+      let nextModules = baseMegaModules.filter(m => m && !delB.has(String(m.id)));
+      if (Array.isArray(cms.books)) {
+        cms.books.forEach(cb => {
+          if (!cb || !cb.id) return;
+          const subj = cb.subject || 'bangla';
+          const bookId = cb.bookId || (subj === 'english' ? 'book_english' : (subj === 'gk' ? 'book_gk' : 'book_bangla'));
+          const normMod = {
+            id: cb.id,
+            bookId,
+            day: cb.day || 1,
+            title: cb.title || 'CMS Note',
+            subtitle: cb.subtitle || 'Admin CMS Study Note',
+            icon: cb.icon || '',
+            tag: cb.tag || (subj === 'english' ? 'English CMS' : (subj === 'gk' ? 'GK CMS' : 'বাংলা CMS')),
+            paper: cb.paper || '1st',
+            subCategory: cb.subCategory || (subj === 'bangla' ? 'prose' : subj),
+            content: cb.content || '',
+            slides: Array.isArray(cb.slides) && cb.slides.length ? cb.slides : [{
+              id: `${cb.id}_s1`,
+              type: 'lecture',
+              badgeText: 'CMS Note',
+              subject: subj,
+              topic: cb.title || 'CMS Note',
+              title: cb.title || 'CMS Note',
+              subtitle: cb.subtitle || '',
+              highlights: [],
+              bodyHtml: `<div style="line-height:1.7;font-size:14px;">${cb.content || ''}</div>`
+            }]
+          };
+          const idx = nextModules.findIndex(m => String(m.id) === String(normMod.id));
+          if (idx >= 0) nextModules[idx] = normMod;
+          else nextModules.unshift(normMod);
+        });
+      }
+      megaLibrary = {
+        books: (megaLibrary && Array.isArray(megaLibrary.books)) ? megaLibrary.books : [],
+        modules: nextModules
+      };
+
+      // 3. Routine Days
+      const delR = new Set((deleted.routine || []).map(String));
+      let nextRoutine = baseRoutineData.filter(r => r && !delR.has(String(r.id || r.day)));
+      if (Array.isArray(cms.routine)) {
+        cms.routine.forEach(cr => {
+          if (!cr) return;
+          const dayNum = parseInt(cr.day || 1, 10) || 1;
+          const tasksArr = Array.isArray(cr.tasks) ? cr.tasks : [];
+          const existingIdx = nextRoutine.findIndex(r => (cr.id && String(r.id) === String(cr.id)) || Number(r.day) === dayNum);
+          if (existingIdx >= 0) {
+            const baseDay = Object.assign({}, nextRoutine[existingIdx]);
+            baseDay.id = cr.id || baseDay.id || `day_${dayNum}`;
+            if (cr.topic) baseDay.title = cr.topic;
+            if (tasksArr.length) {
+              baseDay.bangla = Object.assign({}, baseDay.bangla || {}, {
+                topic: cr.topic || (baseDay.bangla && baseDay.bangla.topic) || '',
+                highlights: tasksArr
+              });
+            }
+            nextRoutine[existingIdx] = baseDay;
+          } else {
+            nextRoutine.push({
+              id: cr.id || `day_${dayNum}`,
+              day: dayNum,
+              title: cr.topic || `Day ${dayNum}`,
+              badge: `Day ${dayNum} • CMS`,
+              schedule: {
+                morning: tasksArr[0] || cr.topic || '',
+                midday: tasksArr[1] || '',
+                evening: tasksArr[2] || '',
+                night: tasksArr[3] || ''
+              },
+              bangla: { topic: cr.topic || '', highlights: tasksArr, notes: '', duAnalysis: [], traps: [] },
+              english: { topic: cr.topic || '', rules: [], memorizeList: [], duTraps: [], highlights: tasksArr },
+              gk: { topic: cr.topic || '', highlights: tasksArr, notes: '' }
+            });
+          }
+        });
+      }
+      routineData = nextRoutine;
+
+      // 4. Master Concept Slides
+      const delS = new Set((deleted.slides || []).map(String));
+      let nextSlides = baseMasterSlides.filter(s => s && !delS.has(String(s.id)));
+      if (Array.isArray(cms.slides)) {
+        cms.slides.forEach(cs => {
+          if (!cs || !cs.id) return;
+          const cat = cs.category || cs.subject || 'bangla';
+          const normSlide = {
+            id: cs.id,
+            category: cat,
+            title: cs.title || 'CMS Concept Slide',
+            subtitle: cs.subtitle || 'Admin CMS Concept',
+            icon: cs.icon || '',
+            badge: cs.badge || 'CMS Concept',
+            summary: cs.summary || cs.body || '',
+            content: cs.content && typeof cs.content === 'object' ? cs.content : {
+              ruleTitle: cs.title || 'Concept Summary',
+              explanation: cs.body || '',
+              cards: cs.body ? [{ type: 'highlight', title: cs.title || 'Key Point', text: cs.body }] : [],
+              proTip: ''
+            }
+          };
+          const idx = nextSlides.findIndex(s => String(s.id) === String(normSlide.id));
+          if (idx >= 0) nextSlides[idx] = normSlide;
+          else nextSlides.unshift(normSlide);
+        });
+      }
+      masterConceptSlides = nextSlides;
+      return true;
     },
 
     // Backup & Restore

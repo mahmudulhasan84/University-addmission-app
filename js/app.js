@@ -723,6 +723,9 @@ const App = (() => {
     updatePinnedCount();
     renderPinnedList();
     checkServerConnection();
+    loadOAuthConfigFromServer();
+    loadAndMergeCmsData();
+    fetchLiveNotices(true);
     setupServiceWorkerUpdate();
     const apkBtn = typeof document !== 'undefined' ? document.getElementById('drawerApkDownloadBtn') : null;
     if (apkBtn && typeof window !== 'undefined' && window.location && window.location.protocol !== 'file:') {
@@ -1846,7 +1849,10 @@ const App = (() => {
           </div>
         </div>
 
-        <div style="display: flex; gap: 10px;">
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <button class="nav-btn" style="flex: 1; justify-content: center;" onclick="App.openSessionsModal()">
+            <span>অ্যাক্টিভ ডিভাইস</span>
+          </button>
           <button class="nav-btn" style="flex: 1; justify-content: center; color: var(--danger); border-color: var(--danger-border);" onclick="App.handleLogout()">
             <span>Logout</span>
           </button>
@@ -1941,10 +1947,39 @@ const App = (() => {
           <span>Sign In</span> <span>➔</span>
         </button>
 
-        <div style="margin-top: 14px; text-align: center; font-size: 11.5px; color: var(--text-muted);">
+        <div style="text-align: center; margin-top: 10px;">
+          <button type="button" onclick="App.showForgotPasswordView()" style="background:none; border:none; color:var(--accent-primary); font-size:12px; font-weight:700; cursor:pointer;">পাসওয়ার্ড ভুলে গেছো? (Account Recovery)</button>
+        </div>
+
+        <div style="margin-top: 10px; text-align: center; font-size: 11.5px; color: var(--text-muted);">
           Secure Offline Vault & Cloud Sync Active
         </div>
       </form>
+
+      <!-- Student Forgot Password / Recovery View -->
+      <div id="forgotPasswordView" style="display: none;">
+        <div style="font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.5;">
+          তোমার ইউজারনেম, ইমেইল বা ফোন নম্বর দাও। ৬-ডিজিটের রিকভারি কোড অ্যাডমিন টেলিগ্রাম / পোর্টালে পাঠানো হবে।
+        </div>
+        <div style="margin-bottom: 10px;">
+          <input type="text" id="recStudentIdentifier" class="drawer-select" style="width: 100%;" placeholder="Username / Email / Phone">
+        </div>
+        <button type="button" class="nav-btn" style="width: 100%; justify-content: center; margin-bottom: 12px;" onclick="App.requestStudentRecoveryOtp()">
+          ৬-ডিজিটের কোড পাঠাও (Send OTP)
+        </button>
+        <div style="margin-bottom: 10px;">
+          <input type="text" id="recStudentOtp" class="drawer-select" style="width: 100%;" placeholder="6-Digit OTP">
+        </div>
+        <div style="margin-bottom: 12px;">
+          <input type="password" id="recStudentNewPass" class="drawer-select" style="width: 100%;" placeholder="New Password (min 4 chars)">
+        </div>
+        <button type="button" class="nav-btn primary" style="width: 100%; justify-content: center; padding: 11px; font-weight: 700;" onclick="App.verifyStudentRecoveryOtp()">
+          পাসওয়ার্ড রিসেট করো
+        </button>
+        <div style="margin-top: 12px; text-align: center;">
+          <button type="button" onclick="App.backToMainAuth()" style="background: none; border: none; color: var(--text-muted); font-size: 12px; cursor: pointer;">← ফিরে যাও</button>
+        </div>
+      </div>
     `;
   }
 
@@ -2080,6 +2115,13 @@ const App = (() => {
   }
 
   function handleLogout() {
+    const oldToken = state.auth.token;
+    if (oldToken && state.auth.serverOnline) {
+      fetch(`${API_BASE}/api/logout`, {
+        method: 'POST',
+        headers: { 'Authorization': `Bearer ${oldToken}` }
+      }).catch(() => {});
+    }
     state.auth.token = null;
     state.auth.user = null;
     DUBankDB.logoutLocalUser();
@@ -2196,11 +2238,13 @@ const App = (() => {
       return;
     }
     
+    const googleClientId = getConfiguredGoogleClientId();
+
     // 1. Google Identity Services (GIS) Token Client for authentic Google Account Chooser
-    if (typeof google !== 'undefined' && google.accounts && google.accounts.oauth2) {
+    if (googleClientId && typeof google !== 'undefined' && google.accounts && google.accounts.oauth2) {
       try {
         const tokenClient = google.accounts.oauth2.initTokenClient({
-          client_id: "712834918234-admissiondu.apps.googleusercontent.com",
+          client_id: googleClientId,
           scope: "https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email",
           callback: async (resp) => {
             if (resp && resp.access_token) {
@@ -2231,10 +2275,10 @@ const App = (() => {
     }
 
     // 2. Google Identity Services ID prompt
-    if (typeof google !== 'undefined' && google.accounts && google.accounts.id) {
+    if (googleClientId && typeof google !== 'undefined' && google.accounts && google.accounts.id) {
       try {
         google.accounts.id.initialize({
-          client_id: "712834918234-admissiondu.apps.googleusercontent.com",
+          client_id: googleClientId,
           callback: (response) => {
             const payload = parseJwt(response.credential);
             if (payload && (payload.email || payload.name)) {
@@ -2282,8 +2326,10 @@ const App = (() => {
       return;
     }
     
+    const facebookAppId = getConfiguredFacebookAppId();
+
     // Check if Facebook SDK is initialized
-    if (typeof FB !== 'undefined' && FB.login) {
+    if (facebookAppId && typeof FB !== 'undefined' && FB.login) {
       try {
         FB.login(function(response) {
           if (response && response.authResponse) {
@@ -2437,6 +2483,7 @@ const App = (() => {
     const tabs = document.getElementById("authTabsContainer");
     const form = document.getElementById("authForm");
     const phoneView = document.getElementById("phoneAuthView");
+    const forgotView = document.getElementById("forgotPasswordView");
     const title = document.getElementById("authModalTitle");
 
     if (social) social.style.display = "flex";
@@ -2444,7 +2491,27 @@ const App = (() => {
     if (tabs) tabs.style.display = "flex";
     if (form) form.style.display = "block";
     if (phoneView) phoneView.style.display = "none";
+    if (forgotView) forgotView.style.display = "none";
     if (title) title.innerText = state.authModalTab === 'login' ? "Account Authentication" : "Create Account";
+  }
+
+  function showForgotPasswordView() {
+    SoundFX.playClick();
+    const social = document.getElementById("socialAuthSection");
+    const div = document.getElementById("authStandardDivider");
+    const tabs = document.getElementById("authTabsContainer");
+    const form = document.getElementById("authForm");
+    const phoneView = document.getElementById("phoneAuthView");
+    const forgotView = document.getElementById("forgotPasswordView");
+    const title = document.getElementById("authModalTitle");
+
+    if (social) social.style.display = "none";
+    if (div) div.style.display = "none";
+    if (tabs) tabs.style.display = "none";
+    if (form) form.style.display = "none";
+    if (phoneView) phoneView.style.display = "none";
+    if (forgotView) forgotView.style.display = "block";
+    if (title) title.innerText = "Account Recovery (OTP)";
   }
 
   async function handleDirectPhoneLogin() {
@@ -5522,6 +5589,242 @@ const App = (() => {
     }
   }
 
+  // ==========================================================================
+  // DYNAMIC OAUTH CONFIG, CMS MERGE, NOTICE BOARD, RECOVERY & SESSIONS
+  // ==========================================================================
+  function getConfiguredGoogleClientId() {
+    if (typeof window !== 'undefined' && window.__duOAuthConfig && window.__duOAuthConfig.googleClientId) {
+      return window.__duOAuthConfig.googleClientId;
+    }
+    try {
+      const cached = JSON.parse(localStorage.getItem('du_oauth_config_cache') || '{}');
+      return cached.googleClientId || '';
+    } catch (e) {
+      return '';
+    }
+  }
+
+  async function loadOAuthConfigFromServer() {
+    try {
+      const cached = JSON.parse(localStorage.getItem('du_oauth_config_cache') || '{}');
+      if (typeof window !== 'undefined') window.__duOAuthConfig = cached;
+    } catch (e) {}
+    try {
+      const res = await fetch(`${API_BASE}/api/oauth-config`).then(r => r.ok ? r.json() : null).catch(() => null);
+      if (res && res.success) {
+        const cfg = { googleClientId: res.googleClientId || '', facebookAppId: res.facebookAppId || '' };
+        if (typeof window !== 'undefined') window.__duOAuthConfig = cfg;
+        try { localStorage.setItem('du_oauth_config_cache', JSON.stringify(cfg)); } catch (e) {}
+        if (cfg.facebookAppId && typeof FB !== 'undefined' && FB.init) {
+          try { FB.init({ appId: cfg.facebookAppId, cookie: true, xfbml: true, version: 'v18.0' }); } catch (e) {}
+        }
+      }
+    } catch (e) {}
+  }
+
+  function applyCmsMerge(cms) {
+    if (!cms || typeof cms !== 'object') return;
+    if (typeof DUBankDB !== 'undefined' && typeof DUBankDB.applyCmsOverlay === 'function') {
+      DUBankDB.applyCmsOverlay(cms);
+    }
+  }
+
+  async function loadAndMergeCmsData() {
+    try {
+      const cached = localStorage.getItem('du_cms_cache');
+      if (cached) applyCmsMerge(JSON.parse(cached));
+    } catch (e) {}
+    try {
+      const res = await fetch(`${API_BASE}/api/cms`).then(r => r.ok ? r.json() : null).catch(() => null);
+      if (res && res.success && res.cms) {
+        try { localStorage.setItem('du_cms_cache', JSON.stringify(res.cms)); } catch (e) {}
+        applyCmsMerge(res.cms);
+        loadQuestions();
+        renderRoutineView();
+        renderLibraryView();
+        renderMasterSlides();
+      }
+    } catch (e) {}
+  }
+
+  let cachedNoticesList = [];
+  async function fetchLiveNotices(notifyNew = false) {
+    try {
+      const localStr = localStorage.getItem('du_notices_cache');
+      if (localStr) cachedNoticesList = JSON.parse(localStr) || [];
+    } catch (e) {}
+    try {
+      const res = await fetch(`${API_BASE}/api/notices`).then(r => r.ok ? r.json() : null).catch(() => null);
+      if (res && res.success && Array.isArray(res.notices)) {
+        const seenIds = new Set(JSON.parse(localStorage.getItem('du_seen_notices') || '[]'));
+        const unseen = res.notices.filter(n => n && n.id && !seenIds.has(n.id));
+        cachedNoticesList = res.notices;
+        try { localStorage.setItem('du_notices_cache', JSON.stringify(res.notices)); } catch (e) {}
+        const badge = document.getElementById('noticeBellBadge');
+        if (badge) {
+          badge.textContent = String(unseen.length);
+          badge.style.display = unseen.length > 0 ? 'inline-block' : 'none';
+        }
+        if (notifyNew && unseen.length > 0 && typeof Notification !== 'undefined' && Notification.permission === 'granted') {
+          const top = unseen[0];
+          try { new Notification(`DU Admission Master: ${top.title}`, { body: top.body }); } catch (e) {}
+        }
+      }
+    } catch (e) {}
+  }
+
+  async function openNoticeBoardModal() {
+    SoundFX.playClick();
+    const modal = document.getElementById('noticeBoardModal');
+    if (modal) {
+      modal.classList.add('open');
+      modal.style.display = 'flex';
+    }
+    await fetchLiveNotices(false);
+    const listEl = document.getElementById('noticeBoardList');
+    if (listEl) {
+      if (!cachedNoticesList.length) {
+        listEl.innerHTML = `<div style="text-align:center; padding:24px; color:var(--text-muted);">এখনো কোনো নতুন নোটিশ নেই।</div>`;
+      } else {
+        listEl.innerHTML = cachedNoticesList.map(n => `
+          <div style="padding:12px; border:1px solid var(--border-color); border-radius:10px; background:var(--bg-card);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+              <strong style="font-size:14px; color:var(--accent-primary);">${escapeHtml(n.title)}</strong>
+              <span style="font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--bg-tertiary);">${escapeHtml((n.priority || 'info').toUpperCase())}</span>
+            </div>
+            <div style="font-size:13px; color:var(--text-primary); line-height:1.5; margin-bottom:4px;">${escapeHtml(n.body)}</div>
+            <div style="font-size:11px; color:var(--text-muted);">${n.createdAt ? new Date(n.createdAt).toLocaleString() : ''}</div>
+          </div>
+        `).join('');
+        try {
+          localStorage.setItem('du_seen_notices', JSON.stringify(cachedNoticesList.map(n => n.id)));
+          const badge = document.getElementById('noticeBellBadge');
+          if (badge) badge.style.display = 'none';
+        } catch (e) {}
+      }
+    }
+  }
+
+  function closeNoticeBoardModal() {
+    const modal = document.getElementById('noticeBoardModal');
+    if (modal) {
+      modal.classList.remove('open');
+      modal.style.display = 'none';
+    }
+  }
+
+  async function enableBrowserNotifications() {
+    if (typeof Notification === 'undefined') {
+      showToast('তোমার ব্রাউজার নোটিফিকেশন সাপোর্ট করে না।', '');
+      return;
+    }
+    const perm = await Notification.requestPermission();
+    if (perm === 'granted') {
+      showToast('ব্রাউজার নোটিফিকেশন চালু হয়েছে!', '');
+    } else {
+      showToast('নোটিফিকেশন পারমিশন দেওয়া হয়নি।', '');
+    }
+  }
+
+  async function requestStudentRecoveryOtp() {
+    const identifier = (document.getElementById('recStudentIdentifier')?.value || '').trim();
+    if (!identifier) return showToast('ইউজারনেম, ইমেইল বা ফোন নম্বর দাও।', '');
+    const res = await fetch(`${API_BASE}/api/recovery/request`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ accountType: 'student', identifier })
+    }).then(r => r.json()).catch(() => null);
+    showToast((res && res.message) || 'রিকভারি কোড পাঠানো হয়েছে।', '');
+  }
+
+  async function verifyStudentRecoveryOtp() {
+    const identifier = (document.getElementById('recStudentIdentifier')?.value || '').trim();
+    const otp = (document.getElementById('recStudentOtp')?.value || '').trim();
+    const newPassword = document.getElementById('recStudentNewPass')?.value || '';
+    if (!identifier || !otp || newPassword.length < 4) {
+      return showToast('সব তথ্য সঠিকভাবে পূরণ করো।', '');
+    }
+    const res = await fetch(`${API_BASE}/api/recovery/verify-reset`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ accountType: 'student', identifier, otp, newPassword })
+    }).then(r => r.json()).catch(() => null);
+    if (res && res.success) {
+      showToast('পাসওয়ার্ড সফলভাবে রিসেট হয়েছে! এখন লগইন করো।', '');
+      backToMainAuth();
+    } else {
+      showToast((res && res.message) || 'ভুল কোড বা মেয়াদ শেষ।', '');
+    }
+  }
+
+  async function openSessionsModal() {
+    const modal = document.getElementById('sessionsModal');
+    if (modal) {
+      modal.classList.add('open');
+      modal.style.display = 'flex';
+    }
+    await loadStudentSessions();
+  }
+
+  function closeSessionsModal() {
+    const modal = document.getElementById('sessionsModal');
+    if (modal) {
+      modal.classList.remove('open');
+      modal.style.display = 'none';
+    }
+  }
+
+  async function loadStudentSessions() {
+    const el = document.getElementById('studentSessionsList');
+    if (!el) return;
+    if (!state.auth.token) {
+      el.innerHTML = `<div style="padding:18px; text-align:center; color:var(--text-muted);">সেশন দেখতে প্রথমে অনলাইনে লগইন করো।</div>`;
+      return;
+    }
+    const res = await fetch(`${API_BASE}/api/sessions`, {
+      headers: { 'Authorization': `Bearer ${state.auth.token}` }
+    }).then(r => r.json()).catch(() => null);
+    const list = (res && res.success && Array.isArray(res.sessions)) ? res.sessions : [];
+    if (!list.length) {
+      el.innerHTML = `<div style="padding:18px; text-align:center; color:var(--text-muted);">কোনো অ্যাক্টিভ সেশন পাওয়া যায়নি।</div>`;
+      return;
+    }
+    el.innerHTML = list.map(s => `
+      <div style="padding:10px; border:1px solid var(--border-color); border-radius:8px; display:flex; justify-content:space-between; align-items:center; gap:8px;">
+        <div style="font-size:12px;">
+          <div><b>${escapeHtml(s.device || 'Device')}</b> ${s.isCurrent ? '<span style="color:var(--accent-primary); font-weight:700;">(Current)</span>' : ''}</div>
+          <div style="color:var(--text-muted);">${s.createdAt ? new Date(s.createdAt).toLocaleString() : ''}</div>
+        </div>
+        ${s.isCurrent ? '' : `<button type="button" class="nav-btn" style="padding:4px 10px; font-size:11px; color:var(--danger);" onclick="App.revokeStudentSession('${escapeHtml(s.sessionId)}')">লগআউট</button>`}
+      </div>
+    `).join('');
+  }
+
+  async function revokeStudentSession(sessionId) {
+    if (!state.auth.token) return;
+    const res = await fetch(`${API_BASE}/api/sessions/revoke`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${state.auth.token}` },
+      body: JSON.stringify({ sessionId })
+    }).then(r => r.json()).catch(() => null);
+    if (res && res.success) {
+      showToast('ডিভাইসটি লগআউট করা হয়েছে।', '');
+      loadStudentSessions();
+    }
+  }
+
+  async function revokeAllOtherSessions() {
+    if (!state.auth.token) return;
+    const res = await fetch(`${API_BASE}/api/sessions/revoke-all`, {
+      method: 'POST',
+      headers: { 'Authorization': `Bearer ${state.auth.token}` }
+    }).then(r => r.json()).catch(() => null);
+    if (res && res.success) {
+      showToast('অন্য সব ডিভাইস থেকে লগআউট সম্পন্ন!', '');
+      loadStudentSessions();
+    }
+  }
+
   // Public Interface
   return {
     init,
@@ -5646,6 +5949,16 @@ const App = (() => {
     closeFeedbackModal,
     handleFeedbackSubmit,
     flushPendingFeedback,
+    openNoticeBoardModal,
+    closeNoticeBoardModal,
+    enableBrowserNotifications,
+    showForgotPasswordView,
+    requestStudentRecoveryOtp,
+    verifyStudentRecoveryOtp,
+    openSessionsModal,
+    closeSessionsModal,
+    revokeStudentSession,
+    revokeAllOtherSessions,
     getState: () => state
   };
 })();

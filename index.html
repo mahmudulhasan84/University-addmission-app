@@ -90,11 +90,12 @@
   <script src="https://accounts.google.com/gsi/client" async defer></script>
   <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js"></script>
   <script>
+    window.__duOAuthConfig = { googleClientId: '', facebookAppId: '' };
     window.fbAsyncInit = function() {
-      if (typeof FB !== 'undefined') {
+      if (typeof FB !== 'undefined' && window.__duOAuthConfig && window.__duOAuthConfig.facebookAppId) {
         try {
           FB.init({
-            appId: '1092837465928374',
+            appId: window.__duOAuthConfig.facebookAppId,
             cookie: true,
             xfbml: true,
             version: 'v18.0'
@@ -182,6 +183,12 @@
         <span class="status-dot offline" id="headerStatusDot"></span>
         <span id="headerStatusText" style="font-size: 11px;">Sync</span>
       </div>
+
+      <!-- Live Notice Board Bell -->
+      <button class="icon-btn" id="noticeBellBtn" title="Notice Board & Alerts" onclick="App.openNoticeBoardModal()" style="position: relative;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+        <span id="noticeBellBadge" style="display:none; position:absolute; top:2px; right:2px; background:var(--danger); color:#fff; font-size:9px; font-weight:800; border-radius:999px; min-width:14px; height:14px; line-height:14px; text-align:center; padding:0 3px;">0</span>
+      </button>
 
       <!-- User Account / Profile Direct Trigger -->
       <button class="icon-btn" id="headerAccountBtn" title="Account & Profile" onclick="App.openAuthModal()">
@@ -584,7 +591,67 @@
         <button type="submit" class="nav-btn primary" id="authSubmitBtn" style="width: 100%; justify-content: center; padding: 11px; font-weight: 700;">
           <span>Sign In</span> <span>➔</span>
         </button>
+        <div style="text-align: center; margin-top: 10px;">
+          <button type="button" onclick="App.showForgotPasswordView()" style="background:none; border:none; color:var(--accent-primary); font-size:12px; font-weight:700; cursor:pointer;">পাসওয়ার্ড ভুলে গেছো? (Account Recovery)</button>
+        </div>
       </form>
+
+      <!-- Student Forgot Password / Recovery View -->
+      <div id="forgotPasswordView" style="display: none;">
+        <div style="font-size: 13px; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.5;">
+          তোমার ইউজারনেম, ইমেইল বা ফোন নম্বর দাও। ৬-ডিজিটের রিকভারি কোড অ্যাডমিন টেলিগ্রাম / পোর্টালে পাঠানো হবে।
+        </div>
+        <div style="margin-bottom: 10px;">
+          <input type="text" id="recStudentIdentifier" class="drawer-select" style="width: 100%;" placeholder="Username / Email / Phone">
+        </div>
+        <button type="button" class="nav-btn" style="width: 100%; justify-content: center; margin-bottom: 12px;" onclick="App.requestStudentRecoveryOtp()">
+          ৬-ডিজিটের কোড পাঠাও (Send OTP)
+        </button>
+        <div style="margin-bottom: 10px;">
+          <input type="text" id="recStudentOtp" class="drawer-select" style="width: 100%;" placeholder="6-Digit OTP">
+        </div>
+        <div style="margin-bottom: 12px;">
+          <input type="password" id="recStudentNewPass" class="drawer-select" style="width: 100%;" placeholder="New Password (min 4 chars)">
+        </div>
+        <button type="button" class="nav-btn primary" style="width: 100%; justify-content: center; padding: 11px; font-weight: 700;" onclick="App.verifyStudentRecoveryOtp()">
+          পাসওয়ার্ড রিসেট করো
+        </button>
+        <div style="margin-top: 12px; text-align: center;">
+          <button type="button" onclick="App.backToMainAuth()" style="background: none; border: none; color: var(--text-muted); font-size: 12px; cursor: pointer;">← ফিরে যাও</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIVE NOTICE BOARD MODAL -->
+  <div class="modal-overlay" id="noticeBoardModal" style="display: none;">
+    <div class="auth-modal-box" style="max-width: 540px; max-height: 82vh; display: flex; flex-direction: column;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <h3 style="font-size: 17px; font-weight: 800; color: var(--accent-primary); margin: 0;">নোটিশ বোর্ড ও লাইভ আপডেট</h3>
+        <button class="drawer-close-btn" onclick="App.closeNoticeBoardModal()">✕</button>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom: 12px; flex-wrap:wrap;">
+        <span style="font-size: 12px; color: var(--text-secondary);">গুরুত্বপূর্ণ ভর্তি তথ্য ও পরীক্ষার সময়সূচি</span>
+        <button type="button" class="nav-btn" style="padding: 5px 10px; font-size: 11.5px;" onclick="App.enableBrowserNotifications()">ব্রাউজার নোটিফিকেশন চালু করো</button>
+      </div>
+      <div id="noticeBoardList" style="overflow-y: auto; display: flex; flex-direction: column; gap: 10px;">
+        <div style="text-align: center; padding: 24px; color: var(--text-muted);">নোটিশ লোড হচ্ছে...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVE SESSIONS & DEVICES MODAL -->
+  <div class="modal-overlay" id="sessionsModal" style="display: none;">
+    <div class="auth-modal-box" style="max-width: 520px; max-height: 82vh; display: flex; flex-direction: column;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <h3 style="font-size: 17px; font-weight: 800; color: var(--accent-primary); margin: 0;">অ্যাক্টিভ ডিভাইস ও সেশন</h3>
+        <button class="drawer-close-btn" onclick="App.closeSessionsModal()">✕</button>
+      </div>
+      <div style="margin-bottom: 12px; display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-size: 12px; color: var(--text-secondary);">তোমার অ্যাকাউন্টে লগইন থাকা ডিভাইসগুলো</span>
+        <button type="button" class="nav-btn" style="padding: 5px 10px; font-size: 11.5px; color: var(--danger);" onclick="App.revokeAllOtherSessions()">অন্য সব ডিভাইস লগআউট করো</button>
+      </div>
+      <div id="studentSessionsList" style="overflow-y: auto; display: flex; flex-direction: column; gap: 8px;"></div>
     </div>
   </div>
 

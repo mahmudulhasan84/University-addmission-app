@@ -217,7 +217,7 @@ async function itAsync(desc, fn) {
     // 8. Server HTTP Live Test
     // -------------------------------------------------------------
     console.log('\n--- 8. Server Live HTTP Security Endpoint Verification ---');
-    const { server, ADMIN_SECRET_KEY } = require('./server.js');
+    const { server, serverDB } = require('./server.js');
 
     await new Promise((resolve, reject) => {
         server.listen(0, '127.0.0.1', () => resolve());
@@ -271,16 +271,15 @@ async function itAsync(desc, fn) {
         assert.strictEqual(res.statusCode, 200, `Expected 200, got ${res.statusCode}`);
     });
 
-    await itAsync('Admin login rejects backdoor passwords admin123 and hameem2026', async () => {
+    await itAsync('Admin login rejects backdoor passwords and removed hardcoded master key', async () => {
         const res1 = await makeRequest('/api/admin/login', 'POST', JSON.stringify({ adminKey: 'admin123' }));
         assert.strictEqual(res1.statusCode, 401, 'admin123 must be rejected with 401');
 
         const res2 = await makeRequest('/api/admin/login', 'POST', JSON.stringify({ username: 'admin', password: 'hameem2026' }));
         assert.strictEqual(res2.statusCode, 401, 'hameem2026 must be rejected with 401');
 
-        // Correct adminKey works
-        const res3 = await makeRequest('/api/admin/login', 'POST', JSON.stringify({ adminKey: ADMIN_SECRET_KEY }));
-        assert.strictEqual(res3.statusCode, 200, 'Valid ADMIN_SECRET_KEY must succeed with 200');
+        const res3 = await makeRequest('/api/admin/login', 'POST', JSON.stringify({ adminKey: 'du_admin_2026_master_key' }));
+        assert.strictEqual(res3.statusCode, 401, 'Removed hardcoded master key must be rejected with 401');
     });
 
     await itAsync('Direct request to dotfiles (e.g. /.env) returns 403 Forbidden', async () => {
@@ -288,14 +287,18 @@ async function itAsync(desc, fn) {
         assert.strictEqual(res.statusCode, 403, `Expected 403, got ${res.statusCode}`);
     });
 
-    await itAsync('Admin setup strictly rejects unauthorized setup requests without masterKey', async () => {
+    await itAsync('Admin setup strictly rejects unauthorized setup requests when already configured', async () => {
+        serverDB.adminConfig = { username: 'existing_admin', salt: 's', passwordHash: 'h' };
         const res = await makeRequest('/api/admin/setup', 'POST', JSON.stringify({ username: 'hacker', password: 'password123' }));
         assert.strictEqual(res.statusCode, 403, `Expected 403, got ${res.statusCode}`);
     });
 
-    await itAsync('Admin setup succeeds when provided with valid masterKey', async () => {
-        const res = await makeRequest('/api/admin/setup', 'POST', JSON.stringify({ username: 'admin', password: 'newSecurePassword2026', masterKey: ADMIN_SECRET_KEY }));
+    await itAsync('Admin first-time setup succeeds and issues adminToken', async () => {
+        serverDB.adminConfig = null;
+        const res = await makeRequest('/api/admin/setup', 'POST', JSON.stringify({ username: 'admin', password: 'newSecurePassword2026' }));
         assert.strictEqual(res.statusCode, 200, `Expected 200, got ${res.statusCode}`);
+        const data = JSON.parse(res.body);
+        assert(data.adminToken, 'Admin setup returned adminToken');
     });
 
     await itAsync('Admin login succeeds with configured username and password', async () => {
