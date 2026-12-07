@@ -146,7 +146,18 @@ function randomHex(byteLen = 16) {
   return toHex(arr);
 }
 
-async function hashPasswordWorker(password, salt) {
+function constantTimeEqual(a, b) {
+  const s1 = String(a || '');
+  const s2 = String(b || '');
+  if (s1.length !== s2.length) return false;
+  let diff = 0;
+  for (let i = 0; i < s1.length; i++) {
+    diff |= s1.charCodeAt(i) ^ s2.charCodeAt(i);
+  }
+  return diff === 0;
+}
+
+async function hashPasswordWorker(password, salt, iterations = 100000) {
   const enc = new TextEncoder();
   const keyMaterial = await crypto.subtle.importKey(
     'raw',
@@ -159,13 +170,82 @@ async function hashPasswordWorker(password, salt) {
     {
       name: 'PBKDF2',
       salt: enc.encode(String(salt || '')),
-      iterations: 10000,
+      iterations: Number(iterations) || 100000,
       hash: 'SHA-256'
     },
     keyMaterial,
     256
   );
   return toHex(bits);
+}
+
+async function revokeAllAdminSessions(kv) {
+  if (!kv) return;
+  let cursor = undefined;
+  do {
+    const page = await kv.list({ prefix: 'admin_sess:', cursor, limit: 1000 });
+    await Promise.all(page.keys.map(k => kv.delete(k.name).catch(() => {})));
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+}
+
+function maskEmailAddress(email) {
+  const s = String(email || '').trim();
+  const at = s.indexOf('@');
+  if (at <= 1) return s ? '***' + s.slice(at) : '';
+  return s[0] + '***' + s.slice(at - 1);
+}
+
+async function sendAdminRecoveryEmail(env, toEmail, subject, htmlBody, textBody) {
+  const cfg = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_email_config', 'json').catch(() => null) : null) || {};
+  const webhookUrl = String(env.EMAIL_WEBHOOK_URL || cfg.appsScriptUrl || '').trim();
+  const resendKey = String(env.RESEND_API_KEY || cfg.resendApiKey || '').trim();
+  const fromEmail = String(env.RESEND_FROM_EMAIL || cfg.fromEmail || 'onboarding@resend.dev').trim();
+
+  if (webhookUrl) {
+    try {
+      const res = await fetch(webhookUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ to: toEmail, subject, html: htmlBody, text: textBody })
+      });
+      const data = await res.json().catch(() => null);
+      if (res.ok && (!data || data.ok !== false)) {
+        return { ok: true, provider: 'apps_script' };
+      }
+      return { ok: false, error: (data && data.error) || `Apps Script HTTP ${res.status}` };
+    } catch (err) {
+      return { ok: false, error: err.message || 'Apps Script request failed' };
+    }
+  }
+
+  if (resendKey) {
+    try {
+      const res = await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${resendKey}`
+        },
+        body: JSON.stringify({
+          from: fromEmail,
+          to: [toEmail],
+          subject,
+          html: htmlBody,
+          text: textBody
+        })
+      });
+      const data = await res.json().catch(() => null);
+      if (res.ok && data && data.id) {
+        return { ok: true, provider: 'resend', id: data.id };
+      }
+      return { ok: false, error: (data && data.message) || `Resend HTTP ${res.status}` };
+    } catch (err) {
+      return { ok: false, error: err.message || 'Resend request failed' };
+    }
+  }
+
+  return { ok: false, notConfigured: true, error: 'Gmail delivery is not configured (Apps Script URL or Resend API Key required).' };
 }
 
 async function issueAdminSession(kv, username, request = null) {
@@ -966,7 +1046,11 @@ export default {
     // ----------------------------------------------------------------------
     if (pathname === '/api/admin/status' && request.method === 'GET') {
       const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
-      return jsonResponse({ success: true, configured: Boolean(creds && creds.username && creds.hash) });
+      return jsonResponse({
+        success: true,
+        configured: Boolean(creds && creds.username && creds.hash),
+        hasRecoveryEmail: Boolean(creds && creds.recoveryEmail)
+      });
     }
 
     if (pathname === '/api/admin/setup' && request.method === 'POST') {
@@ -978,31 +1062,185 @@ export default {
       const isFirstSetup = !(existingCreds && existingCreds.hash);
       const envKey = String(env.ADMIN_SECRET_KEY || '').trim();
       const masterKey = String(body.masterKey || '').trim();
-      const authorized = isFirstSetup || (envKey && masterKey && masterKey === envKey) || (await isAuthorizedAdmin(request, env));
-      if (!authorized) {
-        return jsonResponse({ success: false, message: 'Unauthorized! Active admin session required to update credentials.' }, 403);
+      const currentPassword = String(body.currentPassword || '');
+
+      let currentPwValid = false;
+      if (!isFirstSetup && currentPassword && existingCreds && existingCreds.salt && existingCreds.hash) {
+        const curHash = await hashPasswordWorker(currentPassword, existingCreds.salt, existingCreds.iterations || 10000);
+        currentPwValid = constantTimeEqual(curHash, existingCreds.hash);
       }
 
-      const username = String(body.username || 'admin').trim().slice(0, 64);
-      const password = String(body.password || '');
+      const authorized = isFirstSetup || currentPwValid || (envKey && masterKey && constantTimeEqual(masterKey, envKey));
+      if (!authorized) {
+        return jsonResponse({
+          success: false,
+          message: isFirstSetup ? 'Unauthorized setup request.' : 'Current password verification is required to change admin credentials.'
+        }, 403);
+      }
 
-      if (!username || password.length < 4) {
-        return jsonResponse({ success: false, message: 'Username and at least a 4-character password are required.' }, 400);
+      const username = String(body.username || (existingCreds && existingCreds.username) || 'admin').trim().slice(0, 64);
+      const password = String(body.password || '');
+      const recoveryEmail = String(body.recoveryEmail || (existingCreds && existingCreds.recoveryEmail) || '').trim().toLowerCase();
+
+      if (!username || password.length < 6) {
+        return jsonResponse({ success: false, message: 'Username and a strong password (minimum 6 characters) are required.' }, 400);
+      }
+      if (recoveryEmail && !/^[^\s@]+@gmail\.com$/i.test(recoveryEmail)) {
+        return jsonResponse({ success: false, message: 'Please enter a valid @gmail.com recovery address.' }, 400);
       }
 
       const salt = randomHex(16);
-      const hash = await hashPasswordWorker(password, salt);
+      const iterations = 100000;
+      const hash = await hashPasswordWorker(password, salt, iterations);
       if (env.FEEDBACK_KV) {
+        if (!isFirstSetup) await revokeAllAdminSessions(env.FEEDBACK_KV);
         await env.FEEDBACK_KV.put('admin_credentials', JSON.stringify({
           username,
           salt,
           hash,
+          iterations,
+          recoveryEmail,
           updatedAt: new Date().toISOString()
         }));
       }
       const adminToken = await issueAdminSession(env.FEEDBACK_KV, username, request);
       await addAuditLogKV(env, username, isFirstSetup ? 'ADMIN_SETUP' : 'ADMIN_PASSWORD_CHANGE', username, 'Admin credentials configured');
-      return jsonResponse({ success: true, adminToken, username });
+      return jsonResponse({ success: true, adminToken, username, hasRecoveryEmail: Boolean(recoveryEmail) });
+    }
+
+    if (pathname === '/api/admin/change-password' && request.method === 'POST') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      if (!body || typeof body !== 'object') {
+        return jsonResponse({ success: false, message: 'Invalid JSON payload' }, 400);
+      }
+      const currentPassword = String(body.currentPassword || '');
+      const newPassword = String(body.newPassword || '');
+      const recoveryEmailRaw = body.recoveryEmail !== undefined ? String(body.recoveryEmail || '').trim().toLowerCase() : undefined;
+
+      const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
+      if (!creds || !creds.hash || !creds.salt) {
+        return jsonResponse({ success: false, message: 'Admin credentials are not configured yet.' }, 400);
+      }
+      const curHash = await hashPasswordWorker(currentPassword, creds.salt, creds.iterations || 10000);
+      if (!currentPassword || !constantTimeEqual(curHash, creds.hash)) {
+        return jsonResponse({ success: false, message: 'Current password is incorrect!' }, 403);
+      }
+      if (newPassword.length < 6) {
+        return jsonResponse({ success: false, message: 'New password must be at least 6 characters long.' }, 400);
+      }
+      if (recoveryEmailRaw && !/^[^\s@]+@gmail\.com$/i.test(recoveryEmailRaw)) {
+        return jsonResponse({ success: false, message: 'Please enter a valid @gmail.com address.' }, 400);
+      }
+
+      const salt = randomHex(16);
+      const iterations = 100000;
+      const hash = await hashPasswordWorker(newPassword, salt, iterations);
+      const nextEmail = recoveryEmailRaw !== undefined ? recoveryEmailRaw : (creds.recoveryEmail || '');
+
+      if (env.FEEDBACK_KV) {
+        await revokeAllAdminSessions(env.FEEDBACK_KV);
+        await env.FEEDBACK_KV.put('admin_credentials', JSON.stringify({
+          username: creds.username,
+          salt,
+          hash,
+          iterations,
+          recoveryEmail: nextEmail,
+          updatedAt: new Date().toISOString()
+        }));
+      }
+      const adminToken = await issueAdminSession(env.FEEDBACK_KV, creds.username, request);
+      await addAuditLogKV(env, creds.username, 'ADMIN_PASSWORD_CHANGE', creds.username, 'Password updated after verifying previous password');
+      return jsonResponse({ success: true, adminToken, username: creds.username, message: 'Admin password updated successfully! All previous sessions were revoked.' });
+    }
+
+    if (pathname === '/api/admin/email-config' && request.method === 'GET') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
+      const cfg = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_email_config', 'json').catch(() => null) : null) || {};
+      const hasWebhook = Boolean(env.EMAIL_WEBHOOK_URL || cfg.appsScriptUrl);
+      const hasResend = Boolean(env.RESEND_API_KEY || cfg.resendApiKey);
+      const recEmail = (creds && creds.recoveryEmail) || '';
+      return jsonResponse({
+        success: true,
+        hasRecoveryEmail: Boolean(recEmail),
+        recoveryEmailMasked: maskEmailAddress(recEmail),
+        configured: Boolean(recEmail && (hasWebhook || hasResend)),
+        hasAppsScriptUrl: hasWebhook,
+        hasResendApiKey: hasResend
+      });
+    }
+
+    if (pathname === '/api/admin/email-config' && request.method === 'POST') {
+      if (!(await isAuthorizedAdmin(request, env))) {
+        return jsonResponse({ success: false, message: 'Unauthorized admin access' }, 401);
+      }
+      const body = await request.json().catch(() => null);
+      if (!body || typeof body !== 'object') {
+        return jsonResponse({ success: false, message: 'Invalid JSON payload' }, 400);
+      }
+      const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
+      if (!creds || !creds.hash || !creds.salt) {
+        return jsonResponse({ success: false, message: 'Admin credentials not found.' }, 400);
+      }
+      const currentPassword = String(body.currentPassword || '');
+      const curHash = await hashPasswordWorker(currentPassword, creds.salt, creds.iterations || 10000);
+      if (!currentPassword || !constantTimeEqual(curHash, creds.hash)) {
+        return jsonResponse({ success: false, message: 'Current admin password is required to update Gmail recovery settings.' }, 403);
+      }
+
+      const nextEmail = body.recoveryEmail !== undefined ? String(body.recoveryEmail || '').trim().toLowerCase() : (creds.recoveryEmail || '');
+      if (!nextEmail || !/^[^\s@]+@gmail\.com$/i.test(nextEmail)) {
+        return jsonResponse({ success: false, message: 'A valid @gmail.com address is required.' }, 400);
+      }
+
+      const existingCfg = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_email_config', 'json').catch(() => null) : null) || {};
+      const appsScriptUrl = body.appsScriptUrl ? String(body.appsScriptUrl).trim() : (existingCfg.appsScriptUrl || '');
+      const resendApiKey = body.resendApiKey ? String(body.resendApiKey).trim() : (existingCfg.resendApiKey || '');
+
+      if (appsScriptUrl && !/^https:\/\/script\.(google|googleusercontent)\.com\//i.test(appsScriptUrl)) {
+        return jsonResponse({ success: false, message: 'Apps Script URL must start with https://script.google.com/ or https://script.googleusercontent.com/' }, 400);
+      }
+
+      if (env.FEEDBACK_KV) {
+        await env.FEEDBACK_KV.put('admin_credentials', JSON.stringify({
+          ...creds,
+          recoveryEmail: nextEmail,
+          updatedAt: new Date().toISOString()
+        }));
+        await env.FEEDBACK_KV.put('admin_email_config', JSON.stringify({
+          appsScriptUrl,
+          resendApiKey,
+          updatedAt: new Date().toISOString()
+        }));
+      }
+
+      let testResult = null;
+      if (body.test) {
+        testResult = await sendAdminRecoveryEmail(
+          env,
+          nextEmail,
+          'DU Admission Master — Admin Gmail Recovery Test',
+          '<p>Your Admin Gmail Recovery integration is active and working properly.</p>',
+          'Your Admin Gmail Recovery integration is active and working properly.'
+        );
+        if (!testResult.ok) {
+          return jsonResponse({ success: false, message: testResult.error || 'Failed to send test email to Gmail.' }, 400);
+        }
+      }
+
+      await addAuditLogKV(env, creds.username, 'ADMIN_EMAIL_CONFIG', maskEmailAddress(nextEmail), body.test ? 'Saved & tested Gmail recovery' : 'Saved Gmail recovery settings');
+      return jsonResponse({
+        success: true,
+        hasRecoveryEmail: true,
+        recoveryEmailMasked: maskEmailAddress(nextEmail),
+        configured: Boolean(appsScriptUrl || resendApiKey || env.EMAIL_WEBHOOK_URL || env.RESEND_API_KEY),
+        testResult
+      });
     }
 
     if (pathname === '/api/admin/login' && request.method === 'POST') {
@@ -1025,7 +1263,7 @@ export default {
       const adminKey = String(body.adminKey || '').trim();
       const envKey = String(env.ADMIN_SECRET_KEY || '').trim();
 
-      if (envKey && adminKey && adminKey === envKey) {
+      if (envKey && adminKey && constantTimeEqual(adminKey, envKey)) {
         await clearAuthFailureKV(env, `adm:${clientIp}`);
         const adminToken = await issueAdminSession(env.FEEDBACK_KV, username || 'admin', request);
         await addAuditLogKV(env, username || 'admin', 'ADMIN_LOGIN', 'Admin Portal', 'Authenticated via environment key');
@@ -1036,9 +1274,21 @@ export default {
       if (!creds || !creds.username || !creds.hash || !creds.salt) {
         return jsonResponse({ success: false, message: 'No admin password is configured on the server yet! Click the setup link below to set a new password.' }, 401);
       }
-      const checkHash = await hashPasswordWorker(password, creds.salt);
-      if (username === creds.username && checkHash === creds.hash) {
+      const iter = creds.iterations || 10000;
+      const checkHash = await hashPasswordWorker(password, creds.salt, iter);
+      if (username === creds.username && constantTimeEqual(checkHash, creds.hash)) {
         await clearAuthFailureKV(env, `adm:${clientIp}`);
+        if (iter < 100000 && env.FEEDBACK_KV) {
+          const newSalt = randomHex(16);
+          const newHash = await hashPasswordWorker(password, newSalt, 100000);
+          await env.FEEDBACK_KV.put('admin_credentials', JSON.stringify({
+            ...creds,
+            salt: newSalt,
+            hash: newHash,
+            iterations: 100000,
+            updatedAt: new Date().toISOString()
+          })).catch(() => {});
+        }
         const adminToken = await issueAdminSession(env.FEEDBACK_KV, creds.username, request);
         await addAuditLogKV(env, creds.username, 'ADMIN_LOGIN', 'Admin Portal', `IP: ${clientIp}`);
         return jsonResponse({ success: true, adminToken, username: creds.username });
@@ -1518,14 +1768,21 @@ export default {
       const accountType = (body && body.accountType === 'admin') ? 'admin' : 'student';
       const identifier = String((body && body.identifier) || '').trim();
       if (!identifier) {
-        return jsonResponse({ success: false, message: 'Username, email, or phone is required.' }, 400);
+        return jsonResponse({ success: false, message: accountType === 'admin' ? 'Your registered Admin Gmail is required.' : 'Username, email, or phone is required.' }, 400);
       }
 
       let targetUsername = null;
+      let adminRecoveryEmail = '';
       if (accountType === 'admin') {
         const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
-        if (creds && (creds.username === identifier || identifier.toLowerCase() === 'admin')) {
+        if (!creds || !creds.recoveryEmail) {
+          return jsonResponse({ success: false, message: 'Admin Recovery Gmail is not configured. Password recovery is disabled.' }, 403);
+        }
+        if (identifier.toLowerCase() === creds.recoveryEmail.toLowerCase()) {
           targetUsername = creds.username;
+          adminRecoveryEmail = creds.recoveryEmail;
+        } else {
+          return jsonResponse({ success: false, message: 'This Gmail does not match the registered Admin Recovery Gmail.' }, 403);
         }
       } else {
         const rawUsers = await listKvUsersRaw(env.FEEDBACK_KV);
@@ -1546,11 +1803,29 @@ export default {
       const otp = String(100000 + (otpArr[0] % 900000));
       const expiresAt = new Date(Date.now() + 10 * 60 * 1000).toISOString();
 
+      if (accountType === 'admin') {
+        const emailRes = await sendAdminRecoveryEmail(
+          env,
+          adminRecoveryEmail,
+          'DU Admission Master — Admin Password Reset OTP',
+          `<div style="font-family:sans-serif;padding:16px;"><h2>DU Admission Master — Admin Recovery</h2><p>Your 6-digit password reset verification code is:</p><div style="font-size:28px;font-weight:800;letter-spacing:4px;color:#8b0000;margin:12px 0;">${otp}</div><p>This code expires in 10 minutes. If you did not request this, ignore this email.</p></div>`,
+          `DU Admission Master Admin Password Reset OTP: ${otp} (valid for 10 minutes)`
+        );
+        if (!emailRes.ok) {
+          return jsonResponse({
+            success: false,
+            message: emailRes.notConfigured
+              ? 'Gmail OTP delivery is not configured yet! Admin password recovery is blocked for security.'
+              : (`Failed to send OTP to Gmail: ${emailRes.error}`)
+          }, 400);
+        }
+      }
+
       if (env.FEEDBACK_KV) {
         await env.FEEDBACK_KV.put(`recovery:${accountType}:${targetUsername}`, JSON.stringify({
           accountType,
           username: targetUsername,
-          identifier,
+          identifier: accountType === 'admin' ? adminRecoveryEmail : identifier,
           otp,
           attempts: 0,
           createdAt: new Date().toISOString(),
@@ -1568,19 +1843,19 @@ export default {
             expiresAt
           });
           await env.FEEDBACK_KV.put('recovery_requests_list', JSON.stringify(filtered)).catch(() => {});
-        }
 
-        const tgCfg = await env.FEEDBACK_KV.get('telegram_config', 'json').catch(() => null);
-        if (tgCfg && tgCfg.botToken && tgCfg.chatId) {
-          const tgText = [
-            `<b>DU Admission Master — Password Reset OTP (${accountType.toUpperCase()})</b>`,
-            '',
-            `<b>Account:</b> ${escapeTelegramHtml(targetUsername)}`,
-            `<b>Identifier:</b> ${escapeTelegramHtml(identifier)}`,
-            `<b>6-Digit OTP:</b> <code>${otp}</code>`,
-            `<i>Expires in 10 minutes (${escapeTelegramHtml(expiresAt)})</i>`
-          ].join('\n');
-          await sendTelegramRawText(tgCfg.botToken, tgCfg.chatId, tgText).catch(() => {});
+          const tgCfg = await env.FEEDBACK_KV.get('telegram_config', 'json').catch(() => null);
+          if (tgCfg && tgCfg.botToken && tgCfg.chatId) {
+            const tgText = [
+              `<b>DU Admission Master — Password Reset OTP (STUDENT)</b>`,
+              '',
+              `<b>Account:</b> ${escapeTelegramHtml(targetUsername)}`,
+              `<b>Identifier:</b> ${escapeTelegramHtml(identifier)}`,
+              `<b>6-Digit OTP:</b> <code>${otp}</code>`,
+              `<i>Expires in 10 minutes (${escapeTelegramHtml(expiresAt)})</i>`
+            ].join('\n');
+            await sendTelegramRawText(tgCfg.botToken, tgCfg.chatId, tgText).catch(() => {});
+          }
         }
       }
 
@@ -1588,7 +1863,9 @@ export default {
         success: true,
         accountType,
         username: targetUsername,
-        message: '6-digit recovery code generated and dispatched to Admin Telegram / Portal. Valid for 10 minutes.'
+        message: accountType === 'admin'
+          ? 'A 6-digit verification code has been sent to your registered Gmail. Valid for 10 minutes.'
+          : '6-digit recovery code generated and dispatched to Admin Telegram / Portal. Valid for 10 minutes.'
       });
     }
 
@@ -1599,17 +1876,18 @@ export default {
       const otp = String((body && body.otp) || '').trim();
       const newPassword = String((body && body.newPassword) || '');
 
-      if (!identifier || !otp || newPassword.length < 4) {
-        return jsonResponse({ success: false, message: 'Identifier, 6-digit OTP, and a new password (min 4 chars) are required.' }, 400);
+      const minLen = accountType === 'admin' ? 6 : 4;
+      if (!identifier || !otp || newPassword.length < minLen) {
+        return jsonResponse({ success: false, message: `Gmail/Identifier, 6-digit OTP, and a new password (min ${minLen} chars) are required.` }, 400);
       }
 
       let targetUsername = identifier;
       if (accountType === 'admin') {
         const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
-        if (creds && (creds.username === identifier || identifier.toLowerCase() === 'admin')) {
+        if (creds && creds.recoveryEmail && identifier.toLowerCase() === creds.recoveryEmail.toLowerCase()) {
           targetUsername = creds.username;
         } else {
-          return jsonResponse({ success: false, message: 'No matching account found.' }, 404);
+          return jsonResponse({ success: false, message: 'This Gmail does not match the registered Admin Recovery Gmail.' }, 403);
         }
       } else {
         const rawUsers = await listKvUsersRaw(env.FEEDBACK_KV);
@@ -1630,23 +1908,27 @@ export default {
         await env.FEEDBACK_KV.delete(recKey).catch(() => {});
         return jsonResponse({ success: false, message: 'Too many invalid OTP attempts. Please request a new code.' }, 429);
       }
-      if (rec.otp !== otp) {
+      if (!constantTimeEqual(rec.otp, otp)) {
         rec.attempts = (rec.attempts || 0) + 1;
         await env.FEEDBACK_KV.put(recKey, JSON.stringify(rec), { expirationTtl: 600 }).catch(() => {});
         return jsonResponse({ success: false, message: 'Invalid 6-digit recovery code.' }, 400);
       }
 
       const salt = randomHex(16);
-      const hash = await hashPasswordWorker(newPassword, salt);
+      const iterations = 100000;
+      const hash = await hashPasswordWorker(newPassword, salt, iterations);
       if (accountType === 'admin') {
         const creds = await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null);
+        await revokeAllAdminSessions(env.FEEDBACK_KV);
         await env.FEEDBACK_KV.put('admin_credentials', JSON.stringify({
           username: (creds && creds.username) || targetUsername,
           salt,
           hash,
+          iterations,
+          recoveryEmail: (creds && creds.recoveryEmail) || identifier.toLowerCase(),
           updatedAt: new Date().toISOString()
         }));
-        await addAuditLogKV(env, targetUsername, 'ADMIN_RECOVERY_RESET', targetUsername, 'Admin password reset via 6-digit OTP');
+        await addAuditLogKV(env, targetUsername, 'ADMIN_RECOVERY_RESET', targetUsername, 'Admin password reset via Gmail 6-digit OTP');
       } else {
         const user = await env.FEEDBACK_KV.get(`user:${targetUsername}`, 'json').catch(() => null);
         if (!user) return jsonResponse({ success: false, message: 'User not found.' }, 404);
@@ -1660,7 +1942,7 @@ export default {
       }
 
       await env.FEEDBACK_KV.delete(recKey).catch(() => {});
-      return jsonResponse({ success: true, message: 'Password reset successfully! You can now log in.' });
+      return jsonResponse({ success: true, message: 'Password reset successfully! You can now log in with your new password.' });
     }
 
     if (pathname === '/api/admin/recovery-requests' && request.method === 'GET') {

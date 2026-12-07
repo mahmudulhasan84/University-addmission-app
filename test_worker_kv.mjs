@@ -124,19 +124,60 @@ async function main() {
     studentToken = loginNew.json.token;
   });
 
-  await test('4. Admin password recovery + re-login with NEW password', async () => {
-    const reqOtp = await callWorker(env, 'POST', '/api/recovery/request', { accountType: 'admin', identifier: 'superadmin' });
-    assert.strictEqual(reqOtp.status, 200);
+  await test('4. Admin change-password (requires previous password) & Gmail-only recovery', async () => {
+    const badChange = await callWorker(env, 'POST', '/api/admin/change-password', {
+      currentPassword: 'WrongPreviousPassword',
+      newPassword: 'AnotherPass999'
+    }, { Authorization: `Bearer ${adminToken}` });
+    assert.strictEqual(badChange.status, 403);
+
+    const okChange = await callWorker(env, 'POST', '/api/admin/change-password', {
+      currentPassword: 'StrongPassword123',
+      newPassword: 'StrongPass456!',
+      recoveryEmail: 'owner.admin@gmail.com'
+    }, { Authorization: `Bearer ${adminToken}` });
+    assert.strictEqual(okChange.status, 200);
+    assert.ok(okChange.json.adminToken);
+    adminToken = okChange.json.adminToken;
+
+    const emailSave = await callWorker(env, 'POST', '/api/admin/email-config', {
+      currentPassword: 'StrongPass456!',
+      recoveryEmail: 'owner.admin@gmail.com',
+      appsScriptUrl: 'https://script.google.com/macros/s/mock-test/exec'
+    }, { Authorization: `Bearer ${adminToken}` });
+    assert.strictEqual(emailSave.status, 200);
+
+    const badGmailReq = await callWorker(env, 'POST', '/api/recovery/request', { accountType: 'admin', identifier: 'attacker@gmail.com' });
+    assert.strictEqual(badGmailReq.status, 403);
+
+    let sentPayload = null;
+    const origFetch = globalThis.fetch;
+    globalThis.fetch = async (url, opts) => {
+      sentPayload = JSON.parse(opts.body);
+      return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+    };
+    try {
+      const reqOtp = await callWorker(env, 'POST', '/api/recovery/request', { accountType: 'admin', identifier: 'owner.admin@gmail.com' });
+      assert.strictEqual(reqOtp.status, 200);
+      assert.strictEqual(sentPayload.to, 'owner.admin@gmail.com');
+    } finally {
+      globalThis.fetch = origFetch;
+    }
+
     const rec = await kv.get('recovery:admin:superadmin', 'json');
     assert.ok(rec && /^\d{6}$/.test(rec.otp));
 
     const reset = await callWorker(env, 'POST', '/api/recovery/verify-reset', {
       accountType: 'admin',
-      identifier: 'superadmin',
+      identifier: 'owner.admin@gmail.com',
       otp: rec.otp,
       newPassword: 'NewAdminPass999'
     });
     assert.strictEqual(reset.status, 200);
+
+    // Old adminToken must be revoked after recovery reset
+    const oldCheck = await callWorker(env, 'GET', '/api/admin/users', null, { Authorization: `Bearer ${adminToken}` });
+    assert.strictEqual(oldCheck.status, 401);
 
     const loginNew = await callWorker(env, 'POST', '/api/admin/login', { username: 'superadmin', password: 'NewAdminPass999' }, {}, '10.10.10.11');
     assert.strictEqual(loginNew.status, 200);

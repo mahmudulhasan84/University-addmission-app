@@ -843,26 +843,38 @@ const server = http.createServer(async (req, res) => {
       // Admin Setup Endpoint: Allows creator/admin to initialize or change their credentials
       if (pathname === '/api/admin/setup' && req.method === 'POST') {
         const body = await parseBody(req);
-        const { username, password, masterKey } = body;
+        const { username, password, masterKey, currentPassword, recoveryEmail } = body;
         const isFirstSetup = !(serverDB.adminConfig && serverDB.adminConfig.passwordHash);
 
-        const isAuth = isFirstSetup || (ADMIN_SECRET_KEY && masterKey && masterKey.trim() === ADMIN_SECRET_KEY) || isAuthorizedAdmin(req, reqUrl);
+        let curValid = false;
+        if (!isFirstSetup && currentPassword && serverDB.adminConfig && serverDB.adminConfig.salt && serverDB.adminConfig.passwordHash) {
+          const curHash = hashPassword(currentPassword, serverDB.adminConfig.salt, serverDB.adminConfig.hashIterations || PBKDF2_ITERATIONS);
+          curValid = curHash === serverDB.adminConfig.passwordHash;
+        }
+
+        const isAuth = isFirstSetup || curValid || (ADMIN_SECRET_KEY && masterKey && masterKey.trim() === ADMIN_SECRET_KEY);
         if (!isAuth) {
-          return sendJSON(res, 403, { success: false, message: "অননুমোদিত! সক্রিয় অ্যাডমিন সেশন প্রয়োজন।" });
+          return sendJSON(res, 403, { success: false, message: "Current password verification is required to change admin credentials." });
         }
 
         if (!password || password.length < 4) {
-          return sendJSON(res, 400, { success: false, message: "পাসওয়ার্ড কমপক্ষে ৪ অক্ষরের হতে হবে।" });
+          return sendJSON(res, 400, { success: false, message: "Password must be at least 4 characters long." });
         }
 
+        const cleanEmail = String(recoveryEmail || (serverDB.adminConfig && serverDB.adminConfig.recoveryEmail) || '').trim().toLowerCase();
         const adminSalt = crypto.randomBytes(16).toString('hex');
         serverDB.adminConfig = {
-          username: (username || 'hameem').trim(),
+          username: (username || (serverDB.adminConfig && serverDB.adminConfig.username) || 'hameem').trim(),
           salt: adminSalt,
           hashIterations: PBKDF2_ITERATIONS,
           passwordHash: hashPassword(password, adminSalt, PBKDF2_ITERATIONS),
+          recoveryEmail: cleanEmail,
           updatedAt: new Date().toISOString()
         };
+
+        if (!isFirstSetup) {
+          serverDB.adminTokens = {};
+        }
 
         const adminToken = 'adm_' + generateToken();
         const dev = getDeviceSummary(req);
@@ -883,10 +895,115 @@ const server = http.createServer(async (req, res) => {
 
         return sendJSON(res, 200, {
           success: true,
-          message: "অ্যাডমিন ক্রেডেনশিয়াল সফলভাবে সেট করা হয়েছে!",
+          message: "Admin credentials configured successfully!",
           adminToken,
           username: serverDB.adminConfig.username,
+          hasRecoveryEmail: Boolean(cleanEmail),
           role: 'admin'
+        });
+      }
+
+      if (pathname === '/api/admin/change-password' && req.method === 'POST') {
+        if (!isAuthorizedAdmin(req, reqUrl)) {
+          return sendJSON(res, 401, { success: false, message: "Unauthorized admin access" });
+        }
+        const body = await parseBody(req);
+        const currentPassword = String(body.currentPassword || '');
+        const newPassword = String(body.newPassword || '');
+        const cfg = serverDB.adminConfig;
+        if (!cfg || !cfg.passwordHash || !cfg.salt) {
+          return sendJSON(res, 400, { success: false, message: "Admin credentials not configured." });
+        }
+        const curHash = hashPassword(currentPassword, cfg.salt, cfg.hashIterations || PBKDF2_ITERATIONS);
+        if (!currentPassword || curHash !== cfg.passwordHash) {
+          return sendJSON(res, 403, { success: false, message: "Current password is incorrect!" });
+        }
+        if (newPassword.length < 6) {
+          return sendJSON(res, 400, { success: false, message: "New password must be at least 6 characters long." });
+        }
+        const adminSalt = crypto.randomBytes(16).toString('hex');
+        const cleanEmail = body.recoveryEmail !== undefined ? String(body.recoveryEmail || '').trim().toLowerCase() : (cfg.recoveryEmail || '');
+        serverDB.adminConfig = {
+          username: cfg.username,
+          salt: adminSalt,
+          hashIterations: PBKDF2_ITERATIONS,
+          passwordHash: hashPassword(newPassword, adminSalt, PBKDF2_ITERATIONS),
+          recoveryEmail: cleanEmail,
+          updatedAt: new Date().toISOString()
+        };
+        serverDB.adminTokens = {};
+        const adminToken = 'adm_' + generateToken();
+        const dev = getDeviceSummary(req);
+        const nowIso = new Date().toISOString();
+        serverDB.adminTokens[adminToken] = {
+          sessionId: 'asid_' + crypto.randomBytes(8).toString('hex'),
+          role: 'admin',
+          username: cfg.username,
+          device: dev.label,
+          userAgent: dev.ua,
+          ip: String(clientIp),
+          createdAt: nowIso,
+          lastActiveAt: nowIso,
+          expiresAt: Date.now() + (24 * 60 * 60 * 1000)
+        };
+        addAuditLog(cfg.username, 'ADMIN_PASSWORD_CHANGE', cfg.username, 'Password updated after verifying previous password');
+        saveServerDB();
+        return sendJSON(res, 200, {
+          success: true,
+          adminToken,
+          username: cfg.username,
+          message: "Admin password updated successfully! All previous sessions were revoked."
+        });
+      }
+
+      if (pathname === '/api/admin/email-config' && req.method === 'GET') {
+        if (!isAuthorizedAdmin(req, reqUrl)) {
+          return sendJSON(res, 401, { success: false, message: "Unauthorized admin access" });
+        }
+        const recEmail = (serverDB.adminConfig && serverDB.adminConfig.recoveryEmail) || '';
+        const eCfg = serverDB.adminEmailConfig || {};
+        return sendJSON(res, 200, {
+          success: true,
+          hasRecoveryEmail: Boolean(recEmail),
+          recoveryEmailMasked: recEmail ? recEmail[0] + '***' + recEmail.slice(recEmail.indexOf('@') - 1) : '',
+          configured: Boolean(recEmail && (eCfg.appsScriptUrl || eCfg.resendApiKey)),
+          hasAppsScriptUrl: Boolean(eCfg.appsScriptUrl),
+          hasResendApiKey: Boolean(eCfg.resendApiKey)
+        });
+      }
+
+      if (pathname === '/api/admin/email-config' && req.method === 'POST') {
+        if (!isAuthorizedAdmin(req, reqUrl)) {
+          return sendJSON(res, 401, { success: false, message: "Unauthorized admin access" });
+        }
+        const body = await parseBody(req);
+        const cfg = serverDB.adminConfig;
+        if (!cfg || !cfg.passwordHash || !cfg.salt) {
+          return sendJSON(res, 400, { success: false, message: "Admin credentials not configured." });
+        }
+        const currentPassword = String(body.currentPassword || '');
+        const curHash = hashPassword(currentPassword, cfg.salt, cfg.hashIterations || PBKDF2_ITERATIONS);
+        if (!currentPassword || curHash !== cfg.passwordHash) {
+          return sendJSON(res, 403, { success: false, message: "Current admin password is required to update Gmail recovery settings." });
+        }
+        const nextEmail = body.recoveryEmail !== undefined ? String(body.recoveryEmail || '').trim().toLowerCase() : (cfg.recoveryEmail || '');
+        if (!nextEmail || !/^[^\s@]+@gmail\.com$/i.test(nextEmail)) {
+          return sendJSON(res, 400, { success: false, message: "A valid @gmail.com address is required." });
+        }
+        serverDB.adminConfig.recoveryEmail = nextEmail;
+        const prev = serverDB.adminEmailConfig || {};
+        serverDB.adminEmailConfig = {
+          appsScriptUrl: body.appsScriptUrl ? String(body.appsScriptUrl).trim() : (prev.appsScriptUrl || ''),
+          resendApiKey: body.resendApiKey ? String(body.resendApiKey).trim() : (prev.resendApiKey || ''),
+          updatedAt: new Date().toISOString()
+        };
+        addAuditLog(cfg.username, 'ADMIN_EMAIL_CONFIG', nextEmail, 'Updated Gmail recovery settings');
+        saveServerDB();
+        return sendJSON(res, 200, {
+          success: true,
+          hasRecoveryEmail: true,
+          recoveryEmailMasked: nextEmail[0] + '***' + nextEmail.slice(nextEmail.indexOf('@') - 1),
+          configured: Boolean(serverDB.adminEmailConfig.appsScriptUrl || serverDB.adminEmailConfig.resendApiKey)
         });
       }
 

@@ -1042,6 +1042,38 @@
         </div>
 
         <div class="telegram-settings-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+            <h2 style="font-size: 18px; font-weight: 800; color: var(--accent-primary);">Admin Gmail Recovery Settings</h2>
+            <span id="emailConfigStatusBadge" class="feedback-status-pill open">Not Configured</span>
+          </div>
+          <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.55; margin-bottom: 14px;">
+            Admin Forgot Password only works via your registered <b>@gmail.com</b> address. Current password verification is required to save changes.
+          </p>
+          <div class="form-group">
+            <label class="form-label" for="adminRecGmail">Admin Recovery Gmail:</label>
+            <input type="email" id="adminRecGmail" class="form-input" placeholder="e.g. yourname@gmail.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="adminAppsScriptUrl">Google Apps Script Mailer URL (100% Free Gmail Sender):</label>
+            <input type="url" id="adminAppsScriptUrl" class="form-input" placeholder="https://script.google.com/macros/s/.../exec">
+            <button type="button" class="btn" style="margin-top:6px; font-size:11.5px; padding:4px 10px;" onclick="copyAppsScriptMailerCode()">Copy Apps Script Code</button>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="adminResendKey">Or Resend API Key (Optional):</label>
+            <input type="password" id="adminResendKey" class="form-input" placeholder="re_... (leave blank if using Apps Script)">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="adminEmailCurrentPass">Current Admin Password (Required to Save):</label>
+            <input type="password" id="adminEmailCurrentPass" class="form-input" placeholder="Enter your current admin password">
+          </div>
+          <div id="emailSettingsStatusMsg" style="font-size: 12.5px; font-weight: 700; margin-bottom: 12px; display: none;"></div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button type="button" class="btn primary" onclick="saveEmailConfig(false)">Save Gmail Settings</button>
+            <button type="button" class="btn" onclick="saveEmailConfig(true)">Send Test Email</button>
+          </div>
+        </div>
+
+        <div class="telegram-settings-card">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
             <h2 style="font-size: 17px; font-weight: 800; color: var(--accent-primary);">Active Admin Sessions &amp; Devices</h2>
             <button type="button" class="btn" onclick="loadAdminSessions()">Refresh</button>
@@ -1077,8 +1109,12 @@
           <input type="text" id="setupUsername" class="form-input" value="hameem" required>
         </div>
         <div class="form-group">
+          <label class="form-label">Admin Recovery Gmail (Required for Forgot Password):</label>
+          <input type="email" id="setupRecoveryEmail" class="form-input" placeholder="e.g. yourname@gmail.com">
+        </div>
+        <div class="form-group">
           <label class="form-label">New Admin Password:</label>
-          <input type="password" id="setupPassword" class="form-input" placeholder="Minimum 4 characters" required>
+          <input type="password" id="setupPassword" class="form-input" placeholder="Minimum 6 characters" required>
         </div>
         <div class="form-group">
           <label class="form-label">Confirm Password:</label>
@@ -1123,7 +1159,7 @@
         </button>
         <div style="text-align: center; margin-top: 14px; display: flex; flex-direction: column; gap: 6px;">
           <a href="#" onclick="openAdminRecoveryPanel(); return false;" style="font-size: 12px; color: var(--accent-primary); text-decoration: none; font-weight: 700;">
-            Forgot Admin Password? Recover via 6-Digit OTP
+            Forgot Admin Password? Recover via Registered Gmail
           </a>
           <a href="#" onclick="switchGateToSetup(); return false;" style="font-size: 12px; color: var(--text-secondary); text-decoration: none; font-weight: 600;">
             First-time setup? Create admin password
@@ -1131,22 +1167,50 @@
         </div>
       </form>
       <div id="adminRecoveryBox" style="display: none; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-color);">
-        <h3 style="font-size: 14px; font-weight: 800; color: var(--accent-primary); margin-bottom: 8px;">Admin Password Recovery</h3>
+        <h3 style="font-size: 14px; font-weight: 800; color: var(--accent-primary); margin-bottom: 8px;">Admin Password Recovery (Gmail Only)</h3>
         <div class="form-group">
-          <label class="form-label">Admin Username:</label>
-          <input type="text" id="recAdminUsername" class="form-input" value="hameem" placeholder="Enter admin username">
+          <label class="form-label">Registered Admin Gmail:</label>
+          <input type="email" id="recAdminGmail" class="form-input" placeholder="Enter your registered @gmail.com">
         </div>
-        <button type="button" class="btn" style="width:100%; justify-content:center; margin-bottom:10px;" onclick="requestAdminRecoveryOtp()">Send 6-Digit OTP to Telegram</button>
+        <button type="button" class="btn" style="width:100%; justify-content:center; margin-bottom:10px;" onclick="requestAdminRecoveryOtp()">Send 6-Digit Code to My Gmail</button>
         <div class="form-group">
-          <label class="form-label">6-Digit OTP:</label>
-          <input type="text" id="recAdminOtp" class="form-input" placeholder="6-digit code">
+          <label class="form-label">6-Digit Gmail Verification Code:</label>
+          <input type="text" id="recAdminOtp" class="form-input" placeholder="6-digit code from Gmail">
+        </div>
+        <div class="form-group">
+          <label class="form-label">New Strong Password:</label>
+          <input type="password" id="recAdminNewPass" class="form-input" placeholder="Minimum 6 characters">
+        </div>
+        <button type="button" class="btn primary" style="width:100%; justify-content:center;" onclick="verifyAdminRecoveryOtp()">Verify Gmail Code &amp; Reset Password</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Change Admin Password Modal (Requires Previous Password) -->
+  <div class="gate-overlay" id="adminChangePasswordModal" style="display: none;">
+    <div class="gate-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h2 style="font-size: 18px; font-weight: 800; color: var(--accent-primary);">Change Admin Password</h2>
+        <button type="button" class="btn" style="padding:4px 10px;" onclick="closePasswordChangeModal()">Close</button>
+      </div>
+      <form onsubmit="handleChangePasswordSubmit(event)">
+        <div class="form-group">
+          <label class="form-label">Previous (Current) Password:</label>
+          <input type="password" id="cpCurrentPassword" class="form-input" placeholder="Enter current password" required>
         </div>
         <div class="form-group">
           <label class="form-label">New Password:</label>
-          <input type="password" id="recAdminNewPass" class="form-input" placeholder="Min 4 characters">
+          <input type="password" id="cpNewPassword" class="form-input" placeholder="Minimum 6 characters" required>
         </div>
-        <button type="button" class="btn primary" style="width:100%; justify-content:center;" onclick="verifyAdminRecoveryOtp()">Verify OTP &amp; Reset Password</button>
-      </div>
+        <div class="form-group">
+          <label class="form-label">Confirm New Password:</label>
+          <input type="password" id="cpConfirmPassword" class="form-input" placeholder="Re-enter new password" required>
+        </div>
+        <div id="cpError" class="err-msg"></div>
+        <button type="submit" class="btn primary" style="width: 100%; justify-content: center; padding: 11px; font-size: 14px; margin-top: 8px;">
+          Verify Previous Password &amp; Update
+        </button>
+      </form>
     </div>
   </div>
 
@@ -1267,6 +1331,7 @@
     async function handleAdminSetupSubmit(e) {
       e.preventDefault();
       const username = document.getElementById('setupUsername').value.trim();
+      const recoveryEmail = (document.getElementById('setupRecoveryEmail')?.value || '').trim().toLowerCase();
       const password = document.getElementById('setupPassword').value;
       const confirmPassword = document.getElementById('setupConfirmPassword').value;
       const errEl = document.getElementById('setupError');
@@ -1279,8 +1344,14 @@
         return;
       }
 
-      if (password.length < 4) {
-        errEl.innerText = "Password must be at least 4 characters long!";
+      if (password.length < 6) {
+        errEl.innerText = "Password must be at least 6 characters long!";
+        errEl.style.display = 'block';
+        return;
+      }
+
+      if (recoveryEmail && !/^[^\s@]+@gmail\.com$/i.test(recoveryEmail)) {
+        errEl.innerText = "Please enter a valid @gmail.com recovery address!";
         errEl.style.display = 'block';
         return;
       }
@@ -1294,7 +1365,7 @@
             'Content-Type': 'application/json',
             ...(adminToken ? { 'Authorization': `Bearer ${adminToken}` } : {})
           },
-          body: JSON.stringify({ username, password })
+          body: JSON.stringify({ username, password, recoveryEmail })
         }).then(r => r.json()).catch(() => null);
 
         let res = await doSetup(API_BASE);
@@ -1374,9 +1445,56 @@
     }
 
     function openPasswordChangeModal() {
-      if (confirm("Do you want to change the admin password?")) {
-        stopLivePolling();
-        switchGateToSetup();
+      const m = document.getElementById('adminChangePasswordModal');
+      if (m) {
+        document.getElementById('cpCurrentPassword').value = '';
+        document.getElementById('cpNewPassword').value = '';
+        document.getElementById('cpConfirmPassword').value = '';
+        document.getElementById('cpError').style.display = 'none';
+        m.style.display = 'flex';
+      }
+    }
+
+    function closePasswordChangeModal() {
+      const m = document.getElementById('adminChangePasswordModal');
+      if (m) m.style.display = 'none';
+    }
+
+    async function handleChangePasswordSubmit(e) {
+      e.preventDefault();
+      const currentPassword = document.getElementById('cpCurrentPassword').value;
+      const newPassword = document.getElementById('cpNewPassword').value;
+      const confirmPassword = document.getElementById('cpConfirmPassword').value;
+      const errEl = document.getElementById('cpError');
+      errEl.style.display = 'none';
+
+      if (newPassword !== confirmPassword) {
+        errEl.innerText = 'New passwords do not match!';
+        errEl.style.display = 'block';
+        return;
+      }
+      if (newPassword.length < 6) {
+        errEl.innerText = 'New password must be at least 6 characters long!';
+        errEl.style.display = 'block';
+        return;
+      }
+      const res = await fetch(`${API_BASE}/api/admin/change-password`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': adminToken ? `Bearer ${adminToken}` : ''
+        },
+        body: JSON.stringify({ currentPassword, newPassword })
+      }).then(r => r.json()).catch(() => null);
+
+      if (res && res.success && res.adminToken) {
+        adminToken = res.adminToken;
+        sessionStorage.setItem('du_portal_admin_token', adminToken);
+        closePasswordChangeModal();
+        showToast('Password updated! All previous sessions revoked.', '');
+      } else {
+        errEl.innerText = (res && res.message) || 'Failed to update password.';
+        errEl.style.display = 'block';
       }
     }
 
@@ -1521,6 +1639,7 @@
       if (tab === 'telegram') {
         loadTelegramConfig();
         loadOAuthConfig();
+        loadEmailConfig();
         loadAdminSessions();
         loadStudentRecoveryRequests();
       }
@@ -2570,19 +2689,71 @@
       if (box) box.style.display = box.style.display === 'none' ? 'block' : 'none';
     }
 
+    async function loadEmailConfig() {
+      const badge = document.getElementById('emailConfigStatusBadge');
+      const emailEl = document.getElementById('adminRecGmail');
+      const urlEl = document.getElementById('adminAppsScriptUrl');
+      const resendEl = document.getElementById('adminResendKey');
+      const res = await fetch(`${API_BASE}/api/admin/email-config`, {
+        headers: { 'Authorization': adminToken ? `Bearer ${adminToken}` : '' }
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        if (badge) {
+          badge.textContent = res.configured ? 'Configured' : (res.hasRecoveryEmail ? 'Gmail Saved (No Mailer)' : 'Not Configured');
+          badge.className = `feedback-status-pill ${res.configured ? 'resolved' : 'open'}`;
+        }
+        if (emailEl && res.recoveryEmailMasked) emailEl.placeholder = `Saved: ${res.recoveryEmailMasked}`;
+        if (urlEl && res.hasAppsScriptUrl) urlEl.placeholder = 'Apps Script URL saved (enter new URL to replace)';
+        if (resendEl && res.hasResendApiKey) resendEl.placeholder = 'Resend API Key saved (enter new key to replace)';
+      }
+    }
+
+    function copyAppsScriptMailerCode() {
+      const code = `function doPost(e) {\n  var d = JSON.parse(e.postData.contents);\n  MailApp.sendEmail({ to: d.to, subject: d.subject, htmlBody: d.html || d.text });\n  return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);\n}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(() => showToast('Apps Script code copied!', '')).catch(() => prompt('Copy this Google Apps Script code:', code));
+      } else {
+        prompt('Copy this Google Apps Script code:', code);
+      }
+    }
+
+    async function saveEmailConfig(isTest) {
+      const recoveryEmail = (document.getElementById('adminRecGmail')?.value || '').trim().toLowerCase();
+      const appsScriptUrl = (document.getElementById('adminAppsScriptUrl')?.value || '').trim();
+      const resendApiKey = (document.getElementById('adminResendKey')?.value || '').trim();
+      const currentPassword = document.getElementById('adminEmailCurrentPass')?.value || '';
+      const msgEl = document.getElementById('emailSettingsStatusMsg');
+      if (!currentPassword) {
+        if (msgEl) { msgEl.style.display = 'block'; msgEl.style.color = 'var(--danger)'; msgEl.textContent = 'Current admin password is required to save Gmail recovery settings.'; }
+        return;
+      }
+      const res = await fetch(`${API_BASE}/api/admin/email-config`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': adminToken ? `Bearer ${adminToken}` : '' },
+        body: JSON.stringify({ recoveryEmail: recoveryEmail || undefined, appsScriptUrl: appsScriptUrl || undefined, resendApiKey: resendApiKey || undefined, currentPassword, test: Boolean(isTest) })
+      }).then(r => r.json()).catch(() => null);
+      if (res && res.success) {
+        document.getElementById('adminEmailCurrentPass').value = '';
+        if (msgEl) { msgEl.style.display = 'block'; msgEl.style.color = 'var(--success)'; msgEl.textContent = isTest ? 'Saved & test email sent to your Gmail!' : 'Gmail recovery settings saved!'; }
+        loadEmailConfig();
+      } else {
+        if (msgEl) { msgEl.style.display = 'block'; msgEl.style.color = 'var(--danger)'; msgEl.textContent = (res && res.message) || 'Failed to save Gmail settings.'; }
+      }
+    }
+
     async function requestAdminRecoveryOtp() {
-      const identifier = (document.getElementById('recAdminUsername')?.value || '').trim();
-      if (!identifier) return showToast('Enter admin username.', '');
+      const identifier = (document.getElementById('recAdminGmail')?.value || '').trim().toLowerCase();
+      if (!identifier || !/^[^\s@]+@gmail\.com$/i.test(identifier)) return showToast('Enter your registered @gmail.com address.', '');
       const res = await fetch(`${API_BASE}/api/recovery/request`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ accountType: 'admin', identifier })
       }).then(r => r.json()).catch(() => null);
-      showToast((res && res.message) || 'Recovery request sent.', '');
+      showToast((res && res.message) || 'Recovery request failed.', '');
     }
 
     async function verifyAdminRecoveryOtp() {
-      const identifier = (document.getElementById('recAdminUsername')?.value || '').trim();
+      const identifier = (document.getElementById('recAdminGmail')?.value || '').trim().toLowerCase();
       const otp = (document.getElementById('recAdminOtp')?.value || '').trim();
       const newPassword = document.getElementById('recAdminNewPass')?.value || '';
       const res = await fetch(`${API_BASE}/api/recovery/verify-reset`, {
@@ -2591,10 +2762,10 @@
         body: JSON.stringify({ accountType: 'admin', identifier, otp, newPassword })
       }).then(r => r.json()).catch(() => null);
       if (res && res.success) {
-        showToast('Admin password reset! Please sign in with your new password.', '');
+        showToast('Admin password reset via Gmail! Please sign in with your new password.', '');
         document.getElementById('adminRecoveryBox').style.display = 'none';
       } else {
-        showToast((res && res.message) || 'Invalid OTP or password.', '');
+        showToast((res && res.message) || 'Invalid Gmail code or password.', '');
       }
     }
 
