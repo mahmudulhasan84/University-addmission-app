@@ -134,7 +134,7 @@ async function main() {
     const okChange = await callWorker(env, 'POST', '/api/admin/change-password', {
       currentPassword: 'StrongPassword123',
       newPassword: 'StrongPass456!',
-      recoveryEmail: 'owner.admin@gmail.com'
+      recoveryEmail: 'mahmudulhasan18484@gmail.com'
     }, { Authorization: `Bearer ${adminToken}` });
     assert.strictEqual(okChange.status, 200);
     assert.ok(okChange.json.adminToken);
@@ -142,7 +142,7 @@ async function main() {
 
     const emailSave = await callWorker(env, 'POST', '/api/admin/email-config', {
       currentPassword: 'StrongPass456!',
-      recoveryEmail: 'owner.admin@gmail.com',
+      recoveryEmail: 'mahmudulhasan18484@gmail.com',
       appsScriptUrl: 'https://script.google.com/macros/s/mock-test/exec'
     }, { Authorization: `Bearer ${adminToken}` });
     assert.strictEqual(emailSave.status, 200);
@@ -157,9 +157,9 @@ async function main() {
       return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'Content-Type': 'application/json' } });
     };
     try {
-      const reqOtp = await callWorker(env, 'POST', '/api/recovery/request', { accountType: 'admin', identifier: 'owner.admin@gmail.com' });
+      const reqOtp = await callWorker(env, 'POST', '/api/recovery/request', { accountType: 'admin', identifier: 'mahmudulhasan18484@gmail.com' });
       assert.strictEqual(reqOtp.status, 200);
-      assert.strictEqual(sentPayload.to, 'owner.admin@gmail.com');
+      assert.strictEqual(sentPayload.to, 'mahmudulhasan18484@gmail.com');
     } finally {
       globalThis.fetch = origFetch;
     }
@@ -169,7 +169,7 @@ async function main() {
 
     const reset = await callWorker(env, 'POST', '/api/recovery/verify-reset', {
       accountType: 'admin',
-      identifier: 'owner.admin@gmail.com',
+      identifier: 'mahmudulhasan18484@gmail.com',
       otp: rec.otp,
       newPassword: 'NewAdminPass999'
     });

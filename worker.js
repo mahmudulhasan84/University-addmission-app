@@ -2,6 +2,8 @@
 // DU Admission Master — Cloudflare Worker (Static Assets + KV Database + Telegram)
 // ==========================================================================
 
+const LOCKED_ADMIN_GMAIL = 'mahmudulhasan18484@gmail.com';
+
 function getCorsHeaders() {
   return {
     'Access-Control-Allow-Origin': '*',
@@ -1049,7 +1051,7 @@ export default {
       return jsonResponse({
         success: true,
         configured: Boolean(creds && creds.username && creds.hash),
-        hasRecoveryEmail: Boolean(creds && creds.recoveryEmail)
+        hasRecoveryEmail: Boolean((creds && creds.recoveryEmail) || LOCKED_ADMIN_GMAIL)
       });
     }
 
@@ -1080,13 +1082,14 @@ export default {
 
       const username = String(body.username || (existingCreds && existingCreds.username) || 'admin').trim().slice(0, 64);
       const password = String(body.password || '');
-      const recoveryEmail = String(body.recoveryEmail || (existingCreds && existingCreds.recoveryEmail) || '').trim().toLowerCase();
+      const requestedEmail = String(body.recoveryEmail || '').trim().toLowerCase();
+      if (requestedEmail && requestedEmail !== LOCKED_ADMIN_GMAIL) {
+        return jsonResponse({ success: false, message: 'Only the owner\'s locked Gmail address is permitted for admin recovery.' }, 403);
+      }
+      const recoveryEmail = LOCKED_ADMIN_GMAIL;
 
       if (!username || password.length < 6) {
         return jsonResponse({ success: false, message: 'Username and a strong password (minimum 6 characters) are required.' }, 400);
-      }
-      if (recoveryEmail && !/^[^\s@]+@gmail\.com$/i.test(recoveryEmail)) {
-        return jsonResponse({ success: false, message: 'Please enter a valid @gmail.com recovery address.' }, 400);
       }
 
       const salt = randomHex(16);
@@ -1131,14 +1134,14 @@ export default {
       if (newPassword.length < 6) {
         return jsonResponse({ success: false, message: 'New password must be at least 6 characters long.' }, 400);
       }
-      if (recoveryEmailRaw && !/^[^\s@]+@gmail\.com$/i.test(recoveryEmailRaw)) {
-        return jsonResponse({ success: false, message: 'Please enter a valid @gmail.com address.' }, 400);
+      if (recoveryEmailRaw && recoveryEmailRaw !== LOCKED_ADMIN_GMAIL) {
+        return jsonResponse({ success: false, message: 'Only the owner\'s locked Gmail address is permitted.' }, 403);
       }
 
       const salt = randomHex(16);
       const iterations = 100000;
       const hash = await hashPasswordWorker(newPassword, salt, iterations);
-      const nextEmail = recoveryEmailRaw !== undefined ? recoveryEmailRaw : (creds.recoveryEmail || '');
+      const nextEmail = LOCKED_ADMIN_GMAIL;
 
       if (env.FEEDBACK_KV) {
         await revokeAllAdminSessions(env.FEEDBACK_KV);
@@ -1164,7 +1167,7 @@ export default {
       const cfg = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_email_config', 'json').catch(() => null) : null) || {};
       const hasWebhook = Boolean(env.EMAIL_WEBHOOK_URL || cfg.appsScriptUrl);
       const hasResend = Boolean(env.RESEND_API_KEY || cfg.resendApiKey);
-      const recEmail = (creds && creds.recoveryEmail) || '';
+      const recEmail = (creds && creds.recoveryEmail) || LOCKED_ADMIN_GMAIL;
       return jsonResponse({
         success: true,
         hasRecoveryEmail: Boolean(recEmail),
@@ -1193,10 +1196,11 @@ export default {
         return jsonResponse({ success: false, message: 'Current admin password is required to update Gmail recovery settings.' }, 403);
       }
 
-      const nextEmail = body.recoveryEmail !== undefined ? String(body.recoveryEmail || '').trim().toLowerCase() : (creds.recoveryEmail || '');
-      if (!nextEmail || !/^[^\s@]+@gmail\.com$/i.test(nextEmail)) {
-        return jsonResponse({ success: false, message: 'A valid @gmail.com address is required.' }, 400);
+      const reqEmail = body.recoveryEmail !== undefined ? String(body.recoveryEmail || '').trim().toLowerCase() : LOCKED_ADMIN_GMAIL;
+      if (reqEmail && reqEmail !== LOCKED_ADMIN_GMAIL) {
+        return jsonResponse({ success: false, message: 'Only the owner\'s locked Gmail address is permitted.' }, 403);
       }
+      const nextEmail = LOCKED_ADMIN_GMAIL;
 
       const existingCfg = (env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_email_config', 'json').catch(() => null) : null) || {};
       const appsScriptUrl = body.appsScriptUrl ? String(body.appsScriptUrl).trim() : (existingCfg.appsScriptUrl || '');
@@ -1775,12 +1779,13 @@ export default {
       let adminRecoveryEmail = '';
       if (accountType === 'admin') {
         const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
-        if (!creds || !creds.recoveryEmail) {
-          return jsonResponse({ success: false, message: 'Admin Recovery Gmail is not configured. Password recovery is disabled.' }, 403);
+        const allowedEmail = (creds && creds.recoveryEmail) ? creds.recoveryEmail.toLowerCase() : LOCKED_ADMIN_GMAIL;
+        if (!creds || !creds.username) {
+          return jsonResponse({ success: false, message: 'Admin account is not configured.' }, 403);
         }
-        if (identifier.toLowerCase() === creds.recoveryEmail.toLowerCase()) {
+        if (identifier.toLowerCase() === allowedEmail && identifier.toLowerCase() === LOCKED_ADMIN_GMAIL) {
           targetUsername = creds.username;
-          adminRecoveryEmail = creds.recoveryEmail;
+          adminRecoveryEmail = LOCKED_ADMIN_GMAIL;
         } else {
           return jsonResponse({ success: false, message: 'This Gmail does not match the registered Admin Recovery Gmail.' }, 403);
         }
@@ -1884,7 +1889,8 @@ export default {
       let targetUsername = identifier;
       if (accountType === 'admin') {
         const creds = env.FEEDBACK_KV ? await env.FEEDBACK_KV.get('admin_credentials', 'json').catch(() => null) : null;
-        if (creds && creds.recoveryEmail && identifier.toLowerCase() === creds.recoveryEmail.toLowerCase()) {
+        const allowedEmail = (creds && creds.recoveryEmail) ? creds.recoveryEmail.toLowerCase() : LOCKED_ADMIN_GMAIL;
+        if (creds && identifier.toLowerCase() === allowedEmail && identifier.toLowerCase() === LOCKED_ADMIN_GMAIL) {
           targetUsername = creds.username;
         } else {
           return jsonResponse({ success: false, message: 'This Gmail does not match the registered Admin Recovery Gmail.' }, 403);
