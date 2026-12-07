@@ -53,11 +53,11 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.22",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 322,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.22",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 322,
-      defaultBaseUrl: "https://du.admission-master.workers.dev",
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.23",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 323,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.23",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 323,
+      defaultBaseUrl: "https://du.mahmod.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
       splashDone: false,
@@ -1584,7 +1584,7 @@ const App = (() => {
     if (typeof window !== 'undefined' && window.location && window.location.protocol && window.location.protocol.startsWith('http') && window.location.origin && window.location.origin.startsWith('http')) {
       return window.location.origin;
     }
-    return (state.ota && state.ota.defaultBaseUrl ? state.ota.defaultBaseUrl : 'https://du.admission-master.workers.dev').replace(/\/+$/, '');
+    return (state.ota && state.ota.defaultBaseUrl ? state.ota.defaultBaseUrl : 'https://du.mahmod.workers.dev').replace(/\/+$/, '');
   }
   const API_BASE = resolveApiBase();
 
@@ -5385,7 +5385,7 @@ const App = (() => {
         return '';
       }
     }
-    return (state.ota.defaultBaseUrl || 'https://du.admission-master.workers.dev').replace(/\/+$/, '');
+    return (state.ota.defaultBaseUrl || 'https://du.mahmod.workers.dev').replace(/\/+$/, '');
   }
 
   function openFeedbackFromBtn(btn) {

@@ -2,7 +2,7 @@
 // Service Worker for 100% Offline Capability & PWA Support
 // ==========================================================================
 
-const CACHE_NAME = 'du-admission-master-v7';
+const CACHE_NAME = 'du-admission-master-v8';
 const STATIC_ASSETS = [
   './',
   './index.html',

@@ -41,7 +41,7 @@ async function callWorker(env, method, path, body = null, headers = {}, ip = '1.
     reqHeaders.set('Content-Type', 'application/json');
     init.body = JSON.stringify(body);
   }
-  const req = new Request(`https://du.admission-master.workers.dev${path}`, init);
+  const req = new Request(`https://du.mahmod.workers.dev${path}`, init);
   const res = await worker.fetch(req, env);
   const text = await res.text();
   let json = null;
