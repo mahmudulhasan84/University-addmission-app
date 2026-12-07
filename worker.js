@@ -218,8 +218,11 @@ async function sendAdminRecoveryEmail(env, toEmail, subject, htmlBody, textBody)
         return { ok: true, provider: 'apps_script' };
       }
       const isHtml = /<html|<!doctype/i.test(rawText);
+      const titleMatch = rawText.match(/<title[^>]*>([^<]+)<\/title>/i);
+      const htmlTitle = titleMatch ? titleMatch[1].trim() : '';
+      const plainBody = rawText.replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 180);
       const hint = isHtml
-        ? 'Apps Script returned an HTML page instead of JSON. Make sure you saved the script (Ctrl+S), deployed as Web app with "Who has access: Anyone", and authorized permissions.'
+        ? `Apps Script error (${htmlTitle || 'HTML'}): ${plainBody}`
         : ((data && data.error) || `Apps Script HTTP ${res.status}: ${rawText.slice(0, 120)}`);
       return { ok: false, error: hint };
     } catch (err) {
