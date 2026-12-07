@@ -211,11 +211,17 @@ async function sendAdminRecoveryEmail(env, toEmail, subject, htmlBody, textBody)
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ to: toEmail, subject, html: htmlBody, text: textBody })
       });
-      const data = await res.json().catch(() => null);
-      if (res.ok && (!data || data.ok !== false)) {
+      const rawText = await res.text().catch(() => '');
+      let data = null;
+      try { data = JSON.parse(rawText); } catch (e) {}
+      if (res.ok && data && data.ok === true) {
         return { ok: true, provider: 'apps_script' };
       }
-      return { ok: false, error: (data && data.error) || `Apps Script HTTP ${res.status}` };
+      const isHtml = /<html|<!doctype/i.test(rawText);
+      const hint = isHtml
+        ? 'Apps Script returned an HTML page instead of JSON. Make sure you saved the script (Ctrl+S), deployed as Web app with "Who has access: Anyone", and authorized permissions.'
+        : ((data && data.error) || `Apps Script HTTP ${res.status}: ${rawText.slice(0, 120)}`);
+      return { ok: false, error: hint };
     } catch (err) {
       return { ok: false, error: err.message || 'Apps Script request failed' };
     }
