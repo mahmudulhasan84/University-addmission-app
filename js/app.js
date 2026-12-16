@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.32",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 332,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.32",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 332,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.33",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 333,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.33",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 333,
       defaultBaseUrl: "https://du.mahmod.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -70,7 +70,7 @@ const App = (() => {
   }
 
   function cleanBodyHtmlBullets(html) {
-    return String(html || "").replace(/(<li[^>]*>)\s*(?:[•●▪▸▹◦]|[-*]\s+)\s*/gi, "$1");
+    return String(html || "").replace(/(<li[^>]*>(?:\s*<(?:strong|b|em|i|span)[^>]*>)*)\s*(?:[•●▪▸▹◦]|[-*]\s+)\s*/gi, "$1");
   }
 
   function isBodyHtmlRedundant(slide) {
@@ -78,8 +78,9 @@ const App = (() => {
     const norm = s => String(s || "")
       .replace(/<[^>]+>/g, " ")
       .replace(/&nbsp;/gi, " ")
+      .replace(/[•●▪▸▹◦]/g, " ")
       .replace(/\s+/g, " ")
-      .replace(/^[•●▪▸▹◦\-\*\s]+/, "")
+      .replace(/^[\-\*\s]+/, "")
       .trim();
     const bodyText = norm(slide.bodyHtml);
     if (!bodyText) return true;
@@ -1239,7 +1240,7 @@ const App = (() => {
                 পরীক্ষকের নম্বর বণ্টন ও মূল পয়েন্ট (Examiner Rubrics):
               </h4>
               <ul style="padding-left: 20px; font-size: 13px; line-height: 1.65; color: var(--text-secondary); margin: 0;">
-                ${q.markingPoints.map(p => `<li>${p}</li>`).join("")}
+                ${q.markingPoints.map(p => `<li>${stripLeadingBullet(p)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}

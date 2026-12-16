@@ -61,6 +61,10 @@ function getSubjectMeta(mod) {
   };
 }
 
+function stripLeadingBullet(text) {
+  return String(text || "").replace(/^\s*(?:[•●▪▸▹◦]|[-*]\s+)\s*/, "");
+}
+
 function buildLectureSlide(mod, raw, idx, meta) {
   return {
     id: `slide_${mod.id}_lec_${idx + 1}`,
@@ -72,9 +76,9 @@ function buildLectureSlide(mod, raw, idx, meta) {
     topic: mod.title,
     title: raw.title,
     subtitle: raw.subtitle || mod.subtitle || "",
-    highlights: Array.isArray(raw.highlights) ? raw.highlights : [],
-    traps: Array.isArray(raw.traps) ? raw.traps : undefined,
-    bodyHtml: raw.bodyHtml || (raw.highlights ? `<div class="deck-card-body"><ul>${raw.highlights.map(h => `<li>${h}</li>`).join("")}</ul></div>` : ""),
+    highlights: Array.isArray(raw.highlights) ? raw.highlights.map(stripLeadingBullet) : [],
+    traps: Array.isArray(raw.traps) ? raw.traps.map(stripLeadingBullet) : undefined,
+    bodyHtml: raw.bodyHtml || "",
     tips: raw.tips || ""
   };
 }
@@ -282,13 +286,12 @@ for (const mod of lib.modules) {
         return true;
       })
       .map((s, i) => {
-        // Ensure non-empty bodyHtml on existing lecture slides
         const clone = { ...s };
-        if (!clone.bodyHtml || clone.bodyHtml.trim() === "") {
-          const items = clone.highlights || clone.traps || [];
-          if (items.length > 0) {
-            clone.bodyHtml = `<div class="deck-card-body"><ul>${items.map(x => `<li>${x}</li>`).join("")}</ul></div>`;
-          }
+        if (Array.isArray(clone.highlights)) {
+          clone.highlights = clone.highlights.map(stripLeadingBullet);
+        }
+        if (Array.isArray(clone.traps)) {
+          clone.traps = clone.traps.map(stripLeadingBullet);
         }
         clone.badgeIcon = String(i + 1);
         return clone;
