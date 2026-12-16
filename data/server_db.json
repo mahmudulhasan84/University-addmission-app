@@ -3471,15 +3471,37 @@
       "createdAt": "2026-12-16T07:22:39.619Z",
       "lastActiveAt": "2026-12-16T07:22:39.619Z",
       "expiresAt": 1797492159619
+    },
+    "adm_99f8b454f8fa9bd9cd1cc0df150af7d3aaf7c417313bdebb": {
+      "sessionId": "asid_0ed1284935ee4eec",
+      "role": "admin",
+      "username": "admin",
+      "device": "Web Browser",
+      "userAgent": "Unknown Device",
+      "ip": "127.0.0.1",
+      "createdAt": "2026-12-16T14:15:41.651Z",
+      "lastActiveAt": "2026-12-16T14:15:41.651Z",
+      "expiresAt": 1797516941651
+    },
+    "adm_28217a23124d07ab30db43e00b3d8c6edc3080a3cfd9bd00": {
+      "sessionId": "asid_52c2988b08859a02",
+      "role": "admin",
+      "username": "admin",
+      "device": "Web Browser",
+      "userAgent": "Unknown Device",
+      "ip": "127.0.0.1",
+      "createdAt": "2026-12-16T14:15:41.665Z",
+      "lastActiveAt": "2026-12-16T14:15:41.665Z",
+      "expiresAt": 1797516941665
     }
   },
   "adminConfig": {
     "username": "admin",
-    "salt": "956a84601324349730f6e9e063f684f7",
+    "salt": "232067530d478ff2cd8b4643d19bb72e",
     "hashIterations": 100000,
-    "passwordHash": "0e8df05e129566d3a2220e24471a870b9f06b76df7294975e52186c490909905",
+    "passwordHash": "de6872f72f10bd3f40638bb24f1040f5695262883af16a2bc127a870a8887365",
     "recoveryEmail": "",
-    "updatedAt": "2026-12-16T07:22:39.606Z"
+    "updatedAt": "2026-12-16T14:15:41.651Z"
   },
   "feedback": [
     {
@@ -3527,6 +3549,22 @@
     "updatedAt": null
   },
   "auditLogs": [
+    {
+      "id": "aud_1797430541665_7e340c",
+      "timestamp": "2026-12-16T14:15:41.665Z",
+      "actor": "admin",
+      "action": "ADMIN_LOGIN",
+      "target": "Admin Portal",
+      "details": "IP: 127.0.0.1"
+    },
+    {
+      "id": "aud_1797430541651_421031",
+      "timestamp": "2026-12-16T14:15:41.651Z",
+      "actor": "admin",
+      "action": "ADMIN_SETUP",
+      "target": "admin",
+      "details": "Admin credentials configured"
+    },
     {
       "id": "aud_1797405759619_7b0f9b",
       "timestamp": "2026-12-16T07:22:39.619Z",
