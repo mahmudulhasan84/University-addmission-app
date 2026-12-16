@@ -53,10 +53,10 @@ const App = (() => {
     audioSynthesis: null,
     audioPlaying: false,
     ota: {
-      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.31",
-      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 331,
-      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.31",
-      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 331,
+      bundledVersion: (typeof window !== "undefined" && window.__DU_BUNDLED_VERSION__) ? window.__DU_BUNDLED_VERSION__ : "3.0.32",
+      bundledBuild: (typeof window !== "undefined" && window.__DU_BUNDLED_BUILD__) ? Number(window.__DU_BUNDLED_BUILD__) : 332,
+      currentVersion: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__)) ? (window.__DU_OTA_BOOTED__ || window.__DU_BUNDLED_VERSION__) : "3.0.32",
+      currentBuild: (typeof window !== "undefined" && (window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__)) ? Number(window.__DU_OTA_BOOTED_BUILD__ || window.__DU_BUNDLED_BUILD__) : 332,
       defaultBaseUrl: "https://du.mahmod.workers.dev",
       availableUpdate: null,
       dismissedThisSession: false,
@@ -64,6 +64,36 @@ const App = (() => {
       isUpdating: false
     }
   };
+
+  function stripLeadingBullet(text) {
+    return String(text || "").replace(/^\s*(?:[•●▪▸▹◦]|[-*]\s+)\s*/, "");
+  }
+
+  function cleanBodyHtmlBullets(html) {
+    return String(html || "").replace(/(<li[^>]*>)\s*(?:[•●▪▸▹◦]|[-*]\s+)\s*/gi, "$1");
+  }
+
+  function isBodyHtmlRedundant(slide) {
+    if (!slide || !slide.bodyHtml) return true;
+    const norm = s => String(s || "")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/&nbsp;/gi, " ")
+      .replace(/\s+/g, " ")
+      .replace(/^[•●▪▸▹◦\-\*\s]+/, "")
+      .trim();
+    const bodyText = norm(slide.bodyHtml);
+    if (!bodyText) return true;
+    const checkList = (arr) => {
+      if (!Array.isArray(arr) || arr.length === 0) return false;
+      const items = arr.map(norm).filter(Boolean);
+      if (items.length === 0 || !items.every(item => bodyText.includes(item))) return false;
+      let rem = bodyText;
+      for (const item of items) rem = rem.replace(item, "");
+      rem = rem.replace(/[•●▪▸▹◦\-\*\s]+/g, "").trim();
+      return rem.length === 0;
+    };
+    return checkList(slide.highlights) || checkList(slide.traps);
+  }
 
   // Sound Synthesizer via Web Audio API (Zero external assets required)
   const SoundFX = (() => {
@@ -1097,14 +1127,14 @@ const App = (() => {
             <div class="highlight-card" style="margin-bottom: 14px;">
               <h4 style="font-size: 14.5px; font-weight: 700; margin-bottom: 8px;">মূল হাইলাইটস ও টেক্সটবুক তথ্য:</h4>
               <ul style="padding-left: 20px; font-size: 13.5px; line-height: 1.65;">
-                ${q.highlights.map(h => `<li>${h}</li>`).join("")}
+                ${q.highlights.map(h => `<li>${stripLeadingBullet(h)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
 
-          ${q.bodyHtml ? `
+          ${q.bodyHtml && !isBodyHtmlRedundant(q) ? `
             <div class="lecture-content-area" style="font-size: 14px; line-height: 1.7; margin-bottom: 14px;">
-              ${q.bodyHtml}
+              ${cleanBodyHtmlBullets(q.bodyHtml)}
             </div>
           ` : ''}
 
@@ -1141,7 +1171,7 @@ const App = (() => {
             <div class="warning-card" style="margin-bottom: 14px;">
               <h4 style="font-size: 14px; font-weight: 700; margin-bottom: 6px;"> ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষার শীর্ষ পয়েন্ট ও সতর্কতা:</h4>
               <ul style="padding-left: 20px; font-size: 13px; line-height: 1.6;">
-                ${q.traps.map(t => `<li>${t}</li>`).join("")}
+                ${q.traps.map(t => `<li>${stripLeadingBullet(t)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
@@ -3359,7 +3389,7 @@ const App = (() => {
             <div class="highlight-card" style="margin-bottom: 14px;">
               <h4>Key Highlights & Concepts:</h4>
               <ul>
-                ${bnHighlights.map(h => `<li>${h}</li>`).join("")}
+                ${bnHighlights.map(h => `<li>${stripLeadingBullet(h)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
@@ -3374,7 +3404,7 @@ const App = (() => {
             <div class="warning-card">
               <h4>DU Admission Traps & Avoidance Tips:</h4>
               <ul>
-                ${bnTraps.map(t => `<li>${t}</li>`).join("")}
+                ${bnTraps.map(t => `<li>${stripLeadingBullet(t)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
@@ -3438,7 +3468,7 @@ const App = (() => {
             <div class="highlight-card" style="margin-bottom: 14px;">
               <h4>Grammar & Vocabulary Highlights:</h4>
               <ul>
-                ${enHighlights.map(h => `<li>${h}</li>`).join("")}
+                ${enHighlights.map(h => `<li>${stripLeadingBullet(h)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
@@ -3468,7 +3498,7 @@ const App = (() => {
             <div class="warning-card">
               <h4>ভর্তি পরীক্ষার কমন ট্র্যাপস ও সতর্কতা:</h4>
               <ul>
-                ${enTraps.map(t => `<li>${t}</li>`).join("")}
+                ${enTraps.map(t => `<li>${stripLeadingBullet(t)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
@@ -3528,7 +3558,7 @@ const App = (() => {
             <div class="highlight-card" style="margin-bottom: 14px;">
               <h4>GK Highlights & Chronology:</h4>
               <ul>
-                ${gkHighlights.map(h => `<li>${h}</li>`).join("")}
+                ${gkHighlights.map(h => `<li>${stripLeadingBullet(h)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
@@ -3557,7 +3587,7 @@ const App = (() => {
             <div class="warning-card">
               <h4>ভর্তি পরীক্ষার স্পেশাল শর্টকাট ও ট্রিকস:</h4>
               <ul>
-                ${gkTraps.map(t => `<li>${t}</li>`).join("")}
+                ${gkTraps.map(t => `<li>${stripLeadingBullet(t)}</li>`).join("")}
               </ul>
             </div>
           ` : ''}
@@ -4082,7 +4112,7 @@ const App = (() => {
                           এই পৃষ্ঠার গুরুত্বপূর্ণ তথ্য ও পরীক্ষার উক্তি:
                         </div>
                         <ul>
-                          ${currentPage.highlights.map(h => `<li>${h}</li>`).join("")}
+                          ${currentPage.highlights.map(h => `<li>${stripLeadingBullet(h)}</li>`).join("")}
                         </ul>
                       </div>
                     ` : ''}
@@ -4136,7 +4166,7 @@ const App = (() => {
                   </p>
                   ${activeModule.slides && activeModule.slides[0] && activeModule.slides[0].highlights ? `
                     <ul style="margin: 0; padding-left: 20px;">
-                      ${activeModule.slides[0].highlights.map(h => `<li style="font-size: 13px; margin-bottom: 4px;">${h}</li>`).join('')}
+                      ${activeModule.slides[0].highlights.map(h => `<li style="font-size: 13px; margin-bottom: 4px;">${stripLeadingBullet(h)}</li>`).join('')}
                     </ul>
                   ` : ''}
                 </div>
@@ -4149,10 +4179,10 @@ const App = (() => {
                     </h4>
                     ${activeModule.slides[1].highlights ? `
                       <ul style="margin: 0; padding-left: 20px;">
-                        ${activeModule.slides[1].highlights.map(h => `<li style="font-size: 13px; margin-bottom: 4px;">${h}</li>`).join('')}
+                        ${activeModule.slides[1].highlights.map(h => `<li style="font-size: 13px; margin-bottom: 4px;">${stripLeadingBullet(h)}</li>`).join('')}
                       </ul>
                     ` : ''}
-                    ${activeModule.slides[1].bodyHtml || ''}
+                    ${activeModule.slides[1].bodyHtml && !isBodyHtmlRedundant(activeModule.slides[1]) ? cleanBodyHtmlBullets(activeModule.slides[1].bodyHtml) : ''}
                   </div>
                 ` : ''}
 
@@ -4163,7 +4193,7 @@ const App = (() => {
                       <span>ভর্তি পরীক্ষার শীর্ষ পয়েন্ট ও কনফিউশন এড়ানোর উপায়:</span>
                     </h4>
                     <ul style="margin: 0; padding-left: 20px;">
-                      ${activeModule.slides[2].traps.map(t => `<li style="font-size: 13px; margin-bottom: 4px;">${t}</li>`).join('')}
+                      ${activeModule.slides[2].traps.map(t => `<li style="font-size: 13px; margin-bottom: 4px;">${stripLeadingBullet(t)}</li>`).join('')}
                     </ul>
                   </div>
                 ` : ''}

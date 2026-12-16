@@ -14231,10 +14231,10 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "Partitive Expressions (Uncountable Noun গণনা করার সঠিক নিয়ম):",
-            "• 'A piece of advice' (কখনোই 'an advice' নয়)",
-            "• 'A loaf / slice of bread' (কখনোই 'a bread' নয়)",
-            "• 'A bar of soap' (কখনোই 'a soap' নয়)",
-            "• 'An item / piece of furniture' (কখনোই 'a furniture' নয়)"
+            "'A piece of advice' (কখনোই 'an advice' নয়)",
+            "'A loaf / slice of bread' (কখনোই 'a bread' নয়)",
+            "'A bar of soap' (কখনোই 'a soap' নয়)",
+            "'An item / piece of furniture' (কখনোই 'a furniture' নয়)"
           ],
           "factsChart": [
             {
@@ -14247,8 +14247,7 @@ const MEGA_BOOK_LIBRARY = {
             }
           ],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Partitive Expressions (Uncountable Noun গণনা করার সঠিক নিয়ম):</li><li>• 'A piece of advice' (কখনোই 'an advice' নয়)</li><li>• 'A loaf / slice of bread' (কখনোই 'a bread' নয়)</li><li>• 'A bar of soap' (কখনোই 'a soap' নয়)</li><li>• 'An item / piece of furniture' (কখনোই 'a furniture' নয়)</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_01_s3_traps",
@@ -14266,8 +14265,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Poetries' শব্দটি ভুল; বলতে হবে 'poems' অথবা 'poetry'।",
             "পয়েন্ট ৩: 'Few' মানে প্রায় নেই বললেই চলে (নেতিবাচক); আর 'A few' মানে অল্প কিছু আছে (ইতিবাচক)।"
           ],
-          "tips": "Pro-Tip: News, Physics, Mathematics, Gallows, Innings দেখতে '-s' যুক্ত Plural মনে হলেও এগুলো আসলে Singular Uncountable Noun!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'The sceneries of Cox's Bazar are charming' বাক্যটি ভুল। সঠিক: 'The scenery of Cox's Bazar is charming.' (Scenery-এর plural হয় না)।</li><li>পয়েন্ট ২: 'Poetries' শব্দটি ভুল; বলতে হবে 'poems' অথবা 'poetry'।</li><li>পয়েন্ট ৩: 'Few' মানে প্রায় নেই বললেই চলে (নেতিবাচক); আর 'A few' মানে অল্প কিছু আছে (ইতিবাচক)।</li></ul></div>"
+          "tips": "Pro-Tip: News, Physics, Mathematics, Gallows, Innings দেখতে '-s' যুক্ত Plural মনে হলেও এগুলো আসলে Singular Uncountable Noun!"
         },
         {
           "id": "mod_en_01_s4_du_repeat",
@@ -14282,12 +14280,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি পরীক্ষায় Noun থেকে বারবার আসা প্রশ্নসমূহ:",
-            "• 'He gave me some good advice.' ('advices' ভুল!)",
-            "• 'The cattle are grazing in the field.' (Cattle, People, Poultry, Police দেখতে Singular হলেও সর্বদা Plural Verb নেয়!)",
-            "• 'I need less water and fewer glasses.' (Uncountable-এ less, Countable-এ fewer)।"
+            "'He gave me some good advice.' ('advices' ভুল!)",
+            "'The cattle are grazing in the field.' (Cattle, People, Poultry, Police দেখতে Singular হলেও সর্বদা Plural Verb নেয়!)",
+            "'I need less water and fewer glasses.' (Uncountable-এ less, Countable-এ fewer)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি পরীক্ষায় Noun থেকে বারবার আসা প্রশ্নসমূহ:</li><li>• 'He gave me some good advice.' ('advices' ভুল!)</li><li>• 'The cattle are grazing in the field.' (Cattle, People, Poultry, Police দেখতে Singular হলেও সর্বদা Plural Verb নেয়!)</li><li>• 'I need less water and fewer glasses.' (Uncountable-এ less, Countable-এ fewer)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_01_lec_5",
@@ -14643,15 +14640,14 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "WHO বনাম WHOM চেনার অকাট্য পরীক্ষা:",
-            "• WHO = Subject Pronoun (ঠিক পরেই Verb থাকে)। 'he/they' দিয়ে বদলে দেখো।",
-            "• WHOM = Object Pronoun (পরে Subject + Verb থাকে)। 'him/them' দিয়ে বদলে দেখো।",
+            "WHO = Subject Pronoun (ঠিক পরেই Verb থাকে)। 'he/they' দিয়ে বদলে দেখো।",
+            "WHOM = Object Pronoun (পরে Subject + Verb থাকে)। 'him/them' দিয়ে বদলে দেখো।",
             "উদাহরণ ১: The boy WHO won the prize is my brother. (He won -> WHO)।",
             "উদাহরণ ২: The man WHOM you met yesterday is a professor. (You met him -> WHOM)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>WHO বনাম WHOM চেনার অকাট্য পরীক্ষা:</li><li>• WHO = Subject Pronoun (ঠিক পরেই Verb থাকে)। 'he/they' দিয়ে বদলে দেখো।</li><li>• WHOM = Object Pronoun (পরে Subject + Verb থাকে)। 'him/them' দিয়ে বদলে দেখো।</li><li>উদাহরণ ১: The boy WHO won the prize is my brother. (He won -> WHO)।</li><li>উদাহরণ ২: The man WHOM you met yesterday is a professor. (You met him -> WHOM)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_02_s3_traps",
@@ -14669,8 +14665,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Each', 'Every', 'Everyone', 'Neither', 'Either' সর্বদা SINGULAR Pronoun (his/her) গ্রহণ করে, 'their' নয়।",
             "পয়েন্ট ৩: 'Between you and I' ভুল! Preposition-এর পরে Objective Pronoun বসে: 'Between you and me'।"
           ],
-          "tips": "Pro-Tip: Linking Verb (it is / it was)-এর পরে সবসময় Subjective Case বসে: 'It was I who called you' ('me' নয়)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'One should do his duty' ভুল! সঠিক: 'One should do one's duty.' (One থাকলে Possessive সবসময় one's হয়)।</li><li>পয়েন্ট ২: 'Each', 'Every', 'Everyone', 'Neither', 'Either' সর্বদা SINGULAR Pronoun (his/her) গ্রহণ করে, 'their' নয়।</li><li>পয়েন্ট ৩: 'Between you and I' ভুল! Preposition-এর পরে Objective Pronoun বসে: 'Between you and me'।</li></ul></div>"
+          "tips": "Pro-Tip: Linking Verb (it is / it was)-এর পরে সবসময় Subjective Case বসে: 'It was I who called you' ('me' নয়)।"
         },
         {
           "id": "mod_en_02_s4_du_repeat",
@@ -14685,12 +14680,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবির হাই-ইয়েল্ড Pronoun প্রশ্নাবলি:",
-            "• 'Let you and him be witnesses.' (Let-এর পরে Objective Case: you and him বসে)।",
-            "• 'Each of the girls has done her homework.' (Each থাকায় Singular Verb 'has' ও 'her')।",
-            "• 'Who do you think will win?' (এখানে 'do you think' বাড়তি অংশ; 'will win' Verb-এর Subject হিসেবে 'Who' বসেছে)।"
+            "'Let you and him be witnesses.' (Let-এর পরে Objective Case: you and him বসে)।",
+            "'Each of the girls has done her homework.' (Each থাকায় Singular Verb 'has' ও 'her')।",
+            "'Who do you think will win?' (এখানে 'do you think' বাড়তি অংশ; 'will win' Verb-এর Subject হিসেবে 'Who' বসেছে)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবির হাই-ইয়েল্ড Pronoun প্রশ্নাবলি:</li><li>• 'Let you and him be witnesses.' (Let-এর পরে Objective Case: you and him বসে)।</li><li>• 'Each of the girls has done her homework.' (Each থাকায় Singular Verb 'has' ও 'her')।</li><li>• 'Who do you think will win?' (এখানে 'do you think' বাড়তি অংশ; 'will win' Verb-এর Subject হিসেবে 'Who' বসেছে)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_02_lec_5",
@@ -15053,8 +15047,7 @@ const MEGA_BOOK_LIBRARY = {
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>শীর্ষ Linking Verbs তালিকা: Be, Seem, Appear, Look, Smell, Taste, Sound, Feel, Remain, Become।</li><li>উদাহরণ: 'The rose smells sweet' (sweetly নয়); 'The food tastes delicious' (deliciously নয়)।</li><li>Gerund বনাম Present Participle সহজ ২ ধাপের পরীক্ষা:</li><li>১. 'Something' দিয়ে বদলানো গেলে -> GERUND (Walking is good -> Something is good)।</li><li>২. চলমান ক্রিয়া বা গুণ বোঝালে -> PARTICIPLE (I saw a flying bird = পাখিটি উড়ছিল)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_03_s3_traps",
@@ -15072,8 +15065,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'A reading room' -> এখানে 'Reading' হলো GERUND (পড়ার জন্য কক্ষ — কক্ষ নিজে পড়ে না!)।",
             "পয়েন্ট ৩: Gerund-এর আগে Possessive Case বসে: 'I dislike his going there' ('him going' ভুল)।"
           ],
-          "tips": "ফর্মুলা: কোনো বস্তুর উদ্দেশ্য বোঝানো Compound Noun = Gerund (Walking stick = হাঁটার জন্য লাঠি)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'A rolling stone gathers no moss' -> এখানে 'Rolling' হলো PARTICIPLE (পাথরটি নিজেই গড়িয়ে যাচ্ছে)।</li><li>পয়েন্ট ২: 'A reading room' -> এখানে 'Reading' হলো GERUND (পড়ার জন্য কক্ষ — কক্ষ নিজে পড়ে না!)।</li><li>পয়েন্ট ৩: Gerund-এর আগে Possessive Case বসে: 'I dislike his going there' ('him going' ভুল)।</li></ul></div>"
+          "tips": "ফর্মুলা: কোনো বস্তুর উদ্দেশ্য বোঝানো Compound Noun = Gerund (Walking stick = হাঁটার জন্য লাঠি)।"
         },
         {
           "id": "mod_en_03_s4_du_repeat",
@@ -15088,12 +15080,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে বারবার আসা Verb প্রশ্ন:",
-            "• যে Verb-গুলোর পর সবসময় Gerund (V+ing) বসে: avoid, enjoy, consider, mind, finish, deny, postpone, admit।",
-            "• 'Would you mind opening the door?' (mind + Gerund)।",
-            "• 'Hearing the noise, the boy woke up' (এখানে Hearing = Participle)।"
+            "যে Verb-গুলোর পর সবসময় Gerund (V+ing) বসে: avoid, enjoy, consider, mind, finish, deny, postpone, admit।",
+            "'Would you mind opening the door?' (mind + Gerund)।",
+            "'Hearing the noise, the boy woke up' (এখানে Hearing = Participle)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে বারবার আসা Verb প্রশ্ন:</li><li>• যে Verb-গুলোর পর সবসময় Gerund (V+ing) বসে: avoid, enjoy, consider, mind, finish, deny, postpone, admit।</li><li>• 'Would you mind opening the door?' (mind + Gerund)।</li><li>• 'Hearing the noise, the boy woke up' (এখানে Hearing = Participle)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_03_lec_5",
@@ -15431,8 +15422,8 @@ const MEGA_BOOK_LIBRARY = {
           "highlights": [
             "Tense চেনার সংকেত (Signals): Just now, already, recently, yet (Present Perfect); Yesterday, ago, last year (Past Indefinite)।",
             "গ্রেট 'Since' ব্রিজ ফর্মুলা:",
-            "• রুল ১: Present Indefinite/Perfect + SINCE + Past Indefinite (It has been ten years since I met you)।",
-            "• রুল ২: Past Indefinite + SINCE + Past Perfect (It was long since I had seen her)।"
+            "রুল ১: Present Indefinite/Perfect + SINCE + Past Indefinite (It has been ten years since I met you)।",
+            "রুল ২: Past Indefinite + SINCE + Past Perfect (It was long since I had seen her)।"
           ],
           "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>Sequence of Tenses ভালোভাবে আয়ত্ত করলে ঢাবির জটিল সময়ের পয়েন্টগুলোতে আর কখনো ভুল হবে না।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
@@ -15450,14 +15441,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "Past Perfect-এর গোল্ডেন Preposition নিয়ম:",
-            "• Before: Past Perfect + BEFORE + Past Indefinite (The train had left before we reached)।",
-            "• After: Past Indefinite + AFTER + Past Perfect (The doctor came after the patient had died)।",
+            "Before: Past Perfect + BEFORE + Past Indefinite (The train had left before we reached)।",
+            "After: Past Indefinite + AFTER + Past Perfect (The doctor came after the patient had died)।",
             "সহজ ছন্দ: 'Before-এর পূর্বে Had, After-এর পরে Had!'"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Past Perfect-এর গোল্ডেন Preposition নিয়ম:</li><li>• Before: Past Perfect + BEFORE + Past Indefinite (The train had left before we reached)।</li><li>• After: Past Indefinite + AFTER + Past Perfect (The doctor came after the patient had died)।</li><li>সহজ ছন্দ: 'Before-এর পূর্বে Had, After-এর পরে Had!'</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_04_s3_traps",
@@ -15475,8 +15465,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: চিরন্তন সত্য (Universal Truth) Indirect Speech-এ কখনো Past Tense হয় না: 'The teacher said that the earth moves around the sun.'",
             "পয়েন্ট ৩: By the time + Present -> Future Perfect (By next month, he will have completed his degree)।"
           ],
-          "tips": "Pro-Tip: Conjunction হিসেবে 'Since' সময়ের ঘড়ি পেছনে নেয়: আগের Clause Present হলে পরেরটি Past, আর আগেরটি Past হলে পরেরটি Past Perfect!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'No sooner had ... than' ('when' বা 'then' নয়!)। আর Scarcely/Hardly-এর সাথে 'when' বসে।</li><li>পয়েন্ট ২: চিরন্তন সত্য (Universal Truth) Indirect Speech-এ কখনো Past Tense হয় না: 'The teacher said that the earth moves around the sun.'</li><li>পয়েন্ট ৩: By the time + Present -> Future Perfect (By next month, he will have completed his degree)।</li></ul></div>"
+          "tips": "Pro-Tip: Conjunction হিসেবে 'Since' সময়ের ঘড়ি পেছনে নেয়: আগের Clause Present হলে পরেরটি Past, আর আগেরটি Past হলে পরেরটি Past Perfect!"
         },
         {
           "id": "mod_en_04_s4_du_repeat",
@@ -15491,12 +15480,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে সর্বাধিক আসা Tense প্রশ্ন:",
-            "• 'No sooner had I reached the station than the train left.'",
-            "• 'Five years have passed since my father died.'",
-            "• 'I have known him since our childhood.'"
+            "'No sooner had I reached the station than the train left.'",
+            "'Five years have passed since my father died.'",
+            "'I have known him since our childhood.'"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে সর্বাধিক আসা Tense প্রশ্ন:</li><li>• 'No sooner had I reached the station than the train left.'</li><li>• 'Five years have passed since my father died.'</li><li>• 'I have known him since our childhood.'</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_04_lec_5",
@@ -15854,13 +15842,12 @@ const MEGA_BOOK_LIBRARY = {
             "রুল ২ (নিকটবর্তী নিয়ম / Nearness Rule): 'Either...or', 'Neither...nor', 'Not only...but also' থাকলে Verb সবসময় নিকটবর্তী Subject অনুযায়ী হয়।",
             "উদাহরণ: 'Neither the teacher nor the students WERE present.'",
             "রুল ৩ (A number of বনাম The number of):",
-            "• 'A number of' + Plural Noun + PLURAL verb (A number of students are absent)।",
-            "• 'The number of' + Plural Noun + SINGULAR verb (The number of students is fifty)।"
+            "'A number of' + Plural Noun + PLURAL verb (A number of students are absent)।",
+            "'The number of' + Plural Noun + SINGULAR verb (The number of students is fifty)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>রুল ২ (নিকটবর্তী নিয়ম / Nearness Rule): 'Either...or', 'Neither...nor', 'Not only...but also' থাকলে Verb সবসময় নিকটবর্তী Subject অনুযায়ী হয়।</li><li>উদাহরণ: 'Neither the teacher nor the students WERE present.'</li><li>রুল ৩ (A number of বনাম The number of):</li><li>• 'A number of' + Plural Noun + PLURAL verb (A number of students are absent)।</li><li>• 'The number of' + Plural Noun + SINGULAR verb (The number of students is fifty)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_05_s3_traps",
@@ -15878,8 +15865,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: বই বা সিনেমার নামের শেষে -s থাকলেও Verb Singular হয়: 'Gulliver's Travels IS an interesting novel.'",
             "পয়েন্ট ৩: নির্দিষ্ট দূরত্ব, টাকা বা সময়ের পরিমাণ বোঝালে Verb Singular হয়: 'Fifty miles IS a long distance.'"
           ],
-          "tips": "Pro-Tip: 'Each', 'Every', 'Everyone', 'Nobody'-এর পর 'of the + plural noun' থাকলেও Verb সবসময় Singular হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: ভগ্নাংশ বা শতকরা হারের পর 'of'-এর পরের Noun অনুযায়ী Verb বসে: 'Two-thirds of the money IS spent' (money Uncountable); কিন্তু 'Two-thirds of the apples ARE rotten.'</li><li>পয়েন্ট ২: বই বা সিনেমার নামের শেষে -s থাকলেও Verb Singular হয়: 'Gulliver's Travels IS an interesting novel.'</li><li>পয়েন্ট ৩: নির্দিষ্ট দূরত্ব, টাকা বা সময়ের পরিমাণ বোঝালে Verb Singular হয়: 'Fifty miles IS a long distance.'</li></ul></div>"
+          "tips": "Pro-Tip: 'Each', 'Every', 'Everyone', 'Nobody'-এর পর 'of the + plural noun' থাকলেও Verb সবসময় Singular হয়!"
         },
         {
           "id": "mod_en_05_s4_du_repeat",
@@ -15894,12 +15880,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে পরীক্ষিত SVA প্রশ্নসমূহ:",
-            "• 'Bread and butter IS my favorite breakfast.' (একটি একক খাবার বোঝাচ্ছে তাই Singular)।",
-            "• 'Slow and steady WINS the race.'",
-            "• 'Every boy and girl WAS given a prize.' (Every থাকায় Singular)।"
+            "'Bread and butter IS my favorite breakfast.' (একটি একক খাবার বোঝাচ্ছে তাই Singular)।",
+            "'Slow and steady WINS the race.'",
+            "'Every boy and girl WAS given a prize.' (Every থাকায় Singular)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে পরীক্ষিত SVA প্রশ্নসমূহ:</li><li>• 'Bread and butter IS my favorite breakfast.' (একটি একক খাবার বোঝাচ্ছে তাই Singular)।</li><li>• 'Slow and steady WINS the race.'</li><li>• 'Every boy and girl WAS given a prize.' (Every থাকায় Singular)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_05_lec_5",
@@ -16232,7 +16217,7 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "Look Forward To, It Is High Time, Had Better এবং As If গঠনের নিয়ম",
           "highlights": [
             "'To + V-ing' ব্যতিক্রম তালিকা: সাধারণত 'to'-এর পর V1 বসলেও নিচের Phrase-গুলোর পর অবশ্যই [Verb + ing] বসে:",
-            "• Look forward to, With a view to, Be used to, Get used to, Accustomed to, Confess to, Object to, Devoted to।",
+            "Look forward to, With a view to, Be used to, Get used to, Accustomed to, Confess to, Object to, Devoted to।",
             "উদাহরণ: 'I am looking forward to MEETING you' ('meet' নয়)।"
           ],
           "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি বি ও সি ইউনিট পরীক্ষায় Right Form of Verbs থেকে সরাসরি ৩-৪টি প্রশ্ন এসে থাকে।</p></div>",
@@ -16251,14 +16236,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "'It Is Time / It Is High Time' ফর্মুলা:",
-            "• গঠন ১: It is high time + Subject + PAST TENSE (V2) (It is high time we changed our habits)।",
-            "• গঠন ২: It is high time + To + Base Verb (It is high time to start)।",
+            "গঠন ১: It is high time + Subject + PAST TENSE (V2) (It is high time we changed our habits)।",
+            "গঠন ২: It is high time + To + Base Verb (It is high time to start)।",
             "'Had better / Would rather' ফর্মুলা: এর পর 'to' ছাড়া সরাসরি Base Verb (V1) বসে! (You had better GO home now)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>'It Is Time / It Is High Time' ফর্মুলা:</li><li>• গঠন ১: It is high time + Subject + PAST TENSE (V2) (It is high time we changed our habits)।</li><li>• গঠন ২: It is high time + To + Base Verb (It is high time to start)।</li><li>'Had better / Would rather' ফর্মুলা: এর পর 'to' ছাড়া সরাসরি Base Verb (V1) বসে! (You had better GO home now)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_06_s3_traps",
@@ -16276,8 +16260,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Lest ... should': Lest-এর পর সবসময় 'should + V1' বসে। Lest নিজেই নেতিবাচক হওয়ায় কখনো 'not' বসাবে না!",
             "পয়েন্ট ৩: Mind, worth, cannot help-এর পর সবসময় [V+ing] বসে (It is not worth buying)।"
           ],
-          "tips": "Pro-Tip: শুধু 'Used to'-এর পর V1 বসে (He used to smoke); কিন্তু আগে Be/Get থাকলে (Be/Get used to) তার পর V-ing বসে (He is used to smoking)!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'As if / As though': প্রথম Clause Present হলে পরেরটি 'were/V2' (He talks as if he were mad)। প্রথমটি Past হলে পরেরটি 'had been/had+V3' (He talked as if he had been mad)।</li><li>পয়েন্ট ২: 'Lest ... should': Lest-এর পর সবসময় 'should + V1' বসে। Lest নিজেই নেতিবাচক হওয়ায় কখনো 'not' বসাবে না!</li><li>পয়েন্ট ৩: Mind, worth, cannot help-এর পর সবসময় [V+ing] বসে (It is not worth buying)।</li></ul></div>"
+          "tips": "Pro-Tip: শুধু 'Used to'-এর পর V1 বসে (He used to smoke); কিন্তু আগে Be/Get থাকলে (Be/Get used to) তার পর V-ing বসে (He is used to smoking)!"
         },
         {
           "id": "mod_en_06_s4_du_repeat",
@@ -16292,12 +16275,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে পরীক্ষিত Right Form of Verb প্রশ্নসমূহ:",
-            "• 'I went to the library with a view to reading books.'",
-            "• 'You had better leave this place immediately.'",
-            "• 'It is high time we acted on this issue.'"
+            "'I went to the library with a view to reading books.'",
+            "'You had better leave this place immediately.'",
+            "'It is high time we acted on this issue.'"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে পরীক্ষিত Right Form of Verb প্রশ্নসমূহ:</li><li>• 'I went to the library with a view to reading books.'</li><li>• 'You had better leave this place immediately.'</li><li>• 'It is high time we acted on this issue.'</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_06_lec_5",
@@ -16653,16 +16635,15 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "3rd Conditional (অবাস্তব অতীত / অনুতাপ):",
-            "• গঠন: If + Past Perfect (had + V3) -> Would / Could / Might have + V3।",
-            "• উদাহরণ: 'If he had studied harder, he WOULD HAVE PASSED the exam.'",
+            "গঠন: If + Past Perfect (had + V3) -> Would / Could / Might have + V3।",
+            "উদাহরণ: 'If he had studied harder, he WOULD HAVE PASSED the exam.'",
             "Conditional Inversion ('If' বাদ দিয়ে):",
-            "• 2nd: 'Were I a king...' = 'If I were a king...'",
-            "• 3rd: 'Had I known the answer, I would have told you' = 'If I had known...'"
+            "2nd: 'Were I a king...' = 'If I were a king...'",
+            "3rd: 'Had I known the answer, I would have told you' = 'If I had known...'"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>3rd Conditional (অবাস্তব অতীত / অনুতাপ):</li><li>• গঠন: If + Past Perfect (had + V3) -> Would / Could / Might have + V3।</li><li>• উদাহরণ: 'If he had studied harder, he WOULD HAVE PASSED the exam.'</li><li>Conditional Inversion ('If' বাদ দিয়ে):</li><li>• 2nd: 'Were I a king...' = 'If I were a king...'</li><li>• 3rd: 'Had I known the answer, I would have told you' = 'If I had known...'</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_07_s3_traps",
@@ -16680,8 +16661,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Unless' মানেই 'If ... not'। তাই Unless-যুক্ত অংশে কখনোই 'not' বসাবে না! ভুল: 'Unless you do not come' -> সঠিক: 'Unless you come'।",
             "পয়েন্ট ৩: 'Had' মূল Verb হিসেবে থাকলে সেটি 2nd Conditional: 'If I had a car' (এখানে had = V2, তাই 'would drive' হবে, 'would have driven' নয়)।"
           ],
-          "tips": "Pro-Tip: 'had'-এর পর V3 থাকলে 3rd Conditional (would have + V3); আর 'had'-এর পর শুধু Noun থাকলে 2nd Conditional (would + V1)!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: কখনোই 'if' Clause-এর ভেতরে 'would have' বসাবে না! ভুল: 'If I would have known' -> সঠিক: 'If I had known'।</li><li>পয়েন্ট ২: 'Unless' মানেই 'If ... not'। তাই Unless-যুক্ত অংশে কখনোই 'not' বসাবে না! ভুল: 'Unless you do not come' -> সঠিক: 'Unless you come'।</li><li>পয়েন্ট ৩: 'Had' মূল Verb হিসেবে থাকলে সেটি 2nd Conditional: 'If I had a car' (এখানে had = V2, তাই 'would drive' হবে, 'would have driven' নয়)।</li></ul></div>"
+          "tips": "Pro-Tip: 'had'-এর পর V3 থাকলে 3rd Conditional (would have + V3); আর 'had'-এর পর শুধু Noun থাকলে 2nd Conditional (would + V1)!"
         },
         {
           "id": "mod_en_07_s4_du_repeat",
@@ -16696,12 +16676,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে বারবার আসা Conditional বাক্যসমূহ:",
-            "• 'Had I possessed the wings of a bird, I would have flown to you.'",
-            "• 'If I were you, I would accept the job.'",
-            "• 'Unless you work hard, you will fail.'"
+            "'Had I possessed the wings of a bird, I would have flown to you.'",
+            "'If I were you, I would accept the job.'",
+            "'Unless you work hard, you will fail.'"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে বারবার আসা Conditional বাক্যসমূহ:</li><li>• 'Had I possessed the wings of a bird, I would have flown to you.'</li><li>• 'If I were you, I would accept the job.'</li><li>• 'Unless you work hard, you will fail.'</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_07_lec_5",
@@ -17058,8 +17037,7 @@ const MEGA_BOOK_LIBRARY = {
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Subjunctive Adjectives: Crucial, Essential, Imperative, Important, Mandatory, Necessary, Urgent, Vital।</li><li>উদাহরণ: 'The doctor recommended that he STOP smoking.' ('stops' বা 'should stop' নয়!)।</li><li>উদাহরণ: 'It is essential that she BE present at the meeting.' ('is' বা 'was' নয়, সরাসরি 'be')।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_08_s3_traps",
@@ -17074,13 +17052,12 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "Causative Verbs Active ফর্মুলা:",
-            "• MAKE + Person + BASE VERB (She made him wash the car)।",
-            "• HAVE + Person + BASE VERB (I had the mechanic repair my car)।",
-            "• GET + Person + TO + BASE VERB (I got him TO help me)।",
+            "MAKE + Person + BASE VERB (She made him wash the car)।",
+            "HAVE + Person + BASE VERB (I had the mechanic repair my car)।",
+            "GET + Person + TO + BASE VERB (I got him TO help me)।",
             "Passive Causative ফর্মুলা: HAVE / GET + Thing (বস্তু) + PAST PARTICIPLE (V3) (I had / got my hair cut; I got my watch repaired)।"
           ],
-          "tips": "মনে রাখার কৌশল: ব্যক্তি থাকলে Get-এর পর 'to' লাগে ('Get someone TO do'); কিন্তু Make ও Have-এর পর 'to' ছাড়াই সরাসরি V1 বসে!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Causative Verbs Active ফর্মুলা:</li><li>• MAKE + Person + BASE VERB (She made him wash the car)।</li><li>• HAVE + Person + BASE VERB (I had the mechanic repair my car)।</li><li>• GET + Person + TO + BASE VERB (I got him TO help me)।</li><li>Passive Causative ফর্মুলা: HAVE / GET + Thing (বস্তু) + PAST PARTICIPLE (V3) (I had / got my hair cut; I got my watch repaired)।</li></ul></div>"
+          "tips": "মনে রাখার কৌশল: ব্যক্তি থাকলে Get-এর পর 'to' লাগে ('Get someone TO do'); কিন্তু Make ও Have-এর পর 'to' ছাড়াই সরাসরি V1 বসে!"
         },
         {
           "id": "mod_en_08_s4_du_repeat",
@@ -17095,12 +17072,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবির Subjunctive ও Causative পয়েন্ট প্রশ্নসমূহ:",
-            "• 'The judge ordered that the prisoner be released.'",
-            "• 'The teacher made the students rewrite the essay.'",
-            "• 'She got her brother to clean her room.'"
+            "'The judge ordered that the prisoner be released.'",
+            "'The teacher made the students rewrite the essay.'",
+            "'She got her brother to clean her room.'"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবির Subjunctive ও Causative পয়েন্ট প্রশ্নসমূহ:</li><li>• 'The judge ordered that the prisoner be released.'</li><li>• 'The teacher made the students rewrite the essay.'</li><li>• 'She got her brother to clean her room.'</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_08_lec_5",
@@ -17461,8 +17437,7 @@ const MEGA_BOOK_LIBRARY = {
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Dangling Modifier-এর মূল নিয়ম: বাক্যের শুরুতে থাকা Modifying Phrase-টি ঠিক যে Subject-কে বোঝায়, কমার পর সেই আসল Subject-টিই বসতে হবে!</li><li>ভুল: 'Walking in the park, a snake bit him.' (সাপ কি পার্কে হাঁটছিল? না!)</li><li>সঠিক: 'While he was walking in the park, a snake bit him.' অথবা 'Walking in the park, he was bitten by a snake.'</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_09_s3_traps",
@@ -17480,8 +17455,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: Parallelism রুল: and/or/but দিয়ে যুক্ত পদগুলো একই ব্যাকরণিক রূপে থাকবে (She likes swimming, hiking, and reading — সবগুলোই Gerund!)।",
             "পয়েন্ট ৩: 'Under no circumstances should you open this door.' (Subject-এর আগে 'should')।"
           ],
-          "tips": "Pro-Tip: কমার দিকে তাকাও! শুরুর Phrase-এ যে ব্যক্তি বা বস্তু কাজটি করছে, কমার ঠিক পরপরই তাকে বসাতে হবে!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'Not only ... but also' Inversion: 'Not only did he pass the exam, but he also won a prize.'</li><li>পয়েন্ট ২: Parallelism রুল: and/or/but দিয়ে যুক্ত পদগুলো একই ব্যাকরণিক রূপে থাকবে (She likes swimming, hiking, and reading — সবগুলোই Gerund!)।</li><li>পয়েন্ট ৩: 'Under no circumstances should you open this door.' (Subject-এর আগে 'should')।</li></ul></div>"
+          "tips": "Pro-Tip: কমার দিকে তাকাও! শুরুর Phrase-এ যে ব্যক্তি বা বস্তু কাজটি করছে, কমার ঠিক পরপরই তাকে বসাতে হবে!"
         },
         {
           "id": "mod_en_09_s4_du_repeat",
@@ -17496,11 +17470,10 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে পরীক্ষিত Inversion ও Modifier পয়েন্ট:",
-            "• 'Seldom have I seen such an amazing sight.'",
-            "• 'Having finished the assignment, the TV was turned on' (ভুল -> সঠিক: Having finished the assignment, he turned on the TV)।"
+            "'Seldom have I seen such an amazing sight.'",
+            "'Having finished the assignment, the TV was turned on' (ভুল -> সঠিক: Having finished the assignment, he turned on the TV)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে পরীক্ষিত Inversion ও Modifier পয়েন্ট:</li><li>• 'Seldom have I seen such an amazing sight.'</li><li>• 'Having finished the assignment, the TV was turned on' (ভুল -> সঠিক: Having finished the assignment, he turned on the TV)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_09_lec_5",
@@ -17852,14 +17825,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "Quasi-Passive Verbs (গঠনে Active, অর্থে Passive):",
-            "• 'Honey tastes sweet' -> 'Honey is sweet when it is tasted.'",
-            "• 'The book sells well' -> 'The book is well sold.'",
+            "'Honey tastes sweet' -> 'Honey is sweet when it is tasted.'",
+            "'The book sells well' -> 'The book is well sold.'",
             "Indirect Narration-এ Tense পরিবর্তন: Present -> Past; Past Simple -> Past Perfect; Will -> Would; Can -> Could।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Quasi-Passive Verbs (গঠনে Active, অর্থে Passive):</li><li>• 'Honey tastes sweet' -> 'Honey is sweet when it is tasted.'</li><li>• 'The book sells well' -> 'The book is well sold.'</li><li>Indirect Narration-এ Tense পরিবর্তন: Present -> Past; Past Simple -> Past Perfect; Will -> Would; Can -> Could।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_10_s3_traps",
@@ -17877,8 +17849,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: Reporting-এ 'Yes' থাকলে 'replied in the affirmative' এবং 'No' থাকলে 'replied in the negative' বসে।",
             "পয়েন্ট ৩: Reflexive Verb-কে সরাসরি Passive করা যায় না: 'He killed himself' -> 'He was killed by himself' ভুল।"
           ],
-          "tips": "Pro-Tip: Indirect Question-এ Auxiliary 'did/do' বাদ দিয়ে দেবে এবং শেষে কখনোই প্রশ্নবোধক চিহ্ন (?) বসাবে না!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: Interrogative Narration: 'He asked me where I lived' (বাক্য Assertive হয়ে Subject + Verb ক্রমে বসবে, 'where did I live' নয়!)।</li><li>পয়েন্ট ২: Reporting-এ 'Yes' থাকলে 'replied in the affirmative' এবং 'No' থাকলে 'replied in the negative' বসে।</li><li>পয়েন্ট ৩: Reflexive Verb-কে সরাসরি Passive করা যায় না: 'He killed himself' -> 'He was killed by himself' ভুল।</li></ul></div>"
+          "tips": "Pro-Tip: Indirect Question-এ Auxiliary 'did/do' বাদ দিয়ে দেবে এবং শেষে কখনোই প্রশ্নবোধক চিহ্ন (?) বসাবে না!"
         },
         {
           "id": "mod_en_10_s4_du_repeat",
@@ -17893,12 +17864,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে বারবার আসা Voice ও Narration প্রশ্ন:",
-            "• 'He is known to me.' ('known by me' নয়)।",
-            "• 'Panic seized the writer.' -> 'The writer was seized with panic.'",
-            "• 'He asked me what my name was.' ('what was my name' নয়)।"
+            "'He is known to me.' ('known by me' নয়)।",
+            "'Panic seized the writer.' -> 'The writer was seized with panic.'",
+            "'He asked me what my name was.' ('what was my name' নয়)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে বারবার আসা Voice ও Narration প্রশ্ন:</li><li>• 'He is known to me.' ('known by me' নয়)।</li><li>• 'Panic seized the writer.' -> 'The writer was seized with panic.'</li><li>• 'He asked me what my name was.' ('what was my name' নয়)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_10_lec_5",
@@ -18236,11 +18206,11 @@ const MEGA_BOOK_LIBRARY = {
           "highlights": [
             "Idioms হলো এমন শব্দগুচ্ছ যার আক্ষরিক অর্থের চেয়ে রূপক অর্থ ভিন্ন হয়।",
             "ঢাবির প্রিয় শীর্ষ Idioms:",
-            "• Apple of discord = বিবাদের মূল কারণ (A cause of dispute or quarrel)।",
-            "• At sixes and sevens = এলোমেলো বা বিশৃঙ্খল অবস্থা (In total confusion or disorder)।",
-            "• Bolt from the blue = আকস্মিক ও অপ্রত্যাশিত বিপদ (An unexpected disaster)।",
-            "• By leaps and bounds = দ্রুতগতিতে (Very rapidly)।",
-            "• White elephant = অত্যন্ত ব্যয়বহুল কিন্তু অকাজের সম্পদ (A costly but useless possession)।"
+            "Apple of discord = বিবাদের মূল কারণ (A cause of dispute or quarrel)।",
+            "At sixes and sevens = এলোমেলো বা বিশৃঙ্খল অবস্থা (In total confusion or disorder)।",
+            "Bolt from the blue = আকস্মিক ও অপ্রত্যাশিত বিপদ (An unexpected disaster)।",
+            "By leaps and bounds = দ্রুতগতিতে (Very rapidly)।",
+            "White elephant = অত্যন্ত ব্যয়বহুল কিন্তু অকাজের সম্পদ (A costly but useless possession)।"
           ],
           "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>অর্থের ধরন অনুযায়ী গুরুত্বপূর্ণ Idioms মনে রাখলে ঢাবি ইংরেজি অংশে দ্রুত ২ নম্বর নিশ্চিত করা যায়।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
@@ -18258,16 +18228,15 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "গুরুত্বপূর্ণ চরিত্র ও কাজ-ভিত্তিক Idioms:",
-            "• Maiden speech = কারো জীবনের প্রথম ভাষণ (First speech)।",
-            "• Red letter day = স্মরণীয় ও আনন্দের দিন (A memorable and joyous day)।",
-            "• Once in a blue moon = কদাচিৎ / খুব কম (Very rarely)।",
-            "• Through thick and thin = সুখে-দুঃখে সব পরিস্থিতিতে (Under all circumstances)।",
-            "• To cry over spilt milk = অতীতের ক্ষতি নিয়ে বৃথা আফসোস করা (Regret what cannot be undone)।"
+            "Maiden speech = কারো জীবনের প্রথম ভাষণ (First speech)।",
+            "Red letter day = স্মরণীয় ও আনন্দের দিন (A memorable and joyous day)।",
+            "Once in a blue moon = কদাচিৎ / খুব কম (Very rarely)।",
+            "Through thick and thin = সুখে-দুঃখে সব পরিস্থিতিতে (Under all circumstances)।",
+            "To cry over spilt milk = অতীতের ক্ষতি নিয়ে বৃথা আফসোস করা (Regret what cannot be undone)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>গুরুত্বপূর্ণ চরিত্র ও কাজ-ভিত্তিক Idioms:</li><li>• Maiden speech = কারো জীবনের প্রথম ভাষণ (First speech)।</li><li>• Red letter day = স্মরণীয় ও আনন্দের দিন (A memorable and joyous day)।</li><li>• Once in a blue moon = কদাচিৎ / খুব কম (Very rarely)।</li><li>• Through thick and thin = সুখে-দুঃখে সব পরিস্থিতিতে (Under all circumstances)।</li><li>• To cry over spilt milk = অতীতের ক্ষতি নিয়ে বৃথা আফসোস করা (Regret what cannot be undone)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_11_s3_traps",
@@ -18285,8 +18254,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'In a nutshell' = সংক্ষেপে বা অল্প কথায় (Briefly and concisely)।",
             "পয়েন্ট ৩: 'A snake in the grass' = গোপন বা বিশ্বাসঘাতক শত্রু (A hidden, treacherous enemy)।"
           ],
-          "tips": "Pro-Tip: ইংরেজি মূল অর্থের জোড়াগুলো ভালোভাবে পড়ো; ঢাবির অপশনগুলোতে প্রায়ই সরাসরি Oxford ডিকশনারির ইংরেজি সংজ্ঞা তুলে দেয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'Cock and bull story' = গাঁজাখুরি বা অবিশ্বাস্য গল্প (Absurd, unbelievable tale — সত্য গল্প নয়)।</li><li>পয়েন্ট ২: 'In a nutshell' = সংক্ষেপে বা অল্প কথায় (Briefly and concisely)।</li><li>পয়েন্ট ৩: 'A snake in the grass' = গোপন বা বিশ্বাসঘাতক শত্রু (A hidden, treacherous enemy)।</li></ul></div>"
+          "tips": "Pro-Tip: ইংরেজি মূল অর্থের জোড়াগুলো ভালোভাবে পড়ো; ঢাবির অপশনগুলোতে প্রায়ই সরাসরি Oxford ডিকশনারির ইংরেজি সংজ্ঞা তুলে দেয়!"
         },
         {
           "id": "mod_en_11_s4_du_repeat",
@@ -18301,12 +18269,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন থেকে বাছাইকৃত Idioms:",
-            "• 'Burn the midnight oil' = গভীর রাত পর্যন্ত পড়াশোনা বা পরিশ্রম করা (Study or work late into the night)।",
-            "• 'Call it a day' = দিনের কাজ শেষ করে থামা (Stop working for the day)।",
-            "• 'Face the music' = কৃতকর্মের সমালোচনা বা অপ্রীতিকর ফল মেনে নেওয়া (Accept unpleasant consequences)।"
+            "'Burn the midnight oil' = গভীর রাত পর্যন্ত পড়াশোনা বা পরিশ্রম করা (Study or work late into the night)।",
+            "'Call it a day' = দিনের কাজ শেষ করে থামা (Stop working for the day)।",
+            "'Face the music' = কৃতকর্মের সমালোচনা বা অপ্রীতিকর ফল মেনে নেওয়া (Accept unpleasant consequences)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন থেকে বাছাইকৃত Idioms:</li><li>• 'Burn the midnight oil' = গভীর রাত পর্যন্ত পড়াশোনা বা পরিশ্রম করা (Study or work late into the night)।</li><li>• 'Call it a day' = দিনের কাজ শেষ করে থামা (Stop working for the day)।</li><li>• 'Face the music' = কৃতকর্মের সমালোচনা বা অপ্রীতিকর ফল মেনে নেওয়া (Accept unpleasant consequences)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_11_lec_5",
@@ -18644,10 +18611,10 @@ const MEGA_BOOK_LIBRARY = {
           "highlights": [
             "Appropriate Preposition-গুলো তাদের নির্দিষ্ট প্রাসঙ্গিক অর্থসহ মুখস্থ রাখতে হয়।",
             "বিখ্যাত 'DIE' Preposition-এর পয়েন্ট:",
-            "• Die OF = রোগে মারা যাওয়া (He died of cholera / cancer)।",
-            "• Die FROM = বাহ্যিক কারণ/অতিরিক্ত খাওয়া বা পরিশ্রমে (He died from overwork / hunger)।",
-            "• Die FOR = মহৎ উদ্দেশ্য বা দেশের জন্য (He died for his motherland)।",
-            "• Die BY = বিষপান, আত্মহত্যা বা সহিংসতায় (He died by poison / his own hand)।"
+            "Die OF = রোগে মারা যাওয়া (He died of cholera / cancer)।",
+            "Die FROM = বাহ্যিক কারণ/অতিরিক্ত খাওয়া বা পরিশ্রমে (He died from overwork / hunger)।",
+            "Die FOR = মহৎ উদ্দেশ্য বা দেশের জন্য (He died for his motherland)।",
+            "Die BY = বিষপান, আত্মহত্যা বা সহিংসতায় (He died by poison / his own hand)।"
           ],
           "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি ভর্তি পরীক্ষায় ভোকাবুলারি অংশের সবচেয়ে বড় ক্ষেত্র হলো Appropriate Preposition, যেখান থেকে প্রতি বছর ২-৩টি প্রশ্ন আসে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
@@ -18665,16 +18632,15 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "অবশ্যপাঠ্য Preposition জোড়া:",
-            "• Abound IN = প্রচুর পরিমাণে থাকা (Fish abound in the river)।",
-            "• Abound WITH = কোনো কিছুতে পরিপূর্ণ থাকা (The river abounds with fish)।",
-            "• Blind OF = চোখে অন্ধ (blind of the left eye)।",
-            "• Blind TO = দোষ-ত্রুটি দেখেও না দেখা (blind to his son's mistakes)।",
-            "• Congratulate ON = সাফল্যে অভিনন্দন জানানো ('congratulate for' ভুল!)।"
+            "Abound IN = প্রচুর পরিমাণে থাকা (Fish abound in the river)।",
+            "Abound WITH = কোনো কিছুতে পরিপূর্ণ থাকা (The river abounds with fish)।",
+            "Blind OF = চোখে অন্ধ (blind of the left eye)।",
+            "Blind TO = দোষ-ত্রুটি দেখেও না দেখা (blind to his son's mistakes)।",
+            "Congratulate ON = সাফল্যে অভিনন্দন জানানো ('congratulate for' ভুল!)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>অবশ্যপাঠ্য Preposition জোড়া:</li><li>• Abound IN = প্রচুর পরিমাণে থাকা (Fish abound in the river)।</li><li>• Abound WITH = কোনো কিছুতে পরিপূর্ণ থাকা (The river abounds with fish)।</li><li>• Blind OF = চোখে অন্ধ (blind of the left eye)।</li><li>• Blind TO = দোষ-ত্রুটি দেখেও না দেখা (blind to his son's mistakes)।</li><li>• Congratulate ON = সাফল্যে অভিনন্দন জানানো ('congratulate for' ভুল!)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_12_s3_traps",
@@ -18692,8 +18658,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Comply with' rules, কিন্তু 'Adhere to' regulations।",
             "পয়েন্ট ৩: 'Differ with' (কারো মতের সাথে ভিন্নমত হওয়া) বনাম 'Differ from' (চেহারা বা বৈশিষ্ট্যে আলাদা হওয়া)।"
           ],
-          "tips": "Pro-Tip: যে Active Verb-গুলোর পর সরাসরি Object বসে এবং কোনো Preposition লাগে না: discuss, describe, enter, marry, resemble (যেমন: 'He discussed the matter', 'discussed about' ভুল!)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'Accused of' (অভিযুক্ত) হয় — 'accused for' ভুল! (তবে 'Charged with' হয়)।</li><li>পয়েন্ট ২: 'Comply with' rules, কিন্তু 'Adhere to' regulations।</li><li>পয়েন্ট ৩: 'Differ with' (কারো মতের সাথে ভিন্নমত হওয়া) বনাম 'Differ from' (চেহারা বা বৈশিষ্ট্যে আলাদা হওয়া)।</li></ul></div>"
+          "tips": "Pro-Tip: যে Active Verb-গুলোর পর সরাসরি Object বসে এবং কোনো Preposition লাগে না: discuss, describe, enter, marry, resemble (যেমন: 'He discussed the matter', 'discussed about' ভুল!)।"
         },
         {
           "id": "mod_en_12_s4_du_repeat",
@@ -18708,12 +18673,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে বারবার আসা Preposition প্রশ্ন:",
-            "• 'He was charged with theft.'",
-            "• 'I prefer reading to writing.' (Prefer-এর পর 'to' বসে, কখনোই 'than' নয়)।",
-            "• 'He is senior to me by two years.'"
+            "'He was charged with theft.'",
+            "'I prefer reading to writing.' (Prefer-এর পর 'to' বসে, কখনোই 'than' নয়)।",
+            "'He is senior to me by two years.'"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে বারবার আসা Preposition প্রশ্ন:</li><li>• 'He was charged with theft.'</li><li>• 'I prefer reading to writing.' (Prefer-এর পর 'to' বসে, কখনোই 'than' নয়)।</li><li>• 'He is senior to me by two years.'</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_12_lec_5",
@@ -19047,11 +19011,11 @@ const MEGA_BOOK_LIBRARY = {
           "highlights": [
             "বানানের প্রশ্নে মূলত ডাবল Consonant, উহ্য অক্ষর (Silent letters) এবং স্বরবর্ণের ক্রম (ie বনাম ei) পরীক্ষা করা হয়।",
             "ঢাবির শীর্ষ হাই-ট্র্যাপ বানান:",
-            "• Bureaucracy (B-U-R-E-A-U-C-R-A-C-Y)",
-            "• Questionnaire (ডাবল n: Q-U-E-S-T-I-O-N-N-A-I-R-E)",
-            "• Lieutenant (L-I-E-U-T-E-N-A-N-T)",
-            "• Millennium (ডাবল l, ডাবল n: M-I-L-L-E-N-N-I-U-M)",
-            "• Accommodation (ডাবল c, ডাবল m: A-C-C-O-M-M-O-D-A-T-I-O-N)"
+            "Bureaucracy (B-U-R-E-A-U-C-R-A-C-Y)",
+            "Questionnaire (ডাবল n: Q-U-E-S-T-I-O-N-N-A-I-R-E)",
+            "Lieutenant (L-I-E-U-T-E-N-A-N-T)",
+            "Millennium (ডাবল l, ডাবল n: M-I-L-L-E-N-N-I-U-M)",
+            "Accommodation (ডাবল c, ডাবল m: A-C-C-O-M-M-O-D-A-T-I-O-N)"
           ],
           "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ডাবল Consonant-এর পয়েন্টগুলো জানা থাকলে মাত্র ৫ সেকেন্ডেই Spelling-এর প্রশ্নের সঠিক উত্তর দেওয়া সম্ভব।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
@@ -19069,16 +19033,15 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "বিভ্রান্তিকর শব্দজোড়া (Confusing Word Pairs):",
-            "• Lie বনাম Lay:",
-            "- Lie / Lay / Lain (Intransitive: শুয়ে থাকা বা বিশ্রাম নেওয়া; Object থাকে না)।",
-            "- Lay / Laid / Laid (Transitive: কোনো কিছু রাখা বা ডিম পাড়া; Object থাকে)।",
-            "• Principal (কলেজের অধ্যক্ষ বা প্রধান) বনাম Principle (মৌলিক নীতি বা আদর্শ)।",
-            "• Stationary (স্থির/নিশ্চল) বনাম Stationery (কাগজ-কলম বা অফিস সামগ্রী)।"
+            "Lie বনাম Lay:",
+            "Lie / Lay / Lain (Intransitive: শুয়ে থাকা বা বিশ্রাম নেওয়া; Object থাকে না)।",
+            "Lay / Laid / Laid (Transitive: কোনো কিছু রাখা বা ডিম পাড়া; Object থাকে)।",
+            "Principal (কলেজের অধ্যক্ষ বা প্রধান) বনাম Principle (মৌলিক নীতি বা আদর্শ)।",
+            "Stationary (স্থির/নিশ্চল) বনাম Stationery (কাগজ-কলম বা অফিস সামগ্রী)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>বিভ্রান্তিকর শব্দজোড়া (Confusing Word Pairs):</li><li>• Lie বনাম Lay:</li><li>- Lie / Lay / Lain (Intransitive: শুয়ে থাকা বা বিশ্রাম নেওয়া; Object থাকে না)।</li><li>- Lay / Laid / Laid (Transitive: কোনো কিছু রাখা বা ডিম পাড়া; Object থাকে)।</li><li>• Principal (কলেজের অধ্যক্ষ বা প্রধান) বনাম Principle (মৌলিক নীতি বা আদর্শ)।</li><li>• Stationary (স্থির/নিশ্চল) বনাম Stationery (কাগজ-কলম বা অফিস সামগ্রী)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_13_s3_traps",
@@ -19096,8 +19059,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: Embarrassment (ডাবল r, ডাবল s: E-M-B-A-R-R-A-S-S-M-E-N-T)।",
             "পয়েন্ট ৩: Complement (যা পূর্ণতা দেয়/পরিপূরক) বনাম Compliment (প্রশংসা)।"
           ],
-          "tips": "মনে রাখার ট্রিক: StationERy-তে 'ER' আছে যেমন PapER ও LettER-এ থাকে; আর StationARy-তে 'AR' আছে যেমন cAR স্থির দাঁড়িয়ে থাকে!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: Diarrhoea (D-I-A-R-R-H-O-E-A — ডাবল r ও hoea)।</li><li>পয়েন্ট ২: Embarrassment (ডাবল r, ডাবল s: E-M-B-A-R-R-A-S-S-M-E-N-T)।</li><li>পয়েন্ট ৩: Complement (যা পূর্ণতা দেয়/পরিপূরক) বনাম Compliment (প্রশংসা)।</li></ul></div>"
+          "tips": "মনে রাখার ট্রিক: StationERy-তে 'ER' আছে যেমন PapER ও LettER-এ থাকে; আর StationARy-তে 'AR' আছে যেমন cAR স্থির দাঁড়িয়ে থাকে!"
         },
         {
           "id": "mod_en_13_s4_du_repeat",
@@ -19112,12 +19074,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবিতে পরীক্ষিত Spelling পয়েন্টসমূহ:",
-            "• Maintenance (M-A-I-N-T-E-N-A-N-C-E; খেয়াল রাখবে 'maintainance' নয়!)।",
-            "• Privilege (P-R-I-V-I-L-E-G-E; কোনো 'd' নেই!)।",
-            "• Occurrence (O-C-C-U-R-R-E-N-C-E; ডাবল c, ডাবল r)।"
+            "Maintenance (M-A-I-N-T-E-N-A-N-C-E; খেয়াল রাখবে 'maintainance' নয়!)।",
+            "Privilege (P-R-I-V-I-L-E-G-E; কোনো 'd' নেই!)।",
+            "Occurrence (O-C-C-U-R-R-E-N-C-E; ডাবল c, ডাবল r)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবিতে পরীক্ষিত Spelling পয়েন্টসমূহ:</li><li>• Maintenance (M-A-I-N-T-E-N-A-N-C-E; খেয়াল রাখবে 'maintainance' নয়!)।</li><li>• Privilege (P-R-I-V-I-L-E-G-E; কোনো 'd' নেই!)।</li><li>• Occurrence (O-C-C-U-R-R-E-N-C-E; ডাবল c, ডাবল r)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_13_lec_5",
@@ -19451,8 +19412,8 @@ const MEGA_BOOK_LIBRARY = {
           "highlights": [
             "Figures of Speech ভাষার আক্ষরিক অর্থের বাইরে গিয়ে শৈল্পিক ও রূপক সৌন্দর্য তৈরি করে।",
             "Simile বনাম Metaphor:",
-            "• Simile: 'like' বা 'as' দিয়ে দুটি ভিন্ন জিনিসের স্পষ্ট তুলনা (He fights like a lion; Her cheeks are as red as a rose)।",
-            "• Metaphor: 'like/as' ছাড়া একটিকে আরেকটি বলে সরাসরি ঘোষণা করা (He is a lion in battle; All the world's a stage)।"
+            "Simile: 'like' বা 'as' দিয়ে দুটি ভিন্ন জিনিসের স্পষ্ট তুলনা (He fights like a lion; Her cheeks are as red as a rose)।",
+            "Metaphor: 'like/as' ছাড়া একটিকে আরেকটি বলে সরাসরি ঘোষণা করা (He is a lion in battle; All the world's a stage)।"
           ],
           "bodyHtml": "<div style=\"line-height: 1.7; font-size: 14px;\"><p>ঢাবি কলা ও সামাজিক বিজ্ঞান অনুষদের ভর্তি পরীক্ষায় প্রতি বছরই Figures of Speech থেকে ১-২টি সরাসরি প্রশ্ন আসে।</p></div>",
           "tips": "প্রথম ধাপ: এই অধ্যায়ের মূল তত্ত্ব ও প্রেক্ষাপট ভালোভাবে আয়ত্ত করো।"
@@ -19470,14 +19431,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "মূল Literary Devices সমূহ:",
-            "• Personification: অমানবীয় বা জড় বস্তুতে মানুষের গুণ আরোপ (The wind whispered through the trees; Death lays his icy hands on kings)।",
-            "• Hyperbole: কাব্যিক প্রভাব তৈরির জন্য ইচ্ছাকৃত অতিশয়োক্তি (I have told you a million times; Ten thousand saw I at a glance)।",
-            "• Oxymoron: পরপর দুটি বিপরীতার্থক শব্দের যুগলবন্দি (Deafening silence, sweet sorrow, bitter sweet, open secret)।"
+            "Personification: অমানবীয় বা জড় বস্তুতে মানুষের গুণ আরোপ (The wind whispered through the trees; Death lays his icy hands on kings)।",
+            "Hyperbole: কাব্যিক প্রভাব তৈরির জন্য ইচ্ছাকৃত অতিশয়োক্তি (I have told you a million times; Ten thousand saw I at a glance)।",
+            "Oxymoron: পরপর দুটি বিপরীতার্থক শব্দের যুগলবন্দি (Deafening silence, sweet sorrow, bitter sweet, open secret)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>মূল Literary Devices সমূহ:</li><li>• Personification: অমানবীয় বা জড় বস্তুতে মানুষের গুণ আরোপ (The wind whispered through the trees; Death lays his icy hands on kings)।</li><li>• Hyperbole: কাব্যিক প্রভাব তৈরির জন্য ইচ্ছাকৃত অতিশয়োক্তি (I have told you a million times; Ten thousand saw I at a glance)।</li><li>• Oxymoron: পরপর দুটি বিপরীতার্থক শব্দের যুগলবন্দি (Deafening silence, sweet sorrow, bitter sweet, open secret)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_en_14_s3_traps",
@@ -19495,8 +19455,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: Onomatopoeia (ধ্বন্যাত্মক শব্দ): প্রকৃতির শব্দ অনুকরণ করা শব্দ (buzz, hiss, murmur, splash)।",
             "পয়েন্ট ৩: Synecdoche (অংশ দিয়ে পুরোটা বোঝানো: 'All hands on deck' = নাবিকরা) বনাম Metonymy (সংশ্লিষ্ট প্রতীক: 'The pen is mightier than the sword')।"
           ],
-          "tips": "Pro-Tip: দুটি ভিন্ন জিনিসের তুলনায় 'like' বা 'as' দেখলেই ১০০% Simile! আর 'like/as' না থাকলে -> Metaphor!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: Alliteration (অনুপ্রাস): কাছাকাছি শব্দের শুরুতে একই ব্যঞ্জনধ্বনির পুনরাবৃত্তি (Peter Piper picked a peck of pickled peppers)।</li><li>পয়েন্ট ২: Onomatopoeia (ধ্বন্যাত্মক শব্দ): প্রকৃতির শব্দ অনুকরণ করা শব্দ (buzz, hiss, murmur, splash)।</li><li>পয়েন্ট ৩: Synecdoche (অংশ দিয়ে পুরোটা বোঝানো: 'All hands on deck' = নাবিকরা) বনাম Metonymy (সংশ্লিষ্ট প্রতীক: 'The pen is mightier than the sword')।</li></ul></div>"
+          "tips": "Pro-Tip: দুটি ভিন্ন জিনিসের তুলনায় 'like' বা 'as' দেখলেই ১০০% Simile! আর 'like/as' না থাকলে -> Metaphor!"
         },
         {
           "id": "mod_en_14_s4_du_repeat",
@@ -19511,12 +19470,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবির সাহিত্য অংশের বিগত বছরের প্রশ্ন:",
-            "• 'I wandered lonely as a cloud' -> Simile (Wordsworth)।",
-            "• 'Ten thousand saw I at a glance' -> Hyperbole।",
-            "• 'Parting is such sweet sorrow' -> Oxymoron (Shakespeare)।"
+            "'I wandered lonely as a cloud' -> Simile (Wordsworth)।",
+            "'Ten thousand saw I at a glance' -> Hyperbole।",
+            "'Parting is such sweet sorrow' -> Oxymoron (Shakespeare)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবির সাহিত্য অংশের বিগত বছরের প্রশ্ন:</li><li>• 'I wandered lonely as a cloud' -> Simile (Wordsworth)।</li><li>• 'Ten thousand saw I at a glance' -> Hyperbole।</li><li>• 'Parting is such sweet sorrow' -> Oxymoron (Shakespeare)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_en_14_lec_5",
@@ -19907,8 +19865,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: Faulty Parallelism: 'She likes swimming, dancing, and to cook' (ভুল) → 'swimming, dancing, and cooking' (শুদ্ধ)।",
             "পয়েন্ট ৩: 'Because' (Adverbial Clause of Reason) বনাম 'Because of' (Prepositional Phrase followed by Noun/Gerund)।"
           ],
-          "tips": "মনে রাখবে: Preposition-এর পরে ক্লজ বসলে পুরো ক্লজটিই Noun Clause হিসেবে Preposition-এর Object হয়।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'Give the prize to whoever / whomever wins'. এখানে 'whoever' হবে! কারণ 'whoever' ক্লজটির Subject হিসেবে কাজ করে ('wins' ভার্বের Subject)। 'to' প্রিপজিশন দেখে 'whomever' দাগানো মারাত্মক ভুল!</li><li>পয়েন্ট ২: Faulty Parallelism: 'She likes swimming, dancing, and to cook' (ভুল) → 'swimming, dancing, and cooking' (শুদ্ধ)।</li><li>পয়েন্ট ৩: 'Because' (Adverbial Clause of Reason) বনাম 'Because of' (Prepositional Phrase followed by Noun/Gerund)।</li></ul></div>"
+          "tips": "মনে রাখবে: Preposition-এর পরে ক্লজ বসলে পুরো ক্লজটিই Noun Clause হিসেবে Preposition-এর Object হয়।"
         },
         {
           "id": "mod_en_15_s4_du_trends",
@@ -19927,8 +19884,7 @@ const MEGA_BOOK_LIBRARY = {
             "'This is the book which I lost yesterday' — এখানে 'which I lost yesterday' হলো Adjective Clause.",
             "Comparison of two things: 'The roads of Rajshahi are wider than Dhaka' ভুল, সঠিক: 'wider than those of Dhaka'."
           ],
-          "tips": "⭐ 'That' ক্লজের শুরুতে বসলে সেটি সাধারণত Noun Clause হিসেবে Subject-এর কাজ করে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>'Strike while the iron is hot' — এখানে 'while the iron is hot' হলো Adverbial Clause of Time (ঢাবিতে ৩ বার এসেছে)।</li><li>'That he is honest is known to all' — এখানে 'That he is honest' হলো Noun Clause (Subject of 'is').</li><li>'This is the book which I lost yesterday' — এখানে 'which I lost yesterday' হলো Adjective Clause.</li><li>Comparison of two things: 'The roads of Rajshahi are wider than Dhaka' ভুল, সঠিক: 'wider than those of Dhaka'.</li></ul></div>"
+          "tips": "⭐ 'That' ক্লজের শুরুতে বসলে সেটি সাধারণত Noun Clause হিসেবে Subject-এর কাজ করে।"
         },
         {
           "id": "slide_mod_en_15_lec_5",
@@ -20266,8 +20222,7 @@ const MEGA_BOOK_LIBRARY = {
             "শাসন ও সরকার সম্পর্কিত পরিভাষা: Autocracy (একনায়কতন্ত্র), Plutocracy (ধনিতন্ত্র), Bureaucracy (আমলাতন্ত্র), Anarchy (নৈরাজ্য)।",
             "মৃত্যু ও সমাধি সম্পর্কিত পরিভাষা: Post-mortem / Autopsy (ময়নাতদন্ত), Epitaph (সমাধিলিপি), Mortuary (মর্গ)।"
           ],
-          "tips": "রুট ওয়ার্ড (যেমন: 'Phil' = love, 'Mis' = hate, 'Cracy' = rule) জানলে অজানা শব্দও নির্ভুল উত্তর দেওয়া যায়।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>One Word Substitution: দীর্ঘ বাক্য বা বর্ণনার ভাব একটি সুনির্দিষ্ট পরিশীলিত শব্দে প্রকাশ করা।</li><li>Group Verbs / Phrasal Verbs: মূল Verb-এর সাথে Preposition বা Adverb যুক্ত হয়ে নতুন বিশিষ্ট অর্থ তৈরি করে।</li><li>ব্যক্তিত্ব ও স্বভাব সম্পর্কিত পরিভাষা: Optimist (আশাবাদী), Pessimist (হতাশাবাদী), Introvert (অন্তর্মুখী), Extrovert (বহির্মুখী)।</li><li>শাসন ও সরকার সম্পর্কিত পরিভাষা: Autocracy (একনায়কতন্ত্র), Plutocracy (ধনিতন্ত্র), Bureaucracy (আমলাতন্ত্র), Anarchy (নৈরাজ্য)।</li><li>মৃত্যু ও সমাধি সম্পর্কিত পরিভাষা: Post-mortem / Autopsy (ময়নাতদন্ত), Epitaph (সমাধিলিপি), Mortuary (মর্গ)।</li></ul></div>"
+          "tips": "রুট ওয়ার্ড (যেমন: 'Phil' = love, 'Mis' = hate, 'Cracy' = rule) জানলে অজানা শব্দও নির্ভুল উত্তর দেওয়া যায়।"
         },
         {
           "id": "mod_en_16_s2_rules",
@@ -20315,8 +20270,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Break into' (জোরপূর্বক প্রবেশ করা) বনাম 'Break out' (হঠাৎ ছড়িয়ে পড়া, যেমন মহামারী বা আগুন)।",
             "পয়েন্ট ৩: 'Bring up' (লালনপালন করা) বনাম 'Bring about' (ঘটানো/কারণ হওয়া)।"
           ],
-          "tips": "'A person who hates women' হলো 'Misogynist', আর 'A person who hates marriage' হলো 'Misogamist'।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'Look forward to', 'with a view to', 'accustomed to', 'object to'-এর পর মূল Verb নয়, সর্বদা Verb+ing বসে! (e.g. 'I am looking forward to seeing you', NOT see).</li><li>পয়েন্ট ২: 'Break into' (জোরপূর্বক প্রবেশ করা) বনাম 'Break out' (হঠাৎ ছড়িয়ে পড়া, যেমন মহামারী বা আগুন)।</li><li>পয়েন্ট ৩: 'Bring up' (লালনপালন করা) বনাম 'Bring about' (ঘটানো/কারণ হওয়া)।</li></ul></div>"
+          "tips": "'A person who hates women' হলো 'Misogynist', আর 'A person who hates marriage' হলো 'Misogamist'।"
         },
         {
           "id": "mod_en_16_s4_du_trends",
@@ -20336,8 +20290,7 @@ const MEGA_BOOK_LIBRARY = {
             "'Fire broke ______ in the slum' — out (আকস্মিক ছড়িয়ে পড়া)।",
             "'I cannot put ______ with such conduct' — up with (সহ্য করা)।"
           ],
-          "tips": "⭐ Emigrant = Exit (দেশ ত্যাগী); Immigrant = In (দেশে আগমনকারী)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>'A person who leaves his own country to settle in another' — Emigrant (আর যে অন্য দেশ থেকে আসে সে Immigrant)।</li><li>'A cure for all diseases' — Panacea (মহৌষধ — ঢাবিতে বারবার এসেছে)।</li><li>'The strike was called ______' — off (বাতিল করা)।</li><li>'Fire broke ______ in the slum' — out (আকস্মিক ছড়িয়ে পড়া)।</li><li>'I cannot put ______ with such conduct' — up with (সহ্য করা)।</li></ul></div>"
+          "tips": "⭐ Emigrant = Exit (দেশ ত্যাগী); Immigrant = In (দেশে আগমনকারী)।"
         },
         {
           "id": "slide_mod_en_16_lec_5",
@@ -20675,8 +20628,7 @@ const MEGA_BOOK_LIBRARY = {
             "Author's Tone শনাক্তকরণ: লেখক যদি তথ্য উপস্থাপন করেন তবে 'Objective/Informative'; ত্রুটি বিশ্লেষণ করলে 'Critical'; উপদেশ দিলে 'Didactic'।",
             "Title নির্বাচন: Title অবশ্যই সম্পূর্ণ প্যাসেজের সারসংক্ষেপ হবে—কোনো নির্দিষ্ট প্যারাগ্রাফের একক তথ্য দিয়ে Title হয় না।"
           ],
-          "tips": "প্যাসেজ পড়ার আগেই প্রশ্নগুলো একবার দ্রুত চোখ বুলিয়ে নাও; এতে প্যাসেজ পড়ার সময় উত্তর চোখে ভেসে উঠবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Skimming হ্যাক: প্যাসেজের প্রথম প্যারাগ্রাফের প্রথম দুই লাইন এবং শেষ প্যারাগ্রাফের শেষ দুই লাইন পড়লে ৮০% ক্ষেত্রে Main Idea নিশ্চিত হওয়া যায়।</li><li>Scanning হ্যাক: প্রশ্নে কোনো সাল, ব্যক্তির নাম বা নির্দিষ্ট টার্ম থাকলে সরাসরি প্যাসেজে সেই কীওয়ার্ডটি স্ক্যান করো।</li><li>প্রশ্নের ক্রম বনাম প্যাসেজের তথ্য: অধিকাংশ ক্ষেত্রে ঢাবি প্রশ্নে তথ্যের ক্রম প্যাসেজের প্যারাগ্রাফের ক্রম অনুসরণ করে।</li><li>Author's Tone শনাক্তকরণ: লেখক যদি তথ্য উপস্থাপন করেন তবে 'Objective/Informative'; ত্রুটি বিশ্লেষণ করলে 'Critical'; উপদেশ দিলে 'Didactic'।</li><li>Title নির্বাচন: Title অবশ্যই সম্পূর্ণ প্যাসেজের সারসংক্ষেপ হবে—কোনো নির্দিষ্ট প্যারাগ্রাফের একক তথ্য দিয়ে Title হয় না।</li></ul></div>"
+          "tips": "প্যাসেজ পড়ার আগেই প্রশ্নগুলো একবার দ্রুত চোখ বুলিয়ে নাও; এতে প্যাসেজ পড়ার সময় উত্তর চোখে ভেসে উঠবে।"
         },
         {
           "id": "mod_en_17_s2_rules",
@@ -20724,8 +20676,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Except' বা 'NOT' নজর এড়িয়ে যাওয়া — প্রশ্নে 'Which of the following is NOT true?' থাকলে অনেকেই সত্য বাক্যটিই দাগিয়ে ফেলে!",
             "পয়েন্ট ৩: নিজের ব্যক্তিগত মতামত চাপিয়ে দেওয়া — প্যাসেজে লেখক যা বলেছেন ঠিক সেটাই সত্য; নিজের বাস্তব জ্ঞানের ভিত্তিতে উত্তর দেওয়া যাবে না।"
           ],
-          "tips": "প্রশ্নে 'NOT', 'EXCEPT', 'LEAST' শব্দগুলোকে পেন্সিল দিয়ে গোল দাগ দিয়ে নাও।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: হুবহু লাইনের পয়েন্ট (Verbatim Trap) — প্যাসেজের একটি লাইন অবিকল অপশনে তুলে দেওয়া হয়, কিন্তু প্রশ্নটি হয়তো চেয়েছে বিপরীত কথা বা অনুমান!</li><li>পয়েন্ট ২: 'Except' বা 'NOT' নজর এড়িয়ে যাওয়া — প্রশ্নে 'Which of the following is NOT true?' থাকলে অনেকেই সত্য বাক্যটিই দাগিয়ে ফেলে!</li><li>পয়েন্ট ৩: নিজের ব্যক্তিগত মতামত চাপিয়ে দেওয়া — প্যাসেজে লেখক যা বলেছেন ঠিক সেটাই সত্য; নিজের বাস্তব জ্ঞানের ভিত্তিতে উত্তর দেওয়া যাবে না।</li></ul></div>"
+          "tips": "প্রশ্নে 'NOT', 'EXCEPT', 'LEAST' শব্দগুলোকে পেন্সিল দিয়ে গোল দাগ দিয়ে নাও।"
         },
         {
           "id": "mod_en_17_s4_du_trends",
@@ -20744,8 +20695,7 @@ const MEGA_BOOK_LIBRARY = {
             "Cloze Test-এ প্রিপজিশন, কানেক্টর ও ভোকাবুলারির সমন্বিত জ্ঞানের ওপর ফিল ইন দ্য ব্ল্যাংকস আসে।",
             "প্যাসেজে কোনো শব্দের নিচে আন্ডারলাইন থাকলে সেটির ব্যাকরণিক পার্টস অব স্পিচ বা কনটেক্সচুয়াল অর্থ জানতে চাওয়া হয়।"
           ],
-          "tips": "⭐ প্যাসেজে যে শব্দের অর্থ জানতে চায়, সেই বাক্যের আগের বাক্য ও পরের বাক্য পড়লেই অর্থের ক্লু পাওয়া যায়।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি 'খ' ও 'গ' ইউনিটে পরিবেশ, জলবায়ু, শিক্ষা, ভাষা, শিল্পকলা বা বিজ্ঞান সম্পর্কিত ২০০-৩০০ শব্দের প্যাসেজ দেওয়া হয়।</li><li>প্রতিটি প্যাসেজে সাধারণত থাকে: ১টি Main Idea প্রশ্ন, ১টি Vocabulary in context, ২টি Direct Detail এবং ১-২টি Inference/Tone প্রশ্ন।</li><li>Cloze Test-এ প্রিপজিশন, কানেক্টর ও ভোকাবুলারির সমন্বিত জ্ঞানের ওপর ফিল ইন দ্য ব্ল্যাংকস আসে।</li><li>প্যাসেজে কোনো শব্দের নিচে আন্ডারলাইন থাকলে সেটির ব্যাকরণিক পার্টস অব স্পিচ বা কনটেক্সচুয়াল অর্থ জানতে চাওয়া হয়।</li></ul></div>"
+          "tips": "⭐ প্যাসেজে যে শব্দের অর্থ জানতে চায়, সেই বাক্যের আগের বাক্য ও পরের বাক্য পড়লেই অর্থের ক্লু পাওয়া যায়।"
         },
         {
           "id": "slide_mod_en_17_lec_5",
@@ -21087,8 +21037,7 @@ const MEGA_BOOK_LIBRARY = {
             "Connotation মেথড: শব্দটি Positive নাকি Negative—অপশন এলিমিনেশনে এটি জাদুকরী কাজ করে।",
             "কনটেক্সট এলিমিনেশন: ৪টি অপশনের মধ্যে ৩টি যদি ইতিবাচক হয় এবং প্রশ্নে নেতিবাচক শব্দ চায়, তবে চোখ বন্ধ করে নেতিবাচকটি উত্তর হবে।"
           ],
-          "tips": "অপরিচিত শব্দের ক্ষেত্রে শব্দটি ইতিবাচক (Positive) নাকি নেতিবাচক (Negative) তা আগে চিহ্নিত করো।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>রুট ওয়ার্ড পদ্ধতি: শব্দের মূল শিকড় (Root) জানা থাকলে একই মূলের ২০-৩০টি শব্দের অর্থ স্বয়ংক্রিয়ভাবে অনুমান করা যায়।</li><li>Prefix মেথড: শব্দের আগে বসে অর্থের পরিবর্তন ঘটায়—'In/Im/Un/Dis' = Not/Opposite; 'Sub' = Under; 'Omni' = All; 'Poly' = Many।</li><li>Suffix মেথড: শব্দের পার্টস অব স্পিচ নির্ধারণ করে—'-tion/-ment/-ity/-ness' = Noun; '-ful/-ous/-ive' = Adjective; '-ly' = Adverb।</li><li>Connotation মেথড: শব্দটি Positive নাকি Negative—অপশন এলিমিনেশনে এটি জাদুকরী কাজ করে।</li><li>কনটেক্সট এলিমিনেশন: ৪টি অপশনের মধ্যে ৩টি যদি ইতিবাচক হয় এবং প্রশ্নে নেতিবাচক শব্দ চায়, তবে চোখ বন্ধ করে নেতিবাচকটি উত্তর হবে।</li></ul></div>"
+          "tips": "অপরিচিত শব্দের ক্ষেত্রে শব্দটি ইতিবাচক (Positive) নাকি নেতিবাচক (Negative) তা আগে চিহ্নিত করো।"
         },
         {
           "id": "mod_en_18_s2_rules",
@@ -21136,8 +21085,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: একই বানান কিন্তু ভিন্ন অর্থ (Homonyms): 'Table' মানে টেবিল, কিন্তু Verb হিসেবে 'to table a proposal' মানে প্রস্তাব স্থগিত রাখা!",
             "পয়েন্ট ৩: 'Spurious' (নকল/কৃত্রিম) বনাম 'Authentic' (খাঁটি); 'Spurious'-এর বিপরীত হলো 'Genuine/Authentic'।"
           ],
-          "tips": "পরীক্ষার খাতায় 'Synonym' চেয়েছে নাকি 'Antonym' চেয়েছে তা প্রশ্নের পাশে বড় করে লক্ষ্য করো।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: প্রশ্নে Antonym চেয়েছে কিন্তু অপশনে প্রথম শব্দটিই দেওয়া থাকে Synonym—তাড়াহুড়ায় শিক্ষার্থী সমার্থক শব্দ দাগিয়ে ফেলে!</li><li>পয়েন্ট ২: একই বানান কিন্তু ভিন্ন অর্থ (Homonyms): 'Table' মানে টেবিল, কিন্তু Verb হিসেবে 'to table a proposal' মানে প্রস্তাব স্থগিত রাখা!</li><li>পয়েন্ট ৩: 'Spurious' (নকল/কৃত্রিম) বনাম 'Authentic' (খাঁটি); 'Spurious'-এর বিপরীত হলো 'Genuine/Authentic'।</li></ul></div>"
+          "tips": "পরীক্ষার খাতায় 'Synonym' চেয়েছে নাকি 'Antonym' চেয়েছে তা প্রশ্নের পাশে বড় করে লক্ষ্য করো।"
         },
         {
           "id": "mod_en_18_s4_du_trends",
@@ -21157,8 +21105,7 @@ const MEGA_BOOK_LIBRARY = {
             "Antonym of 'Hostile' — Friendly, Amicable, Cordial (বন্ধুভাবাপন্ন)।",
             "Synonym of 'Alleviate' — Relieve, Mitigate, Ease (উপশম করা)।"
           ],
-          "tips": "⭐ 'Mitigate' ও 'Alleviate' ঢাবিতে প্রতি ২-৩ বছর পরপর বিকল্প হিসেবে আসে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Synonym of 'Candid' — Frank, Outspoken, Honest (অকপট — ৪ বার এসেছে)।</li><li>Antonym of 'Nadir' — Zenith, Acme, Peak (শীর্ষবিন্দু — ৩ বার এসেছে)।</li><li>Synonym of 'Meticulous' — Painstaking, Careful, Thorough (খুঁতখুঁতে/সতর্ক)।</li><li>Antonym of 'Hostile' — Friendly, Amicable, Cordial (বন্ধুভাবাপন্ন)।</li><li>Synonym of 'Alleviate' — Relieve, Mitigate, Ease (উপশম করা)।</li></ul></div>"
+          "tips": "⭐ 'Mitigate' ও 'Alleviate' ঢাবিতে প্রতি ২-৩ বছর পরপর বিকল্প হিসেবে আসে।"
         },
         {
           "id": "slide_mod_en_18_lec_5",
@@ -21496,8 +21443,7 @@ const MEGA_BOOK_LIBRARY = {
             "এদের Adverb রূপ: In a friendly manner / In a lovely way।",
             "Degrees of Comparison: Positive (মূল রূপ), Comparative (দুইয়ের মধ্যে তুলনা), Superlative (সবার মধ্যে সেরা)।"
           ],
-          "tips": "Noun + ly = Adjective (Friend + ly = Friendly); Adjective + ly = Adverb (Slow + ly = Slowly)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Adjective: Noun বা Pronoun-কে বিশেষায়িত করে (দোষ, গুণ, অবস্থা, পরিমাণ, সংখ্যা নির্দেশ করে)।</li><li>Adverb: Verb, Adjective বা অন্য কোনো Adverb-কে বিশেষায়িত করে (কখন, কোথায়, কীভাবে, কতটা)।</li><li>-ly যুক্ত Adjective-এর ব্যতিক্রম: Friendly, Lovely, Lonely, Brotherly, Deadly, Costly—এগুলো Adjective (Adverb নয়!)।</li><li>এদের Adverb রূপ: In a friendly manner / In a lovely way।</li><li>Degrees of Comparison: Positive (মূল রূপ), Comparative (দুইয়ের মধ্যে তুলনা), Superlative (সবার মধ্যে সেরা)।</li></ul></div>"
+          "tips": "Noun + ly = Adjective (Friend + ly = Friendly); Adjective + ly = Adverb (Slow + ly = Slowly)।"
         },
         {
           "id": "mod_en_19_s2_rules",
@@ -21545,8 +21491,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Farther' (শারীরিক দূরত্ব: Chittagong is farther than Comilla) বনাম 'Further' (অতিরিক্ত/পরবর্তী: Without further delay)।",
             "পয়েন্ট ৩: 'Elder/Eldest' কেবল একই পরিবারের রক্তের সম্পর্কের ক্ষেত্রে বসে এবং এর পর 'than' বসে না; অন্য সবার জন্য 'Older/Oldest + than'।"
           ],
-          "tips": "Fast, Late, Hard, High—শব্দগুলো Adjective ও Adverb উভয় রূপেই অপরিবর্তিত থাকে (Fastly কোনো শব্দ নেই!)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'He works hard' (Hard এখানে Adverb, অর্থ কঠোরভাবে) বনাম 'He hardly works' (Hardly এখানে নেতিবাচক Adverb, অর্থ সে কদাচিৎ কাজ করে না বললেই চলে)।</li><li>পয়েন্ট ২: 'Farther' (শারীরিক দূরত্ব: Chittagong is farther than Comilla) বনাম 'Further' (অতিরিক্ত/পরবর্তী: Without further delay)।</li><li>পয়েন্ট ৩: 'Elder/Eldest' কেবল একই পরিবারের রক্তের সম্পর্কের ক্ষেত্রে বসে এবং এর পর 'than' বসে না; অন্য সবার জন্য 'Older/Oldest + than'।</li></ul></div>"
+          "tips": "Fast, Late, Hard, High—শব্দগুলো Adjective ও Adverb উভয় রূপেই অপরিবর্তিত থাকে (Fastly কোনো শব্দ নেই!)।"
         },
         {
           "id": "mod_en_19_s4_du_trends",
@@ -21566,8 +21511,7 @@ const MEGA_BOOK_LIBRARY = {
             "'He runs fast' — এখানে 'fast' কোন পদ? Adverb (runs ভার্বকে মডিফাই করে)।",
             "'A lovely girl' — এখানে 'lovely' হলো Adjective (-ly থাকলেও Adjective)।"
           ],
-          "tips": "⭐ Linking Verb (feel, look, smell, sound, taste, seem)-এর পরে Adverb নয়, Adjective বসে (e.g. He looks happy, NOT happily)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>'The sooner, the ______' — better (ঢাবিতে ৫ বার এসেছে)।</li><li>'He is junior ______ me' — to (than নয় — প্রতি বছরই রিপিট হয়)।</li><li>'I prefer reading to ______' — writing (দুটোই Gerund)।</li><li>'He runs fast' — এখানে 'fast' কোন পদ? Adverb (runs ভার্বকে মডিফাই করে)।</li><li>'A lovely girl' — এখানে 'lovely' হলো Adjective (-ly থাকলেও Adjective)।</li></ul></div>"
+          "tips": "⭐ Linking Verb (feel, look, smell, sound, taste, seem)-এর পরে Adverb নয়, Adjective বসে (e.g. He looks happy, NOT happily)।"
         },
         {
           "id": "slide_mod_en_19_lec_5",
@@ -21905,8 +21849,7 @@ const MEGA_BOOK_LIBRARY = {
             "Sentence Connectors: However, Furthermore, Moreover, Consequently, Therefore, On the other hand — বাক্যের মধ্যে যুক্তি ও সংযোগ স্থাপন করে।",
             "Simple Sentence: মাত্র একটি Principal Clause এবং একটি Finite Verb থাকে (অন্যান্য Verb-গুলো Gerund, Participle বা Infinitive হয়)।"
           ],
-          "tips": "একটিমাত্র Finite Verb থাকলে সেটি Simple Sentence; একাধিক Finite Verb এবং Subordinating Conjunction থাকলে Complex Sentence।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>Coordinating Conjunctions (FANBOYS): For, And, Nor, But, Or, Yet, So — এরা সমমর্যাদার ক্লজ যুক্ত করে Compound Sentence গঠন করে।</li><li>Subordinating Conjunctions: Although, Because, Since, As, If, Unless, Though, While, Whereas — এরা Complex Sentence গঠন করে।</li><li>Correlative Conjunctions: Both...and, Either...or, Neither...nor, Not only...but also — সর্বদা জোড়ায় ব্যবহৃত হয়।</li><li>Sentence Connectors: However, Furthermore, Moreover, Consequently, Therefore, On the other hand — বাক্যের মধ্যে যুক্তি ও সংযোগ স্থাপন করে।</li><li>Simple Sentence: মাত্র একটি Principal Clause এবং একটি Finite Verb থাকে (অন্যান্য Verb-গুলো Gerund, Participle বা Infinitive হয়)।</li></ul></div>"
+          "tips": "একটিমাত্র Finite Verb থাকলে সেটি Simple Sentence; একাধিক Finite Verb এবং Subordinating Conjunction থাকলে Complex Sentence।"
         },
         {
           "id": "mod_en_20_s2_rules",
@@ -21954,8 +21897,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: 'Although' এবং 'But' একই বাক্যে একসাথে ব্যবহার করা ভুল! 'Although he was ill, but he attended' (ভুল) → 'Although he was ill, he attended' (শুদ্ধ)।",
             "পয়েন্ট ৩: 'Lest'-এর পরে সর্বদা 'should' বা 'might' বসে এবং এর ক্লজে 'not' বসে না! (e.g. 'Walk fast lest you should miss the train')।"
           ],
-          "tips": "'Lest' যুক্ত বাক্যের গঠন: Lest + Subject + should / might + Base Form of Verb (কখনোই not বা will বসবে না)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: 'Unless'-এর ক্লজে 'not' ব্যবহার করা মারাত্মক ভুল! কারণ 'Unless' নিজেই নেতিবাচক (Unless you work hard, NOT Unless you do not work hard)।</li><li>পয়েন্ট ২: 'Although' এবং 'But' একই বাক্যে একসাথে ব্যবহার করা ভুল! 'Although he was ill, but he attended' (ভুল) → 'Although he was ill, he attended' (শুদ্ধ)।</li><li>পয়েন্ট ৩: 'Lest'-এর পরে সর্বদা 'should' বা 'might' বসে এবং এর ক্লজে 'not' বসে না! (e.g. 'Walk fast lest you should miss the train')।</li></ul></div>"
+          "tips": "'Lest' যুক্ত বাক্যের গঠন: Lest + Subject + should / might + Base Form of Verb (কখনোই not বা will বসবে না)।"
         },
         {
           "id": "mod_en_20_s4_du_trends",
@@ -21975,8 +21917,7 @@ const MEGA_BOOK_LIBRARY = {
             "'______ he worked hard, he could not succeed' — Although / Though।",
             "'He worked hard so that he ______ succeed' — might / could।"
           ],
-          "tips": "⭐ 'So that'-এর পরে Subject + can/could/may/might + V1 বসে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>'Walk fast lest you ______ miss the train' — should (ঢাবিতে বহুবার এসেছে)।</li><li>'Transform into Complex: In spite of his poverty, he is honest' — Though he is poor, he is honest.</li><li>'He is so weak that he ______ walk' — cannot (Present tense এ cannot, Past tense এ could not)।</li><li>'______ he worked hard, he could not succeed' — Although / Though।</li><li>'He worked hard so that he ______ succeed' — might / could।</li></ul></div>"
+          "tips": "⭐ 'So that'-এর পরে Subject + can/could/may/might + V1 বসে।"
         },
         {
           "id": "slide_mod_en_20_lec_5",
@@ -22328,12 +22269,12 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "প্রধান প্রাচীন জনপদসমূহের ভৌগোলিক সীমানা:",
-            "• পুণ্ড্র: বগুড়া, রাজশাহী, রংপুর ও দিনাজপুর জেলা।",
-            "• গৌড়: চাঁপাইনবাবগঞ্জ, মালদহ ও মুর্শিদাবাদ জেলা।",
-            "• বঙ্গ: ঢাকা, ফরিদপুর, ময়মনসিংহ, কুষ্টিয়া ও সুন্দরবন এলাকা।",
-            "• সমতট: বৃহত্তর কুমিল্লা ও নোয়াখালী অঞ্চল (মেঘনার পূর্ববর্তী পলিগঠিত সমভূমি)।",
-            "• হরিকেল: সিলেট ও চট্টগ্রাম অঞ্চল (পার্বত্য উপকূলীয় অঞ্চল)।",
-            "• বরেন্দ্র: বগুড়া, পাবনা, রাজশাহী ও দিনাজপুরের উত্তরাংশ।"
+            "পুণ্ড্র: বগুড়া, রাজশাহী, রংপুর ও দিনাজপুর জেলা।",
+            "গৌড়: চাঁপাইনবাবগঞ্জ, মালদহ ও মুর্শিদাবাদ জেলা।",
+            "বঙ্গ: ঢাকা, ফরিদপুর, ময়মনসিংহ, কুষ্টিয়া ও সুন্দরবন এলাকা।",
+            "সমতট: বৃহত্তর কুমিল্লা ও নোয়াখালী অঞ্চল (মেঘনার পূর্ববর্তী পলিগঠিত সমভূমি)।",
+            "হরিকেল: সিলেট ও চট্টগ্রাম অঞ্চল (পার্বত্য উপকূলীয় অঞ্চল)।",
+            "বরেন্দ্র: বগুড়া, পাবনা, রাজশাহী ও দিনাজপুরের উত্তরাংশ।"
           ],
           "factsChart": [
             {
@@ -22354,8 +22295,7 @@ const MEGA_BOOK_LIBRARY = {
             }
           ],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>প্রধান প্রাচীন জনপদসমূহের ভৌগোলিক সীমানা:</li><li>• পুণ্ড্র: বগুড়া, রাজশাহী, রংপুর ও দিনাজপুর জেলা।</li><li>• গৌড়: চাঁপাইনবাবগঞ্জ, মালদহ ও মুর্শিদাবাদ জেলা।</li><li>• বঙ্গ: ঢাকা, ফরিদপুর, ময়মনসিংহ, কুষ্টিয়া ও সুন্দরবন এলাকা।</li><li>• সমতট: বৃহত্তর কুমিল্লা ও নোয়াখালী অঞ্চল (মেঘনার পূর্ববর্তী পলিগঠিত সমভূমি)।</li><li>• হরিকেল: সিলেট ও চট্টগ্রাম অঞ্চল (পার্বত্য উপকূলীয় অঞ্চল)।</li><li>• বরেন্দ্র: বগুড়া, পাবনা, রাজশাহী ও দিনাজপুরের উত্তরাংশ।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_01_s3_traps",
@@ -22372,8 +22312,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ১: সমতট বনাম হরিকেল: সমতট হলো কুমিল্লা-নোয়াখালী; আর হরিকেল হলো সিলেট-চট্টগ্রাম।",
             "পয়েন্ট ২: শশাঙ্কের মৃত্যুর পর বাংলায় ১০০ বছর ধরে যে অরাজকতা ও গৃহযুদ্ধ চলেছিল তাকে 'মাৎস্যন্যায়' (বড় মাছ কর্তৃক ছোট মাছ ভক্ষণ) বলা হয়।"
           ],
-          "tips": "মনে রাখবে: 'বাঙালী' জাতির প্রধান অংশ গড়ে উঠেছে 'অস্ট্রিক' নৃগোষ্ঠী থেকে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: সমতট বনাম হরিকেল: সমতট হলো কুমিল্লা-নোয়াখালী; আর হরিকেল হলো সিলেট-চট্টগ্রাম।</li><li>পয়েন্ট ২: শশাঙ্কের মৃত্যুর পর বাংলায় ১০০ বছর ধরে যে অরাজকতা ও গৃহযুদ্ধ চলেছিল তাকে 'মাৎস্যন্যায়' (বড় মাছ কর্তৃক ছোট মাছ ভক্ষণ) বলা হয়।</li></ul></div>"
+          "tips": "মনে রাখবে: 'বাঙালী' জাতির প্রধান অংশ গড়ে উঠেছে 'অস্ট্রিক' নৃগোষ্ঠী থেকে।"
         },
         {
           "id": "mod_gk_01_s4_du_repeat",
@@ -22388,12 +22327,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:",
-            "• 'মহাস্থানগড় কোন নদীর তীরে অবস্থিত?' -> উত্তর: করতোয়া নদী।",
-            "• 'বাংলার প্রথম স্বাধীন সার্বভৌম রাজা কে ছিলেন?' -> উত্তর: রাজা শশাঙ্ক (৭ম শতক)।",
-            "• 'মহাস্থানগড় প্রাচীন কোন জনপদের রাজধানী ছিল?' -> উত্তর: পুণ্ড্র।"
+            "'মহাস্থানগড় কোন নদীর তীরে অবস্থিত?' -> উত্তর: করতোয়া নদী।",
+            "'বাংলার প্রথম স্বাধীন সার্বভৌম রাজা কে ছিলেন?' -> উত্তর: রাজা শশাঙ্ক (৭ম শতক)।",
+            "'মহাস্থানগড় প্রাচীন কোন জনপদের রাজধানী ছিল?' -> উত্তর: পুণ্ড্র।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:</li><li>• 'মহাস্থানগড় কোন নদীর তীরে অবস্থিত?' -> উত্তর: করতোয়া নদী।</li><li>• 'বাংলার প্রথম স্বাধীন সার্বভৌম রাজা কে ছিলেন?' -> উত্তর: রাজা শশাঙ্ক (৭ম শতক)।</li><li>• 'মহাস্থানগড় প্রাচীন কোন জনপদের রাজধানী ছিল?' -> উত্তর: পুণ্ড্র।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_01_lec_5",
@@ -22745,15 +22683,14 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "পাল রাজবংশ (৭৫০-১১৬১ খ্রি.):",
-            "• বাংলার প্রথম দীর্ঘস্থায়ী রাজবংশ (প্রায় ৪০০ বছর শাসন)।",
-            "• প্রতিষ্ঠাতা: গোপাল (বাংলার জনগণের দ্বারা প্রথম নির্বাচিত রাজা, যিনি মাৎস্যন্যায়ের অবসান ঘটান)।",
-            "• সর্বশ্রেষ্ঠ শাসক: ধর্মপাল। নওগাঁর পাহাড়পুরে 'সোমপুর মহাবিহার' প্রতিষ্ঠা করেন (ইউনেস্কো ওয়ার্ল্ড হেরিটেজ)।",
-            "• পাল রাজারা বৌদ্ধধর্মাবলম্বী ছিলেন। কৈবর্ত বিদ্রোহ হয় দ্বিতীয় মহীপালের আমলে (নেতা ছিলেন দিব্য)।"
+            "বাংলার প্রথম দীর্ঘস্থায়ী রাজবংশ (প্রায় ৪০০ বছর শাসন)।",
+            "প্রতিষ্ঠাতা: গোপাল (বাংলার জনগণের দ্বারা প্রথম নির্বাচিত রাজা, যিনি মাৎস্যন্যায়ের অবসান ঘটান)।",
+            "সর্বশ্রেষ্ঠ শাসক: ধর্মপাল। নওগাঁর পাহাড়পুরে 'সোমপুর মহাবিহার' প্রতিষ্ঠা করেন (ইউনেস্কো ওয়ার্ল্ড হেরিটেজ)।",
+            "পাল রাজারা বৌদ্ধধর্মাবলম্বী ছিলেন। কৈবর্ত বিদ্রোহ হয় দ্বিতীয় মহীপালের আমলে (নেতা ছিলেন দিব্য)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পাল রাজবংশ (৭৫০-১১৬১ খ্রি.):</li><li>• বাংলার প্রথম দীর্ঘস্থায়ী রাজবংশ (প্রায় ৪০০ বছর শাসন)।</li><li>• প্রতিষ্ঠাতা: গোপাল (বাংলার জনগণের দ্বারা প্রথম নির্বাচিত রাজা, যিনি মাৎস্যন্যায়ের অবসান ঘটান)।</li><li>• সর্বশ্রেষ্ঠ শাসক: ধর্মপাল। নওগাঁর পাহাড়পুরে 'সোমপুর মহাবিহার' প্রতিষ্ঠা করেন (ইউনেস্কো ওয়ার্ল্ড হেরিটেজ)।</li><li>• পাল রাজারা বৌদ্ধধর্মাবলম্বী ছিলেন। কৈবর্ত বিদ্রোহ হয় দ্বিতীয় মহীপালের আমলে (নেতা ছিলেন দিব্য)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_02_s3_traps",
@@ -22770,8 +22707,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ১: সেন বংশ দক্ষিণ ভারতের কর্ণাটক থেকে বাংলায় এসে শাসন প্রতিষ্ঠা করে (ব্রাহ্মণ্য হিন্দু ধর্মে বিশ্বাসী)।",
             "পয়েন্ট ২: সেন বংশের প্রতিষ্ঠাতা সামন্ত সেন; কিন্তু প্রকৃত প্রতিষ্ঠাতা বিজয় সেন। সেন বংশের শেষ রাজা ছিলেন লক্ষণ সেন, যাকে পরাজিত করেন বখতিয়ার খলজি (১২০৪ খ্রি.)।"
           ],
-          "tips": "চীনা পরিব্রাজক হিউয়েন সাং বাংলায় এসেছিলেন রাজা হর্ষবর্ধনের রাজত্বকালে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: সেন বংশ দক্ষিণ ভারতের কর্ণাটক থেকে বাংলায় এসে শাসন প্রতিষ্ঠা করে (ব্রাহ্মণ্য হিন্দু ধর্মে বিশ্বাসী)।</li><li>পয়েন্ট ২: সেন বংশের প্রতিষ্ঠাতা সামন্ত সেন; কিন্তু প্রকৃত প্রতিষ্ঠাতা বিজয় সেন। সেন বংশের শেষ রাজা ছিলেন লক্ষণ সেন, যাকে পরাজিত করেন বখতিয়ার খলজি (১২০৪ খ্রি.)।</li></ul></div>"
+          "tips": "চীনা পরিব্রাজক হিউয়েন সাং বাংলায় এসেছিলেন রাজা হর্ষবর্ধনের রাজত্বকালে।"
         },
         {
           "id": "mod_gk_02_s4_du_repeat",
@@ -22786,12 +22722,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি মোস্ট রিপিটেড প্রশ্ন:",
-            "• 'পাহাড়পুরের সোমপুর মহাবিহার কে প্রতিষ্ঠা করেন?' -> উত্তর: ধর্মপাল।",
-            "• 'বাংলার প্রথম নির্বাচিত রাজা কে?' -> উত্তর: গোপাল।",
-            "• 'গীতগোবিন্দ কাব্যের রচয়িতা জয়দেব কার সভাকবি ছিলেন?' -> উত্তর: লক্ষণ সেন।"
+            "'পাহাড়পুরের সোমপুর মহাবিহার কে প্রতিষ্ঠা করেন?' -> উত্তর: ধর্মপাল।",
+            "'বাংলার প্রথম নির্বাচিত রাজা কে?' -> উত্তর: গোপাল।",
+            "'গীতগোবিন্দ কাব্যের রচয়িতা জয়দেব কার সভাকবি ছিলেন?' -> উত্তর: লক্ষণ সেন।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি মোস্ট রিপিটেড প্রশ্ন:</li><li>• 'পাহাড়পুরের সোমপুর মহাবিহার কে প্রতিষ্ঠা করেন?' -> উত্তর: ধর্মপাল।</li><li>• 'বাংলার প্রথম নির্বাচিত রাজা কে?' -> উত্তর: গোপাল।</li><li>• 'গীতগোবিন্দ কাব্যের রচয়িতা জয়দেব কার সভাকবি ছিলেন?' -> উত্তর: লক্ষণ সেন।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_02_lec_5",
@@ -23143,14 +23078,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "আলাউদ্দিন হোসেন শাহ (১৪৯৩-১৫১৯ খ্রি.):",
-            "• হোসেন শাহি বংশের প্রতিষ্ঠাতা ও সুলতানি বাংলার শ্রেষ্ঠ সুলতান।",
-            "• তাঁর রাজত্বকালকে বাংলার নবজাগরণ বা রেনেসাঁ বলা হয়। তিনি কবিদের পৃষ্ঠপোষকতা দেন এবং শ্রীচৈতন্যদেবের বৈষ্ণব ধর্মের বিকাশ ঘটে।",
-            "• তাঁকে 'নৃপতি তিলক' ও 'জগৎভূষণ' উপাধিতে ভূষিত করা হয়।"
+            "হোসেন শাহি বংশের প্রতিষ্ঠাতা ও সুলতানি বাংলার শ্রেষ্ঠ সুলতান।",
+            "তাঁর রাজত্বকালকে বাংলার নবজাগরণ বা রেনেসাঁ বলা হয়। তিনি কবিদের পৃষ্ঠপোষকতা দেন এবং শ্রীচৈতন্যদেবের বৈষ্ণব ধর্মের বিকাশ ঘটে।",
+            "তাঁকে 'নৃপতি তিলক' ও 'জগৎভূষণ' উপাধিতে ভূষিত করা হয়।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>আলাউদ্দিন হোসেন শাহ (১৪৯৩-১৫১৯ খ্রি.):</li><li>• হোসেন শাহি বংশের প্রতিষ্ঠাতা ও সুলতানি বাংলার শ্রেষ্ঠ সুলতান।</li><li>• তাঁর রাজত্বকালকে বাংলার নবজাগরণ বা রেনেসাঁ বলা হয়। তিনি কবিদের পৃষ্ঠপোষকতা দেন এবং শ্রীচৈতন্যদেবের বৈষ্ণব ধর্মের বিকাশ ঘটে।</li><li>• তাঁকে 'নৃপতি তিলক' ও 'জগৎভূষণ' উপাধিতে ভূষিত করা হয়।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_03_s3_traps",
@@ -23167,8 +23101,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ১: বারো ভূঁইয়া কারা? মোঘল সম্রাট আকবরের আমলে বাংলার যে স্বাধীন জমিদাররা মোঘল বশ্যতা মানেননি তাদের বারো ভূঁইয়া বলা হয়।",
             "পয়েন্ট ২: বারো ভূঁইয়াদের নেতা ছিলেন ঈসা খাঁ (সোনারগাঁও)। তাঁর মৃত্যুর পর নেতৃত্ব দেন তাঁর পুত্র মুসা খাঁ।"
           ],
-          "tips": "মনে রাখবে: সম্রাট জাহাঙ্গীরের সুবাহদার ইসলাম খাঁ ১৬১০ সালে বারো ভূঁইয়াদের চূড়ান্তভাবে দমন করেন।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: বারো ভূঁইয়া কারা? মোঘল সম্রাট আকবরের আমলে বাংলার যে স্বাধীন জমিদাররা মোঘল বশ্যতা মানেননি তাদের বারো ভূঁইয়া বলা হয়।</li><li>পয়েন্ট ২: বারো ভূঁইয়াদের নেতা ছিলেন ঈসা খাঁ (সোনারগাঁও)। তাঁর মৃত্যুর পর নেতৃত্ব দেন তাঁর পুত্র মুসা খাঁ।</li></ul></div>"
+          "tips": "মনে রাখবে: সম্রাট জাহাঙ্গীরের সুবাহদার ইসলাম খাঁ ১৬১০ সালে বারো ভূঁইয়াদের চূড়ান্তভাবে দমন করেন।"
         },
         {
           "id": "mod_gk_03_s4_du_repeat",
@@ -23183,12 +23116,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি পরীক্ষার শীর্ষ প্রশ্ন:",
-            "• 'ইবনে বতুতা কার আমলে বাংলায় আসেন?' -> উত্তর: ফখরুদ্দিন মুবারক শাহ।",
-            "• 'সমগ্র বাংলাকে একত্রিত করে কে শাহ-ই-বাঙ্গালাহ উপাধি নেন?' -> উত্তর: শামসুদ্দিন ইলিয়াস শাহ।",
-            "• 'বারো ভূঁইয়াদের প্রধান নেতা কে ছিলেন?' -> উত্তর: ঈসা খাঁ।"
+            "'ইবনে বতুতা কার আমলে বাংলায় আসেন?' -> উত্তর: ফখরুদ্দিন মুবারক শাহ।",
+            "'সমগ্র বাংলাকে একত্রিত করে কে শাহ-ই-বাঙ্গালাহ উপাধি নেন?' -> উত্তর: শামসুদ্দিন ইলিয়াস শাহ।",
+            "'বারো ভূঁইয়াদের প্রধান নেতা কে ছিলেন?' -> উত্তর: ঈসা খাঁ।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি পরীক্ষার শীর্ষ প্রশ্ন:</li><li>• 'ইবনে বতুতা কার আমলে বাংলায় আসেন?' -> উত্তর: ফখরুদ্দিন মুবারক শাহ।</li><li>• 'সমগ্র বাংলাকে একত্রিত করে কে শাহ-ই-বাঙ্গালাহ উপাধি নেন?' -> উত্তর: শামসুদ্দিন ইলিয়াস শাহ।</li><li>• 'বারো ভূঁইয়াদের প্রধান নেতা কে ছিলেন?' -> উত্তর: ঈসা খাঁ।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_03_lec_5",
@@ -23540,15 +23472,14 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "ঔপনিবেশিক শাসনের প্রধান ঘটনাপঞ্জি:",
-            "• বক্সারের যুদ্ধ (১৭৬৪): মীর কাসিমের পরাজয় এবং ১৭৬৫ সালে লর্ড ক্লাইভের বাংলা, বিহার ও ওড়িশার দেওয়ানি লাভ।",
-            "• দ্বৈত শাসন (১৭৬৫): লর্ড ক্লাইভ কর্তৃক প্রবর্তিত (ক্ষমতা কোম্পানির, দায়িত্ব নবাবের)।",
-            "• ছিয়াত্তরের মন্বন্তর (১১৭৬ বঙ্গাব্দ / ১৭৭০ খ্রি.): কোম্পানির চরম রাজস্ব শোষণে বাংলার এক-তৃতীয়াংশ মানুষের মৃত্যু।",
-            "• চিরস্থায়ী বন্দোবস্ত (১৭৯৩): লর্ড কর্নওয়ালিস কর্তৃক প্রবর্তিত জমিদারি প্রথা।"
+            "বক্সারের যুদ্ধ (১৭৬৪): মীর কাসিমের পরাজয় এবং ১৭৬৫ সালে লর্ড ক্লাইভের বাংলা, বিহার ও ওড়িশার দেওয়ানি লাভ।",
+            "দ্বৈত শাসন (১৭৬৫): লর্ড ক্লাইভ কর্তৃক প্রবর্তিত (ক্ষমতা কোম্পানির, দায়িত্ব নবাবের)।",
+            "ছিয়াত্তরের মন্বন্তর (১১৭৬ বঙ্গাব্দ / ১৭৭০ খ্রি.): কোম্পানির চরম রাজস্ব শোষণে বাংলার এক-তৃতীয়াংশ মানুষের মৃত্যু।",
+            "চিরস্থায়ী বন্দোবস্ত (১৭৯৩): লর্ড কর্নওয়ালিস কর্তৃক প্রবর্তিত জমিদারি প্রথা।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঔপনিবেশিক শাসনের প্রধান ঘটনাপঞ্জি:</li><li>• বক্সারের যুদ্ধ (১৭৬৪): মীর কাসিমের পরাজয় এবং ১৭৬৫ সালে লর্ড ক্লাইভের বাংলা, বিহার ও ওড়িশার দেওয়ানি লাভ।</li><li>• দ্বৈত শাসন (১৭৬৫): লর্ড ক্লাইভ কর্তৃক প্রবর্তিত (ক্ষমতা কোম্পানির, দায়িত্ব নবাবের)।</li><li>• ছিয়াত্তরের মন্বন্তর (১১৭৬ বঙ্গাব্দ / ১৭৭০ খ্রি.): কোম্পানির চরম রাজস্ব শোষণে বাংলার এক-তৃতীয়াংশ মানুষের মৃত্যু।</li><li>• চিরস্থায়ী বন্দোবস্ত (১৭৯৩): লর্ড কর্নওয়ালিস কর্তৃক প্রবর্তিত জমিদারি প্রথা।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_04_s3_traps",
@@ -23565,8 +23496,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ১: ঢাকায় প্রথম রাজধানী ১৬১০ সালে (ইসলাম খাঁ); আর রাজধানী ঢাকা থেকে মুর্শিদাবাদ স্থানান্তর করেন মুর্শিদ কুলি খাঁ ১৭০৪ সালে।",
             "পয়েন্ট ২: সিপাহী বিদ্রোহ শুরু হয় ১৮৫৭ সালে ব্যারাকপুরে মঙ্গল পাণ্ডের নেতৃত্বে এবং ঢাকায় বাহাদুর শাহ পার্কে বিদ্রোহীদের ফাঁসি দেওয়া হয়।"
           ],
-          "tips": "মনে রাখবে: ১৮৫৮ সালে ভারত শাসন আইনের মাধ্যমে কোম্পানির শাসনের অবসান ঘটে এবং শাসনভার সরাসরি ব্রিটিশ রানির হাতে যায়।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: ঢাকায় প্রথম রাজধানী ১৬১০ সালে (ইসলাম খাঁ); আর রাজধানী ঢাকা থেকে মুর্শিদাবাদ স্থানান্তর করেন মুর্শিদ কুলি খাঁ ১৭০৪ সালে।</li><li>পয়েন্ট ২: সিপাহী বিদ্রোহ শুরু হয় ১৮৫৭ সালে ব্যারাকপুরে মঙ্গল পাণ্ডের নেতৃত্বে এবং ঢাকায় বাহাদুর শাহ পার্কে বিদ্রোহীদের ফাঁসি দেওয়া হয়।</li></ul></div>"
+          "tips": "মনে রাখবে: ১৮৫৮ সালে ভারত শাসন আইনের মাধ্যমে কোম্পানির শাসনের অবসান ঘটে এবং শাসনভার সরাসরি ব্রিটিশ রানির হাতে যায়।"
         },
         {
           "id": "mod_gk_04_s4_du_repeat",
@@ -23581,12 +23511,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন ট্রেন্ড:",
-            "• 'ঢাকাকে প্রথম বাংলার রাজধানী করা হয় কত সালে?' -> উত্তর: ১৬১০ সালে।",
-            "• 'ছিয়াত্তরের মন্বন্তর কত সালে সংঘটিত হয়?' -> উত্তর: ১৭৭০ খ্রি. (১১৭৬ বঙ্গাব্দ)।",
-            "• 'চিরস্থায়ী বন্দোবস্ত কে প্রবর্তন করেন?' -> উত্তর: লর্ড কর্নওয়ালিস (১৭৯৩)।"
+            "'ঢাকাকে প্রথম বাংলার রাজধানী করা হয় কত সালে?' -> উত্তর: ১৬১০ সালে।",
+            "'ছিয়াত্তরের মন্বন্তর কত সালে সংঘটিত হয়?' -> উত্তর: ১৭৭০ খ্রি. (১১৭৬ বঙ্গাব্দ)।",
+            "'চিরস্থায়ী বন্দোবস্ত কে প্রবর্তন করেন?' -> উত্তর: লর্ড কর্নওয়ালিস (১৭৯৩)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন ট্রেন্ড:</li><li>• 'ঢাকাকে প্রথম বাংলার রাজধানী করা হয় কত সালে?' -> উত্তর: ১৬১০ সালে।</li><li>• 'ছিয়াত্তরের মন্বন্তর কত সালে সংঘটিত হয়?' -> উত্তর: ১৭৭০ খ্রি. (১১৭৬ বঙ্গাব্দ)।</li><li>• 'চিরস্থায়ী বন্দোবস্ত কে প্রবর্তন করেন?' -> উত্তর: লর্ড কর্নওয়ালিস (১৭৯৩)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_04_lec_5",
@@ -23938,15 +23867,14 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "১৯৫২ সালের ভাষা আন্দোলনের মাইলফলক:",
-            "• তমদ্দুন মজলিস গঠন: ২ সেপ্টেম্বর ১৯৪৭ (অধ্যাপক আবুল কাশেমের নেতৃত্বে প্রথম ভাষা আন্দোলনের সূচনা)।",
-            "• জিন্নাহর দম্ভোক্তি: ২১ মার্চ ১৯৪৮ রেসকোর্স ময়দানে 'উর্দুই হবে পাকিস্তানের একমাত্র রাষ্ট্রভাষা'। ছাত্ররা তাৎক্ষণিক 'নো নো' বলে প্রতিবাদ জানায়।",
-            "• ২১ ফেব্রুয়ারি ১৯৫২ (৮ই ফাল্গুন ১৩৫৮): ১৪৪ ধারা ভেঙে মিছিলে পুলিশের গুলিবর্ষণ।",
-            "• প্রথম শহিদ মিনার: ২৩ ফেব্রুয়ারি রাতে ঢাকা মেডিকেল প্রাঙ্গণে নির্মিত হয়; উদ্বোধন করেন শহিদ শফিউরের পিতা।"
+            "তমদ্দুন মজলিস গঠন: ২ সেপ্টেম্বর ১৯৪৭ (অধ্যাপক আবুল কাশেমের নেতৃত্বে প্রথম ভাষা আন্দোলনের সূচনা)।",
+            "জিন্নাহর দম্ভোক্তি: ২১ মার্চ ১৯৪৮ রেসকোর্স ময়দানে 'উর্দুই হবে পাকিস্তানের একমাত্র রাষ্ট্রভাষা'। ছাত্ররা তাৎক্ষণিক 'নো নো' বলে প্রতিবাদ জানায়।",
+            "২১ ফেব্রুয়ারি ১৯৫২ (৮ই ফাল্গুন ১৩৫৮): ১৪৪ ধারা ভেঙে মিছিলে পুলিশের গুলিবর্ষণ।",
+            "প্রথম শহিদ মিনার: ২৩ ফেব্রুয়ারি রাতে ঢাকা মেডিকেল প্রাঙ্গণে নির্মিত হয়; উদ্বোধন করেন শহিদ শফিউরের পিতা।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>১৯৫২ সালের ভাষা আন্দোলনের মাইলফলক:</li><li>• তমদ্দুন মজলিস গঠন: ২ সেপ্টেম্বর ১৯৪৭ (অধ্যাপক আবুল কাশেমের নেতৃত্বে প্রথম ভাষা আন্দোলনের সূচনা)।</li><li>• জিন্নাহর দম্ভোক্তি: ২১ মার্চ ১৯৪৮ রেসকোর্স ময়দানে 'উর্দুই হবে পাকিস্তানের একমাত্র রাষ্ট্রভাষা'। ছাত্ররা তাৎক্ষণিক 'নো নো' বলে প্রতিবাদ জানায়।</li><li>• ২১ ফেব্রুয়ারি ১৯৫২ (৮ই ফাল্গুন ১৩৫৮): ১৪৪ ধারা ভেঙে মিছিলে পুলিশের গুলিবর্ষণ।</li><li>• প্রথম শহিদ মিনার: ২৩ ফেব্রুয়ারি রাতে ঢাকা মেডিকেল প্রাঙ্গণে নির্মিত হয়; উদ্বোধন করেন শহিদ শফিউরের পিতা।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_05_s3_traps",
@@ -23963,8 +23891,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ১: শহিদদের তালিকা: রফিকউদ্দিন (প্রথম শহিদ), বরকত, সালাম, জব্বার এবং শফিউর রহমান (২২ ফেব্রুয়ারি শহিদ হন)।",
             "পয়েন্ট ২: ইউনেস্কো ১৭ নভেম্বর ১৯৯৯ সালে ২১ ফেব্রুয়ারিকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি দেয় (উদ্যোক্তা: রফিকুল ইসলাম ও আব্দুস সালাম, কানাডা প্রবাসী)।"
           ],
-          "tips": "প্রথম আন্তর্জাতিক মাতৃভাষা দিবস পালিত হয় ২০০০ সালের ২১ ফেব্রুয়ারি থেকে সারা বিশ্বে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: শহিদদের তালিকা: রফিকউদ্দিন (প্রথম শহিদ), বরকত, সালাম, জব্বার এবং শফিউর রহমান (২২ ফেব্রুয়ারি শহিদ হন)।</li><li>পয়েন্ট ২: ইউনেস্কো ১৭ নভেম্বর ১৯৯৯ সালে ২১ ফেব্রুয়ারিকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি দেয় (উদ্যোক্তা: রফিকুল ইসলাম ও আব্দুস সালাম, কানাডা প্রবাসী)।</li></ul></div>"
+          "tips": "প্রথম আন্তর্জাতিক মাতৃভাষা দিবস পালিত হয় ২০০০ সালের ২১ ফেব্রুয়ারি থেকে সারা বিশ্বে।"
         },
         {
           "id": "mod_gk_05_s4_du_repeat",
@@ -23979,11 +23906,10 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি পরীক্ষার মোস্ট রিপিটেড তথ্য:",
-            "• 'পাকিস্তানের সংবিধানে বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেওয়া হয় কত সালে?' -> উত্তর: ১৯৫৬ সালে।",
-            "• 'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানের রচয়িতা আব্দুল গাফফার চৌধুরী, বর্তমান সুরকার আলতাফ মাহমুদ (প্রথম সুরকার আব্দুল লতিফ)।"
+            "'পাকিস্তানের সংবিধানে বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেওয়া হয় কত সালে?' -> উত্তর: ১৯৫৬ সালে।",
+            "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানের রচয়িতা আব্দুল গাফফার চৌধুরী, বর্তমান সুরকার আলতাফ মাহমুদ (প্রথম সুরকার আব্দুল লতিফ)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি পরীক্ষার মোস্ট রিপিটেড তথ্য:</li><li>• 'পাকিস্তানের সংবিধানে বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেওয়া হয় কত সালে?' -> উত্তর: ১৯৫৬ সালে।</li><li>• 'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানের রচয়িতা আব্দুল গাফফার চৌধুরী, বর্তমান সুরকার আলতাফ মাহমুদ (প্রথম সুরকার আব্দুল লতিফ)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_05_lec_5",
@@ -24335,14 +24261,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "আগরতলা ষড়যন্ত্র মামলা (১৯৬৮):",
-            "• অফিসিয়াল নাম: 'রাষ্ট্র বনাম শেখ মুজিবুর রহমান ও অন্যান্য'।",
-            "• মোট আসামি: ৩৫ জন (১ নম্বর আসামি বঙ্গবন্ধু শেখ মুজিবুর রহমান)।",
-            "• ক্যান্টনমেন্টে বন্দি অবস্থায় সার্জেন্ট জহুরুল হককে ১৫ ফেব্রুয়ারি ১৯৬৯ হত্যা করা হলে গণঅভ্যুত্থানের আগুন জ্বলে ওঠে।"
+            "অফিসিয়াল নাম: 'রাষ্ট্র বনাম শেখ মুজিবুর রহমান ও অন্যান্য'।",
+            "মোট আসামি: ৩৫ জন (১ নম্বর আসামি বঙ্গবন্ধু শেখ মুজিবুর রহমান)।",
+            "ক্যান্টনমেন্টে বন্দি অবস্থায় সার্জেন্ট জহুরুল হককে ১৫ ফেব্রুয়ারি ১৯৬৯ হত্যা করা হলে গণঅভ্যুত্থানের আগুন জ্বলে ওঠে।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>আগরতলা ষড়যন্ত্র মামলা (১৯৬৮):</li><li>• অফিসিয়াল নাম: 'রাষ্ট্র বনাম শেখ মুজিবুর রহমান ও অন্যান্য'।</li><li>• মোট আসামি: ৩৫ জন (১ নম্বর আসামি বঙ্গবন্ধু শেখ মুজিবুর রহমান)।</li><li>• ক্যান্টনমেন্টে বন্দি অবস্থায় সার্জেন্ট জহুরুল হককে ১৫ ফেব্রুয়ারি ১৯৬৯ হত্যা করা হলে গণঅভ্যুত্থানের আগুন জ্বলে ওঠে।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_06_s3_traps",
@@ -24357,13 +24282,12 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "১৯৬৯-এর গণঅভ্যুত্থানের শহিদগণ:",
-            "• শহিদ আসাদ: ২০ জানুয়ারি ১৯৬৯ (ঢাকা বিশ্ববিদ্যালয়ের ছাত্রনেতা)।",
-            "• শহিদ রুস্তম: ২১ জানুয়ারি ১৯৬৯।",
-            "• শহিদ মতিউর: ২৪ জানুয়ারি ১৯৬৯ (নবকুমার ইনস্টিটিউটের কিশোর ছাত্র)।",
-            "• ড. শামসুজ্জোহা: ১৮ ফেব্রুয়ারি ১৯৬৯ (রাজশাহী বিশ্ববিদ্যালয়ের প্রক্টর, দেশের প্রথম শহিদ বুদ্ধিজীবী)।"
+            "শহিদ আসাদ: ২০ জানুয়ারি ১৯৬৯ (ঢাকা বিশ্ববিদ্যালয়ের ছাত্রনেতা)।",
+            "শহিদ রুস্তম: ২১ জানুয়ারি ১৯৬৯।",
+            "শহিদ মতিউর: ২৪ জানুয়ারি ১৯৬৯ (নবকুমার ইনস্টিটিউটের কিশোর ছাত্র)।",
+            "ড. শামসুজ্জোহা: ১৮ ফেব্রুয়ারি ১৯৬৯ (রাজশাহী বিশ্ববিদ্যালয়ের প্রক্টর, দেশের প্রথম শহিদ বুদ্ধিজীবী)।"
           ],
-          "tips": "উপাধি প্রদান: ২৩ ফেব্রুয়ারি ১৯৬৯ রেসকোর্স ময়দানে কেন্দ্রীয় ছাত্র সংগ্রাম পরিষদের পক্ষে তোফায়েল আহমেদ শেখ মুজিবুর রহমানকে 'বঙ্গবন্ধু' উপাধিতে ভূষিত করেন।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>১৯৬৯-এর গণঅভ্যুত্থানের শহিদগণ:</li><li>• শহিদ আসাদ: ২০ জানুয়ারি ১৯৬৯ (ঢাকা বিশ্ববিদ্যালয়ের ছাত্রনেতা)।</li><li>• শহিদ রুস্তম: ২১ জানুয়ারি ১৯৬৯।</li><li>• শহিদ মতিউর: ২৪ জানুয়ারি ১৯৬৯ (নবকুমার ইনস্টিটিউটের কিশোর ছাত্র)।</li><li>• ড. শামসুজ্জোহা: ১৮ ফেব্রুয়ারি ১৯৬৯ (রাজশাহী বিশ্ববিদ্যালয়ের প্রক্টর, দেশের প্রথম শহিদ বুদ্ধিজীবী)।</li></ul></div>"
+          "tips": "উপাধি প্রদান: ২৩ ফেব্রুয়ারি ১৯৬৯ রেসকোর্স ময়দানে কেন্দ্রীয় ছাত্র সংগ্রাম পরিষদের পক্ষে তোফায়েল আহমেদ শেখ মুজিবুর রহমানকে 'বঙ্গবন্ধু' উপাধিতে ভূষিত করেন।"
         },
         {
           "id": "mod_gk_06_s4_du_repeat",
@@ -24378,12 +24302,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি পরীক্ষার মোস্ট রিপিটেড তথ্য:",
-            "• আইয়ুব খান পদত্যাগ করতে বাধ্য হন: ২৫ মার্চ ১৯৬৯ (ক্ষমতা নেন ইয়াহিয়া খান)।",
-            "• 'আগরতলা ষড়যন্ত্র মামলায় কতজন আসামি ছিলেন?' -> উত্তর: ৩৫ জন।",
-            "• ৬ দফার প্রথম দফা কী ছিল? -> উত্তর: লাহোর প্রস্তাবের ভিত্তিতে পূর্ণ আঞ্চলিক স্বায়ত্তশাসন ও সংসদীয় সরকার।"
+            "আইয়ুব খান পদত্যাগ করতে বাধ্য হন: ২৫ মার্চ ১৯৬৯ (ক্ষমতা নেন ইয়াহিয়া খান)।",
+            "'আগরতলা ষড়যন্ত্র মামলায় কতজন আসামি ছিলেন?' -> উত্তর: ৩৫ জন।",
+            "৬ দফার প্রথম দফা কী ছিল? -> উত্তর: লাহোর প্রস্তাবের ভিত্তিতে পূর্ণ আঞ্চলিক স্বায়ত্তশাসন ও সংসদীয় সরকার।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি পরীক্ষার মোস্ট রিপিটেড তথ্য:</li><li>• আইয়ুব খান পদত্যাগ করতে বাধ্য হন: ২৫ মার্চ ১৯৬৯ (ক্ষমতা নেন ইয়াহিয়া খান)।</li><li>• 'আগরতলা ষড়যন্ত্র মামলায় কতজন আসামি ছিলেন?' -> উত্তর: ৩৫ জন।</li><li>• ৬ দফার প্রথম দফা কী ছিল? -> উত্তর: লাহোর প্রস্তাবের ভিত্তিতে পূর্ণ আঞ্চলিক স্বায়ত্তশাসন ও সংসদীয় সরকার।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_06_lec_5",
@@ -24743,8 +24666,7 @@ const MEGA_BOOK_LIBRARY = {
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>৭ মার্চের ৪টি পূর্বশর্ত:</li><li>১. সামরিক আইন (Martial Law) প্রত্যাহার করতে হবে।</li><li>২. সমস্ত সেনাবাহিনীকে ব্যারাকে ফিরিয়ে নিতে হবে।</li><li>৩. গণহত্যার তদন্ত করতে হবে।</li><li>৪. জনগণের নির্বাচিত প্রতিনিধিদের কাছে ক্ষমতা হস্তান্তর করতে হবে।</li><li>ঐতিহাসিক সমাপ্তি: 'এবারের সংগ্রাম আমাদের মুক্তির সংগ্রাম, এবারের সংগ্রাম স্বাধীনতার সংগ্রাম!'</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_07_s3_traps",
@@ -24759,13 +24681,12 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "অপারেশন সার্চলাইট (২৫ মার্চ ১৯৭১):",
-            "• পাকিস্তানি হানাদার বাহিনীর বর্বরোচিত গণহত্যার নীলনকশা।",
-            "• প্রণয়নকারী: মেজর জেনারেল রাও ফরমান আলী ও মেজর জেনারেল খাদিম হোসেন রাজা।",
-            "• তদারককারী: গভর্নর লেফটেন্যান্ট জেনারেল টিক্কা খান (বাংলার কসাই)।",
-            "• ঢাকা বিশ্ববিদ্যালয়ের ইকবাল হল (জহুরুল হক হল), জগন্নাথ হল ও রাজারবাগ পুলিশ লাইন্সে প্রথম আক্রমণ।"
+            "পাকিস্তানি হানাদার বাহিনীর বর্বরোচিত গণহত্যার নীলনকশা।",
+            "প্রণয়নকারী: মেজর জেনারেল রাও ফরমান আলী ও মেজর জেনারেল খাদিম হোসেন রাজা।",
+            "তদারককারী: গভর্নর লেফটেন্যান্ট জেনারেল টিক্কা খান (বাংলার কসাই)।",
+            "ঢাকা বিশ্ববিদ্যালয়ের ইকবাল হল (জহুরুল হক হল), জগন্নাথ হল ও রাজারবাগ পুলিশ লাইন্সে প্রথম আক্রমণ।"
           ],
-          "tips": "২৬ মার্চ প্রথম প্রহরে (রাত ১২:২০ মিনিটে) বঙ্গবন্ধু পাকিস্তানি ওয়্যারলেসের মাধ্যমে ইংরেজিতে স্বাধীনতার চূড়ান্ত ঘোষণা দেন।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>অপারেশন সার্চলাইট (২৫ মার্চ ১৯৭১):</li><li>• পাকিস্তানি হানাদার বাহিনীর বর্বরোচিত গণহত্যার নীলনকশা।</li><li>• প্রণয়নকারী: মেজর জেনারেল রাও ফরমান আলী ও মেজর জেনারেল খাদিম হোসেন রাজা।</li><li>• তদারককারী: গভর্নর লেফটেন্যান্ট জেনারেল টিক্কা খান (বাংলার কসাই)।</li><li>• ঢাকা বিশ্ববিদ্যালয়ের ইকবাল হল (জহুরুল হক হল), জগন্নাথ হল ও রাজারবাগ পুলিশ লাইন্সে প্রথম আক্রমণ।</li></ul></div>"
+          "tips": "২৬ মার্চ প্রথম প্রহরে (রাত ১২:২০ মিনিটে) বঙ্গবন্ধু পাকিস্তানি ওয়্যারলেসের মাধ্যমে ইংরেজিতে স্বাধীনতার চূড়ান্ত ঘোষণা দেন।"
         },
         {
           "id": "mod_gk_07_s4_du_repeat",
@@ -24780,12 +24701,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:",
-            "• '৭ মার্চের ভাষণকে ইউনেস্কো কত তারিখে স্বীকৃতি দেয়?' -> উত্তর: ৩০ অক্টোবর ২০১৭।",
-            "• 'অপারেশন সার্চলাইটের নীল নকশা কে তৈরি করে?' -> উত্তর: রাও ফরমান আলী ও খাদিম হোসেন রাজা।",
-            "• ২৬ মার্চের স্বাধীনতার ঘোষণা চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে এম এ হান্নান প্রথম পাঠ করেন।"
+            "'৭ মার্চের ভাষণকে ইউনেস্কো কত তারিখে স্বীকৃতি দেয়?' -> উত্তর: ৩০ অক্টোবর ২০১৭।",
+            "'অপারেশন সার্চলাইটের নীল নকশা কে তৈরি করে?' -> উত্তর: রাও ফরমান আলী ও খাদিম হোসেন রাজা।",
+            "২৬ মার্চের স্বাধীনতার ঘোষণা চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে এম এ হান্নান প্রথম পাঠ করেন।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:</li><li>• '৭ মার্চের ভাষণকে ইউনেস্কো কত তারিখে স্বীকৃতি দেয়?' -> উত্তর: ৩০ অক্টোবর ২০১৭।</li><li>• 'অপারেশন সার্চলাইটের নীল নকশা কে তৈরি করে?' -> উত্তর: রাও ফরমান আলী ও খাদিম হোসেন রাজা।</li><li>• ২৬ মার্চের স্বাধীনতার ঘোষণা চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে এম এ হান্নান প্রথম পাঠ করেন।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_07_lec_5",
@@ -25138,18 +25058,17 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "মুজিবনগর সরকারের মন্ত্রিসভা ও কাঠামো:",
-            "• রাষ্ট্রপতি: বঙ্গবন্ধু শেখ মুজিবুর রহমান (পাকিস্তানে বন্দি ছিলেন)।",
-            "• উপ-রাষ্ট্রপতি: সৈয়দ নজরুল ইসলাম (বঙ্গবন্ধুর অনুপস্থিতিতে অস্থায়ী রাষ্ট্রপতি)।",
-            "• প্রধানমন্ত্রী: তাজউদ্দীন আহমদ (যুদ্ধের সফল রণকৌশল পরিচালক)।",
-            "• অর্থমন্ত্রী: এম মনসুর আলী।",
-            "• স্বরাষ্ট্র ও ত্রাণমন্ত্রী: এ এইচ এম কামারুজ্জামান।",
-            "• পররাষ্ট্রমন্ত্রী: খন্দকার মোশতাক আহমদ।",
-            "• প্রধান সেনাপতি: কর্নেল (পরবর্তীতে জেনারেল) এম এ জি ওসমানী।"
+            "রাষ্ট্রপতি: বঙ্গবন্ধু শেখ মুজিবুর রহমান (পাকিস্তানে বন্দি ছিলেন)।",
+            "উপ-রাষ্ট্রপতি: সৈয়দ নজরুল ইসলাম (বঙ্গবন্ধুর অনুপস্থিতিতে অস্থায়ী রাষ্ট্রপতি)।",
+            "প্রধানমন্ত্রী: তাজউদ্দীন আহমদ (যুদ্ধের সফল রণকৌশল পরিচালক)।",
+            "অর্থমন্ত্রী: এম মনসুর আলী।",
+            "স্বরাষ্ট্র ও ত্রাণমন্ত্রী: এ এইচ এম কামারুজ্জামান।",
+            "পররাষ্ট্রমন্ত্রী: খন্দকার মোশতাক আহমদ।",
+            "প্রধান সেনাপতি: কর্নেল (পরবর্তীতে জেনারেল) এম এ জি ওসমানী।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>মুজিবনগর সরকারের মন্ত্রিসভা ও কাঠামো:</li><li>• রাষ্ট্রপতি: বঙ্গবন্ধু শেখ মুজিবুর রহমান (পাকিস্তানে বন্দি ছিলেন)।</li><li>• উপ-রাষ্ট্রপতি: সৈয়দ নজরুল ইসলাম (বঙ্গবন্ধুর অনুপস্থিতিতে অস্থায়ী রাষ্ট্রপতি)।</li><li>• প্রধানমন্ত্রী: তাজউদ্দীন আহমদ (যুদ্ধের সফল রণকৌশল পরিচালক)।</li><li>• অর্থমন্ত্রী: এম মনসুর আলী।</li><li>• স্বরাষ্ট্র ও ত্রাণমন্ত্রী: এ এইচ এম কামারুজ্জামান।</li><li>• পররাষ্ট্রমন্ত্রী: খন্দকার মোশতাক আহমদ।</li><li>• প্রধান সেনাপতি: কর্নেল (পরবর্তীতে জেনারেল) এম এ জি ওসমানী।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_08_s3_traps",
@@ -25164,14 +25083,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "১১টি সামরিক সেক্টর ও কমান্ডার চার্ট:",
-            "• সেক্টর ১: চট্টগ্রাম ও পার্বত্য চট্টগ্রাম (মেজর জিয়াউর রহমান, পরে মেজর রফিকুল ইসলাম)।",
-            "• সেক্টর ২: ঢাকা, কুমিল্লা, নোয়াখালী (মেজর খালেদ মোশাররফ, পরে মেজর এ টি এম হায়দার)। ক্র্যাক প্লাটুন এই সেক্টরে ছিল।",
-            "• সেক্টর ৭: রাজশাহী, পাবনা, বগুড়া (মেজর নাজমুল হক, সুবেদার মেজর রব)।",
-            "• সেক্টর ১০: নৌ সেক্টর (কোনো নিয়মিত কমান্ডার ছিল না; অপারেশনের সময় সদর দপ্তর থেকে পরিচালিত হতো)।",
-            "• ৩টি বিশেষ ব্রিগেড ফোর্স: 'জেড' ফোর্স (জিয়াউর রহমান), 'কে' ফোর্স (খালেদ মোশাররফ), 'এস' ফোর্স (কে এম শফিউল্লাহ)।"
+            "সেক্টর ১: চট্টগ্রাম ও পার্বত্য চট্টগ্রাম (মেজর জিয়াউর রহমান, পরে মেজর রফিকুল ইসলাম)।",
+            "সেক্টর ২: ঢাকা, কুমিল্লা, নোয়াখালী (মেজর খালেদ মোশাররফ, পরে মেজর এ টি এম হায়দার)। ক্র্যাক প্লাটুন এই সেক্টরে ছিল।",
+            "সেক্টর ৭: রাজশাহী, পাবনা, বগুড়া (মেজর নাজমুল হক, সুবেদার মেজর রব)।",
+            "সেক্টর ১০: নৌ সেক্টর (কোনো নিয়মিত কমান্ডার ছিল না; অপারেশনের সময় সদর দপ্তর থেকে পরিচালিত হতো)।",
+            "৩টি বিশেষ ব্রিগেড ফোর্স: 'জেড' ফোর্স (জিয়াউর রহমান), 'কে' ফোর্স (খালেদ মোশাররফ), 'এস' ফোর্স (কে এম শফিউল্লাহ)।"
           ],
-          "tips": "মনে রাখবে: সেক্টর ১০-এর অধীনে পরিচালিত বিখ্যাত নৌ-কমান্ডো অভিযানের নাম 'অপারেশন জ্যাকপট' (১৫ আগস্ট ১৯৭১)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>১১টি সামরিক সেক্টর ও কমান্ডার চার্ট:</li><li>• সেক্টর ১: চট্টগ্রাম ও পার্বত্য চট্টগ্রাম (মেজর জিয়াউর রহমান, পরে মেজর রফিকুল ইসলাম)।</li><li>• সেক্টর ২: ঢাকা, কুমিল্লা, নোয়াখালী (মেজর খালেদ মোশাররফ, পরে মেজর এ টি এম হায়দার)। ক্র্যাক প্লাটুন এই সেক্টরে ছিল।</li><li>• সেক্টর ৭: রাজশাহী, পাবনা, বগুড়া (মেজর নাজমুল হক, সুবেদার মেজর রব)।</li><li>• সেক্টর ১০: নৌ সেক্টর (কোনো নিয়মিত কমান্ডার ছিল না; অপারেশনের সময় সদর দপ্তর থেকে পরিচালিত হতো)।</li><li>• ৩টি বিশেষ ব্রিগেড ফোর্স: 'জেড' ফোর্স (জিয়াউর রহমান), 'কে' ফোর্স (খালেদ মোশাররফ), 'এস' ফোর্স (কে এম শফিউল্লাহ)।</li></ul></div>"
+          "tips": "মনে রাখবে: সেক্টর ১০-এর অধীনে পরিচালিত বিখ্যাত নৌ-কমান্ডো অভিযানের নাম 'অপারেশন জ্যাকপট' (১৫ আগস্ট ১৯৭১)।"
         },
         {
           "id": "mod_gk_08_s4_du_repeat",
@@ -25186,12 +25104,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন ট্রেন্ড:",
-            "• 'মুজিবনগর সরকারের শপথ বাক্য কে পাঠ করান?' -> উত্তর: অধ্যাপক এম ইউসুফ আলী।",
-            "• 'মুক্তিযুদ্ধের কোন সেক্টরে কোনো নিয়মিত সেক্টর কমান্ডার ছিল না?' -> উত্তর: ১০ নম্বর সেক্টর (নৌ সেক্টর)।",
-            "• 'ঢাকা শহর মুক্তিযুদ্ধের কোন সেক্টরের অধীনে ছিল?' -> উত্তর: ২ নম্বর সেক্টর।"
+            "'মুজিবনগর সরকারের শপথ বাক্য কে পাঠ করান?' -> উত্তর: অধ্যাপক এম ইউসুফ আলী।",
+            "'মুক্তিযুদ্ধের কোন সেক্টরে কোনো নিয়মিত সেক্টর কমান্ডার ছিল না?' -> উত্তর: ১০ নম্বর সেক্টর (নৌ সেক্টর)।",
+            "'ঢাকা শহর মুক্তিযুদ্ধের কোন সেক্টরের অধীনে ছিল?' -> উত্তর: ২ নম্বর সেক্টর।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন ট্রেন্ড:</li><li>• 'মুজিবনগর সরকারের শপথ বাক্য কে পাঠ করান?' -> উত্তর: অধ্যাপক এম ইউসুফ আলী।</li><li>• 'মুক্তিযুদ্ধের কোন সেক্টরে কোনো নিয়মিত সেক্টর কমান্ডার ছিল না?' -> উত্তর: ১০ নম্বর সেক্টর (নৌ সেক্টর)।</li><li>• 'ঢাকা শহর মুক্তিযুদ্ধের কোন সেক্টরের অধীনে ছিল?' -> উত্তর: ২ নম্বর সেক্টর।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_08_lec_5",
@@ -25554,8 +25471,7 @@ const MEGA_BOOK_LIBRARY = {
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>৭ জন বীরশ্রেষ্ঠের পরিচয় ও সমাধি তালিকা:</li><li>১. ফ্লাইট লেফটেন্যান্ট মতিউর রহমান: বিমানবাহিনী। পাকিস্তান থেকে টি-৩৩ বিমান ছিনতাইকালে শহিদ। সমাধি: মিরপুর বুদ্ধিজীবী কবরস্থান।</li><li>২. সিপাহী মোস্তফা কামাল: সেনাবাহিনী। ব্রাহ্মণবাড়িয়ার দরুইনে শহিদ ও সমাহিত।</li><li>৩. ল্যান্স নায়েক মুন্সী আব্দুর রউফ: ইপিআর (বর্তমানে বিজিবি)। রাঙামাটির বুড়িঘাটে শহিদ ও সমাহিত।</li><li>৪. ল্যান্স নায়েক নূর মোহাম্মদ শেখ: ইপিআর। যশোরের গোয়ালহাটিতে শহিদ, সমাধি কাশিপুর (শার্শা)।</li><li>৫. সিপাহী হামিদুর রহমান: সেনাবাহিনী (সবচেয়ে কম বয়সী বীরশ্রেষ্ঠ, ১৮ বছর)। ধলই সীমান্ত চৌকিতে শহিদ, বর্তমান সমাধি মিরপুর।</li><li>৬. ইঞ্জিনরুম আর্টিফিসার মোহাম্মদ রুহুল আমিন: নৌবাহিনী। খুলনার রূপসা নদীর তীরে পলাশ রণতরীতে শহিদ ও সমাহিত।</li><li>৭. ক্যাপ্টেন মহিউদ্দীন জাহাঙ্গীর: সেনাবাহিনী। চাঁপাইনবাবগঞ্জের রেহাইচরে শহিদ, সমাধি সোনা মসজিদ প্রাঙ্গণ।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_09_s3_traps",
@@ -25570,13 +25486,12 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "১৬ ডিসেম্বর ১৯৭১ বিজয় দিবস:",
-            "• আত্মসমর্পণ স্থান: রেসকোর্স ময়দান (বর্তমান সোহরাওয়ার্দী উদ্যান)। সময়: বিকাল ৪টা ৩১ মিনিট।",
-            "• পাকিস্তানি সেনাবাহিনীর নেতৃত্ব দেন: লেফটেন্যান্ট জেনারেল এ এ কে নিয়াজী (৯৩,০০০ সৈন্য নিয়ে আত্মসমর্পণ)।",
-            "• যৌথবাহিনীর পক্ষে স্বাক্ষর করেন: লেফটেন্যান্ট জেনারেল জগজিৎ সিং অরোরা (পূর্বাঞ্চলীয় কমান্ডের প্রধান)।",
-            "• বাংলাদেশ সরকারের প্রতিনিধি হিসেবে উপস্থিত ছিলেন: গ্রুপ ক্যাপ্টেন এ কে খন্দকার (উপ-সেনাপ্রধান)।"
+            "আত্মসমর্পণ স্থান: রেসকোর্স ময়দান (বর্তমান সোহরাওয়ার্দী উদ্যান)। সময়: বিকাল ৪টা ৩১ মিনিট।",
+            "পাকিস্তানি সেনাবাহিনীর নেতৃত্ব দেন: লেফটেন্যান্ট জেনারেল এ এ কে নিয়াজী (৯৩,০০০ সৈন্য নিয়ে আত্মসমর্পণ)।",
+            "যৌথবাহিনীর পক্ষে স্বাক্ষর করেন: লেফটেন্যান্ট জেনারেল জগজিৎ সিং অরোরা (পূর্বাঞ্চলীয় কমান্ডের প্রধান)।",
+            "বাংলাদেশ সরকারের প্রতিনিধি হিসেবে উপস্থিত ছিলেন: গ্রুপ ক্যাপ্টেন এ কে খন্দকার (উপ-সেনাপ্রধান)।"
           ],
-          "tips": "মনে রাখবে: ভারত বাংলাদেশকে প্রথম স্বীকৃতি দেয় ৬ ডিসেম্বর ১৯৭১ (ভুটানের পরপরই)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>১৬ ডিসেম্বর ১৯৭১ বিজয় দিবস:</li><li>• আত্মসমর্পণ স্থান: রেসকোর্স ময়দান (বর্তমান সোহরাওয়ার্দী উদ্যান)। সময়: বিকাল ৪টা ৩১ মিনিট।</li><li>• পাকিস্তানি সেনাবাহিনীর নেতৃত্ব দেন: লেফটেন্যান্ট জেনারেল এ এ কে নিয়াজী (৯৩,০০০ সৈন্য নিয়ে আত্মসমর্পণ)।</li><li>• যৌথবাহিনীর পক্ষে স্বাক্ষর করেন: লেফটেন্যান্ট জেনারেল জগজিৎ সিং অরোরা (পূর্বাঞ্চলীয় কমান্ডের প্রধান)।</li><li>• বাংলাদেশ সরকারের প্রতিনিধি হিসেবে উপস্থিত ছিলেন: গ্রুপ ক্যাপ্টেন এ কে খন্দকার (উপ-সেনাপ্রধান)।</li></ul></div>"
+          "tips": "মনে রাখবে: ভারত বাংলাদেশকে প্রথম স্বীকৃতি দেয় ৬ ডিসেম্বর ১৯৭১ (ভুটানের পরপরই)।"
         },
         {
           "id": "mod_gk_09_s4_du_repeat",
@@ -25591,12 +25506,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:",
-            "• 'সর্বকনিষ্ঠ বীরশ্রেষ্ঠ কে ছিলেন?' -> উত্তর: সিপাহী হামিদুর রহমান (বয়স ১৮ বছর)।",
-            "• 'বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ পাকিস্তান থেকে কবে দেশে ফিরিয়ে আনা হয়?' -> উত্তর: ২৪ জুন ২০০৬।",
-            "• 'বীরশ্রেষ্ঠ রুহুল আমিনের পদবি কী ছিল?' -> উত্তর: ইঞ্জিনরুম আর্টিফিসার (নৌবাহিনী)।"
+            "'সর্বকনিষ্ঠ বীরশ্রেষ্ঠ কে ছিলেন?' -> উত্তর: সিপাহী হামিদুর রহমান (বয়স ১৮ বছর)।",
+            "'বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ পাকিস্তান থেকে কবে দেশে ফিরিয়ে আনা হয়?' -> উত্তর: ২৪ জুন ২০০৬।",
+            "'বীরশ্রেষ্ঠ রুহুল আমিনের পদবি কী ছিল?' -> উত্তর: ইঞ্জিনরুম আর্টিফিসার (নৌবাহিনী)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:</li><li>• 'সর্বকনিষ্ঠ বীরশ্রেষ্ঠ কে ছিলেন?' -> উত্তর: সিপাহী হামিদুর রহমান (বয়স ১৮ বছর)।</li><li>• 'বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ পাকিস্তান থেকে কবে দেশে ফিরিয়ে আনা হয়?' -> উত্তর: ২৪ জুন ২০০৬।</li><li>• 'বীরশ্রেষ্ঠ রুহুল আমিনের পদবি কী ছিল?' -> উত্তর: ইঞ্জিনরুম আর্টিফিসার (নৌবাহিনী)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_09_lec_5",
@@ -25991,17 +25905,16 @@ const MEGA_BOOK_LIBRARY = {
           "title": "সংবিধান ও জুলাই বিপ্লব: ১০০% নিশ্চিত রিভিশন ফ্যাক্টস চার্ট",
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষার জন্য অতি গুরুত্বপূর্ণ সাল, তারিখ ও তথ্যসূত্র",
           "highlights": [
-            "• সংবিধান গণপরিষদে গৃহীত: ৪ নভেম্বর ১৯৭২ (সংবিধান দিবস)।",
-            "• সংবিধান কার্যকর: ১৬ ডিসেম্বর ১৯৭২ (বিজয় দিবস)।",
-            "• শহীদ আবু সাঈদের শাহাদাত: ১৬ জুলাই ২০২৪ (বেরোবি, রংপুর)।",
-            "• শহীদ মীর মুগ্ধর আত্মদান: ১৮ জুলাই ২০২৪ (উত্তরা, ঢাকা)।",
-            "• শহীদ মিনারে ১ দফা ঘোষণা: ৩ আগস্ট ২০২৪।",
-            "• ৫ আগস্ট ২০২৪: মার্চ টু ঢাকা ও স্বৈরাচারী শেখ হাসিনা সরকারের পতন।",
-            "• ড. মুহাম্মদ ইউনূসের শপথ গ্রহণ: ৮ আগস্ট ২০২৪ (অন্তর্বর্তীকালীন সরকারের প্রধান উপদেষ্টা)।",
-            "• সংবিধান সংস্কার কমিশনের প্রধান: অধ্যাপক আলী রীয়াজ।"
+            "সংবিধান গণপরিষদে গৃহীত: ৪ নভেম্বর ১৯৭২ (সংবিধান দিবস)।",
+            "সংবিধান কার্যকর: ১৬ ডিসেম্বর ১৯৭২ (বিজয় দিবস)।",
+            "শহীদ আবু সাঈদের শাহাদাত: ১৬ জুলাই ২০২৪ (বেরোবি, রংপুর)।",
+            "শহীদ মীর মুগ্ধর আত্মদান: ১৮ জুলাই ২০২৪ (উত্তরা, ঢাকা)।",
+            "শহীদ মিনারে ১ দফা ঘোষণা: ৩ আগস্ট ২০২৪।",
+            "৫ আগস্ট ২০২৪: মার্চ টু ঢাকা ও স্বৈরাচারী শেখ হাসিনা সরকারের পতন।",
+            "ড. মুহাম্মদ ইউনূসের শপথ গ্রহণ: ৮ আগস্ট ২০২৪ (অন্তর্বর্তীকালীন সরকারের প্রধান উপদেষ্টা)।",
+            "সংবিধান সংস্কার কমিশনের প্রধান: অধ্যাপক আলী রীয়াজ।"
           ],
-          "tips": "⭐ এই তালিকাটি ভর্তি পরীক্ষার পূর্বে একাধিকবার রিভিশন দেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>• সংবিধান গণপরিষদে গৃহীত: ৪ নভেম্বর ১৯৭২ (সংবিধান দিবস)।</li><li>• সংবিধান কার্যকর: ১৬ ডিসেম্বর ১৯৭২ (বিজয় দিবস)।</li><li>• শহীদ আবু সাঈদের শাহাদাত: ১৬ জুলাই ২০২৪ (বেরোবি, রংপুর)।</li><li>• শহীদ মীর মুগ্ধর আত্মদান: ১৮ জুলাই ২০২৪ (উত্তরা, ঢাকা)।</li><li>• শহীদ মিনারে ১ দফা ঘোষণা: ৩ আগস্ট ২০২৪।</li><li>• ৫ আগস্ট ২০২৪: মার্চ টু ঢাকা ও স্বৈরাচারী শেখ হাসিনা সরকারের পতন।</li><li>• ড. মুহাম্মদ ইউনূসের শপথ গ্রহণ: ৮ আগস্ট ২০২৪ (অন্তর্বর্তীকালীন সরকারের প্রধান উপদেষ্টা)।</li><li>• সংবিধান সংস্কার কমিশনের প্রধান: অধ্যাপক আলী রীয়াজ।</li></ul></div>"
+          "tips": "⭐ এই তালিকাটি ভর্তি পরীক্ষার পূর্বে একাধিকবার রিভিশন দেবে।"
         },
         {
           "id": "slide_mod_gk_10_lec_5",
@@ -26353,14 +26266,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "অন্যান্য প্রধান জাতীয় অবকাঠামো:",
-            "• রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র: পাবনার ঈশ্বরদীতে রাশিয়ার রসাটমের কারিগরি সহায়তায় ভিভিইআর-১২০০ প্রযুক্তির দুটি চুল্লি (মোট ২৪০০ মেগাওয়াট)। বাংলাদেশ বিশ্বের ৩৩তম পরমাণু শক্তির দেশ।",
-            "• মাতারবাড়ি গভীর সমুদ্রবন্দর: কক্সবাজারের মহেশখালীতে নির্মিত দেশের প্রথম গভীর সমুদ্রবন্দর (জাপানের সহায়তায়)।",
-            "• হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল (Terminal 3): দৃষ্টিনন্দন নকশাকার রোহানি বাহারিন।"
+            "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র: পাবনার ঈশ্বরদীতে রাশিয়ার রসাটমের কারিগরি সহায়তায় ভিভিইআর-১২০০ প্রযুক্তির দুটি চুল্লি (মোট ২৪০০ মেগাওয়াট)। বাংলাদেশ বিশ্বের ৩৩তম পরমাণু শক্তির দেশ।",
+            "মাতারবাড়ি গভীর সমুদ্রবন্দর: কক্সবাজারের মহেশখালীতে নির্মিত দেশের প্রথম গভীর সমুদ্রবন্দর (জাপানের সহায়তায়)।",
+            "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল (Terminal 3): দৃষ্টিনন্দন নকশাকার রোহানি বাহারিন।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>অন্যান্য প্রধান জাতীয় অবকাঠামো:</li><li>• রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র: পাবনার ঈশ্বরদীতে রাশিয়ার রসাটমের কারিগরি সহায়তায় ভিভিইআর-১২০০ প্রযুক্তির দুটি চুল্লি (মোট ২৪০০ মেগাওয়াট)। বাংলাদেশ বিশ্বের ৩৩তম পরমাণু শক্তির দেশ।</li><li>• মাতারবাড়ি গভীর সমুদ্রবন্দর: কক্সবাজারের মহেশখালীতে নির্মিত দেশের প্রথম গভীর সমুদ্রবন্দর (জাপানের সহায়তায়)।</li><li>• হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল (Terminal 3): দৃষ্টিনন্দন নকশাকার রোহানি বাহারিন।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_11_s3_traps",
@@ -26375,12 +26287,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "অর্থনৈতিক মাইলফলক ও উত্তরণ:",
-            "• এলডিসি (LDC) থেকে উত্তরণ: বাংলাদেশ স্বল্পোন্নত দেশ থেকে উন্নয়নশীল দেশে চূড়ান্তভাবে উত্তরণ লাভ করবে ২০২৬ সালে।",
-            "• ব্লু ইকোনমি (Blue Economy): সমুদ্র অর্থনীতি ও সামুদ্রিক সম্পদের টেকসই ব্যবহার।",
-            "• জিডিপি ও মুদ্রার রিজার্ভ: আইএমএফ ও বাংলাদেশ ব্যাংকের সর্বশেষ হিসাবরীতি (BPM6)।"
+            "এলডিসি (LDC) থেকে উত্তরণ: বাংলাদেশ স্বল্পোন্নত দেশ থেকে উন্নয়নশীল দেশে চূড়ান্তভাবে উত্তরণ লাভ করবে ২০২৬ সালে।",
+            "ব্লু ইকোনমি (Blue Economy): সমুদ্র অর্থনীতি ও সামুদ্রিক সম্পদের টেকসই ব্যবহার।",
+            "জিডিপি ও মুদ্রার রিজার্ভ: আইএমএফ ও বাংলাদেশ ব্যাংকের সর্বশেষ হিসাবরীতি (BPM6)।"
           ],
-          "tips": "মনে রাখবে: পদ্মা সেতুর স্প্যান দৈর্ঘ্য ১৫০ মিটার এবং বিশ্বের গভীরতম পাইলিংযুক্ত সেতু (১২০ থেকে ১২৮ মিটার)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>অর্থনৈতিক মাইলফলক ও উত্তরণ:</li><li>• এলডিসি (LDC) থেকে উত্তরণ: বাংলাদেশ স্বল্পোন্নত দেশ থেকে উন্নয়নশীল দেশে চূড়ান্তভাবে উত্তরণ লাভ করবে ২০২৬ সালে।</li><li>• ব্লু ইকোনমি (Blue Economy): সমুদ্র অর্থনীতি ও সামুদ্রিক সম্পদের টেকসই ব্যবহার।</li><li>• জিডিপি ও মুদ্রার রিজার্ভ: আইএমএফ ও বাংলাদেশ ব্যাংকের সর্বশেষ হিসাবরীতি (BPM6)।</li></ul></div>"
+          "tips": "মনে রাখবে: পদ্মা সেতুর স্প্যান দৈর্ঘ্য ১৫০ মিটার এবং বিশ্বের গভীরতম পাইলিংযুক্ত সেতু (১২০ থেকে ১২৮ মিটার)।"
         },
         {
           "id": "mod_gk_11_s4_du_repeat",
@@ -26395,12 +26306,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি পরীক্ষার হট টপিক:",
-            "• 'পদ্মা সেতু কতটি জেলার সাথে সরাসরি সংযোগ স্থাপন করেছে?' -> উত্তর: দক্ষিণ-পশ্চিমাঞ্চলের ২১টি জেলা।",
-            "• 'মেট্রোরেলের প্রথম নারী চালক (অপারেটর) কে?' -> উত্তর: মরিয়ম আফিজা।",
-            "• 'বঙ্গবন্ধু টানেল কোন নদীর তলদেশে নির্মিত হয়েছে?' -> উত্তর: কর্ণফুলী নদী।"
+            "'পদ্মা সেতু কতটি জেলার সাথে সরাসরি সংযোগ স্থাপন করেছে?' -> উত্তর: দক্ষিণ-পশ্চিমাঞ্চলের ২১টি জেলা।",
+            "'মেট্রোরেলের প্রথম নারী চালক (অপারেটর) কে?' -> উত্তর: মরিয়ম আফিজা।",
+            "'বঙ্গবন্ধু টানেল কোন নদীর তলদেশে নির্মিত হয়েছে?' -> উত্তর: কর্ণফুলী নদী।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি পরীক্ষার হট টপিক:</li><li>• 'পদ্মা সেতু কতটি জেলার সাথে সরাসরি সংযোগ স্থাপন করেছে?' -> উত্তর: দক্ষিণ-পশ্চিমাঞ্চলের ২১টি জেলা।</li><li>• 'মেট্রোরেলের প্রথম নারী চালক (অপারেটর) কে?' -> উত্তর: মরিয়ম আফিজা।</li><li>• 'বঙ্গবন্ধু টানেল কোন নদীর তলদেশে নির্মিত হয়েছে?' -> উত্তর: কর্ণফুলী নদী।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_11_lec_5",
@@ -26761,8 +26671,7 @@ const MEGA_BOOK_LIBRARY = {
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>জাতিসংঘের ৬টি প্রধান অঙ্গসংস্থা:</li><li>১. সাধারণ পরিষদ (General Assembly): বিশ্ব সংসদ। বছরে একবার সেপ্টেম্বর মাসে অধিবেশন বসে।</li><li>২. নিরাপত্তা পরিষদ (Security Council): বিশ্ব শান্তি ও নিরাপত্তার দায়িত্বে। মোট সদস্য ১৫টি (৫টি স্থায়ী ভেটো ক্ষমতাধর: যুক্তরাষ্ট্র, যুক্তরাজ্য, রাশিয়া, ফ্রান্স, চীন; ১০টি অস্থায়ী, মেয়াদ ২ বছর)।</li><li>৩. অর্থনৈতিক ও সামাজিক পরিষদ (ECOSOC): সদস্য ৫৪টি, মেয়াদ ৩ বছর।</li><li>৪. আন্তর্জাতিক বিচার আদালত (ICJ): সদর দপ্তর দ্য হেগ, নেদারল্যান্ডস। বিচারক ১৫ জন, মেয়াদ ৯ বছর।</li><li>৫. অছি পরিষদ (Trusteeship Council): ১৯৯৪ সালে পালাউ স্বাধীন হওয়ার পর কার্যক্রম স্থগিত।</li><li>৬. জাতিসংঘ সচিবালয়: প্রধান হলেন মহাসচিব (বর্তমান ৯ম মহাসচিব আন্তোনিও গুতেরেস, পর্তুগাল)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_12_s3_traps",
@@ -26777,12 +26686,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "বাংলাদেশ ও জাতিসংঘ:",
-            "• বাংলাদেশ কততম সদস্য? উত্তর: ১৩৬তম সদস্য (যুক্ত হয় ১৭ সেপ্টেম্বর ১৯৭৪ সালে, ২৯তম অধিবেশনে)।",
-            "• ২৫ সেপ্টেম্বর ১৯৭৪: জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমান সাধারণ পরিষদে প্রথম বাংলায় ঐতিহাসিক ভাষণ দেন।",
-            "• হুমায়ূন রশীদ চৌধুরী: ১৯৮৬ সালে জাতিসংঘের সাধারণ পরিষদের ৪১তম অধিবেশনে প্রথম বাঙালি হিসেবে সভাপতি নির্বাচিত হন।"
+            "বাংলাদেশ কততম সদস্য? উত্তর: ১৩৬তম সদস্য (যুক্ত হয় ১৭ সেপ্টেম্বর ১৯৭৪ সালে, ২৯তম অধিবেশনে)।",
+            "২৫ সেপ্টেম্বর ১৯৭৪: জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমান সাধারণ পরিষদে প্রথম বাংলায় ঐতিহাসিক ভাষণ দেন।",
+            "হুমায়ূন রশীদ চৌধুরী: ১৯৮৬ সালে জাতিসংঘের সাধারণ পরিষদের ৪১তম অধিবেশনে প্রথম বাঙালি হিসেবে সভাপতি নির্বাচিত হন।"
           ],
-          "tips": "মনে রাখবে: জাতিসংঘ শান্তি রক্ষা মিশনে বাংলাদেশ অন্যতম শীর্ষ শান্তিরক্ষী প্রেরণকারী দেশ।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>বাংলাদেশ ও জাতিসংঘ:</li><li>• বাংলাদেশ কততম সদস্য? উত্তর: ১৩৬তম সদস্য (যুক্ত হয় ১৭ সেপ্টেম্বর ১৯৭৪ সালে, ২৯তম অধিবেশনে)।</li><li>• ২৫ সেপ্টেম্বর ১৯৭৪: জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমান সাধারণ পরিষদে প্রথম বাংলায় ঐতিহাসিক ভাষণ দেন।</li><li>• হুমায়ূন রশীদ চৌধুরী: ১৯৮৬ সালে জাতিসংঘের সাধারণ পরিষদের ৪১তম অধিবেশনে প্রথম বাঙালি হিসেবে সভাপতি নির্বাচিত হন।</li></ul></div>"
+          "tips": "মনে রাখবে: জাতিসংঘ শান্তি রক্ষা মিশনে বাংলাদেশ অন্যতম শীর্ষ শান্তিরক্ষী প্রেরণকারী দেশ।"
         },
         {
           "id": "mod_gk_12_s4_du_repeat",
@@ -26797,12 +26705,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি পরীক্ষার মোস্ট রিপিটেড জাতিসংঘ প্রশ্ন:",
-            "• 'আন্তর্জাতিক বিচার আদালতের (ICJ) সদর দপ্তর কোথায়?' -> উত্তর: দ্য হেগ, নেদারল্যান্ডস।",
-            "• 'নিরাপত্তা পরিষদে ভেটো ক্ষমতাধর দেশ কয়টি?' -> উত্তর: ৫টি (P-5)।",
-            "• 'জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?' -> উত্তর: ট্রিগভেলি (নরওয়ে)।"
+            "'আন্তর্জাতিক বিচার আদালতের (ICJ) সদর দপ্তর কোথায়?' -> উত্তর: দ্য হেগ, নেদারল্যান্ডস।",
+            "'নিরাপত্তা পরিষদে ভেটো ক্ষমতাধর দেশ কয়টি?' -> উত্তর: ৫টি (P-5)।",
+            "'জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?' -> উত্তর: ট্রিগভেলি (নরওয়ে)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি পরীক্ষার মোস্ট রিপিটেড জাতিসংঘ প্রশ্ন:</li><li>• 'আন্তর্জাতিক বিচার আদালতের (ICJ) সদর দপ্তর কোথায়?' -> উত্তর: দ্য হেগ, নেদারল্যান্ডস।</li><li>• 'নিরাপত্তা পরিষদে ভেটো ক্ষমতাধর দেশ কয়টি?' -> উত্তর: ৫টি (P-5)।</li><li>• 'জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?' -> উত্তর: ট্রিগভেলি (নরওয়ে)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_12_lec_5",
@@ -27154,14 +27061,13 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "বৈশ্বিক ও সামরিক পরাশক্তি জোটসমূহ:",
-            "• NATO (ন্যাটো): উত্তর আটলান্টিক সামরিক জোট। প্রতিষ্ঠা: ৪ এপ্রিল ১৯৪৯। সদর দপ্তর: ব্রাসেলস, বেলজিয়াম। সদস্য: ৩২টি (সর্বশেষ ৩১তম ফিনল্যান্ড ও ৩২তম সুইডেন)।",
-            "• BRICS (ব্রিকস): উদীয়মান অর্থনীতির পরাশক্তি জোট (ব্রাজিল, রাশিয়া, ভারত, চীন, দক্ষিণ আফ্রিকা এবং নতুন সদস্য দেশসমূহ)। নিউ ডেভেলপমেন্ট ব্যাংক (NDB) সদর দপ্তর: সাংহাই, চীন।",
-            "• EU (ইউরোপীয় ইউনিয়ন): সদর দপ্তর ব্রাসেলস, বেলজিয়াম। সদস্য: ২৭টি (যুক্তরাজ্য ব্রেক্সিটের মাধ্যমে ২০২০ সালে বের হয়ে যায়)। একক মুদ্রা: ইউরো (২০টি দেশে প্রচলিত)।"
+            "NATO (ন্যাটো): উত্তর আটলান্টিক সামরিক জোট। প্রতিষ্ঠা: ৪ এপ্রিল ১৯৪৯। সদর দপ্তর: ব্রাসেলস, বেলজিয়াম। সদস্য: ৩২টি (সর্বশেষ ৩১তম ফিনল্যান্ড ও ৩২তম সুইডেন)।",
+            "BRICS (ব্রিকস): উদীয়মান অর্থনীতির পরাশক্তি জোট (ব্রাজিল, রাশিয়া, ভারত, চীন, দক্ষিণ আফ্রিকা এবং নতুন সদস্য দেশসমূহ)। নিউ ডেভেলপমেন্ট ব্যাংক (NDB) সদর দপ্তর: সাংহাই, চীন।",
+            "EU (ইউরোপীয় ইউনিয়ন): সদর দপ্তর ব্রাসেলস, বেলজিয়াম। সদস্য: ২৭টি (যুক্তরাজ্য ব্রেক্সিটের মাধ্যমে ২০২০ সালে বের হয়ে যায়)। একক মুদ্রা: ইউরো (২০টি দেশে প্রচলিত)।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>বৈশ্বিক ও সামরিক পরাশক্তি জোটসমূহ:</li><li>• NATO (ন্যাটো): উত্তর আটলান্টিক সামরিক জোট। প্রতিষ্ঠা: ৪ এপ্রিল ১৯৪৯। সদর দপ্তর: ব্রাসেলস, বেলজিয়াম। সদস্য: ৩২টি (সর্বশেষ ৩১তম ফিনল্যান্ড ও ৩২তম সুইডেন)।</li><li>• BRICS (ব্রিকস): উদীয়মান অর্থনীতির পরাশক্তি জোট (ব্রাজিল, রাশিয়া, ভারত, চীন, দক্ষিণ আফ্রিকা এবং নতুন সদস্য দেশসমূহ)। নিউ ডেভেলপমেন্ট ব্যাংক (NDB) সদর দপ্তর: সাংহাই, চীন।</li><li>• EU (ইউরোপীয় ইউনিয়ন): সদর দপ্তর ব্রাসেলস, বেলজিয়াম। সদস্য: ২৭টি (যুক্তরাজ্য ব্রেক্সিটের মাধ্যমে ২০২০ সালে বের হয়ে যায়)। একক মুদ্রা: ইউরো (২০টি দেশে প্রচলিত)।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_13_s3_traps",
@@ -27176,13 +27082,12 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "সদর দপ্তর শর্টকাট ট্রিক:",
-            "• জেনেভা (সুইজারল্যান্ড): WHO, WTO, ILO, WIPO, UNHCR, Red Cross (সব 'World' দিয়ে শুরু এবং 'Organization' দিয়ে শেষ হওয়া সংস্থা)।",
-            "• ভিয়েনা (অস্ট্রিয়া): IAEA (পরমাণু), OPEC (তেল), UNIDO.",
-            "• ওয়াশিংটন ডিসি: বিশ্বব্যাংক (World Bank) ও আইএমএফ (IMF)।",
-            "• প্যারিস (ফ্রান্স): UNESCO ও OECD।"
+            "জেনেভা (সুইজারল্যান্ড): WHO, WTO, ILO, WIPO, UNHCR, Red Cross (সব 'World' দিয়ে শুরু এবং 'Organization' দিয়ে শেষ হওয়া সংস্থা)।",
+            "ভিয়েনা (অস্ট্রিয়া): IAEA (পরমাণু), OPEC (তেল), UNIDO.",
+            "ওয়াশিংটন ডিসি: বিশ্বব্যাংক (World Bank) ও আইএমএফ (IMF)।",
+            "প্যারিস (ফ্রান্স): UNESCO ও OECD।"
           ],
-          "tips": "মনে রাখবে: রেড ক্রস (ICRC)-এর প্রতিষ্ঠাতা জ্যঁ হেনরি ডুনান্ট, যিনি শান্তিতে প্রথম নোবেল পুরস্কার পান।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>সদর দপ্তর শর্টকাট ট্রিক:</li><li>• জেনেভা (সুইজারল্যান্ড): WHO, WTO, ILO, WIPO, UNHCR, Red Cross (সব 'World' দিয়ে শুরু এবং 'Organization' দিয়ে শেষ হওয়া সংস্থা)।</li><li>• ভিয়েনা (অস্ট্রিয়া): IAEA (পরমাণু), OPEC (তেল), UNIDO.</li><li>• ওয়াশিংটন ডিসি: বিশ্বব্যাংক (World Bank) ও আইএমএফ (IMF)।</li><li>• প্যারিস (ফ্রান্স): UNESCO ও OECD।</li></ul></div>"
+          "tips": "মনে রাখবে: রেড ক্রস (ICRC)-এর প্রতিষ্ঠাতা জ্যঁ হেনরি ডুনান্ট, যিনি শান্তিতে প্রথম নোবেল পুরস্কার পান।"
         },
         {
           "id": "mod_gk_13_s4_du_repeat",
@@ -27197,12 +27102,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:",
-            "• 'বিমসটেক (BIMSTEC)-এর স্থায়ী সচিবালয় কোথায়?' -> উত্তর: ঢাকা, বাংলাদেশ।",
-            "• 'ন্যাটো (NATO)-র বর্তমান সদস্য সংখ্যা কত?' -> উত্তর: ৩২টি (সুইডেন সর্বশেষ)।",
-            "• 'সার্কের প্রথম মহাসচিব কে ছিলেন?' -> উত্তর: আবুল আহসান (বাংলাদেশ)।"
+            "'বিমসটেক (BIMSTEC)-এর স্থায়ী সচিবালয় কোথায়?' -> উত্তর: ঢাকা, বাংলাদেশ।",
+            "'ন্যাটো (NATO)-র বর্তমান সদস্য সংখ্যা কত?' -> উত্তর: ৩২টি (সুইডেন সর্বশেষ)।",
+            "'সার্কের প্রথম মহাসচিব কে ছিলেন?' -> উত্তর: আবুল আহসান (বাংলাদেশ)।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:</li><li>• 'বিমসটেক (BIMSTEC)-এর স্থায়ী সচিবালয় কোথায়?' -> উত্তর: ঢাকা, বাংলাদেশ।</li><li>• 'ন্যাটো (NATO)-র বর্তমান সদস্য সংখ্যা কত?' -> উত্তর: ৩২টি (সুইডেন সর্বশেষ)।</li><li>• 'সার্কের প্রথম মহাসচিব কে ছিলেন?' -> উত্তর: আবুল আহসান (বাংলাদেশ)।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_13_lec_5",
@@ -27554,16 +27458,15 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ভর্তি পরীক্ষায় সর্বোচ্চ প্রশ্ন আসা মূল উপাদানসমূহ",
           "highlights": [
             "বিশ্বের শীর্ষ প্রণালীসমূহ:",
-            "• মালাক্কা প্রণালী: মালয়েশিয়া ও ইন্দোনেশিয়ার সুমাত্রা দ্বীপকে পৃথক করেছে; ভারত মহাসাগর ও প্রশান্ত মহাসাগরকে (দক্ষিণ চীন সাগর) যুক্ত করেছে। বিশ্বের ব্যস্ততম বাণিজ্যিক প্রণালী।",
-            "• জিব্রাল্টার প্রণালী: ইউরোপ (স্পেন) ও আফ্রিকাকে (মরক্কো) পৃথক করেছে; ভূমধ্যসাগর ও আটলান্টিক মহাসাগরকে যুক্ত করেছে।",
-            "• হরমুজ প্রণালী: ওমান ও ইরানকে পৃথক করেছে; পারস্য উপসাগর ও ওমান উপসাগরকে যুক্ত করেছে। বিশ্বের সবচেয়ে গুরুত্বপূর্ণ তেলবাহী রুট।",
-            "• বাবেল মান্দেব প্রণালী: এশিয়া (ইয়েমেন) ও আফ্রিকাকে পৃথক করেছে; লোহিত সাগর ও এডেন উপসাগরকে যুক্ত করেছে।",
-            "• পক প্রণালী: ভারত ও শ্রীলঙ্কাকে পৃথক করেছে; বঙ্গোপসাগর ও আরব সাগরকে (মান্নার উপসাগর) যুক্ত করেছে।"
+            "মালাক্কা প্রণালী: মালয়েশিয়া ও ইন্দোনেশিয়ার সুমাত্রা দ্বীপকে পৃথক করেছে; ভারত মহাসাগর ও প্রশান্ত মহাসাগরকে (দক্ষিণ চীন সাগর) যুক্ত করেছে। বিশ্বের ব্যস্ততম বাণিজ্যিক প্রণালী।",
+            "জিব্রাল্টার প্রণালী: ইউরোপ (স্পেন) ও আফ্রিকাকে (মরক্কো) পৃথক করেছে; ভূমধ্যসাগর ও আটলান্টিক মহাসাগরকে যুক্ত করেছে।",
+            "হরমুজ প্রণালী: ওমান ও ইরানকে পৃথক করেছে; পারস্য উপসাগর ও ওমান উপসাগরকে যুক্ত করেছে। বিশ্বের সবচেয়ে গুরুত্বপূর্ণ তেলবাহী রুট।",
+            "বাবেল মান্দেব প্রণালী: এশিয়া (ইয়েমেন) ও আফ্রিকাকে পৃথক করেছে; লোহিত সাগর ও এডেন উপসাগরকে যুক্ত করেছে।",
+            "পক প্রণালী: ভারত ও শ্রীলঙ্কাকে পৃথক করেছে; বঙ্গোপসাগর ও আরব সাগরকে (মান্নার উপসাগর) যুক্ত করেছে।"
           ],
           "factsChart": [],
           "formulas": [],
-          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>বিশ্বের শীর্ষ প্রণালীসমূহ:</li><li>• মালাক্কা প্রণালী: মালয়েশিয়া ও ইন্দোনেশিয়ার সুমাত্রা দ্বীপকে পৃথক করেছে; ভারত মহাসাগর ও প্রশান্ত মহাসাগরকে (দক্ষিণ চীন সাগর) যুক্ত করেছে। বিশ্বের ব্যস্ততম বাণিজ্যিক প্রণালী।</li><li>• জিব্রাল্টার প্রণালী: ইউরোপ (স্পেন) ও আফ্রিকাকে (মরক্কো) পৃথক করেছে; ভূমধ্যসাগর ও আটলান্টিক মহাসাগরকে যুক্ত করেছে।</li><li>• হরমুজ প্রণালী: ওমান ও ইরানকে পৃথক করেছে; পারস্য উপসাগর ও ওমান উপসাগরকে যুক্ত করেছে। বিশ্বের সবচেয়ে গুরুত্বপূর্ণ তেলবাহী রুট।</li><li>• বাবেল মান্দেব প্রণালী: এশিয়া (ইয়েমেন) ও আফ্রিকাকে পৃথক করেছে; লোহিত সাগর ও এডেন উপসাগরকে যুক্ত করেছে।</li><li>• পক প্রণালী: ভারত ও শ্রীলঙ্কাকে পৃথক করেছে; বঙ্গোপসাগর ও আরব সাগরকে (মান্নার উপসাগর) যুক্ত করেছে।</li></ul></div>"
+          "tips": "এই চার্ট ও পয়েন্টগুলো রিভিশনের সময় দ্রুত চোখ বুলিয়ে নেবে।"
         },
         {
           "id": "mod_gk_14_s3_traps",
@@ -27578,16 +27481,15 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "যেসব বিষয়ে শিক্ষার্থীরা সবচেয়ে বেশি ভুল করে",
           "traps": [
             "বিখ্যাত আন্তর্জাতিক সীমারেখাসমূহ:",
-            "• রেডক্লিফ লাইন (Radcliffe Line): ভারত ও পাকিস্তান / বাংলাদেশ (১৯৪৭ সালে স্যার সিরিল রেডক্লিফ প্রণীত)।",
-            "• ম্যাকমোহন লাইন (McMahon Line): ভারত ও চীন।",
-            "• ডুরান্ড লাইন (Durand Line): পাকিস্তান ও আফগানিস্তান।",
-            "• ৩৮তম সমান্তরাল (38th Parallel): উত্তর কোরিয়া ও দক্ষিণ কোরিয়া।",
-            "• ১৭তম সমান্তরাল: সাবেক উত্তর ভিয়েতনাম ও দক্ষিণ ভিয়েতনাম।",
-            "• ৪৯তম সমান্তরাল: যুক্তরাষ্ট্র ও কানাডা (বিশ্বের দীর্ঘতম শান্তিময় উন্মুক্ত সীমান্ত)।",
-            "• লাইন অব কন্ট্রোল (LoC): ভারত ও পাকিস্তানের মধ্যে কাশ্মীর নিয়ন্ত্রণরেখা।"
+            "রেডক্লিফ লাইন (Radcliffe Line): ভারত ও পাকিস্তান / বাংলাদেশ (১৯৪৭ সালে স্যার সিরিল রেডক্লিফ প্রণীত)।",
+            "ম্যাকমোহন লাইন (McMahon Line): ভারত ও চীন।",
+            "ডুরান্ড লাইন (Durand Line): পাকিস্তান ও আফগানিস্তান।",
+            "৩৮তম সমান্তরাল (38th Parallel): উত্তর কোরিয়া ও দক্ষিণ কোরিয়া।",
+            "১৭তম সমান্তরাল: সাবেক উত্তর ভিয়েতনাম ও দক্ষিণ ভিয়েতনাম।",
+            "৪৯তম সমান্তরাল: যুক্তরাষ্ট্র ও কানাডা (বিশ্বের দীর্ঘতম শান্তিময় উন্মুক্ত সীমান্ত)।",
+            "লাইন অব কন্ট্রোল (LoC): ভারত ও পাকিস্তানের মধ্যে কাশ্মীর নিয়ন্ত্রণরেখা।"
           ],
-          "tips": "মনে রাখবে: সুয়েজ খাল ভূমধ্যসাগর ও লোহিত সাগরকে যুক্ত করেছে (মিসর কর্তৃক জাতীয়করণ হয় ১৯৫৬ সালে নাসেরের দ্বারা)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>বিখ্যাত আন্তর্জাতিক সীমারেখাসমূহ:</li><li>• রেডক্লিফ লাইন (Radcliffe Line): ভারত ও পাকিস্তান / বাংলাদেশ (১৯৪৭ সালে স্যার সিরিল রেডক্লিফ প্রণীত)।</li><li>• ম্যাকমোহন লাইন (McMahon Line): ভারত ও চীন।</li><li>• ডুরান্ড লাইন (Durand Line): পাকিস্তান ও আফগানিস্তান।</li><li>• ৩৮তম সমান্তরাল (38th Parallel): উত্তর কোরিয়া ও দক্ষিণ কোরিয়া।</li><li>• ১৭তম সমান্তরাল: সাবেক উত্তর ভিয়েতনাম ও দক্ষিণ ভিয়েতনাম।</li><li>• ৪৯তম সমান্তরাল: যুক্তরাষ্ট্র ও কানাডা (বিশ্বের দীর্ঘতম শান্তিময় উন্মুক্ত সীমান্ত)।</li><li>• লাইন অব কন্ট্রোল (LoC): ভারত ও পাকিস্তানের মধ্যে কাশ্মীর নিয়ন্ত্রণরেখা।</li></ul></div>"
+          "tips": "মনে রাখবে: সুয়েজ খাল ভূমধ্যসাগর ও লোহিত সাগরকে যুক্ত করেছে (মিসর কর্তৃক জাতীয়করণ হয় ১৯৫৬ সালে নাসেরের দ্বারা)।"
         },
         {
           "id": "mod_gk_14_s4_du_repeat",
@@ -27602,12 +27504,11 @@ const MEGA_BOOK_LIBRARY = {
           "subtitle": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় বিগত ২০ বছরে বারবার আসা প্রশ্ন পয়েন্ট",
           "highlights": [
             "ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:",
-            "• 'জিব্রাল্টার প্রণালী কোন দুটি মহাদেশকে পৃথক করেছে?' -> উত্তর: ইউরোপ ও আফ্রিকা।",
-            "• 'উত্তর কোরিয়া ও দক্ষিণ কোরিয়াকে বিভক্তকারী সীমারেখা কোনটি?' -> উত্তর: ৩৮তম সমান্তরাল।",
-            "• 'পানামা খাল কোন দুটি মহাসাগরকে যুক্ত করেছে?' -> উত্তর: আটলান্টিক মহাসাগর ও প্রশান্ত মহাসাগর।"
+            "'জিব্রাল্টার প্রণালী কোন দুটি মহাদেশকে পৃথক করেছে?' -> উত্তর: ইউরোপ ও আফ্রিকা।",
+            "'উত্তর কোরিয়া ও দক্ষিণ কোরিয়াকে বিভক্তকারী সীমারেখা কোনটি?' -> উত্তর: ৩৮তম সমান্তরাল।",
+            "'পানামা খাল কোন দুটি মহাসাগরকে যুক্ত করেছে?' -> উত্তর: আটলান্টিক মহাসাগর ও প্রশান্ত মহাসাগর।"
           ],
-          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ঢাবি বিগত বছরের প্রশ্ন পয়েন্ট:</li><li>• 'জিব্রাল্টার প্রণালী কোন দুটি মহাদেশকে পৃথক করেছে?' -> উত্তর: ইউরোপ ও আফ্রিকা।</li><li>• 'উত্তর কোরিয়া ও দক্ষিণ কোরিয়াকে বিভক্তকারী সীমারেখা কোনটি?' -> উত্তর: ৩৮তম সমান্তরাল।</li><li>• 'পানামা খাল কোন দুটি মহাসাগরকে যুক্ত করেছে?' -> উত্তর: আটলান্টিক মহাসাগর ও প্রশান্ত মহাসাগর।</li></ul></div>"
+          "tips": "⭐ এই পয়েন্টগুলো থেকে প্রতি বছর প্রশ্ন রিপিট হয়!"
         },
         {
           "id": "slide_mod_gk_14_lec_5",
@@ -27945,8 +27846,7 @@ const MEGA_BOOK_LIBRARY = {
             "বিচার বিভাগ: সংবিধানের অভিভাবক ও মৌলিক অধিকারের রক্ষক; সুপ্রিম কোর্ট স্বাধীন ও নিরপেক্ষভাবে বিচার পরিচালনা করে।",
             "সংসদের কোরাম: ন্যূনতম ৬০ জন সংসদ সদস্য উপস্থিত না থাকলে সংসদের বৈঠক চালানো যায় না।"
           ],
-          "tips": "সংবিধানে রাষ্ট্রপতির স্বাধীন ক্ষমতা মাত্র দুটি: প্রধানমন্ত্রী নিয়োগ এবং প্রধান বিচারপতি নিয়োগ।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>সরকার ব্যবস্থা: সংসদীয় গণতান্ত্রিক পদ্ধতি; সরকারপ্রধান প্রধানমন্ত্রী এবং রাষ্ট্রপ্রধান রাষ্ট্রপতি।</li><li>আইন বিভাগ: জাতীয় সংসদ (৩৫০ আসন); বিল পাস, বাজেট অনুমোদন ও সংবিধান সংশোধনের একক ক্ষমতা।</li><li>শাসন বিভাগ: রাষ্ট্রপতি, প্রধানমন্ত্রী ও মন্ত্রিসভা নিয়ে গঠিত; প্রধানমন্ত্রীর পরামর্শ অনুযায়ী রাষ্ট্রপতি কাজ করেন (ব্যতিক্রম: প্রধানমন্ত্রী ও প্রধান বিচারপতি নিয়োগ)।</li><li>বিচার বিভাগ: সংবিধানের অভিভাবক ও মৌলিক অধিকারের রক্ষক; সুপ্রিম কোর্ট স্বাধীন ও নিরপেক্ষভাবে বিচার পরিচালনা করে।</li><li>সংসদের কোরাম: ন্যূনতম ৬০ জন সংসদ সদস্য উপস্থিত না থাকলে সংসদের বৈঠক চালানো যায় না।</li></ul></div>"
+          "tips": "সংবিধানে রাষ্ট্রপতির স্বাধীন ক্ষমতা মাত্র দুটি: প্রধানমন্ত্রী নিয়োগ এবং প্রধান বিচারপতি নিয়োগ।"
         },
         {
           "id": "mod_gk_15_s2_rules",
@@ -28003,8 +27903,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: সংসদ ভবনের স্থপতি লুই আই কান (আমেরিকান), কিন্তু সহকারী ছিলেন হেনরি পামব্লাম। স্মৃতিসৌধের স্থপতি সৈয়দ মাইনুল হোসেন।",
             "পয়েন্ট ৩: সংসদের প্রথম স্পিকার শাহ আব্দুল হামিদ (গণপরিষদ) এবং জাতীয় সংসদের প্রথম স্পিকার মোহাম্মদ উল্লাহ।"
           ],
-          "tips": "জাতীয় প্রতীক ও জাতীয় পতাকার বর্তমান রূপ দুটোরই নকশাকার শিল্পী কামরুল হাসান।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: জাতীয় পতাকার নকশাকার নিয়ে বিভ্রান্তি — ১৯৭১ সালের প্রথম মানচিত্রখচিত পতাকার নকশাকার ছিলেন শিব নারায়ণ দাস; আর বর্তমান পরিমার্জিত পতাকার নকশাকার কামরুল হাসান।</li><li>পয়েন্ট ২: সংসদ ভবনের স্থপতি লুই আই কান (আমেরিকান), কিন্তু সহকারী ছিলেন হেনরি পামব্লাম। স্মৃতিসৌধের স্থপতি সৈয়দ মাইনুল হোসেন।</li><li>পয়েন্ট ৩: সংসদের প্রথম স্পিকার শাহ আব্দুল হামিদ (গণপরিষদ) এবং জাতীয় সংসদের প্রথম স্পিকার মোহাম্মদ উল্লাহ।</li></ul></div>"
+          "tips": "জাতীয় প্রতীক ও জাতীয় পতাকার বর্তমান রূপ দুটোরই নকশাকার শিল্পী কামরুল হাসান।"
         },
         {
           "id": "mod_gk_15_s4_du_trends",
@@ -28024,8 +27923,7 @@ const MEGA_BOOK_LIBRARY = {
             "বিল পাসের জন্য রাষ্ট্রপতির সম্মতির সময়সীমা কত দিন? — ১৫ দিন (সংবিধানের ৮০ অনুচ্ছেদ)।",
             "সুপ্রিম কোর্টের কয়টি বিভাগ? — ২টি (আপিল বিভাগ ও হাইকোর্ট বিভাগ)।"
           ],
-          "tips": "⭐ রাষ্ট্রপতি কোনো বিলে ১৫ দিনের মধ্যে সম্মতি না দিলে বা ফেরত না পাঠালে বিলটি স্বয়ংক্রিয়ভাবে পাস বলে গণ্য হয়।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>জাতীয় সংসদের কোরাম কত জনে হয়? — ৬০ জনে (ঢাবিতে ৫ বার এসেছে)।</li><li>জাতীয় সংসদ ভবনের স্থপতি কে? — লুই আই কান (৪ বার এসেছে)।</li><li>জাতীয় প্রতীকে কয়টি তারকা রয়েছে এবং কিসের প্রতীক? — ৪টি তারকা, সংবিধানের ৪টি মূলনীতি।</li><li>বিল পাসের জন্য রাষ্ট্রপতির সম্মতির সময়সীমা কত দিন? — ১৫ দিন (সংবিধানের ৮০ অনুচ্ছেদ)।</li><li>সুপ্রিম কোর্টের কয়টি বিভাগ? — ২টি (আপিল বিভাগ ও হাইকোর্ট বিভাগ)।</li></ul></div>"
+          "tips": "⭐ রাষ্ট্রপতি কোনো বিলে ১৫ দিনের মধ্যে সম্মতি না দিলে বা ফেরত না পাঠালে বিলটি স্বয়ংক্রিয়ভাবে পাস বলে গণ্য হয়।"
         },
         {
           "id": "slide_mod_gk_15_lec_5",
@@ -28363,8 +28261,7 @@ const MEGA_BOOK_LIBRARY = {
             "হালদা নদী: বাংলাদেশের একমাত্র প্রাকৃতিক মৎস্য প্রজনন ক্ষেত্র এবং এশিয়ার বৃহত্তম রুই জাতীয় মাছের ডিম ছাড়ার নদী।",
             "ছিটমহল বিনিময়: ১ আগস্ট ২০১৫ সালে বাংলাদেশ ও ভারতের মধ্যে ১৬২টি ছিটমহল বিনিময় সম্পন্ন হয় (১১১টি বাংলাদেশে ও ৫১টি ভারতে)।"
           ],
-          "tips": "মনে রাখার টেকনিক: 'নাফ, সাঙ্গু, মাতামুহুরী' — এই তিনটি নদীই কেবল মায়ানমার থেকে এসেছে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>মোট অভিন্ন/আন্তর্জাতিক নদী: ৫৭টি (৫৪টি ভারত থেকে বাংলাদেশে প্রবেশ করেছে, ৩টি মায়ানমার থেকে)।</li><li>মায়ানমার থেকে আসা ৩ নদী: নাফ নদী, সাঙ্গু নদী ও মাতামুহুরী নদী।</li><li>ব্রহ্মপুত্র নদীর গতি পরিবর্তন: ১৭৮৭ সালের আসামের প্রলয়ংকরী ভূমিকম্পে পুরাতন ব্রহ্মপুত্র গতি পরিবর্তন করে 'যমুনা' নাম ধারণ করে।</li><li>হালদা নদী: বাংলাদেশের একমাত্র প্রাকৃতিক মৎস্য প্রজনন ক্ষেত্র এবং এশিয়ার বৃহত্তম রুই জাতীয় মাছের ডিম ছাড়ার নদী।</li><li>ছিটমহল বিনিময়: ১ আগস্ট ২০১৫ সালে বাংলাদেশ ও ভারতের মধ্যে ১৬২টি ছিটমহল বিনিময় সম্পন্ন হয় (১১১টি বাংলাদেশে ও ৫১টি ভারতে)।</li></ul></div>"
+          "tips": "মনে রাখার টেকনিক: 'নাফ, সাঙ্গু, মাতামুহুরী' — এই তিনটি নদীই কেবল মায়ানমার থেকে এসেছে।"
         },
         {
           "id": "mod_gk_16_s2_rules",
@@ -28421,8 +28318,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: নাফ নদী বাংলাদেশ ও মায়ানমারকে বিভক্তকারী সীমান্ত নদী, যার দৈর্ঘ্য ৫৬ কিলোমিটার।",
             "পয়েন্ট ৩: গারোদের ঐতিহ্যবাহী প্রধান উৎসব হলো 'ওয়ানগালা' (সূর্য দেবতা সালজং-এর প্রতি কৃতজ্ঞতা), আর মারমাদের উৎসব 'সাংগ্রাই'।"
           ],
-          "tips": "১ নটিক্যাল মাইল = ১.১৫ মাইল = ১.৮৫২ কিলোমিটার (ঢাবি ভর্তি পরীক্ষায় কনভারশন আসে)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: পদ্মা ও মেঘনা মিলিত হয়ে কিন্তু 'মেঘনা' নামেই সমুদ্রে যায়, পদ্মা নামে নয়!</li><li>পয়েন্ট ২: নাফ নদী বাংলাদেশ ও মায়ানমারকে বিভক্তকারী সীমান্ত নদী, যার দৈর্ঘ্য ৫৬ কিলোমিটার।</li><li>পয়েন্ট ৩: গারোদের ঐতিহ্যবাহী প্রধান উৎসব হলো 'ওয়ানগালা' (সূর্য দেবতা সালজং-এর প্রতি কৃতজ্ঞতা), আর মারমাদের উৎসব 'সাংগ্রাই'।</li></ul></div>"
+          "tips": "১ নটিক্যাল মাইল = ১.১৫ মাইল = ১.৮৫২ কিলোমিটার (ঢাবি ভর্তি পরীক্ষায় কনভারশন আসে)।"
         },
         {
           "id": "mod_gk_16_s4_du_trends",
@@ -28442,8 +28338,7 @@ const MEGA_BOOK_LIBRARY = {
             "হালদা নদী কেন বিখ্যাত? — প্রাকৃতিক মৎস্য প্রজনন ক্ষেত্রের জন্য।",
             "বাংলাদেশ-ভারত ছিটমহল চুক্তি কবে কার্যকর হয়? — ১ আগস্ট ২০১৫।"
           ],
-          "tips": "⭐ আন্তর্জাতিক সমুদ্র আইন আদালত (ITLOS)-এর সদর দপ্তর জার্মানির হামবুর্গ শহরে অবস্থিত।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পদ্মা নদী যমুনার সাথে কোথায় মিলিত হয়েছে? — গোয়ালন্দে (ঢাবিতে ৫ বার এসেছে)।</li><li>বাংলাদেশের একচেটিয়া অর্থনৈতিক অঞ্চল (EEZ) কত নটিক্যাল মাইল? — ২০০ নটিক্যাল মাইল।</li><li>গারো উপজাতি সমাজের প্রধান বৈশিষ্ট্য কী? — মাতৃতান্ত্রিক পরিবার ব্যবস্থা।</li><li>হালদা নদী কেন বিখ্যাত? — প্রাকৃতিক মৎস্য প্রজনন ক্ষেত্রের জন্য।</li><li>বাংলাদেশ-ভারত ছিটমহল চুক্তি কবে কার্যকর হয়? — ১ আগস্ট ২০১৫।</li></ul></div>"
+          "tips": "⭐ আন্তর্জাতিক সমুদ্র আইন আদালত (ITLOS)-এর সদর দপ্তর জার্মানির হামবুর্গ শহরে অবস্থিত।"
         },
         {
           "id": "slide_mod_gk_16_lec_5",
@@ -28781,8 +28676,7 @@ const MEGA_BOOK_LIBRARY = {
             "লীগ অব নেশনস (১৯২০): ১ম বিশ্বযুদ্ধের পর বিশ্বশান্তির জন্য উড্রো উইলসনের ১৪ দফার ভিত্তিতে গঠিত হয় (সদর দপ্তর জেনেভা)।",
             "২য় বিশ্বযুদ্ধ (১৯৩৯-৪৫): ফ্যাসিবাদের পতন ঘটায় এবং জাতিসংঘ (UN) গঠনের প্রেক্ষাপট তৈরি করে।"
           ],
-          "tips": "ফরাসি বিপ্লবের প্রধান দার্শনিক ছিলেন জঁ-জাক রুশো, ভলতেয়ার ও মন্টেস্কু।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ফরাসি বিপ্লব (১৭৮৯): সামন্ততন্ত্রের পতন ঘটায় এবং জাতীয়তাবাদ ও গণতন্ত্রের জন্ম দেয়; ১৪ জুলাই বাস্তিল দুর্গ পতন দিবস ফ্রান্সের জাতীয় দিবস।</li><li>শিল্প বিপ্লব: যন্ত্র ও কারখানার প্রসার ঘটায়; জেমস ওয়াটের বাষ্পীয় ইঞ্জিন এই বিপ্লবের চালিকাশক্তি ছিল।</li><li>১ম বিশ্বযুদ্ধ (১৯১৪-১৮): মিত্রশক্তি (ব্রিটেন, ফ্রান্স, রাশিয়া, পরে যুক্ত হয় আমেরিকা) বনাম অক্ষশক্তি (জার্মানি, অস্ট্রিয়া-হাঙ্গেরি, তুরস্ক)।</li><li>লীগ অব নেশনস (১৯২০): ১ম বিশ্বযুদ্ধের পর বিশ্বশান্তির জন্য উড্রো উইলসনের ১৪ দফার ভিত্তিতে গঠিত হয় (সদর দপ্তর জেনেভা)।</li><li>২য় বিশ্বযুদ্ধ (১৯৩৯-৪৫): ফ্যাসিবাদের পতন ঘটায় এবং জাতিসংঘ (UN) গঠনের প্রেক্ষাপট তৈরি করে।</li></ul></div>"
+          "tips": "ফরাসি বিপ্লবের প্রধান দার্শনিক ছিলেন জঁ-জাক রুশো, ভলতেয়ার ও মন্টেস্কু।"
         },
         {
           "id": "mod_gk_17_s2_rules",
@@ -28839,8 +28733,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: ওয়াটারলু যুদ্ধ (১৮১৫) বেলজিয়ামে সংঘটিত হয়, যেখানে ফরাসি সম্রাট নেপোলিয়ন বোনাপার্ট ডিউক অব ওয়েলিংটনের কাছে চূড়ান্তভাবে পরাজিত হন।",
             "পয়েন্ট ৩: ভার্সাই চুক্তি স্বাক্ষরিত হয়েছিল ১৯১৯ সালে ফ্রান্সের ভার্সাই রাজপ্রাসাদে, যা ১ম বিশ্বযুদ্ধের আনুষ্ঠানিক সমাপ্তি টানে।"
           ],
-          "tips": "নেপোলিয়নকে পরাজিত করার পর সেন্ট হেলেনা দ্বীপে নির্বাসন দেওয়া হয়েছিল।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: হিরোশিমায় ফেলা বোমার নাম 'Little Boy' (ইউরেনিয়াম ভিত্তিক), আর নাগাসাকিতে ফেলা বোমার নাম 'Fat Man' (প্লুটোনিয়াম ভিত্তিক)। উল্টাপাল্টা করা যাবে না!</li><li>পয়েন্ট ২: ওয়াটারলু যুদ্ধ (১৮১৫) বেলজিয়ামে সংঘটিত হয়, যেখানে ফরাসি সম্রাট নেপোলিয়ন বোনাপার্ট ডিউক অব ওয়েলিংটনের কাছে চূড়ান্তভাবে পরাজিত হন।</li><li>পয়েন্ট ৩: ভার্সাই চুক্তি স্বাক্ষরিত হয়েছিল ১৯১৯ সালে ফ্রান্সের ভার্সাই রাজপ্রাসাদে, যা ১ম বিশ্বযুদ্ধের আনুষ্ঠানিক সমাপ্তি টানে।</li></ul></div>"
+          "tips": "নেপোলিয়নকে পরাজিত করার পর সেন্ট হেলেনা দ্বীপে নির্বাসন দেওয়া হয়েছিল।"
         },
         {
           "id": "mod_gk_17_s4_du_trends",
@@ -28860,8 +28753,7 @@ const MEGA_BOOK_LIBRARY = {
             "ওয়াটারলুর যুদ্ধ কত সালে সংঘটিত হয়? — ১৮১৫ সালে।",
             "সোভিয়েত ইউনিয়ন আনুষ্ঠানিকভাবে বিলুপ্ত হয় কবে? — ২৬ ডিসেম্বর ১৯৯১।"
           ],
-          "tips": "⭐ মার্কিন স্বাধীনতার ঘোষণাপত্র রচিত হয়েছিল ৪ জুলাই ১৭৭৬ সালে পেনসিলভানিয়ার ফিলাডেলফিয়ায়।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>বাস্তিল দুর্গের পতন ঘটেছিল কবে? — ১৪ জুলাই ১৭৮৯ (ঢাবিতে ৪ বার এসেছে)।</li><li>ফরাসি বিপ্লবের মূল স্লোগান কী ছিল? — স্বাধীনতা, সাম্য, ভ্রাতৃত্ব (Liberty, Equality, Fraternity)।</li><li>হিরোশিমায় পারমাণবিক বোমা নিক্ষেপ করা হয়েছিল কবে? — ৬ আগস্ট ১৯৪৫।</li><li>ওয়াটারলুর যুদ্ধ কত সালে সংঘটিত হয়? — ১৮১৫ সালে।</li><li>সোভিয়েত ইউনিয়ন আনুষ্ঠানিকভাবে বিলুপ্ত হয় কবে? — ২৬ ডিসেম্বর ১৯৯১।</li></ul></div>"
+          "tips": "⭐ মার্কিন স্বাধীনতার ঘোষণাপত্র রচিত হয়েছিল ৪ জুলাই ১৭৭৬ সালে পেনসিলভানিয়ার ফিলাডেলফিয়ায়।"
         },
         {
           "id": "slide_mod_gk_17_lec_5",
@@ -29199,8 +29091,7 @@ const MEGA_BOOK_LIBRARY = {
             "জাতিসংঘ জলবায়ু সম্মেলন (COP): প্রতি বছর অনুষ্ঠিত হয় (Conference of the Parties); COP-21 (প্যারিস ২০১৫) সবচেয়ে যুগান্তকারী।",
             "গ্রিনপিস (Greenpeace): বিশ্বের শীর্ষ পরিবেশবাদী আন্দোলন সংস্থা (প্রতিষ্ঠা ১৯৭১, ভ্যাঙ্কুভার, কানাডা; সদর দপ্তর আমস্টারডাম, নেদারল্যান্ডস)।"
           ],
-          "tips": "একমাত্র শান্তির নোবেল পুরস্কারটি নরওয়ের নোবেল কমিটি প্রদান করে, অন্য ৫টি সুইডিশ একাডেমি ও কমিটি প্রদান করে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>নোবেল পুরস্কারের সূচনা: ১৯০১ সাল থেকে (আলফ্রেড নোবেলের মৃত্যু ১০ ডিসেম্বর ১৮৯৬)।</li><li>পুরস্কার বিতরণের ভেন্যু: শান্তির নোবেল নরওয়ের অসলো থেকে; পদার্থ, রসায়ন, চিকিৎসা, সাহিত্য ও অর্থনীতি সুইডেনের স্টকহোম থেকে।</li><li>অর্থনীতিতে নোবেল: ১৯৬৮ সালে ব্যাংক অব সুইডেনের ৩০০ বছর পূর্তিতে প্রবর্তিত, ১৯৬৯ সালে প্রথম প্রদান।</li><li>জাতিসংঘ জলবায়ু সম্মেলন (COP): প্রতি বছর অনুষ্ঠিত হয় (Conference of the Parties); COP-21 (প্যারিস ২০১৫) সবচেয়ে যুগান্তকারী।</li><li>গ্রিনপিস (Greenpeace): বিশ্বের শীর্ষ পরিবেশবাদী আন্দোলন সংস্থা (প্রতিষ্ঠা ১৯৭১, ভ্যাঙ্কুভার, কানাডা; সদর দপ্তর আমস্টারডাম, নেদারল্যান্ডস)।</li></ul></div>"
+          "tips": "একমাত্র শান্তির নোবেল পুরস্কারটি নরওয়ের নোবেল কমিটি প্রদান করে, অন্য ৫টি সুইডিশ একাডেমি ও কমিটি প্রদান করে।"
         },
         {
           "id": "mod_gk_18_s2_rules",
@@ -29257,8 +29148,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: গণিতে কোনো নোবেল পুরস্কার নেই! গণিতের সর্বোচ্চ সম্মাননা হলো 'ফিল্ডস মেডেল' (Fields Medal) ও 'অ্যাবেল প্রাইজ' (Abel Prize)।",
             "পয়েন্ট ৩: কিয়োটো প্রোটোকল স্বাক্ষরিত হয় জাপানের কিয়োটো শহরে (১৯৯৭), কিন্তু কার্যকর হয় ১৬ ফেব্রুয়ারি ২০০৫।"
           ],
-          "tips": "সাহিত্যে নোবেল প্রত্যাখ্যান করেছিলেন জঁ-পল সার্ত্র (১৯৬৪)।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: নোবেল পুরস্কার মরণোত্তর দেওয়া হয় না (১৯৭৪ সালের নিয়ম অনুযায়ী)। তবে ঘোষণার পর মারা গেলে পুরস্কার বাতিল হয় না।</li><li>পয়েন্ট ২: গণিতে কোনো নোবেল পুরস্কার নেই! গণিতের সর্বোচ্চ সম্মাননা হলো 'ফিল্ডস মেডেল' (Fields Medal) ও 'অ্যাবেল প্রাইজ' (Abel Prize)।</li><li>পয়েন্ট ৩: কিয়োটো প্রোটোকল স্বাক্ষরিত হয় জাপানের কিয়োটো শহরে (১৯৯৭), কিন্তু কার্যকর হয় ১৬ ফেব্রুয়ারি ২০০৫।</li></ul></div>"
+          "tips": "সাহিত্যে নোবেল প্রত্যাখ্যান করেছিলেন জঁ-পল সার্ত্র (১৯৬৪)।"
         },
         {
           "id": "mod_gk_18_s4_du_trends",
@@ -29278,8 +29168,7 @@ const MEGA_BOOK_LIBRARY = {
             "কোন বিষয়ে আলফ্রেড নোবেলের মূল উইলে পুরস্কার ছিল না? — অর্থনীতি।",
             "বিশ্ব পরিবেশ দিবস কবে? — ৫ জুন।"
           ],
-          "tips": "⭐ আন্তর্জাতিক ধরিত্রী দিবস পালিত হয় প্রতি বছর ২২ এপ্রিল।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>শান্তিতে নোবেল পুরস্কার কোথা থেকে দেওয়া হয়? — অসলো, নরওয়ে (ঢাবিতে ৫ বার এসেছে)।</li><li>ড. মুহাম্মদ ইউনূস কত সালে নোবেল পান? — ২০০৬ সালে (শান্তিতে)।</li><li>প্যারিস জলবায়ু চুক্তি কোন সম্মেলনে স্বাক্ষরিত হয়? — COP-21 (২০১৫)।</li><li>কোন বিষয়ে আলফ্রেড নোবেলের মূল উইলে পুরস্কার ছিল না? — অর্থনীতি।</li><li>বিশ্ব পরিবেশ দিবস কবে? — ৫ জুন।</li></ul></div>"
+          "tips": "⭐ আন্তর্জাতিক ধরিত্রী দিবস পালিত হয় প্রতি বছর ২২ এপ্রিল।"
         },
         {
           "id": "slide_mod_gk_18_lec_5",
@@ -29617,8 +29506,7 @@ const MEGA_BOOK_LIBRARY = {
             "রিয়াল ব্যবহারকারী দেশ: সৌদি আরব, ইরান, কাতার, ওমান।",
             "আইনসভার নাম: ইসরায়েলের আইনসভা 'Knesset', জাপানের 'Diet', রাশিয়ার নিম্নকক্ষ 'Duma' ঢাবিতে সর্বাধিক এসেছে।"
           ],
-          "tips": "যেসব দেশের মুদ্রার নাম স্বতন্ত্র (যেমন: থাইল্যান্ডের 'বাথ', ভিয়েতনামের 'দং', মালয়েশিয়ার 'রিংগিত', দক্ষিণ আফ্রিকার 'র্যান্ড') সেগুলো বেশি গুরুত্বপূর্ণ।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>রাজধানী সিলেকশন হ্যাক: যেসব দেশের সবচেয়ে বড় শহরটি রাজধানী নয়, ঢাবিতে সেগুলোই ৯০% ক্ষেত্রে প্রশ্ন হিসেবে আসে (যেমন: অস্ট্রেলিয়া-ক্যানবেরা, কানাডা-অটোয়া)।</li><li>ইউরো জোন: ইউরোপীয় ইউনিয়নের ২৭টি দেশের মধ্যে ২০টি দেশ অভিন্ন মুদ্রা 'ইউরো' ব্যবহার করে (সর্বশেষ ২০তম দেশ ক্রোয়েশিয়া, ২০২৩)।</li><li>দিনার ব্যবহারকারী দেশ: কুয়েত, জর্ডান, বাহরাইন, ইরাক (বিশ্বের সবচেয়ে মূল্যবান মুদ্রা কুয়েতি দিনার)।</li><li>রিয়াল ব্যবহারকারী দেশ: সৌদি আরব, ইরান, কাতার, ওমান।</li><li>আইনসভার নাম: ইসরায়েলের আইনসভা 'Knesset', জাপানের 'Diet', রাশিয়ার নিম্নকক্ষ 'Duma' ঢাবিতে সর্বাধিক এসেছে।</li></ul></div>"
+          "tips": "যেসব দেশের মুদ্রার নাম স্বতন্ত্র (যেমন: থাইল্যান্ডের 'বাথ', ভিয়েতনামের 'দং', মালয়েশিয়ার 'রিংগিত', দক্ষিণ আফ্রিকার 'র্যান্ড') সেগুলো বেশি গুরুত্বপূর্ণ।"
         },
         {
           "id": "mod_gk_19_s2_rules",
@@ -29675,8 +29563,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: সংযুক্ত আরব আমিরাতের রাজধানী দুবাই নয়, আবুধাবি! (মুদ্রা: দিরহাম)।",
             "পয়েন্ট ৩: চীনের মুদ্রার প্রাতিষ্ঠানিক নাম 'রেনমিনবি' (RMB), যার একক হলো 'ইউয়ান'।"
           ],
-          "tips": "অস্ট্রেলিয়ার রাজধানী মনে রাখার ট্রিকস: 'অস্ট্রেলিয়ার ক্যাঙারু ক্যানবেরায় থাকে'।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: তুরস্কের রাজধানী ইস্তাম্বুল নয়, আঙ্কারা! ইস্তাম্বুল শুধু দেশটির বৃহত্তম শহর।</li><li>পয়েন্ট ২: সংযুক্ত আরব আমিরাতের রাজধানী দুবাই নয়, আবুধাবি! (মুদ্রা: দিরহাম)।</li><li>পয়েন্ট ৩: চীনের মুদ্রার প্রাতিষ্ঠানিক নাম 'রেনমিনবি' (RMB), যার একক হলো 'ইউয়ান'।</li></ul></div>"
+          "tips": "অস্ট্রেলিয়ার রাজধানী মনে রাখার ট্রিকস: 'অস্ট্রেলিয়ার ক্যাঙারু ক্যানবেরায় থাকে'।"
         },
         {
           "id": "mod_gk_19_s4_du_trends",
@@ -29696,8 +29583,7 @@ const MEGA_BOOK_LIBRARY = {
             "নিশীথ সূর্যের দেশ কোনটি? — নরওয়ে।",
             "মালয়েশিয়ার মুদ্রার নাম কী? — রিংগিত (Ringgit)।"
           ],
-          "tips": "⭐ রাশিয়ার পার্লামেন্টের নাম ফেডারেল অ্যাসেম্বলি; এর নিম্নকক্ষ হলো 'ডুমা' (State Duma) ও উচ্চকক্ষ 'ফেডারেশন কাউন্সিল'।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>ইসরায়েলের পার্লামেন্টের নাম কী? — নেসেট (Knesset — ঢাবিতে ৬ বার এসেছে)।</li><li>জাপানের আইনসভার নাম কী? — ডায়েট (Diet — ৪ বার এসেছে)।</li><li>কানাডার রাজধানীর নাম কী? — অটোয়া (Ottawa)।</li><li>নিশীথ সূর্যের দেশ কোনটি? — নরওয়ে।</li><li>মালয়েশিয়ার মুদ্রার নাম কী? — রিংগিত (Ringgit)।</li></ul></div>"
+          "tips": "⭐ রাশিয়ার পার্লামেন্টের নাম ফেডারেল অ্যাসেম্বলি; এর নিম্নকক্ষ হলো 'ডুমা' (State Duma) ও উচ্চকক্ষ 'ফেডারেশন কাউন্সিল'।"
         },
         {
           "id": "slide_mod_gk_19_lec_5",
@@ -30035,8 +29921,7 @@ const MEGA_BOOK_LIBRARY = {
             "কৃত্রিম বুদ্ধিমত্তা ও সাইবার বিশ্ব: Generative AI, Large Language Models (LLM), কোয়ান্টাম কম্পিউটিং ও মহাকাশ অন্বেষণ।",
             "চন্দ্রযান-৩: বিশ্বের প্রথম দেশ হিসেবে ভারত চাঁদের অনাবিষ্কৃত দক্ষিণ মেরুতে অবতরণ করে (২৩ আগস্টকে ভারত 'জাতীয় মহাকাশ দিবস' ঘোষণা করেছে)।"
           ],
-          "tips": "মেগা প্রকল্পগুলোর দৈর্ঘ্য, স্প্যান সংখ্যা, অবস্থান ও উদ্বোধনের তারিখ ভর্তি পরীক্ষার জন্য মুখস্থ রাখতে হবে।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পদ্মা সেতু: বাংলাদেশের অর্থনীতির লাইফলাইন; জিডিপি প্রবৃদ্ধি ১.২% বৃদ্ধি করবে; দ্বিতল সেতু (ওপরে সড়ক, নিচে রেল)।</li><li>কর্ণফুলী টানেল: দক্ষিণ এশিয়ার নদীর তলদেশের প্রথম টানেল; চট্টগ্রামকে 'One City, Two Towns' মডেলে রূপান্তর করেছে।</li><li>রূপপুর পারমাণবিক প্রকল্প: পারমাণবিক জ্বালানি হস্তান্তর হওয়ায় বাংলাদেশ আন্তর্জাতিক পরমাণু শক্তি সংস্থা (IAEA)-র স্বীকৃতিতে পারমাণবিক ক্লাবে প্রবেশ করে।</li><li>কৃত্রিম বুদ্ধিমত্তা ও সাইবার বিশ্ব: Generative AI, Large Language Models (LLM), কোয়ান্টাম কম্পিউটিং ও মহাকাশ অন্বেষণ।</li><li>চন্দ্রযান-৩: বিশ্বের প্রথম দেশ হিসেবে ভারত চাঁদের অনাবিষ্কৃত দক্ষিণ মেরুতে অবতরণ করে (২৩ আগস্টকে ভারত 'জাতীয় মহাকাশ দিবস' ঘোষণা করেছে)।</li></ul></div>"
+          "tips": "মেগা প্রকল্পগুলোর দৈর্ঘ্য, স্প্যান সংখ্যা, অবস্থান ও উদ্বোধনের তারিখ ভর্তি পরীক্ষার জন্য মুখস্থ রাখতে হবে।"
         },
         {
           "id": "mod_gk_20_s2_rules",
@@ -30093,8 +29978,7 @@ const MEGA_BOOK_LIBRARY = {
             "পয়েন্ট ২: কর্ণফুলী টানেল কিন্তু নদীর ওপরের সেতু নয়, এটি নদীর তলদেশের টানেল (Shield Tunneling পদ্ধতিতে নির্মিত)।",
             "পয়েন্ট ৩: বঙ্গবন্ধু স্যাটেলাইট-১ তৈরি করেছে ফ্রান্সের থ্যালেস অ্যালেনিয়া স্পেস, কিন্তু উৎক্ষেপণ করেছে যুক্তরাষ্ট্রের স্পেসএক্স (ফ্যালকন-৯ রকেটে)।"
           ],
-          "tips": "নির্মাতা দেশ ফ্রান্স, কিন্তু উৎক্ষেপণকারী দেশ যুক্তরাষ্ট্র।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পয়েন্ট ১: পদ্মা সেতুর ভায়াডাক্টসহ মোট দৈর্ঘ্য কিন্তু ৯.৩০ কিমি, তবে মূল সেতুর দৈর্ঘ্য ৬.১৫ কিমি। প্রশ্নে 'মূল সেতু' চাইলে ৬.১৫ কিমি দাগাতে হবে।</li><li>পয়েন্ট ২: কর্ণফুলী টানেল কিন্তু নদীর ওপরের সেতু নয়, এটি নদীর তলদেশের টানেল (Shield Tunneling পদ্ধতিতে নির্মিত)।</li><li>পয়েন্ট ৩: বঙ্গবন্ধু স্যাটেলাইট-১ তৈরি করেছে ফ্রান্সের থ্যালেস অ্যালেনিয়া স্পেস, কিন্তু উৎক্ষেপণ করেছে যুক্তরাষ্ট্রের স্পেসএক্স (ফ্যালকন-৯ রকেটে)।</li></ul></div>"
+          "tips": "নির্মাতা দেশ ফ্রান্স, কিন্তু উৎক্ষেপণকারী দেশ যুক্তরাষ্ট্র।"
         },
         {
           "id": "mod_gk_20_s4_du_trends",
@@ -30114,8 +29998,7 @@ const MEGA_BOOK_LIBRARY = {
             "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের রিঅ্যাক্টর তৈরিতে সহায়তাকারী দেশ কোনটি? — রাশিয়া।",
             "কৃত্রিম বুদ্ধিমত্তা 'ChatGPT'-র উদ্ভাবক প্রতিষ্ঠান কোনটি? — OpenAI।"
           ],
-          "tips": "⭐ পদ্মা সেতুর স্থপতি প্রতিষ্ঠান এইকম (AECOM) এবং নির্মাণকারী চীনা প্রতিষ্ঠান চায়না মেজর ব্রিজ ইঞ্জিনিয়ারিং।",
-          "bodyHtml": "<div class=\"deck-card-body\"><ul><li>পদ্মা বহুমুখী সেতুর দৈর্ঘ্য কত? — ৬.১৫ কিমি (ঢাবিতে ৩ বার এসেছে)।</li><li>দক্ষিণ এশিয়ার প্রথম নদীর তলদেশীয় টানেল কোনটি? — বঙ্গবন্ধু শেখ মুজিবুর রহমান টানেল (কর্ণফুলী টানেল)।</li><li>বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণকারী রকেটের নাম কী? — ফ্যালকন-৯ (Falcon-9)।</li><li>রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের রিঅ্যাক্টর তৈরিতে সহায়তাকারী দেশ কোনটি? — রাশিয়া।</li><li>কৃত্রিম বুদ্ধিমত্তা 'ChatGPT'-র উদ্ভাবক প্রতিষ্ঠান কোনটি? — OpenAI।</li></ul></div>"
+          "tips": "⭐ পদ্মা সেতুর স্থপতি প্রতিষ্ঠান এইকম (AECOM) এবং নির্মাণকারী চীনা প্রতিষ্ঠান চায়না মেজর ব্রিজ ইঞ্জিনিয়ারিং।"
         },
         {
           "id": "slide_mod_gk_20_lec_5",
