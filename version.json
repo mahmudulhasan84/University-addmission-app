@@ -1,9 +1,9 @@
 {
-  "version": "3.0.29",
-  "build": 329,
+  "version": "3.0.30",
+  "build": 330,
   "releaseTitle": "New Update Available!",
   "releaseSubtitle": "Explore New Features",
   "releaseNotes": "Update the app to explore new features, improved syllabus slides, and the latest question bank updates.",
   "bundleUrl": "ota_bundle.json",
-  "updatedAt": "2026-12-16T09:01:59.755Z"
+  "updatedAt": "2026-12-16T09:39:10.904Z"
 }
