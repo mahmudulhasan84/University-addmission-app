@@ -90,10 +90,115 @@ function buildMcqSlide(mod, raw, idx, total, meta) {
     topic: mod.title,
     dayTag: `${mod.title} • প্রশ্ন ${idx + 1}/${total}`,
     question: raw.question,
-    options: raw.options,
+    options: raw.options.slice(),
     answer: raw.answer,
     explanation: raw.explanation
   };
+}
+
+function hashString(str) {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h >>> 0;
+}
+
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function deterministicShuffle(arr, seed) {
+  const copy = arr.slice();
+  const rand = mulberry32(seed);
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+const POSITIONAL_OPTION_RE = /উপরের সব|কোনোটিই নয়|কোনটিই নয়|ক ও খ উভয়ই|খ ও গ উভয়ই|ক ও গ উভয়ই|সবগুলোই/;
+
+function hasPositionalOption(mcq) {
+  return Array.isArray(mcq.options) && mcq.options.some(opt => POSITIONAL_OPTION_RE.test(opt));
+}
+
+function balanceAllMcqOptions(modules) {
+  const allMcqs = [];
+  for (const mod of modules) {
+    let mcqIdx = 0;
+    for (const slide of mod.slides) {
+      if (slide.type === "mcq") {
+        allMcqs.push({ modId: mod.id, idx: mcqIdx++, slide });
+      }
+    }
+  }
+
+  const fixedCounts = [0, 0, 0, 0];
+  const balanceable = [];
+  let skippedCount = 0;
+
+  for (const item of allMcqs) {
+    if (hasPositionalOption(item.slide)) {
+      fixedCounts[item.slide.answer]++;
+      skippedCount++;
+    } else {
+      balanceable.push(item);
+    }
+  }
+
+  const total = allMcqs.length;
+  const base = Math.floor(total / 4);
+  const rem = total % 4;
+  const targetPool = [];
+  for (let k = 0; k < 4; k++) {
+    const desired = base + (k < rem ? 1 : 0);
+    const need = Math.max(0, desired - fixedCounts[k]);
+    for (let c = 0; c < need; c++) {
+      targetPool.push(k);
+    }
+  }
+  while (targetPool.length < balanceable.length) {
+    targetPool.push(targetPool.length % 4);
+  }
+
+  const shuffledTargets = deterministicShuffle(
+    targetPool.slice(0, balanceable.length),
+    hashString("DU_ADMISSION_MCQ_BALANCE_V1")
+  );
+
+  for (let i = 0; i < balanceable.length; i++) {
+    const { modId, idx, slide } = balanceable[i];
+    const targetAns = shuffledTargets[i];
+    const correctOption = slide.options[slide.answer];
+    const distractors = slide.options.filter((_, optIdx) => optIdx !== slide.answer);
+    const shuffledDistractors = deterministicShuffle(
+      distractors,
+      hashString(`${modId}:${idx}:${slide.question}`)
+    );
+    const newOptions = new Array(4);
+    let dIdx = 0;
+    for (let pos = 0; pos < 4; pos++) {
+      if (pos === targetAns) {
+        newOptions[pos] = correctOption;
+      } else {
+        newOptions[pos] = shuffledDistractors[dIdx++];
+      }
+    }
+    slide.options = newOptions;
+    slide.answer = targetAns;
+  }
+
+  return { total, skippedCount };
 }
 
 let updatedCount = 0;
@@ -138,15 +243,20 @@ for (const mod of lib.modules) {
   } else {
     throw new Error(`Missing upgrade pack for module: ${mod.id}`);
   }
+}
 
-  // Sync CHAPTER_DRILLS[mod.id].mcqs so there are no stale/wrong-chapter questions
+// Deterministically balance A/B/C/D answer distribution across all MCQs
+const balanceStats = balanceAllMcqOptions(lib.modules);
+
+// Sync CHAPTER_DRILLS[mod.id].mcqs so there are no stale/wrong-chapter questions
+for (const mod of lib.modules) {
   if (!drills[mod.id]) {
     drills[mod.id] = { mcqs: [], written: [] };
   }
   const modMcqs = mod.slides.filter(s => s.type === "mcq").map((q, idx) => ({
     id: `${mod.id}_drill_q${idx + 1}`,
     question: q.question,
-    options: q.options,
+    options: q.options.slice(),
     answer: q.answer,
     explanation: q.explanation,
     year: q.year || "DU স্পেশাল",
@@ -167,6 +277,7 @@ const bannedPhrases = [
 const seenGlobalQuestions = new Set();
 let totalSlides = 0;
 let totalMcqs = 0;
+const ansDist = [0, 0, 0, 0];
 
 for (const mod of lib.modules) {
   const str = JSON.stringify(mod.slides);
@@ -205,6 +316,7 @@ for (const mod of lib.modules) {
       throw new Error(`Duplicate question detected (${mod.id}): ${q.question}`);
     }
     seenGlobalQuestions.add(q.question);
+    ansDist[q.answer]++;
   }
   totalSlides += mod.slides.length;
   totalMcqs += mcqs.length;
@@ -238,3 +350,4 @@ fs.writeFileSync(drillsPath, newDrillsContent, "utf8");
 
 console.log(`✅ Successfully upgraded ${updatedCount}/${lib.modules.length} modules!`);
 console.log(`📊 Total slides: ${totalSlides} | Total unique MCQs in slides: ${totalMcqs}`);
+console.log(`🎯 Answer distribution [A, B, C, D]: ${JSON.stringify(ansDist)} (skipped positional: ${balanceStats.skippedCount})`);
