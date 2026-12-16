@@ -257,6 +257,14 @@ button, input, select, textarea, code, pre, kbd, samp {
   font-family: inherit;
 }
 
+/* Prevent blinking text caret on non-editable headings/slides (e.g. Caret Browsing F7) */
+body, body *:not(input):not(textarea):not(select):not([contenteditable="true"]) {
+  caret-color: transparent;
+}
+input, textarea, select, [contenteditable="true"] {
+  caret-color: auto;
+}
+
 /* ==========================================================================
    1. SLIM & COMPACT TOP NAVIGATION BAR (Max 52px height)
    Ensures on mobile screens that the header takes minimal vertical space
