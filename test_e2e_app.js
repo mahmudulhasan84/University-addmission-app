@@ -251,7 +251,7 @@ if (!domElements.slideCounter.innerText.includes('১৮') && !domElements.slide
 console.log('✅ Master Concepts Deck switches and loads properly!');
 
 App.switchToBookDeck();
-if ((!domElements.slideCounter.innerText.includes('২১') && !domElements.slideCounter.innerText.includes('21')) || !domElements.slideCard.innerHTML.includes('lecture-hero')) {
+if ((!domElements.slideCounter.innerText.includes('২০') && !domElements.slideCounter.innerText.includes('20') && !domElements.slideCounter.innerText.includes('২১') && !domElements.slideCounter.innerText.includes('21')) || !domElements.slideCard.innerHTML.includes('lecture-hero')) {
   throw new Error('Books deck failed to re-open book slide! Counter: ' + domElements.slideCounter.innerText);
 }
 console.log('✅ Switch back to Books Deck restored chapter slides properly!');

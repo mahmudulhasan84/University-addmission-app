@@ -14309,25 +14309,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "Remember: 'A number of + plural noun + PLURAL verb', whereas 'The number of + plural noun + SINGULAR verb'!"
         },
         {
-          "id": "slide_mod_en_01_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "DU Trap Matrix",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Noun Classification & Uncountable Noun Matrix",
-          "title": "Noun & Uncountable Matrix: Top DU Admission Confusions",
-          "subtitle": "Countable vs Uncountable Equivalents, Determiners & Collective Nouns",
-          "highlights": [
-            "Uncountable Trap Pairs: Information (not informations), Advice (a piece of advice), Furniture (an item of furniture), Scenery, Poetry (poems = countable), Luggage/Baggage, Equipment, Traffic, Machinery, Bread (a loaf of bread).",
-            "Determiner Split: Countable = many, few, a few, fewer, a number of; Uncountable = much, little, a little, less, an amount of. ('Fewer' vs 'Less' is a classic DU error-detection trap!)",
-            "Plural-Looking Singulars: News, Physics, Mathematics, Economics, Politics, Ethics, Measles, Mumps, Billiards, Gallows -> ALWAYS take a singular verb.",
-            "Singular-Looking Plurals: Cattle, Police, People, Folk, Poultry, Vermin, Gentry, Clergy -> ALWAYS take a plural verb ('The cattle are grazing')."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>DU High-Yield Tip:</strong> Be careful with nouns that change meaning in plural form: <em>Wood</em> (কাঠ) vs <em>Woods</em> (বন), <em>Good</em> (ভালো) vs <em>Goods</em> (পণ্য), <em>Work</em> (কাজ - uncountable) vs <em>Works</em> (সাহিত্যকর্ম বা কারখানা), <em>Advice</em> (উপদেশ) vs <em>Advices</em> (বাণিজ্যিক সংবাদ)। Also: <em>Hundred, Thousand, Dozen, Score</em> do NOT take '-s' after a definite number ('two dozen eggs', NOT 'two dozens eggs'), but DO take '-s' before 'of' ('dozens of eggs').</p></div>",
-          "tips": "Remember: 'A number of + plural noun + PLURAL verb', whereas 'The number of + plural noun + SINGULAR verb'!"
-        },
-        {
           "id": "slide_mod_en_01_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -14715,25 +14696,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_02_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "DU Pronoun Traps",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Pronouns Masterclass: Antecedents & Relative Pronouns",
-          "title": "Pronouns: Case Order (2-3-1 vs 1-2-3), Who/Whom & Relative Traps",
-          "subtitle": "Pronoun-Antecedent Agreement & Case After 'Than / As / But'",
-          "highlights": [
-            "Pronoun Order: Positive/neutral context = 2-3-1 ('You, he, and I are friends'). Negative/confession context = 1-2-3 ('I, you, and he are guilty').",
-            "Subjective vs Objective Case: After 'It is / It was' use subjective case ('It is I who am responsible'). After prepositions (between, among, except, like, let) use objective case ('Between you and me', 'Let him and me go').",
-            "Who vs Whom Hack: Substitute 'he/him' in the clause. If 'he' fits -> 'who'; if 'him' fits -> 'whom'. Watch out for parenthetical clauses like 'who I think is honest' (Ignore 'I think' -> 'he is honest' -> 'who'!).",
-            "One's vs His: 'One must do ONE'S duty' (NEVER 'his duty'!). Whereas 'Everyone/Each/Everybody must do HIS or HER duty'."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Relative Pronoun Rule:</strong> The verb after 'who/which/that' agrees with its immediate antecedent: 'It is I who <strong>am</strong> to blame.' / 'He is one of the boys who <strong>were</strong> absent.' (Wait: 'He is <em>the only one</em> of the boys who <strong>was</strong> absent'!). Also: 'That' is preferred after superlatives, 'all', 'only', 'same', and 'nothing'.</p></div>",
-          "tips": "Classic DU Trap: 'Between you and me' (NOT 'between you and I'!), because 'between' is a preposition."
-        },
-        {
-          "id": "slide_mod_en_02_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "DU Pronoun Traps",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -15153,25 +15115,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "Remember: After 'with a view to', 'look forward to', 'be used to', 'object to', 'addicted to', ALWAYS use V+ing (Gerund), NOT V1!"
         },
         {
-          "id": "slide_mod_en_03_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "Verb & Verbal Matrix",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Verbs: Finite, Linking & Gerund vs Present Participle",
-          "title": "Finite vs Non-Finite, Linking Verbs & Gerund vs Participle",
-          "subtitle": "How to Distinguish Gerunds, Participles & Infinitives in Seconds",
-          "highlights": [
-            "Gerund (Verb+ing acting as NOUN): Subject/Object/After Preposition/After Possessive ('My going there', NOT 'Me going there'). Ask 'WHAT?' -> Gerund!",
-            "Present Participle (Verb+ing acting as ADJECTIVE): Modifies a noun ('a rolling stone', 'a barking dog'). Ask 'WHAT KIND / WHICH?' -> Participle!",
-            "Linking Verbs (be, become, seem, appear, look, feel, smell, taste, sound, remain, stay, grow): Followed by an ADJECTIVE, not an adverb! ('The soup tastes delicious', NOT 'deliciously'; 'She looks sad', NOT 'sadly').",
-            "Verbs Followed by Gerund Only: enjoy, avoid, mind, finish, suggest, admit, deny, practice, risk, postpone, can't help, look forward to, with a view to, used to (with be/get)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>DU Classic Comparison:</strong> <em>Walking</em> is good for health (Gerund - Noun) vs I saw a <em>walking</em> stick (Gerund - stick FOR walking, compound noun!) vs I saw a <em>walking</em> man (Participle - a man who is walking!). Also: <em>Stop to smoke</em> (থামো ধূমপান করার জন্য) vs <em>Stop smoking</em> (ধূমপান ত্যাগ করো)!</p></div>",
-          "tips": "Remember: After 'with a view to', 'look forward to', 'be used to', 'object to', 'addicted to', ALWAYS use V+ing (Gerund), NOT V1!"
-        },
-        {
           "id": "slide_mod_en_03_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -15559,25 +15502,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_04_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Tense & Sequence Matrix",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Tense Masterclass: The 'Since' Bridge & Time Signals",
-          "title": "Tense Masterclass: 'Since' Bridge, 'By the Time' & Sequence Rules",
-          "subtitle": "High-Frequency DU Tense Structures & Common Time-Marker Traps",
-          "highlights": [
-            "The 'Since' Bridge: Present Indefinite/Perfect + since + Past Indefinite ('It is ten years since I met him'). Past Indefinite + since + Past Perfect ('It was ten years since I had met him').",
-            "Before & After: Past Perfect + before + Past Indefinite ('The patient had died before the doctor came'). Past Indefinite + after + Past Perfect ('The doctor came after the patient had died').",
-            "By the time / By + Future Time: 'By the time + Present Indefinite, Future Perfect' ('By the time he arrives, we will have finished').",
-            "No sooner... than / Hardly... when / Scarcely... when: ALWAYS Past Perfect (had + S + V3) in the first clause, and Past Indefinite (V2) in the second!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Stative Verbs Trap:</strong> Verbs of perception, emotion, and possession (<em>know, believe, understand, belong, own, resemble, love, hate, seem</em>) are NOT normally used in continuous (-ing) tenses: say 'I have known him for five years', NOT 'I have been knowing him'.</p></div>",
-          "tips": "Remember: 'Just', 'already', 'yet', 'lately', 'recently', 'ever' -> Present Perfect; 'Yesterday', 'ago', 'last night', 'in 1971' -> Past Indefinite!"
-        },
-        {
-          "id": "slide_mod_en_04_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Tense & Sequence Matrix",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -15997,25 +15921,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "Remember: 'The + Adjective' referring to a whole class of people (the rich, the poor, the blind, the virtuous) ALWAYS takes a PLURAL verb!"
         },
         {
-          "id": "slide_mod_en_05_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "SVA Golden Traps",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Subject-Verb Agreement: 25 Golden Rules Matrix",
-          "title": "Subject-Verb Agreement: High-Frequency DU Traps",
-          "subtitle": "Additive Phrases, Correlatives, Fractions & 'One of' Structures",
-          "highlights": [
-            "Additive Phrases (Ignore them!): 'with, together with, along with, as well as, in addition to, accompanied by, including' -> Verb agrees with the FIRST subject! ('The teacher, along with his students, IS present').",
-            "Correlative Conjunctions: 'Either...or, Neither...nor, Not only...but also' -> Verb agrees with the NEAREST (second) subject! ('Neither the captain nor the players WERE ready').",
-            "Fractions & Percentages: 'Half of / Two-thirds of / 40% of + NOUN' -> Verb agrees with the NOUN after 'of'! ('Two-thirds of the work IS done', 'Two-thirds of the apples ARE rotten').",
-            "Money, Time, Distance & Weight: Treated as a single unit -> SINGULAR verb ('Fifty miles is a long distance', 'Ten thousand taka is a big amount')."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>More & Many Traps:</strong><br>• <em>Many a + singular noun + SINGULAR verb</em> ('Many a boy was present').<br>• <em>A great many + plural noun + PLURAL verb</em> ('A great many boys were present').<br>• <em>More than one + singular noun + SINGULAR verb</em> ('More than one student is absent').<br>• <em>Each / Every / No + singular noun + and + Each / Every + singular noun -> SINGULAR verb!</em> ('Every boy and every girl was given a prize').</p></div>",
-          "tips": "Remember: 'The + Adjective' referring to a whole class of people (the rich, the poor, the blind, the virtuous) ALWAYS takes a PLURAL verb!"
-        },
-        {
           "id": "slide_mod_en_05_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -16398,25 +16303,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_06_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Right Form of Verbs Matrix",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Right Form of Verbs Master Formulas",
-          "title": "Right Form of Verbs: Prepositions, Modals & Special Structures",
-          "subtitle": "Lest, Would that, Had better, Can't help & Prepositional Gerunds",
-          "highlights": [
-            "Lest (... পাছে ভয় হয়): 'Lest + subject + SHOULD / MIGHT + V1' (NEVER use 'not' after lest!). Example: 'Walk fast lest you should miss the train.'",
-            "Had better / Would rather + V1 (Bare Infinitive): NEVER use 'to' or V2 after 'had better'! Example: 'You had better go now' (NOT 'to go' or 'went').",
-            "Would rather + Subject + V2: When 'would rather' has a DIFFERENT subject after it, use V2! Example: 'I would rather you went home now.'",
-            "Cannot help / Feel like / Worth / Busy / Mind + V-ing: 'The book is worth reading', 'I feel like crying'."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Modal Perfects:</strong> <em>Should have + V3</em> (উচিত ছিল কিন্তু হয়নি), <em>Must have + V3</em> (নিশ্চয়ই ঘটেছিল), <em>Could have + V3</em> (পারত কিন্তু পারেনি)। Also watch out for <em>Prefer A to B</em>: 'I prefer walking <strong>to</strong> riding' (both must be gerunds or nouns!).</p></div>",
-          "tips": "DU Trap: 'Would that I COULD fly!' (NOT 'would that I can'). And 'I wish I WERE a king' (always 'were', never 'was'!)."
-        },
-        {
-          "id": "slide_mod_en_06_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Right Form of Verbs Matrix",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -16837,25 +16723,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "Trap Alert: 'Unless' means 'If not', so NEVER use 'not' in the 'unless' clause ('Unless you work hard', NOT 'Unless you don't work hard')!"
         },
         {
-          "id": "slide_mod_en_07_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "Conditionals & Inversions",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Conditionals Master Matrix (1st, 2nd, 3rd & Inversions)",
-          "title": "Conditionals Matrix: Zero, 1st, 2nd, 3rd, Mixed & Inversions",
-          "subtitle": "Omitting 'If' (Should / Were / Had) & 'Unless / Provided that' Traps",
-          "highlights": [
-            "Zero Conditional (Fact/Science): If + Present Simple, Present Simple ('If you heat ice, it melts').",
-            "1st Conditional (Real Future): If + Present Simple, will/can/may + V1 ('If it rains, I will stay').",
-            "2nd Conditional (Unreal Present): If + Past Simple (were), would/could/might + V1 ('If I were you, I would accept it').",
-            "3rd Conditional (Unreal Past): If + Past Perfect (had + V3), would/could/might + have + V3 ('If he had studied, he would have passed')."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Inversion (Without 'If'):</strong><br>• 1st: <em>Should you need help</em>, call me. (= If you should need help)<br>• 2nd: <em>Were I a bird</em>, I would fly. (= If I were a bird)<br>• 3rd: <em>Had he worked hard</em>, he would have succeeded. (= If he had worked hard)<br><strong>Mixed Conditional:</strong> Past unreal cause + Present result: 'If I <em>had taken</em> that job (past), I <em>would be</em> rich <strong>now</strong> (present).'</p></div>",
-          "tips": "Trap Alert: 'Unless' means 'If not', so NEVER use 'not' in the 'unless' clause ('Unless you work hard', NOT 'Unless you don't work hard')!"
-        },
-        {
           "id": "slide_mod_en_07_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -17239,25 +17106,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_08_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Subjunctive & Causative",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Subjunctive Mood & Causative Verbs Toolkit",
-          "title": "Subjunctive Mood & Causative Verbs: Complete DU Toolkit",
-          "subtitle": "Mandative Subjunctive (Base V1) & Active/Passive Causatives",
-          "highlights": [
-            "Subjunctive Verbs & Adjectives: advise, ask, command, demand, insist, order, propose, recommend, request, require, suggest, urge | essential, imperative, important, mandatory, necessary, urgent, vital.",
-            "Subjunctive Formula: Verb/Adjective + THAT + Subject + BASE VERB (V1) — NO '-s/-es', NO 'was/were' (use 'be'), NO 'don't' (use 'not + V1')! Example: 'It is imperative that he BE on time' / 'The doctor suggested that she NOT eat sugar.'",
-            "Active Causatives: MAKE + person + V1 | LET + person + V1 | HAVE + person + V1 | GET + person + TO + V1 | HELP + person + (to) + V1.",
-            "Passive Causatives: HAVE / GET + thing + V3 ('I had my hair cut', 'She got her car repaired')."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Classic DU Subjunctive Trap:</strong> Students often pick 'is' or 'was' or 'should be' instead of the bare subjunctive! Remember: In American/formal DU admission tests, <em>'The committee recommended that the plan <strong>be</strong> approved'</em> is preferred over 'is approved'. And watch out for <em>'Get'</em>: 'I got him <strong>to fix</strong> the car' (person -> to+V1) vs 'I got the car <strong>fixed</strong>' (thing -> V3)!</p></div>",
-          "tips": "Golden Rule: Subjunctive negative is ALWAYS 'not + V1' (e.g., 'insisted that he NOT leave'), NEVER 'does not leave' or 'did not leave'!"
-        },
-        {
-          "id": "slide_mod_en_08_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Subjunctive & Causative",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -17674,25 +17522,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "DU Golden Check: Whenever a sentence starts with 'Walking/Having/To + V1/After + V-ing..., [?]': ask WHO is doing that action—that person MUST be the very first word after the comma!"
         },
         {
-          "id": "slide_mod_en_09_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "Inversion & Modifiers",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Negative Inversion & Modifiers (Dangling & Misplaced)",
-          "title": "Negative Inversion & Modifiers (Dangling & Misplaced)",
-          "subtitle": "How to Fix Dangling Participles and Master Auxiliary Inversion",
-          "highlights": [
-            "Negative Inversion Triggers: Never, Seldom, Rarely, Hardly, Scarcely, Barely, Little, Only after/when/by, Not only, Not until, Under no circumstances, On no account, Nowhere.",
-            "Inversion Formula: Negative Adverbial + AUXILIARY VERB (do/did/does/have/had/can/is) + SUBJECT + MAIN VERB! ('Never have I seen...', 'Not only did he come...', 'Seldom does she complain').",
-            "Only / Not Until Trap: Inversion happens in the MAIN clause, NOT the subordinate clause! ('Only after he finished his work DID he go home' — NOT 'Only after did he finish...').",
-            "Dangling Modifier Rule: The subject of the introductory participial/prepositional phrase MUST be the immediate subject after the comma! Wrong: 'Walking down the street, a tree fell on him.' Right: 'Walking down the street, HE saw a tree fall.'"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Misplaced Modifier Trap:</strong> Modifiers like <em>only, almost, nearly, just</em> should be placed immediately before the word they modify. Compare: 'He <em>only</em> eats vegetables' (does nothing else) vs 'He eats <em>only</em> vegetables' (eats nothing else). Also check 'So + adj + that' inversion: 'So fast <strong>did he run</strong> that nobody could catch him.'</p></div>",
-          "tips": "DU Golden Check: Whenever a sentence starts with 'Walking/Having/To + V1/After + V-ing..., [?]': ask WHO is doing that action—that person MUST be the very first word after the comma!"
-        },
-        {
           "id": "slide_mod_en_09_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -18075,25 +17904,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_10_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Voice & Narration Traps",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Voice Change & Indirect Narration Transformations",
-          "title": "Voice Change & Indirect Narration: Exceptional DU Rules",
-          "subtitle": "Prepositions Other Than 'By', Quasi-Passive, Imperatives & Optatives",
-          "highlights": [
-            "Non-'By' Passive Prepositions: Know -> known TO; Surprise/Astonish/Shock/Vex/Marvel -> AT; Please/Satisfy/Displease/Fill/Cover -> WITH; Interest/Contain -> IN ('The jar contains milk' -> 'Milk is contained IN the jar').",
-            "Quasi-Passive Verbs: 'Honey tastes sweet' -> 'Honey is sweet when it is tasted' (OR 'Honey is tasted sweet'). 'The house is building' -> 'The house is being built'.",
-            "Who vs Whom in Passive: 'Who taught you English?' -> 'By whom were you taught English?' | 'Whom did you call?' -> 'Who was called by you?'",
-            "Complex Narration Traps: 'Good morning' -> wished good morning; 'Thank you' -> thanked; 'Let us' (proposal) -> proposed/suggested that THEY should + V1; 'Let me/him' (permission) -> requested/wished that he might + V1."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Imperative & 'Must' Narration:</strong><br>• Imperative Passive: 'Do the work' -> 'Let the work be done.' / 'Don't touch it' -> 'Let it not be touched.'<br>• 'Must' in Indirect Speech: If 'must' expresses obligation at the moment -> changes to <em>had to</em> ('He said, \"I must go\"' -> 'He said that he had to go'). If 'must' expresses a permanent rule/universal truth -> remains <em>must</em>!</p></div>",
-          "tips": "DU Favorite: 'Panic seized the writer' -> 'The writer was seized WITH panic' (NOT 'by panic'!)."
-        },
-        {
-          "id": "slide_mod_en_10_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Voice & Narration Traps",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -18518,25 +18328,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "Trap Alert: 'Maiden speech' means FIRST public speech (NOT a speech by a young woman!); 'Swan song' means LAST work/performance before death or retirement!"
         },
         {
-          "id": "slide_mod_en_11_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "Idiom Trap Pairs",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "High-Frequency Idioms & Phrases Top 150",
-          "title": "High-Frequency Idioms & Phrases: Confusing Look-Alike Pairs",
-          "subtitle": "Idioms That Sound Similar But Have Opposite or Different Meanings",
-          "highlights": [
-            "At a stretch (একটানা) vs At a loss (হতবুদ্ধি / কিংকর্তব্যবিমূঢ়) vs At sixes and sevens (বিশৃঙ্খল).",
-            "By fits and starts (অনিয়মিতভাবে) vs By leaps and bounds (দ্রুতগতিতে).",
-            "In black and white (লিখিতভাবে) vs In cold blood (ঠান্ডা মাথায় / নির্মমভাবে) vs Once in a blue moon (কদাচিৎ).",
-            "A dark horse (অজ্ঞাত শক্তিশালী প্রতিদ্বন্দ্বী) vs A white elephant (ব্যয়বহুল কিন্তু অকেজো বস্তু) vs A black sheep (কুলাঙ্গার)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>DU Classic Traps:</strong><br>• <em>To beat about the bush</em> (আসল কথা এড়িয়ে যাওয়া) vs <em>To hit the nail on the head</em> (সঠিক কথা বলা)<br>• <em>Bring to book</em> (শাস্তি দেওয়া) vs <em>Read between the lines</em> (গোপন অর্থ বোঝা)<br>• <em>Hold water</em> (যুক্তিতে টেকা) vs <em>Fish out of water</em> (অস্বস্তিকর অবস্থা)<br>• <em>Kith and kin</em> (আত্মীয়স্বজন) vs <em>Rank and file</em> (সাধারণ মানুষ/সৈন্য)</p></div>",
-          "tips": "Trap Alert: 'Maiden speech' means FIRST public speech (NOT a speech by a young woman!); 'Swan song' means LAST work/performance before death or retirement!"
-        },
-        {
           "id": "slide_mod_en_11_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -18928,25 +18719,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_12_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Preposition Contrast Matrix",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Appropriate Prepositions Master Bank (Top 120)",
-          "title": "Appropriate Prepositions: Meaning-Changing & Verb-Specific Traps",
-          "subtitle": "Same Verb + Different Preposition = Completely Different Meaning!",
-          "highlights": [
-            "Die OF (disease: cancer, cholera) | Die FROM (overwork, overeating, injury) | Die FOR (country, noble cause) | Die BY (accident, poison, suicide).",
-            "Blind TO (faults: 'blind to his son's faults') vs Blind IN/OF (one eye: 'blind in one eye').",
-            "Consist OF (composed of: 'The committee consists of 5 members') vs Consist IN (lies in: 'Happiness consists in contentment').",
-            "Compare TO (dissimilar things: 'Life is compared to a stage') vs Compare WITH (similar things: 'Compare Dhaka with Chattogram')."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Zero-Preposition Verbs (NEVER use a preposition after these in active voice!):</strong> <em>Discuss, Emphasize, Enter (a room), Investigate, Order, Resemble, Reach, Violate, Comprise, Sign, Marry</em>. Wrong: 'Discuss about the matter', 'Enter into the room', 'Resembles to her mother'. Right: 'Discuss the matter', 'Enter the room', 'Resembles her mother'!</p></div>",
-          "tips": "Remember: 'Acquitted OF' (বেঁচে যাওয়া/খালাস পাওয়া), 'Devoid OF' (বর্জিত), 'Abstain FROM' (বিরত থাকা), 'Senior/Junior/Inferior/Superior/Prior TO' (NOT 'than'!)."
-        },
-        {
-          "id": "slide_mod_en_12_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Preposition Contrast Matrix",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -19367,25 +19139,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "DU Favorite: 'Supercede' is WRONG -> correct spelling is 'Supersede' (with 's', not 'c')!"
         },
         {
-          "id": "slide_mod_en_13_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "Spelling & Confusable Words",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Tricky Spellings & Confusing Words (Top Traps)",
-          "title": "Tricky Spellings & Confusable Word Pairs (DU High-Yield)",
-          "subtitle": "Double Letters, '-ible/-able' & Homophone Traps",
-          "highlights": [
-            "Double-Letter Traps: Accommodation (cc, mm), Committee (mm, tt, ee), Millennium (ll, nn), Embarrassment (rr, ss), Occurrence (cc, rr), Questionnaire (nn), Vacuum (c, uu), Parallel (ll, l).",
-            "Single vs Double Traps: Separate (NOT seperate), Privilege (NOT priviledge), Definite (NOT definate), Restaurant (au), Bureaucracy (eau), Lieutenant (Lieu-ten-ant).",
-            "Confusable Homophones: Stationary (স্থির) vs Stationery (মনোহারি/কাগজপত্র); Principle (নীতি) vs Principal (অধ্যক্ষ/প্রধান); Compliment (প্রশংসা) vs Complement (পরিপূরক); Affect (verb: প্রভাবিত করা) vs Effect (noun: ফলাফল).",
-            "Elicit (verb: বের করে আনা) vs Illicit (adj: অবৈধ); Prescribe (নির্দেশ দেওয়া) vs Proscribe (নিষিদ্ধ করা)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Mnemonic Tricks:</strong><br>• <em>Station<strong>e</strong>ry</em> has '<strong>e</strong>' like <em>p<strong>e</strong>n</em> and <em>pap<strong>e</strong>r</em>; <em>Station<strong>a</strong>ry</em> has '<strong>a</strong>' like <em>st<strong>a</strong>nding</em>.<br>• <em>Princip<strong>al</strong></em> is your <em>p<strong>al</strong></em> (the headmaster/main); <em>Princip<strong>le</strong></em> is a <em>ru<strong>le</strong></em>.<br>• <em>Ac<strong>c</strong>o<strong>mm</strong>o<strong>d</strong>ation</em>: 2 c's, 2 m's!<br>• <em>Lieuten<strong>ant</strong></em>: 'Lie' + 'u' + 'ten' + 'ant'!</p></div>",
-          "tips": "DU Favorite: 'Supercede' is WRONG -> correct spelling is 'Supersede' (with 's', not 'c')!"
-        },
-        {
           "id": "slide_mod_en_13_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -19769,25 +19522,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_14_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Literary Devices Matrix",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Figures of Speech & Literary Devices (DU Special)",
-          "title": "Figures of Speech: Confusing Pairs & EFT Poetry Examples",
-          "subtitle": "Metaphor vs Simile, Oxymoron vs Paradox, Irony vs Satire & More",
-          "highlights": [
-            "Simile (uses 'like/as': 'He fought like a lion') vs Metaphor (direct implied comparison: 'He was a lion in the fight').",
-            "Oxymoron (two opposite words side-by-side: 'open secret', 'bittersweet', 'living dead') vs Paradox (a self-contradictory statement that reveals a deeper truth: 'Child is the father of man').",
-            "Metonymy (closely associated object: 'The Crown' = King, 'The Pen is mightier than the Sword') vs Synecdoche (part represents whole or whole represents part: 'All hands on deck' = sailors, 'Bangladesh won the match' = the cricket team).",
-            "Hyperbole (extreme exaggeration: 'Ten thousand saw I at a glance') vs Euphemism (mild expression for harsh reality: 'Passed away' = died)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>EFT & DU Classics:</strong><br>• <em>Personification:</em> Giving human traits to non-human things ('Time waits for no man', 'The wind whispered').<br>• <em>Alliteration:</em> Repetition of initial consonant sounds ('She sells seashells').<br>• <em>Assonance:</em> Repetition of vowel sounds.<br>• <em>Allusion:</em> Indirect reference to history/mythology/literature ('He is a real Romeo').</p></div>",
-          "tips": "Trap Alert: 'Oxymoron' is usually a 2-word phrase ('deafening silence'), whereas 'Paradox' is a full statement/idea ('I must be cruel only to be kind')!"
-        },
-        {
-          "id": "slide_mod_en_14_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Literary Devices Matrix",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -20216,25 +19950,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "Parallelism Check: 'Not only + X + but also + Y' -> X and Y must match! Wrong: 'He not only likes swimming but also to run.' Right: 'He likes not only swimming but also running.'"
         },
         {
-          "id": "slide_mod_en_15_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "Clauses & Parallelism",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Clauses (Noun, Adjective, Adverbial) & Parallelism Rules",
-          "title": "Noun, Adjective & Adverbial Clauses + Parallelism Mastery",
-          "subtitle": "How to Identify Any Clause Instantly & Fix Faulty Parallelism",
-          "highlights": [
-            "Noun Clause (Substitute with 'IT'): Acts as Subject, Object, Object of Preposition, or Apposition. ('What he said is true' -> 'IT is true').",
-            "Adjective (Relative) Clause (Modifies a NOUN/PRONOUN right before it): Introduced by who, which, that, where, when, why. ('I know the place WHERE he lives' -> modifies 'place' = Adjective Clause!).",
-            "Adverbial Clause (Modifies a VERB/ADJECTIVE/ADVERB): Answers When, Where, Why, How, Under what condition. ('I will go WHERE he lives' -> modifies 'go' = Adverbial Clause of Place!).",
-            "Parallelism Rule: Items joined by 'and, but, or, than, as, both...and, either...or, not only...but also' MUST be in the same grammatical form (all nouns, all gerunds, or all infinitives)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>The 'Where / When' Clause Trap:</strong><br>• 'I know <strong>where he lives</strong>.' (No antecedent noun -> Noun Clause!)<br>• 'I know <em>the place</em> <strong>where he lives</strong>.' (Modifies 'the place' -> Adjective Clause!)<br>• 'Go <strong>where he lives</strong>.' (Modifies verb 'Go' -> Adverbial Clause!)<br>Same clause 'where he lives', THREE different types depending on what precedes it!</p></div>",
-          "tips": "Parallelism Check: 'Not only + X + but also + Y' -> X and Y must match! Wrong: 'He not only likes swimming but also to run.' Right: 'He likes not only swimming but also running.'"
-        },
-        {
           "id": "slide_mod_en_15_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -20644,25 +20359,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "DU Trap: 'Call ON' a person (কারো সাথে দেখা করা) vs 'Call AT' a place (কোনো স্থানে যাওয়া)!"
         },
         {
-          "id": "slide_mod_en_16_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "One-Word & Phrasal Verbs",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "One Word Substitution & Group / Phrasal Verbs Master Bank",
-          "title": "One Word Substitution & High-Yield Phrasal Verbs",
-          "subtitle": "Confusing '-cide', '-phobia', '-cracy' & Phrasal Verb Traps",
-          "highlights": [
-            "Killing (-cide): Homicide (human), Patricide (father), Matricide (mother), Fratricide (brother), Regicide (king), Genocide (race), Infanticide (infant).",
-            "Fear (-phobia) & Love (-phile): Claustrophobia (enclosed spaces), Xenophobia (foreigners), Hydrophobia (water), Bibliophile (lover of books), Philanthropist (lover of mankind), Misanthrope (hater of mankind).",
-            "Phrasal Verbs — PUT: Put off (postpone), Put out (extinguish), Put up with (tolerate), Put down (suppress/write down).",
-            "Phrasal Verbs — CALL & LOOK: Call off (cancel), Call on (visit a person), Call at (visit a place), Look into (investigate), Look down upon (hate/despise), Look up to (respect)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>More Must-Know Phrasal Verbs:</strong><br>• <em>Break into</em> (চুরি করতে ঢোকা) vs <em>Break out</em> (প্রাদুর্ভাব ঘটা—war/disease) vs <em>Break down</em> (নষ্ট হওয়া/ভেঙে পড়া)<br>• <em>Give in</em> (নতি স্বীকার করা) vs <em>Give up</em> (ত্যাগ করা)<br>• <em>Turn down</em> (প্রত্যাখ্যান করা) vs <em>Turn up</em> (উপস্থিত হওয়া)<br>• <em>Make out</em> (বুঝতে পারা) vs <em>Make up</em> (ক্ষতিপূরণ/মনস্থির করা)</p></div>",
-          "tips": "DU Trap: 'Call ON' a person (কারো সাথে দেখা করা) vs 'Call AT' a place (কোনো স্থানে যাওয়া)!"
-        },
-        {
           "id": "slide_mod_en_16_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -21055,25 +20751,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_17_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Reading & Cloze Hacks",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Reading Comprehension, Cloze Test & Passage Reading Hacks",
-          "title": "Reading Comprehension, Tone & Cloze Test Elimination Hacks",
-          "subtitle": "How to Solve Unseen Passages & Cloze Tests Under Time Pressure",
-          "highlights": [
-            "Main Idea / Title Questions: Read the FIRST sentence and LAST sentence of each paragraph carefully. Avoid options that are too narrow (only 1 detail) or too broad (outside the passage).",
-            "Author's Tone Words: Objective/Neutral (নিরপেক্ষ), Critical (সমালোচনামূলক), Optimistic (আশাবাদী), Skeptical (সন্দেহপ্রবণ), Satirical (ব্যঙ্গাত্মক), Nostalgic (স্মৃতিকাতর).",
-            "Inference Questions: Never pick an option that contradicts the passage or brings in outside facts not implied in the text.",
-            "Cloze Test Strategy: Check (1) Part of Speech needed in the blank, (2) Collocation/Preposition right after the blank, and (3) Contrast/Continuation connectors (However, Moreover, Despite)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Extreme Word Trap in RC:</strong> Options containing extreme words like <em>always, never, completely, only, all, impossible</em> are usually WRONG unless the passage explicitly uses those exact absolutes! Prefer moderate words like <em>often, may, suggests, primarily</em>.</p></div>",
-          "tips": "Pro Tip: In 'It refers to...' questions, ALWAYS read the sentence BEFORE 'it' and check singular/plural agreement!"
-        },
-        {
-          "id": "slide_mod_en_17_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Reading & Cloze Hacks",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -21503,25 +21180,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "Huge DU Trap: 'Disinterested' does NOT mean bored—it means IMPARTIAL/UNBIASED (নিরপেক্ষ)!"
         },
         {
-          "id": "slide_mod_en_18_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "DU High-Yield Vocabulary",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Synonyms & Antonyms Master Matrix (DU High-Yield Vocab)",
-          "title": "Synonyms & Antonyms: Root Words & High-Frequency DU Matrix",
-          "subtitle": "Prefix/Root Decoding + Most Repeated DU Vocabulary Pairs",
-          "highlights": [
-            "Positive/Praise Words: Benevolent (দয়ালু), Magnanimous (মহানুভব), Altruistic (পরোপকারী), Laudable (প্রশংসনীয়), Erudite (পণ্ডিত), Lucid (স্বচ্ছ/স্পষ্ট), Eloquent (বাগ্মী).",
-            "Negative/Criticism Words: Malevolent (অনিষ্টকারী), Parsimonious/Frugal (কৃপণ/মিতব্যয়ী), Obsolete (অপ্রচলিত), Ephemeral (ক্ষণস্থায়ী), Ubiquitous (সর্বব্যাপী), Ambiguous (দ্ব্যর্থক).",
-            "Root Clues: BEN/BON = good (benign, benefit); MAL = bad (malice, malign); OMNI = all; EU = good/well (eulogy, euphemism); CHRON = time (chronic, synchronize).",
-            "Subtle Traps: 'Frugal' (মিতব্যয়ী - positive) vs 'Stingy/Parsimonious' (কৃপণ - negative); 'Disinterested' (নিরপেক্ষ/impartial) vs 'Uninterested' (অনাগ্রহী)!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>DU Classic Vocab Pairs:</strong><br>• <em>Ephemeral</em> (ক্ষণস্থায়ী) ↔ <em>Perpetual / Eternal</em> (চিরস্থায়ী)<br>• <em>Gregarious</em> (মিশুক) ↔ <em>Reclusive / Introverted</em> (নির্জনে বাসকারী)<br>• <em>Mitigate / Alleviate</em> (প্রশমিত করা) ↔ <em>Aggravate / Exacerbate</em> (তীব্রতর করা)<br>• <em>Candor / Candid</em> (অকপট) ↔ <em>Deceitful / Evasive</em> (কপট)</p></div>",
-          "tips": "Huge DU Trap: 'Disinterested' does NOT mean bored—it means IMPARTIAL/UNBIASED (নিরপেক্ষ)!"
-        },
-        {
           "id": "slide_mod_en_18_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -21931,25 +21589,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "DU Favorite: 'He is TOO weak TO walk' (negative) vs 'He is VERY weak' (never use 'too' just to mean 'very'!)"
         },
         {
-          "id": "slide_mod_en_19_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "Adjectives, Adverbs & Degree",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Adjectives, Adverbs & Comparison of Degree Masterclass",
-          "title": "Adjectives, Adverbs & Comparison Traps (DU Special)",
-          "subtitle": "Double Comparatives, 'Hard vs Hardly', 'Late vs Lately' & Illogical Comparisons",
-          "highlights": [
-            "Illogical Comparison Trap: Compare apples to apples! Wrong: 'The climate of Dhaka is hotter than Sylhet.' Right: 'The climate of Dhaka is hotter than THAT OF Sylhet' (or 'Sylhet's').",
-            "The 'Double Comparative' Structure: 'The + comparative..., the + comparative...' ('The more you read, the more you learn' — NOT 'More you read...').",
-            "Comparative of Two: When comparing TWO items, use 'THE + comparative' ('She is THE taller of the two sisters' — NOT 'tallest'!).",
-            "Adverb Traps: Hard (কঠোরভাবে) vs Hardly (কদাচিৎ/প্রায় না); Late (দেরিতে) vs Lately (সম্প্রতি); High (উঁচুতে) vs Highly (অত্যন্ত)."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Absolute Adjectives (No Comparative/Superlative!):</strong> <em>Unique, Perfect, Complete, Universal, Dead, Empty, Round, Square, Supreme</em>. You CANNOT say 'more unique' or 'most perfect'! Also remember: <em>Elder/Eldest</em> is for family members only ('my elder brother', never 'elder than'—use 'older than'!).</p></div>",
-          "tips": "DU Favorite: 'He is TOO weak TO walk' (negative) vs 'He is VERY weak' (never use 'too' just to mean 'very'!)"
-        },
-        {
           "id": "slide_mod_en_19_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -22343,25 +21982,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_en_20_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "Connectors & Transformations",
-          "subject": "english",
-          "subjectBn": "English Masterclass",
-          "topic": "Conjunctions, Sentence Connectors & Transformations (Simple, Complex, Compound)",
-          "title": "Conjunctions, Connectors & Simple-Complex-Compound Matrix",
-          "subtitle": "Converting Between Simple, Complex & Compound Without Changing Meaning",
-          "highlights": [
-            "Contrast Triplet: Simple = In spite of / Despite + Noun/V-ing | Complex = Though / Although + Clause | Compound = ... but / yet ...",
-            "Reason Triplet: Simple = Because of / Owing to + Noun/V-ing | Complex = Since / As / Because + Clause | Compound = ... and / so / therefore ...",
-            "Condition (Negative) Triplet: Simple = Without + V-ing | Complex = If...not / Unless + Clause | Compound = V1 (Imperative) + OR + Future Clause ('Read or you will fail').",
-            "Too...To Triplet: Simple = too + adj + to + V1 | Complex = so + adj + that + S + cannot/could not + V1 | Compound = very + adj + and + S + cannot + V1."
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>Conjunction Traps:</strong><br>• <em>Although / Though</em> is NEVER followed by <em>but</em>! Use a comma or 'yet' ('Although he is poor, he is honest' — NOT 'Although he is poor, but he is honest').<br>• <em>Because</em> (conjunction + clause) vs <em>Because of</em> (preposition + noun phrase).<br>• <em>While</em> (simultaneous/contrast) vs <em>During</em> (preposition + noun).</p></div>",
-          "tips": "DU Golden Rule: Simple = 1 finite verb; Complex = 1 main clause + ≥1 subordinate clause; Compound = ≥2 main clauses joined by FANBOYS!"
-        },
-        {
-          "id": "slide_mod_en_20_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "Connectors & Transformations",
           "subject": "english",
           "subjectBn": "English Masterclass",
@@ -22795,25 +22415,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: সমতট = কুমিল্লা-নোয়াখালী, আর হরিকেল = সিলেট-চট্টগ্রাম। এই দুটোই অপশনে সবচেয়ে বেশি গোলমাল পাকিয়ে দেয়!"
         },
         {
-          "id": "slide_mod_gk_01_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "ঢাবি জিকে কনফিউশন ট্র্যাপ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "প্রাচীন বাংলার ইতিহাস, ভূপ্রকৃতি ও বঙ্গ জনপদ সমগ্র",
-          "title": "প্রাচীন বাংলার জনপদ ও ভূপ্রকৃতি: শীর্ষ কনফিউশন চার্ট",
-          "subtitle": "সমতট বনাম হরিকেল • পুণ্ড্র বনাম গৌড় • পরিব্রাজকদের সময়কাল",
-          "highlights": [
-            "জনপদ বিভ্রাট: পুণ্ড্র (বগুড়া, রাজশাহী, রংপুর, দিনাজপুর—সর্বপ্রাচীন; রাজধানী পুণ্ড্রনগর/মহাস্থানগড়, করতোয়া নদী), বঙ্গ (ঢাকা, ময়মনসিংহ, ফরিদপুর, বরিশাল, বিক্রমপুর), গৌড় (মালদহ, মুর্শিদাবাদ, বীরভূম, চাঁপাইনবাবগঞ্জ; রাজধানী কর্ণসুবর্ণ), সমতট (কুমিল্লা, নোয়াখালী; রাজধানী বড়কামতা), হরিকেল (সিলেট, চট্টগ্রাম), রাঢ় (ভাগীরথী/গঙ্গা নদীর পশ্চিম তীর)।",
-            "মাৎস্যন্যায় (Matsyanyayam): শশাঙ্কের মৃত্যুর পর (আনুমানিক ৬৩৭-৭৫০ খ্রি.) প্রায় ১০০ বছর বাংলায় যে অরাজকতা ও গৃহযুদ্ধ চলে, তাকে 'মাৎস্যন্যায়' বলে। এর অবসান ঘটে পাল বংশের প্রতিষ্ঠাতা গোপাল সিংহাসনে বসলে।",
-            "চৈনিক পরিব্রাজক ট্র্যাপ: ফা-হিয়েন (গুপ্ত আমল—দ্বিতীয় চন্দ্রগুপ্ত), হিউয়েন সাং (হর্ষবর্ধন ও শশাঙ্ক পরবর্তী সময়ে ৬৩৮-৬৪৫ খ্রি. বাংলায় আসেন—তিনি সমতট, পুণ্ড্র ও কর্ণসুবর্ণ ভ্রমণ করেন!), ইবনে বতুতা (সুলতানি আমল—ফখরুদ্দিন মুবারক শাহের সময়, ১৩৪৬ খ্রি.)।",
-            "বাংলার প্রাচীনতম শিলালিপি: মহাস্থান ব্রাহ্মী শিলালিপি (মৌর্য আমলের, খ্রিস্টপূর্ব ৩য় শতাব্দী)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>একনজরে ভৌগোলিক ও ঐতিহাসিক ট্র্যাপ:</strong> 'বঙ্গ' শব্দের প্রথম উল্লেখ পাওয়া যায় ঋগ্বেদের 'ঐতরেয় আরণ্যক' গ্রন্থে; আর 'বাঙালাহ' (Bangaalah) নামের প্রথম ব্যাপক ব্যবহার হয় আবুল ফজলের 'আইন-ই-আকবরী' গ্রন্থে (সুবাহ বাঙ্গালাহ)।</p></div>",
-          "tips": "সতর্কতা: সমতট = কুমিল্লা-নোয়াখালী, আর হরিকেল = সিলেট-চট্টগ্রাম। এই দুটোই অপশনে সবচেয়ে বেশি গোলমাল পাকিয়ে দেয়!"
-        },
-        {
           "id": "slide_mod_gk_01_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -23212,25 +22813,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "ট্র্যাপ এড়াও: 'ভারতের স্বর্ণযুগ' বলা হয় গুপ্ত আমলকে, কিন্তু বাংলায় বৌদ্ধ স্থাপত্য ও 'চর্যাপদ'-এর বিকাশ ঘটে পাল আমলে!"
         },
         {
-          "id": "slide_mod_gk_02_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "মৌর্য-গুপ্ত-পাল-সেন ট্র্যাপ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "মৌর্য, গুপ্ত, পাল ও সেন রাজবংশ (প্রাচীন সাম্রাজ্য)",
-          "title": "প্রাচীন রাজবংশ: মৌর্য, গুপ্ত, পাল ও সেনের তুলনামূলক ছক",
-          "subtitle": "প্রতিষ্ঠাতা, শ্রেষ্ঠ রাজা, শেষ রাজা ও স্থাপত্যকীর্তির কনফিউশন দূর করো",
-          "highlights": [
-            "মৌর্য (খ্রি.পূ. ৩২১-১৮৫): প্রতিষ্ঠাতা চন্দ্রগুপ্ত মৌর্য (প্রধানমন্ত্রী চাণক্য/কৌটিল্য—রচনা 'অর্থশাস্ত্র'), শ্রেষ্ঠ সম্রাট অশোক (কলিঙ্গ যুদ্ধ ২৬১ খ্রি.পূ.)।",
-            "গুপ্ত (৩২০-৫৫০ খ্রি.): প্রতিষ্ঠাতা শ্রীগুপ্ত (প্রকৃত চন্দ্রগুপ্ত-১); ভারতের 'স্বর্ণযুগ'; সমুদ্রগুপ্ত ('ভারতের নেপোলিয়ন'), দ্বিতীয় চন্দ্রগুপ্ত (কালিদাস, ফা-হিয়েনের আগমন)।",
-            "পাল (৭৫০-১১৬১ খ্রি.): প্রথম বৌদ্ধ ও দীর্ঘস্থায়ী (~৪০০ বছর) বাঙালি রাজবংশ। প্রতিষ্ঠাতা গোপাল (নির্বাচিত), শ্রেষ্ঠ ধর্মপাল (সোমপুর মহাবিহার/পাহাড়পুর ও বিক্রমশীলা বিহার নির্মাতা), কৈবর্ত বিদ্রোহ (দিব্য) ও রামপাল (রামচরিত - সন্ধ্যাকর নন্দী)।",
-            "সেন (১০৯৭-১২০৪ খ্রি.): দক্ষিণ ভারতের কর্ণাটক থেকে আগত ব্রহ্মক্ষত্রিয়/হিন্দু রাজবংশ। প্রতিষ্ঠাতা সামন্ত সেন (প্রকৃত বিজয় সেন), বল্লাল সেন (কৌলীন্য প্রথা), লক্ষ্মণ সেন (শেষ রাজা—১২০৪ সালে বখতিয়ার খলজির হাতে পরাজিত; তাঁর সভাকবি জয়দেব 'গীতগোবিন্দম্' লেখেন)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>স্থাপত্য ও সাহিত্য ট্র্যাপ:</strong><br>• পাহাড়পুর (সোমপুর মহাবিহার, নওগাঁ) = ধর্মপাল (পাল আমল)।<br>• শালবন বিহার (কুমিল্লা) = ভবদেব (দেব বংশ, ৭ম-৮ম শতক)।<br>• 'চর্যাপদ' রচিত হয় = পাল আমলে (হরপ্রসাদ শাস্ত্রী ১৯০৭ সালে নেপাল থেকে আবিষ্কার করেন)।<br>• 'দানসাগর' ও 'অদ্ভুতসাগর' = বল্লাল সেন!</p></div>",
-          "tips": "ট্র্যাপ এড়াও: 'ভারতের স্বর্ণযুগ' বলা হয় গুপ্ত আমলকে, কিন্তু বাংলায় বৌদ্ধ স্থাপত্য ও 'চর্যাপদ'-এর বিকাশ ঘটে পাল আমলে!"
-        },
-        {
           "id": "slide_mod_gk_02_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -23612,25 +23194,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_03_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "সুলতানি ও বারো ভূঁইয়া ট্র্যাপ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "বাংলার স্বাধীন সুলতানি আমল ও বারো ভূঁইয়া",
-          "title": "সুলতানি আমল (১৩৩৮-১৫৩৮) ও বারো ভূঁইয়া: শীর্ষ কনফিউশন",
-          "subtitle": "স্বাধীন সুলতানি বনাম দিল্লি শাসন • ইলিয়াস শাহী ও হোসেন শাহী স্বর্ণযুগ",
-          "highlights": [
-            "বাংলায় মুসলিম শাসনের সূচনা: ১২০৪ সালে ইখতিয়ার উদ্দিন মুহম্মদ বখতিয়ার খলজি (লক্ষ্মণ সেনকে পরাজিত করে); তবে বাংলায় স্বাধীন সুলতানি আমলের সূচনা ১৩৩৮ সালে ফখরুদ্দিন মুবারক শাহের (সোনারগাঁও) মাধ্যমে!",
-            "অখণ্ড বাংলার প্রথম স্বাধীন সুলতান: শামসুদ্দিন ইলিয়াস শাহ (১৩৪২ সালে 'শাহ-ই-বাঙ্গালাহ' উপাধি নেন এবং লখনৌতি, সোনারগাঁও ও সাতগাঁও একত্র করেন)।",
-            "হোসেন শাহী স্বর্ণযুগ (১৪৯৩-১৫৩৮): আলাউদ্দিন হোসেন শাহ (বাংলার আকবর নামে পরিচিত; মহাভারত ও ভাগবত অনুবাদে পৃষ্ঠপোষকতা; 'নৃপতি তিলক' ও 'জগৎভূষণ' উপাধি)।",
-            "বারো ভূঁইয়া (১৬শ-১৭শ শতক): মোগল সম্রাট আকবর ও জাহাঙ্গীরের বিরুদ্ধে স্বাধীনচেতা জমিদারদের জোট; প্রধান নেতা ছিলেন ঈসা খাঁ (রাজধানী সোনারগাঁও) ও তাঁর পুত্র মুসা খাঁ। ১৬১২ সালে সুবেদার ইসলাম খাঁ বারো ভূঁইয়াদের দমন করে ঢাকাকে রাজধানী করেন (জাহাঙ্গীরনগর)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>স্থাপত্য ও পরিব্রাজক ট্র্যাপ:</strong><br>• আদিনা মসজিদ (মালদহ, পান্ডুয়া) = সিকান্দার শাহ (ইলিয়াস শাহী)।<br>• ষাটগম্বুজ মসজিদ (বাগেরহাট) = খান জাহান আলী (আসলে গম্বুজ ৮১টি, মতান্তরে ৭৭+৪টি)।<br>• ছোট সোনা মসজিদ = ওয়ালী মোহাম্মদ (হোসেন শাহী আমল); বড় সোনা মসজিদ = নুসরত শাহ।<br>• ইবনে বতুতা (মরক্কোর পর্যটক) বাংলায় আসেন ১৩৪৬ সালে ফখরুদ্দিন মুবারক শাহের আমলে (তিনি বাংলাকে 'দোজখ-ই-পুর নিয়ামত' অর্থাৎ ধনসম্পদে পূর্ণ নরক বলেছিলেন)!</p></div>",
-          "tips": "সতর্কতা: ফখরুদ্দিন মুবারক শাহ (১৩৩৮) স্বাধীন সুলতানি শুরু করেন সোনারগাঁওয়ে, কিন্তু পুরো বাংলাকে ঐক্যবদ্ধ করেন শামসুদ্দিন ইলিয়াস শাহ (১৩৪২)!"
-        },
-        {
-          "id": "slide_mod_gk_03_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "সুলতানি ও বারো ভূঁইয়া ট্র্যাপ",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -24045,25 +23608,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: দ্বৈতশাসন (Dual System) চালু করেন লর্ড ক্লাইভ (১৭৬৫) এবং বাতিল করেন ওয়ারেন হেস্টিংস (১৭৭২)!"
         },
         {
-          "id": "slide_mod_gk_04_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "মোগল ও ব্রিটিশ শাসন ট্র্যাপ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "মোঘল আমল ও ব্রিটিশ শাসনের সূচনা (১৭৫৭-১৮৫৭)",
-          "title": "মোগল সুবেদারি, নবাবী আমল ও ব্রিটিশ শাসনের সূচনা (১৭৫৭-১৮৫৭)",
-          "subtitle": "ঢাকার রাজধানী হওয়ার ইতিহাস • চিরস্থায়ী বন্দোবস্ত • সিপাহি বিদ্রোহ",
-          "highlights": [
-            "ঢাকা কবে ও কতবার রাজধানী হয়?: ১ম বার ১৬১০/১৬১২ (ইসলাম খাঁ—জাহাঙ্গীরনগর); ২য় বার ১৯০৫ (বঙ্গভঙ্গ—পূর্ববঙ্গ ও আসামের রাজধানী); ৩য় বার ১৯৪৭ (পূর্ব পাকিস্তানের প্রাদেশিক রাজধানী); ৪র্থ বার ১৯৭১ (স্বাধীন বাংলাদেশের রাজধানী)। (মীর জুমলা ১৬৬০ সালে পুনরায় ঢাকাকে রাজধানী করেন; ১৭১৭ সালে মুর্শিদকুলি খাঁ মুর্শিদাবাদে সরিয়ে নেন)।",
-            "মোগল স্থাপত্য ও সুবেদার: শায়েস্তা খাঁর আমলে (টাকায় ৮ মণ চাল!) লালবাগ কেল্লা (অসমাপ্ত—আওরঙ্গজেবের পুত্র আজম শাহ শুরু করেন, শায়েস্তা খাঁ চালান), ছোট কাটরা, সাতগম্বুজ মসজিদ। বড় কাটরা = শাহ সুজা (মীর আবুল কাশেম)।",
-            "ব্রিটিশ শাসন ও আইন: ১৭৫৭ পলাশী → ১৭৬৪ বক্সার যুদ্ধ → ১৭৬৫ দেওয়ানি লাভ → ১৭৭০ (১১৭৬ বঙ্গাব্দ) ছিয়াত্তরের মন্বন্তর → ১৭৭২ দ্বৈতশাসনের অবসান (ওয়ারেন হেস্টিংস) → ১৭৯৩ চিরস্থায়ী বন্দোবস্ত (লর্ড কর্নওয়ালিস) → ১৮২৯ সতীদাহ প্রথা রদ (লর্ড উইলিয়াম বেন্টিঙ্ক ও রাজা রামমোহন রায়) → ১৮৫৬ বিধবা বিবাহ আইন (লর্ড ডালহৌসি ও বিদ্যাসাগর)।",
-            "১৮৫৭ সিপাহি বিদ্রোহ: মঙ্গল পাণ্ডে (ব্যারাকপুর) ও ঢাকায় লালবাগ/বাহাদুর শাহ পার্ক (আগে ভিক্টোরিয়া পার্ক—বিদ্রোহী সিপাহিদের ফাঁসি দেওয়া হয়)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>বিদ্রোহ ও সংস্কার ট্র্যাপ:</strong><br>• ফকির-সন্ন্যাসী বিদ্রোহ (১৭৬০-১৮০০) = মজনু শাহ ও ভবানী পাঠক।<br>• তিতুমীরের বাঁশের কেল্লা (১৮৩১) = নারিকেলবাড়িয়া (চব্বিশ পরগনা), নীলকর ও জমিদারবিরোধী।<br>• ফরায়েজী আন্দোলন = হাজী শরীয়তউল্লাহ (ফরিদপুর), পরে তাঁর পুত্র দুদু মিয়া।<br>• বাংলায় নীল বিদ্রোহ = ১৮৫৯-৬০ ('নীলদর্পণ' নাটক—দীনবন্ধু মিত্র, ১৮৬০)।</p></div>",
-          "tips": "সতর্কতা: দ্বৈতশাসন (Dual System) চালু করেন লর্ড ক্লাইভ (১৭৬৫) এবং বাতিল করেন ওয়ারেন হেস্টিংস (১৭৭২)!"
-        },
-        {
           "id": "slide_mod_gk_04_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -24445,25 +23989,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_05_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "স্বাধিকার আন্দোলন (১৯০৫-১৯৫২)",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "স্বাধিকার আন্দোলন: ১৯০৫ বঙ্গভঙ্গ থেকে ১৯৫২ ভাষা আন্দোলন",
-          "title": "বঙ্গভঙ্গ থেকে ভাষা আন্দোলন: তারিখ ও ব্যক্তিত্বের কনফিউশন ট্র্যাপ",
-          "subtitle": "১৯০৫-১৯১১, ১৯০৬-১৯৪০, ১৯৪৭-১৯৫২-এর সূক্ষ্ম তথ্য",
-          "highlights": [
-            "বঙ্গভঙ্গ (১৯০৫) ও রদ (১৯১১): ১৬ অক্টোবর ১৯০৫ লর্ড কার্জনের সময় বঙ্গভঙ্গ কার্যকর (নতুন প্রদেশ: পূর্ববঙ্গ ও আসাম, রাজধানী ঢাকা, লেফটেন্যান্ট গভর্নর ব্যামফিল্ড ফুলার)। ১২ ডিসেম্বর ১৯১১ রাজা পঞ্চম জর্জ ও লর্ড হার্ডিঞ্জ-২ দিল্লির দরবারে বঙ্গভঙ্গ রদ ঘোষণা করেন।",
-            "মুসলিম লীগ ও লাহোর প্রস্তাব: ৩০ ডিসেম্বর ১৯০৬ ঢাকায় (শাহবাগে) নবাব সলিমুল্লাহর উদ্যোগে নিখিল ভারত মুসলিম লীগ গঠিত (প্রথম সভাপতি আগা খান, প্রচ্ছদ নয়)। ২৩ মার্চ ১৯৪০ লাহোর প্রস্তাব উত্থাপন করেন শেরেবাংলা এ.কে. ফজলুল হক।",
-            "ভাষা আন্দোলনের সূচনা (১৯৪৭-৪৮): ২ সেপ্টেম্বর ১৯৪৭ 'তমদ্দুন মজলিস' গঠন (অধ্যক্ষ আবুল কাশেম); ২৩ ফেব্রুয়ারি ১৯৪৮ গণপরিষদে প্রথম বাংলাকে রাষ্ট্রভাষার দাবি তোলেন ধীরেন্দ্রনাথ দত্ত; ১১ মার্চ ১৯৪৮ প্রথম হরতাল ('বাংলা ভাষা দাবি দিবস')।",
-            "১৯৫২ ভাষা আন্দোলন: ৩০ জানুয়ারি সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ (আহ্বায়ক কাজী গোলাম মাহবুব); ২১ ফেব্রুয়ারি ১৯৫২ (৮ ফাল্গুন ১৩৫৮, বৃহস্পতিবার) ১৪৪ ধারা ভঙ্গ ও গুলি (শহীদ: রফিক, সালাম, বরকত, জব্বার, শফিউর [২২ ফেব্রুয়ারি] প্রমুখ); ২৩ ফেব্রুয়ারি প্রথম শহীদ মিনার নির্মাণ (উদ্বোধন করেন শহীদ শফিউরের পিতা মৌলভী মাহবুবুর রহমান)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>আন্তর্জাতিক মাতৃভাষা দিবস ট্র্যাপ:</strong> ইউনেস্কো ১৭ নভেম্বর ১৯৯৯ সালে ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয় (প্রস্তাবক ছিলেন কানাডা প্রবাসী রফিকুল ইসলাম ও আবদুস সালাম—'মাদার ল্যাঙ্গুয়েজ লাভারস অব দ্য ওয়ার্ল্ড') এবং ২০০০ সালের ২১ ফেব্রুয়ারি প্রথম বিশ্বব্যাপী পালিত হয়!</p></div>",
-          "tips": "সতর্কতা: ১৯৫২ সালের ২১ ফেব্রুয়ারি বাংলা সন ছিল ৮ ফাল্গুন ১৩৫৮ (১৩৫৯ নয়!), আর দিন ছিল বৃহস্পতিবার!"
-        },
-        {
-          "id": "slide_mod_gk_05_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "স্বাধিকার আন্দোলন (১৯০৫-১৯৫২)",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -24880,25 +24405,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: 'আসাদ দিবস' = ২০ জানুয়ারি; 'গণঅভ্যুত্থান দিবস' = ২৪ জানুয়ারি; 'শহীদ জোহা দিবস' = ১৮ ফেব্রুয়ারি; 'ছয় দফা দিবস' = ৭ জুন!"
         },
         {
-          "id": "slide_mod_gk_06_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "১৯৫৪, ১৯৬৬ ও ১৯৬৯ ট্র্যাপ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "যুক্তফ্রন্ট ১৯৫৪, ৬ দফা ১৯৬৬ ও ১৯৬৯ গণঅভ্যুত্থান",
-          "title": "যুক্তফ্রন্ট (১৯৫৪), ৬ দফা (১৯৬৬) ও গণঅভ্যুত্থান (১৯৬৯): সূক্ষ্ম তথ্য",
-          "subtitle": "২১ দফা বনাম ৬ দফা • আগরতলা মামলা • শহীদ আসাদ ও মতিউর",
-          "highlights": [
-            "যুক্তফ্রন্ট (৪ ডিসেম্বর ১৯৫৩ গঠন; নির্বাচন ৮-১২ মার্চ ১৯৫৪): ৪টি দল (আওয়ামী মুসলিম লীগ, কৃষক শ্রমিক পার্টি, নেজামে ইসলাম, গণতন্ত্রী দল); নির্বাচনী প্রতীক 'নৌকা'; ২১ দফা ইশতেহার (প্রণেতা আবুল মনসুর আহমদ); ২৩৭ মুসলিম আসনের মধ্যে ২২৩টি জয়; মুখ্যমন্ত্রী শেরেবাংলা এ.কে. ফজলুল হক (৩ এপ্রিল ১৯৫৪ শপথ, ৩০ মে ১৯৫৪ গভর্নর জেনারেল গোলাম মোহাম্মদ কর্তৃক মন্ত্রিসভা বাতিল)!",
-            "৬ দফা (বাঙালির মুক্তির সনদ / Magna Carta): ৫-৬ ফেব্রুয়ারি ১৯৬৬ লাহোরে বিরোধী দলীয় সম্মেলনে শেখ মুজিবুর রহমান প্রথম উত্থাপন করেন; আনুষ্ঠানিকভাবে জনসম্মুখে ঘোষণা করা হয় ২৩ মার্চ ১৯৬৬ লাহোরে; এবং ৭ জুন ১৯৬৬ ছয় দফা দিবস!",
-            "আগরতলা ষড়যন্ত্র মামলা (১৯৬৮): সরকারি নাম 'রাষ্ট্র বনাম শেখ মুজিবুর রহমান ও অন্যান্য'; মোট আসামি ৩৫ জন (১নং আসামি শেখ মুজিব); প্রত্যাহার করা হয় ২২ ফেব্রুয়ারি ১৯৬৯; ২৩ ফেব্রুয়ারি ১৯৬৯ রেসকোর্স ময়দানে (সোহরাওয়ার্দী উদ্যান) তোফায়েল আহমেদ কর্তৃক 'বঙ্গবন্ধু' উপাধি প্রদান!",
-            "১৯৬৯-এর গণঅভ্যুত্থান: ২০ জানুয়ারি (ঢাবি ছাত্র আসাদুজ্জামান আসাদ শহীদ), ২৪ জানুয়ারি (গণঅভ্যুত্থান দিবস—নবকুমার ইনস্টিটিউটের ছাত্র মতিউর রহমান শহীদ), ১৫ ফেব্রুয়ারি (সার্জেন্ট জহুরুল হক শহীদ), ১৮ ফেব্রুয়ারি (রাজশাহী বিশ্ববিদ্যালয়ের প্রক্টর ড. শামসুজ্জোহা শহীদ—প্রথম শহীদ বুদ্ধিজীবী), ২৫ মার্চ ১৯৬৯ আইয়ুব খানের পদত্যাগ ও ইয়াহিয়া খানের ক্ষমতা দখল!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>আরেকটি গুরুত্বপূর্ণ তথ্য:</strong> 'পূর্ব পাকিস্তান' নামকরণ করা হয় ১৯৫৫ সালে এবং ১৯৫৬ সালের সংবিধানে তা আনুষ্ঠানিক হয়; আর ৫ ডিসেম্বর ১৯৬৯ সালে বঙ্গবন্ধু শেখ মুজিবুর রহমান সোহরাওয়ার্দীর মৃত্যুবার্ষিকীতে পূর্ব বাংলার নাম আনুষ্ঠানিকভাবে 'বাংলাদেশ' রাখার ঘোষণা দেন!</p></div>",
-          "tips": "সতর্কতা: 'আসাদ দিবস' = ২০ জানুয়ারি; 'গণঅভ্যুত্থান দিবস' = ২৪ জানুয়ারি; 'শহীদ জোহা দিবস' = ১৮ ফেব্রুয়ারি; 'ছয় দফা দিবস' = ৭ জুন!"
-        },
-        {
           "id": "slide_mod_gk_06_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -25285,25 +24791,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_07_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "১৯৭০ নির্বাচন ও ৭ই মার্চ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "১৯৭০ নির্বাচন, ৭ মার্চের ভাষণ ও অপারেশন সার্চলাইট",
-          "title": "১৯৭০ নির্বাচন, ৭ই মার্চের ভাষণ ও অপারেশন সার্চলাইট",
-          "subtitle": "আসন সংখ্যা • অসহযোগ আন্দোলন • কালরাত্রির গণহত্যা ও স্বাধীনতা ঘোষণা",
-          "highlights": [
-            "১৯৭০ সালের সাধারণ নির্বাচন: ৭ ডিসেম্বর ১৯৭০ (জাতীয় পরিষদ) ও ১৭ ডিসেম্বর ১৯৭০ (প্রাদেশিক পরিষদ)। জাতীয় পরিষদে মোট ৩১৩ আসন (পূর্ব পাকিস্তানে ১৬২+৭ সংরক্ষিত = ১৬৯টি); আওয়ামী লীগ পায় ১৬৭টি (প্রত্যক্ষ ১৬০ + সংরক্ষিত ৭, মোট ৩১৩-তে ১৬৭—একক সংখ্যাগরিষ্ঠতা)! প্রাদেশিক পরিষদে ৩১০টির মধ্যে আওয়ামী লীগ পায় ২৯৮টি!",
-            "৭ই মার্চের ভাষণ (১৯৭১): রেসকোর্স ময়দানে প্রায় ১৮-১৯ মিনিটের ভাষণ; ৪টি পূর্বশর্ত (সামরিক আইন প্রত্যাহার, সেনা ব্যারাকে ফিরিয়ে নেওয়া, গণহত্যার তদন্ত, নির্বাচিত প্রতিনিধির হাতে ক্ষমতা হস্তান্তর)। ইউনেস্কো ৩০ অক্টোবর ২০১৭ সালে একে 'Memory of the World Register'-এ অন্তর্ভুক্ত করে!",
-            "অপারেশন সার্চলাইট (২৫ মার্চ ১৯৭১ রাত ১১:৩০): ঢাকায় নেতৃত্বে ছিলেন মেজর জেনারেল রাও ফরমান আলী এবং সারাদেশে মেজর জেনারেল খাদেম হোসেন রাজা (সর্বমোট পরিকল্পনায় টিক্কা খান)। পিলখানা, রাজারবাগ, ঢাবি (ইকবাল হল/জগন্নাথ হল) ও শাঁখারিবাজারে গণহত্যা!",
-            "স্বাধীনতার ঘোষণা: ২৫ মার্চ দিবাগত রাত অর্থাৎ ২৬ মার্চ প্রথম প্রহরে (১২:৩০-১:৩০ মিনিটের মধ্যে) ইপিআর-এর ওয়্যারলেসের মাধ্যমে বঙ্গবন্ধু স্বাধীনতার ঘোষণা দেন (২৬ মার্চ দুপুরে চট্টগ্রামের কালুরঘাট স্বাধীন বাংলা বেতার কেন্দ্র থেকে এম.এ. হান্নান এবং ২৭ মার্চ মেজর জিয়াউর রহমান বঙ্গবন্ধুর পক্ষে ঘোষণাটি পাঠ করেন)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>মনে রাখার মতো সূক্ষ্ম তথ্য:</strong><br>• ১৯৭০ সালের প্রলয়ংকরী ঘূর্ণিঝড় (ভোলা সাইক্লোন) সংঘটিত হয়েছিল ১২ নভেম্বর ১৯৭০ সালে!<br>• জাতীয় সংসদের অধিবেশন ডাকা হয়েছিল ৩ মার্চ ১৯৭১ (যা ১ মার্চ ইয়াহিয়া খান স্থগিত করেন, এবং ২ মার্চ ঢাকা বিশ্ববিদ্যালয়ে আ. স. ম. আবদুর রব প্রথম জাতীয় পতাকা উত্তোলন করেন!)</p></div>",
-          "tips": "সতর্কতা: জাতীয় পরিষদে পূর্ব পাকিস্তানের আসন ছিল ১৬৯টি (১৬২ সাধারণ + ৭ সংরক্ষিত নারী), আর আওয়ামী লীগ পেয়েছিল ১৬৭টি!"
-        },
-        {
-          "id": "slide_mod_gk_07_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "১৯৭০ নির্বাচন ও ৭ই মার্চ",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -25726,25 +25213,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: মুজিবনগর সরকার 'গঠিত' হয় ১০ এপ্রিল ১৯৭১, আর 'শপথ গ্রহণ' করে ১৭ এপ্রিল ১৯৭১!"
         },
         {
-          "id": "slide_mod_gk_08_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "মুজিবনগর সরকার ও ১১ সেক্টর",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "মুজিবনগর সরকার গঠন ও ১১টি সেক্টর কমান্ডার সমগ্র",
-          "title": "মুজিবনগর সরকার গঠন, স্বাধীনতার ঘোষণাপত্র ও ১১টি সেক্টর ট্র্যাপ",
-          "subtitle": "১০ এপ্রিল বনাম ১৭ এপ্রিল • মন্ত্রিসভা • সেক্টর কমান্ডার ও ব্যতিক্রমসমূহ",
-          "highlights": [
-            "মুজিবনগর সরকার গঠন: ১০ এপ্রিল ১৯৭১ (আনুষ্ঠানিক গঠন ও স্বাধীনতার ঘোষণাপত্র জারি—পাঠ করেন অধ্যাপক ইউসুফ আলী ১৭ এপ্রিল; রচনা করেন ব্যারিস্টার আমীর-উল ইসলাম); শপথ গ্রহণ ১৭ এপ্রিল ১৯৭১ মেহেরপুরের বৈদ্যনাথতলার (বর্তমান মুজিবনগর) আম্রকাননে (গার্ড অব অনার দেন মাহবুব উদ্দিন আহমেদ)!",
-            "মন্ত্রিসভা ও প্রধান পদ: রাষ্ট্রপতি = বঙ্গবন্ধু শেখ মুজিবুর রহমান (পাকিস্তানে বন্দি); উপ-রাষ্ট্রপতি ও অস্থায়ী রাষ্ট্রপতি = সৈয়দ নজরুল ইসলাম; প্রধানমন্ত্রী = তাজউদ্দীন আহমদ; অর্থ, শিল্প ও বাণিজ্য মন্ত্রী = এম. মনসুর আলী; স্বরাষ্ট্র, ত্রাণ ও পুনর্বাসন = এ. এইচ. এম. কামারুজ্জামান; পররাষ্ট্র ও আইন = খন্দকার মোশতাক আহমেদ; প্রধান সেনাপতি = কর্নেল এম. এ. জি. ওসমানী।",
-            "১১টি সেক্টরের ব্যতিক্রমী তথ্য: ১. কোন সেক্টরে কোনো নিয়মিত কমান্ডার ছিল না? ১০নং সেক্টর (নৌ-কমান্ডো ও সমুদ্র উপকূল)! ২. কোন সেক্টরের কমান্ডার নিয়মিত বাহিনীর বাইরে? না, কিন্তু ঢাকা কোন সেক্টরে ছিল? ২নং সেক্টর (মেজর খালেদ মোশাররফ / মেজর এটিএম হায়দার)!",
-            "ফোর্স ও ক্র্যাক প্লাটুন: ৩টি ব্রিগেড ফোর্স—'Z' ফোর্স (মেজর জিয়াউর রহমান), 'K' ফোর্স (মেজর খালেদ মোশাররফ), 'S' ফোর্স (মেজর কে. এম. সফিউল্লাহ)। ঢাকার গেরিলা বাহিনী ছিল 'ক্র্যাক প্লাটুন' (২নং সেক্টরের অধীনে)!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>১১টি সেক্টর মনে রাখার সহজ ছক:</strong><br>• সেক্টর ১ (চট্টগ্রাম-পার্বত্য): মেজর জিয়া, পরে মেজর রফিকুল ইসলাম।<br>• সেক্টর ২ (ঢাকা, কুমিল্লা, নোয়াখালী, ফরিদপুর): মেজর খালেদ মোশাররফ, পরে এটিএম হায়দার।<br>• সেক্টর ৩ (হবিগঞ্জ-কিশোরগঞ্জ-গাজীপুর): কে. এম. সফিউল্লাহ, পরে এ. এন. এম. নুরুজ্জামান।<br>• সেক্টর ৮ (যশোর-কুষ্টিয়া-মেহেরপুর/মুজিবনগর): কর্নেল আবু ওসমান চৌধুরী, পরে মেজর এম. এ. মঞ্জুর।<br>• সেক্টর ১১ (টাঙ্গাইল-ময়মনসিংহ—কাদেরিয়া বাহিনী): মেজর আবু তাহের, পরে হামিদুল্লাহ খান।</p></div>",
-          "tips": "সতর্কতা: মুজিবনগর সরকার 'গঠিত' হয় ১০ এপ্রিল ১৯৭১, আর 'শপথ গ্রহণ' করে ১৭ এপ্রিল ১৯৭১!"
-        },
-        {
           "id": "slide_mod_gk_08_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -26134,25 +25602,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_09_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "৭ বীরশ্রেষ্ঠ ও ১৬ ডিসেম্বর",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "বীরশ্রেষ্ঠ ৭ জন (সম্পূর্ণ জীবনী ও সমাধি) এবং ১৬ ডিসেম্বর",
-          "title": "৭ জন বীরশ্রেষ্ঠের পূর্ণাঙ্গ ছক, খেতাব ও ১৬ ডিসেম্বরের ইতিহাস",
-          "subtitle": "কোন বাহিনীর কজন • কার সমাধি কোথায় • যৌথ বাহিনী ও আত্মসমর্পণ",
-          "highlights": [
-            "বাহিনী অনুযায়ী ৭ বীরশ্রেষ্ঠ: সেনাবাহিনী (৩ জন: মোস্তফা কামাল, হামিদুর রহমান, মহিউদ্দিন জাহাঙ্গীর); ইপিআর/বিজিবি (২ জন: মুন্সী আবদুর রউফ, নূর মোহাম্মদ শেখ); নৌবাহিনী (১ জন: রুহুল আমিন); বিমানবাহিনী (১ জন: মতিউর রহমান)।",
-            "প্রথম ও শেষ শহীদ বীরশ্রেষ্ঠ: প্রথম শহীদ = মুন্সী আবদুর রউফ (১৮ এপ্রিল ১৯৭১, নানিয়ারচর, রাঙামাটি); শেষ শহীদ = ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর (১৪ ডিসেম্বর ১৯৭১, চাঁপাইনবাবগঞ্জ)!",
-            "বিদেশে সমাধি ও দেশে স্থানান্তর: মতিউর রহমান (পাকিস্তানের করাচির মশরুর বিমানঘাঁটিতে—২০০৬ সালে মিরপুরে আনা হয়); হামিদুর রহমান (ভারতের ত্রিপুরার আমবাসায়—২০০৭ সালে মিরপুরে আনা হয়)।",
-            "বীরত্বের খেতাব (মোট ৬৭৬/৬৭৭ জন): বীরশ্রেষ্ঠ = ৭ জন; বীরউত্তম = ৬৮ জন (পরবর্তীতে ৬৯); বীরবিক্রম = ১৭৫ জন; বীরপ্রতীক = ৪২৬ জন। (একমাত্র বিদেশি খেতাবপ্রাপ্ত: ডব্লিউ. এ. এস. ওডারল্যান্ড—অস্ট্রেলীয়, 'বীরপ্রতীক')!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>মুক্তিযুদ্ধের চূড়ান্ত বিজয় (১৬ ডিসেম্বর ১৯৭১):</strong><br>• ভারত-বাংলাদেশ যৌথ বাহিনী গঠিত হয় = ২১ নভেম্বর ১৯৭১ (কমান্ডার: লে. জেনারেল জগজিৎ সিং অরোরা)।<br>• স্বাধীন দেশ হিসেবে প্রথম স্বীকৃতি: ভুটান ও ভারত (৬ ডিসেম্বর ১৯৭১—প্রথম ভুটান, কয়েক ঘণ্টা পর ভারত; দীর্ঘদিন ভারতকে প্রথম বলা হলেও বর্তমান সরকারি তথ্যমতে ৬ ডিসেম্বর ১৯৭১ ভুটান প্রথম স্বীকৃতি দেয়)।<br>• আত্মসমর্পণ দলিল স্বাক্ষর: ১৬ ডিসেম্বর ১৯৭১ বিকেল ৪:৩১ মিনিটে (মতান্তরে ৫:০১) রেসকোর্স ময়দানে (সোহরাওয়ার্দী উদ্যান) জেনারেল নিয়াজী (৯৩,০০০ সৈন্যসহ) ও জেনারেল অরোরা স্বাক্ষর করেন (বাংলাদেশের পক্ষে ছিলেন এ. কে. খন্দকার)!</p></div>",
-          "tips": "সতর্কতা: ৭ বীরশ্রেষ্ঠের মধ্যে একমাত্র 'মহিলা' কেউ নন; তবে বীরপ্রতীক খেতাবপ্রাপ্ত ২ জন নারী হলেন—তারামন বিবি ও ড. সিতারা বেগম!"
-        },
-        {
-          "id": "slide_mod_gk_09_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "৭ বীরশ্রেষ্ঠ ও ১৬ ডিসেম্বর",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -26574,25 +26023,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: সংবিধান 'গৃহীত' হয় ৪ নভেম্বর ১৯৭২, আর 'কার্যকর' হয় ১৬ ডিসেম্বর ১৯৭২—তারিখ দুটো গুলিয়ে ফেলবে না!"
         },
         {
-          "id": "slide_mod_gk_10_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "সংবিধান ও জুলাই বিপ্লব ২০২৪",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান ও জুলাই বিপ্লব ২০২৪",
-          "title": "সংবিধানের অনুচ্ছেদ ও জুলাই বিপ্লব ২০২৪: গভীর তথ্যসমূহ",
-          "subtitle": "মৌলিক অধিকার • সংশোধনীসমূহ • ২০২৪-এর গণঅভ্যুত্থান ও অন্তর্বর্তী সরকার",
-          "highlights": [
-            "সংবিধানের মৌলিক পরিসংখ্যান: খসড়া প্রণয়ন কমিটির প্রধান = ড. কামাল হোসেন (৩৪ সদস্য, একমাত্র নারী সদস্য রাজিয়া বানু); গণপরিষদে গৃহীত = ৪ নভেম্বর ১৯৭২ (সংবিধান দিবস); কার্যকর = ১৬ ডিসেম্বর ১৯৭২; মূলনীতি ৪টি (ধারা ৮: জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র, ধর্মনিরপেক্ষতা); ১১টি ভাগ, ১৫৩টি অনুচ্ছেদ, ৭টি তফসিল।",
-            "গুরুত্বপূর্ণ অনুচ্ছেদ (ঢাবির প্রিয়): ২৭ (আইনের দৃষ্টিতে সমতা), ২৮ (ধর্ম-বর্ণ-লিঙ্গ বৈষম্য নয়), ৩২ (জীবন ও ব্যক্তি-স্বাধীনতা), ৩৯ (চিন্তা, বিবেক ও বাক-স্বাধীনতা), ৪৪ (মৌলিক অধিকার বলবৎ), ৬৫ (জাতীয় সংসদ), ৭০ (ফ্লোর ক্রসিং/দলের বিপক্ষে ভোট দিলে আসন শূন্য), ৭৭ (ন্যায়পাল), ১১৭ (প্রশাসনিক ট্রাইব্যুনাল)।",
-            "গুরুত্বপূর্ণ সংশোধনী (১৭টি): ১ম (১৯৭৩—যুদ্ধাপরাধীদের বিচার), ৪র্থ (১৯৭৫—বাকশাল ও রাষ্ট্রপতি শাসিত সরকার), ১২তম (১৯৯১—সংসদীয় গণতন্ত্রে প্রত্যাবর্তন), ১৩তম (১৯৯৬—তত্ত্বাবধায়ক সরকার), ১৫তম (২০১১—তত্ত্বাবধায়ক বাতিল ও ৭ মার্চের ভাষণ তফসিলে যুক্ত), ১৭তম (২০১৮—সংরক্ষিত ৫০ নারী আসন ২৫ বছর বৃদ্ধি)।",
-            "জুলাই বিপ্লব ২০২৪ ও অন্তর্বর্তী সরকার: কোটা সংস্কার থেকে একদফা গণঅভ্যুত্থান; প্রথম শহীদ = আবু সাঈদ (১৬ জুলাই ২০২৪, বেগম রোকেয়া বিশ্ববিদ্যালয়, রংপুর); শেখ হাসিনার পদত্যাগ ও পলায়ন = ৫ আগস্ট ২০২৪ ('৩৬ জুলাই'); ড. মুহাম্মদ ইউনূসের নেতৃত্বে অন্তর্বর্তী সরকারের শপথ = ৮ আগস্ট ২০২৪!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>বিশেষ তথ্য:</strong> বাংলাদেশের সংবিধানের প্রথম হস্তলিপিকার ছিলেন শিল্পী আবদুর রউফ এবং অঙ্গসজ্জাকার ছিলেন শিল্পাচার্য জয়নুল আবেদিন। মৌলিক অধিকার বর্ণিত আছে সংবিধানের ৩য় ভাগে (অনুচ্ছেদ ২৬ থেকে ৪৭ক)।</p></div>",
-          "tips": "সতর্কতা: সংবিধান 'গৃহীত' হয় ৪ নভেম্বর ১৯৭২, আর 'কার্যকর' হয় ১৬ ডিসেম্বর ১৯৭২—তারিখ দুটো গুলিয়ে ফেলবে না!"
-        },
-        {
           "id": "slide_mod_gk_10_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -26976,25 +26406,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_11_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "মেগা প্রকল্প ও অর্থনীতি",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "বাংলাদেশের জাতীয় মেগা প্রকল্প ও অর্থনৈতিক মাইলফলক",
-          "title": "মেগা প্রকল্প ও অর্থনৈতিক মাইলফলক: পরিসংখ্যান ও ট্র্যাপ",
-          "subtitle": "পদ্মা সেতু • মেট্রোরেল • রূপপুর • বঙ্গবন্ধু টানেল • স্বল্পোন্নত দেশ থেকে উত্তরণ",
-          "highlights": [
-            "পদ্মা বহুমুখী সেতু: দৈর্ঘ্য ৬.১৫ কিমি, প্রস্থ ১৮.১০ মিটার, স্প্যান ৪১টি, পিলার ৪২টি (৪০টি নদীতে + ২টি পাড়ে); সংযুক্ত জেলা মুন্সিগঞ্জের মাওয়া ও শরীয়তপুরের জাজিরা; উদ্বোধন ২৫ জুন ২০২২, যান চলাচল ২৬ জুন ২০২২; মূল ঠিকাদার চায়না মেজর ব্রিজ ইঞ্জিনিয়ারিং।",
-            "ঢাকা মেট্রোরেল (MRT Line-6): উত্তরা উত্তর থেকে মতিঝিল (২০.১০ কিমি, ১৭টি স্টেশন—কমলাপুর পর্যন্ত হলে ২১.২৬ কিমি); উদ্বোধন ২৮ ডিসেম্বর ২০২২ (প্রথম চালক মরিয়ম আফিজা); অর্থায়ন জাইকা (JICA)।",
-            "কর্ণফুলী টানেল (বঙ্গবন্ধু টানেল): চট্টগ্রামের পতেঙ্গা থেকে আনোয়ারা; মূল টানেলের দৈর্ঘ্য ৩.৩২ কিমি (সংযোগ সড়কসহ ৯.৩৯ কিমি); দক্ষিণ এশিয়ার প্রথম নদীর তলদেশের টানেল; উদ্বোধন ২৮ অক্টোবর ২০২৩।",
-            "অর্থনীতি ও রূপপুর: রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র (ঈশ্বরদী, পাবনা; ২,৪০০ মেগাওয়াট—রাশিয়ার রোসাটম); পায়রা সমুদ্রবন্দর (পটুয়াখালী—৩য় সমুদ্রবন্দর); মাতারবাড়ী গভীর সমুদ্রবন্দর (মহেশখালী, কক্সবাজার)। বাংলাদেশের এলডিসি (LDC) থেকে চূড়ান্ত উত্তরণ কার্যকর হবে ২৪ নভেম্বর ২০২৬!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>আরেকটি জরুরি তথ্য:</strong><br>• পদ্মা সেতুর পাইলিং-এর গভীরতা সর্বোচ্চ ১২২-১২৭ মিটার (বিশ্ব রেকর্ড)।<br>• হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের ৩য় টার্মিনালের স্থপতি = রোহানি বাহারিন।<br>• বাংলাদেশে বর্তমানে মোট সমুদ্রবন্দর ৩টি: চট্টগ্রাম, মোংলা (বাগেরহাট) ও পায়রা (পটুয়াখালী)।</p></div>",
-          "tips": "সতর্কতা: পদ্মা সেতুর 'পিলার' ৪২টি কিন্তু 'স্প্যান' ৪১টি; এবং মেট্রোরেলের প্রথম নারী চালক মরিয়ম আফিজা!"
-        },
-        {
-          "id": "slide_mod_gk_11_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "মেগা প্রকল্প ও অর্থনীতি",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -27413,25 +26824,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: জাতিসংঘের ৬টি মূল অঙ্গের মধ্যে ৫টির সদর দপ্তর নিউইয়র্কে, শুধুমাত্র 'আন্তর্জাতিক আদালত (ICJ)'-এর সদর দপ্তর নেদারল্যান্ডসের হেগে!"
         },
         {
-          "id": "slide_mod_gk_12_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "জাতিসংঘ ও আন্তর্জাতিক আদালত",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "জাতিসংঘ সমগ্র, নিরাপত্তা পরিষদ (ভেটো) ও আন্তর্জাতিক আদালত",
-          "title": "জাতিসংঘ, নিরাপত্তা পরিষদ ও আন্তর্জাতিক আদালত: সূক্ষ্ম ট্র্যাপ",
-          "subtitle": "প্রতিষ্ঠাকাল • সদস্য সংখ্যা • ভেটো শক্তি • ICJ বনাম ICC",
-          "highlights": [
-            "জাতিসংঘের প্রতিষ্ঠা: নামকরণ করেন মার্কিন প্রেসিডেন্ট ফ্রাঙ্কলিন ডি. রুজভেল্ট (১ জানুয়ারি ১৯৪২); সনদ স্বাক্ষর ২৬ জুন ১৯৪৫ (সানফ্রান্সিসকো, ৫০টি দেশ; পোল্যান্ড ৫১তম মূল সদস্য); কার্যকর ও জাতিসংঘ দিবস = ২৪ অক্টোবর ১৯৪৫!",
-            "বাংলাদেশ ও জাতিসংঘ: বাংলাদেশ ১৩৬তম সদস্যপদ লাভ করে ১৭ সেপ্টেম্বর ১৯৭৪; বঙ্গবন্ধু বাংলায় ভাষণ দেন ২৫ সেপ্টেম্বর ১৯৭৪ (২৯তম অধিবেশন); প্রথম নারী অধিবেশনের আগে বাংলাদেশ প্রথমবারের মতো জাতিসংঘ সাধারণ পরিষদের সভাপতি নির্বাচিত হয় ১৯৮৬ সালে (হুমায়ূন রশীদ চৌধুরী, ৪১তম অধিবেশন)।",
-            "নিরাপত্তা পরিষদ (Security Council): মোট ১৫ সদস্য—৫টি স্থায়ী (P5: যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া, চীন—এদের 'ভেটো' ক্ষমতা আছে) এবং ১০টি অস্থায়ী (২ বছরের জন্য নির্বাচিত; বাংলাদেশ ২ বার অস্থায়ী সদস্য হয়েছে: ১৯৭৯-৮০ এবং ২০০০-০১)!",
-            "ICJ বনাম ICC ট্র্যাপ: International Court of Justice (ICJ - হেগ, নেদারল্যান্ডস) হলো জাতিসংঘের ৬টি মূল অঙ্গের একটি (১৫ জন বিচারপতি, মেয়াদ ৯ বছর, রাষ্ট্র বনাম রাষ্ট্র বিরোধ মীমাংসা করে)। কিন্তু International Criminal Court (ICC - হেগ) জাতিসংঘের অঙ্গ সংস্থা নয়, এটি রোম সংবিধির মাধ্যমে গঠিত ও ব্যক্তি-অপরাধীর (যুদ্ধাপরাধ) বিচার করে!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>জাতিসংঘের ৬টি মূল অঙ্গ ও বর্তমান/প্রথম মহাসচিব:</strong><br>• ৬টি মূল অঙ্গ: সাধারণ পরিষদ, নিরাপত্তা পরিষদ, অর্থনৈতিক ও সামাজিক পরিষদ (ECOSOC), অছি পরিষদ (Trusteeship Council - বর্তমানে স্থগিত/নিষ্ক্রিয়), আন্তর্জাতিক আদালত (ICJ) এবং সচিবালয়।<br>• প্রথম মহাসচিব = ট্রিগভে লি (নরওয়ে); একমাত্র এশীয় = উ থান্ট (মিয়ানমার); বর্তমান = অ্যান্তোনিও গুতেরেস (পর্তুগাল, ৯ম মহাসচিব)।</p></div>",
-          "tips": "সতর্কতা: জাতিসংঘের ৬টি মূল অঙ্গের মধ্যে ৫টির সদর দপ্তর নিউইয়র্কে, শুধুমাত্র 'আন্তর্জাতিক আদালত (ICJ)'-এর সদর দপ্তর নেদারল্যান্ডসের হেগে!"
-        },
-        {
           "id": "slide_mod_gk_12_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -27816,25 +27208,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_13_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "আন্তর্জাতিক ও আঞ্চলিক সংস্থা",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "আন্তর্জাতিক ও আঞ্চলিক সংস্থা (SAARC, ASEAN, BRICS, NATO, EU)",
-          "title": "SAARC, ASEAN, BRICS, NATO, EU & OIC: তুলনামূলক সদর দপ্তর ও সদস্য ট্র্যাপ",
-          "subtitle": "প্রতিষ্ঠাকাল • সদর দপ্তর • সর্বশেষ সদস্য ও বাংলাদেশের অবস্থান",
-          "highlights": [
-            "SAARC: প্রতিষ্ঠা ৮ ডিসেম্বর ১৯৮৫ ঢাকায় (উদ্যোক্তা জিয়াউর রহমান); সদর দপ্তর কাঠমান্ডু (নেপাল); সদস্য ৮টি (সর্বশেষ আফগানিস্তান, ২০০৭ সালে ১৪তম শীর্ষ সম্মেলনে যুক্ত)।",
-            "ASEAN: প্রতিষ্ঠা ৮ আগস্ট ১৯৬৭ (ব্যাংকক ঘোষণায়); সদর দপ্তর জাকার্তা (ইন্দোনেশিয়া); সদস্য ১০টি (পূর্ব তিমুর ১১তম হওয়ার প্রক্রিয়ায়)। বাংলাদেশ এর সদস্য নয়!",
-            "BRICS: ব্রাজিল, রাশিয়া, ভারত, চীন, সাউথ আফ্রিকা (২০০৯/২০১০)—২০২৪-২৫ সালে নতুন যুক্ত হয়েছে মিশর, ইথিওপিয়া, ইরান, সংযুক্ত আরব আমিরাত ও ইন্দোনেশিয়া (সৌদি আমন্ত্রিত/অপেক্ষমাণ)। সদর দপ্তর নেই (তবে NDB ব্যাংকের সদর দপ্তর সাংহাই)!",
-            "NATO & EU: NATO প্রতিষ্ঠা ৪ এপ্রিল ১৯৪৯ (সদর দপ্তর ব্রাসেলস, বেলজিয়াম); সদস্য ৩২টি (৩১তম ফিনল্যান্ড ২০২৩, ৩২তম সুইডেন ২০২৪)। EU (ইউরোপীয় ইউনিয়ন) সদর দপ্তর ব্রাসেলস; সদস্য ২৭টি (যুক্তরাজ্য ব্রেক্সিটের মাধ্যমে ২০২০ সালে বের হয়ে যায়); ইউরো মুদ্রা ব্যবহারকারী দেশ ২০টি (ক্রোয়েশিয়া ২০তম)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>আরও গুরুত্বপূর্ণ সংস্থা ট্র্যাপ:</strong><br>• <strong>OIC:</strong> প্রতিষ্ঠা ২৫ সেপ্টেম্বর ১৯৬৯ (রাবাত); সদর দপ্তর জেদ্দা (সৌদি আরব); সদস্য ৫৭টি; বাংলাদেশ সদস্য হয় ১৯৭৪ সালে (লাহোর সম্মেলনে)।<br>• <strong>BIMSTEC:</strong> প্রতিষ্ঠা ৬ জুন ১৯৯৭; সদর দপ্তর ঢাকা (বাংলাদেশ)! সদস্য ৭টি (বাংলাদেশ, ভারত, নেপাল, ভুটান, শ্রীলঙ্কা, মিয়ানমার, থাইল্যান্ড—পাকিস্তান ও মালদ্বীপ নেই!)।<br>• <strong>CIRDP (সার্ভডাপ):</strong> সদর দপ্তর ঢাকা (চামেলী হাউস)।</p></div>",
-          "tips": "মোস্ট রিপিটেড ট্র্যাপ: 'BIMSTEC'-এর সদর দপ্তর ঢাকায়, আর 'SAARC'-এর সদর দপ্তর কাঠমান্ডুতে (কিন্তু সার্ক প্রতিষ্ঠিত হয় ঢাকায়)!"
-        },
-        {
-          "id": "slide_mod_gk_13_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "আন্তর্জাতিক ও আঞ্চলিক সংস্থা",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -28240,25 +27613,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_14_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "সীমারেখা ও প্রণালীসমূহ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "আন্তর্জাতিক সীমারেখা ও বিশ্বের বিখ্যাত প্রণালীসমূহ",
-          "title": "আন্তর্জাতিক সীমারেখা ও বিখ্যাত প্রণালী: ঢাবি কনফিউশন চার্ট",
-          "subtitle": "রেডক্লিফ, ম্যাকমোহন, ডুরান্ড • মালাক্কা, জিব্রাল্টার, হরমুজ, বসফরাস",
-          "highlights": [
-            "গুরুত্বপূর্ণ সীমারেখা: র‍্যাডক্লিফ লাইন (ভারত-পাকিস্তান ও ভারত-বাংলাদেশ ১৯৪৭), ম্যাকমোহন লাইন (ভারত-চীন), ডুরান্ড লাইন (পাকিস্তান-আফগানিস্তান), লাইন অব কন্ট্রোল / LoC (ভারত-পাকিস্তান কাশ্মীর), ৩৮তম অক্ষরেখা (উত্তর-দক্ষিণ কোরিয়া), ৪৯তম অক্ষরেখা (যুক্তরাষ্ট্র-কানাডা), ওডার-নিস লাইন (জার্মানি-পোল্যান্ড), ম্যাজিনো লাইন (ফ্রান্স-জার্মানি)।",
-            "প্রণালী (Strait) কী?: দুটি বৃহৎ জলরাশিকে যুক্ত করে এবং দুটি স্থলভাগকে পৃথক করে!",
-            "বিশ্বের সেরা ৫টি প্রণালী: (১) হরমুজ প্রণালী: পারস্য উপসাগর ও ওমান উপসাগর (বিশ্বের ২০% তেল পরিবহন—ইরান-ওমান); (২) মালাক্কা প্রণালী: বঙ্গোপসাগর/আন্দামান ও জাভা/দক্ষিণ চীন সাগর (মালয়েশিয়া-ইন্দোনেশিয়া—বিশ্বের ব্যস্ততম); (৩) জিব্রাল্টার প্রণালী: আটলান্টিক ও ভূমধ্যসাগর (ইউরোপ/স্পেন ও আফ্রিকা/মরক্কো); (৪) বেরিং প্রণালী: এশিয়া ও উত্তর আমেরিকা (রাশিয়া-আলাস্কা); (৫) বাব-এল-মান্দেব: লোহিত সাগর ও এডেন উপসাগর ('অশ্রুর দরজা'—ইয়েমেন ও জিবুতি)।",
-            "বসফরাস ও দার্দানেলিস: তুরস্কের এশিয়া ও ইউরোপ অংশকে পৃথক করে বসফরাস প্রণালী (যুক্ত করে কৃষ্ণসাগর ও মর্মর সাগর)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>খাল (Canal) ট্র্যাপ:</strong><br>• <strong>সুয়েজ খাল (মিশর, ১৮৬৯):</strong> লোহিত সাগর ও ভূমধ্যসাগরকে যুক্ত করেছে (ইউরোপ-এশিয়ার নৌপথ)।<br>• <strong>পানামা খাল (পানামা, ১৯১৪):</strong> আটলান্টিক ও প্রশান্ত মহাসাগরকে যুক্ত করেছে!<br>• <strong>পক প্রণালী (Palk Strait):</strong> ভারত ও শ্রীলঙ্কাকে পৃথক করেছে (বঙ্গোপসাগর ও মান্নার উপসাগর)!</p></div>",
-          "tips": "ট্র্যাপ এড়াও: 'ম্যাকমোহন লাইন' = ভারত ও চীন; 'ডুরান্ড লাইন' = পাকিস্তান ও আফগানিস্তান; '৩৮তম অক্ষরেখা' = দুই কোরিয়া!"
-        },
-        {
-          "id": "slide_mod_gk_14_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "সীমারেখা ও প্রণালীসমূহ",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -28693,25 +28047,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: 'জাতীয় প্রতীক' ও 'সরকারি মনোগ্রাম' এক নয়! সরকারি মনোগ্রামে লাল বৃত্তের মাঝে বাংলাদেশের মানচিত্র ও চারপাশে চারটি তারা ও 'গণপ্রজাতন্ত্রী বাংলাদেশ সরকার' লেখা থাকে (নকশা: এ. এন. সাহা)!"
         },
         {
-          "id": "slide_mod_gk_15_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "শাসনব্যবস্থা ও জাতীয় প্রতীক",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "বাংলাদেশের শাসনব্যবস্থা, বিচার বিভাগ, জাতীয় সংসদ ও জাতীয় প্রতীক সমগ্র",
-          "title": "জাতীয় সংসদ, বিচার বিভাগ ও জাতীয় প্রতীকসমূহ: সূক্ষ্ম ট্র্যাপ",
-          "subtitle": "সংসদের আসন ও কোরাম • সুপ্রিম কোর্ট • জাতীয় প্রতীক ও মনোগ্রাম",
-          "highlights": [
-            "জাতীয় সংসদ: মোট আসন ৩৫০টি (৩০০ প্রত্যক্ষ নির্বাচিত + ৫০ সংরক্ষিত নারী আসন); কোরাম = ৬০ জন; স্পিকার ও ডেপুটি স্পিকার থাকেন; স্থপতি লুই আই কান (উদ্বোধন ২৮ জানুয়ারি ১৯৮২; প্রথম অধিবেশন ১৫ ফেব্রুয়ারি ১৯৮২)!",
-            "স্থানীয় সরকার ও প্রশাসনিক কাঠামো: বিভাগ ৮টি (সর্বশেষ ময়মনসিংহ—২০১৫), জেলা ৬৪টি, উপজেলা ৪৯৫টি, সিটি কর্পোরেশন ১২টি (সর্বশেষ ময়মনসিংহ)। পার্বত্য জেলা ৩টি (রাঙামাটি, বান্দরবান, খাগড়াছড়ি)।",
-            "বিচার বিভাগ ও প্রধান: সুপ্রিম কোর্টের ২টি বিভাগ—আপিল বিভাগ ও হাইকোর্ট বিভাগ। নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক হয় = ১ নভেম্বর ২০০৭ (মাজদার হোসেন মামলা)! রাষ্ট্রপতির শপথ পড়ান = স্পিকার; প্রধানমন্ত্রীর শপথ = রাষ্ট্রপতি; প্রধান বিচারপতির শপথ = রাষ্ট্রপতি!",
-            "জাতীয় প্রতীক ও পতাকা: জাতীয় প্রতীকের (পানিতে ভাসমান শাপলা, দুপাশে ধানের শীষ, ওপরে পাটগাছের ৩টি পাতা ও ৪টি তারা—মোট ৪টি মূলনীতি) নকশাকার = কামরুল হাসান। জাতীয় পতাকার দৈর্ঘ্য:প্রস্থ = ১০:৬ (বা ৫:৩); লাল বৃত্তের ব্যাসার্ধ দৈর্ঘ্যের ১/৫ অংশ এবং বৃত্তের কেন্দ্র অনুভূমিকভাবে ৯/২০ অংশে অবস্থিত!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>জাতীয় দিবস ও পুরস্কার ট্র্যাপ:</strong><br>• বাংলাদেশের সর্বোচ্চ বেসামরিক পুরস্কার = স্বাধীনতা পুরস্কার (১৯৭৭ থেকে), ২য় = একুশে পদক (১৯৭৬ থেকে)।<br>• জাতীয় সংগীত ('আমার সোনার বাংলা', ২৫ লাইনের 'স্বরবিতান' থেকে প্রথম ১০ লাইন কণ্ঠে ও প্রথম ৪ লাইন যন্ত্রসংগীতে বাজে!)।<br>• রণসংগীত = 'চল্ চল্ চল্' (কাজী নজরুল ইসলাম, 'সন্ধ্যা' কাব্যগ্রন্থ, প্রথম ২১ লাইন/স্তবক)।</p></div>",
-          "tips": "সতর্কতা: 'জাতীয় প্রতীক' ও 'সরকারি মনোগ্রাম' এক নয়! সরকারি মনোগ্রামে লাল বৃত্তের মাঝে বাংলাদেশের মানচিত্র ও চারপাশে চারটি তারা ও 'গণপ্রজাতন্ত্রী বাংলাদেশ সরকার' লেখা থাকে (নকশা: এ. এন. সাহা)!"
-        },
-        {
           "id": "slide_mod_gk_15_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -29114,25 +28449,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_16_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "নদ-নদী, ভূগোল ও সমুদ্রসীমা",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "বাংলাদেশের নদ-নদী, ভৌগোলিক পরিচিতি, উপজাতি ও সমুদ্রসীমা বিজয়",
-          "title": "নদ-নদী, উপজাতি ও সমুদ্রসীমা বিজয়: ঢাবির শীর্ষ কনফিউশন",
-          "subtitle": "নদীগুলোর উৎপত্তি ও মিলনস্থল • বৃহত্তম উপজাতি • ১,১৮,৮১৩ বর্গকিমি সমুদ্রসীমা",
-          "highlights": [
-            "প্রধান নদ-নদী ও মিলনস্থল: পদ্মা (গঙ্গা) + যমুনা = গোয়ালন্দ (রাজবাড়ী); পদ্মা + মেঘনা = চাঁদপুর; পুরাতন ব্রহ্মপুত্র + মেঘনা = ভৈরব বাজার। (ভারতে ফারাক্কা বাঁধ নির্মিত গঙ্গা নদীর ওপর; তিস্তা নদী এসেছে সিকিম থেকে—লালমনিরহাট দিয়ে প্রবেশ করে; সুরমা-কুশিয়ারা উৎপন্ন বরাক নদী থেকে সিলেটের জকিগঞ্জের অমলশিদে)!",
-            "নদী বিভ্রান্তি: বাংলাদেশের দীর্ঘতম নদী = সুরমা/মেঘনা (প্রশস্ততম মেঘনা; আন্তর্জাতিক নদী ৫৭টি—৫৪টি ভারতের সাথে, ৩টি মিয়ানমারের সাথে: নাফ, সাঙ্গু, মাতামুহুরী); একমাত্র নিজস্ব উৎপত্তির নদী (ভারত-মিয়ানমারে যায়নি) = হালদা ও সাঙ্গু নয়—হালদা (খাগড়াছড়ির বদনাতলী থেকে উৎপন্ন হয়ে কর্ণফুলীতে পড়ে; আর সাঙ্গু মিয়ানমার থেকে আসে—তাই হালদা হলো নিজস্ব উৎপত্তির প্রাকৃতিক মৎস্য প্রজনন ক্ষেত্র)!",
-            "উপজাতি/ক্ষুদ্র নৃগোষ্ঠী (মোট ৫০টি সরকারি স্বীকৃত): সর্ববৃহৎ = চাকমা (প্রধানত রাঙামাটি-খাগড়াছড়ি); ২য় = মারমা (বান্দরবান); ৩য় = সাঁওতাল (নয়, ত্রিপুরা/সাঁওতাল—জনশুমারি অনুযায়ী চাকমা > মারমা > ত্রিপুরা/সাঁওতাল); গারোদের বাস = ময়মনসিংহ/নেত্রকোনার বিরিশিরি; রাখাইন = কক্সবাজার-পটুয়াখালী; মণিপুরি ও খাসিয়া = সিলেট-মৌলভীবাজার।",
-            "সমুদ্রসীমা বিজয়: মিয়ানমারের সাথে জয় ১৪ মার্চ ২০১২ (ITLOS - হামবুর্গ, জার্মানি); ভারতের সাথে জয় ৭ জুলাই ২০১৪ (PCA - হেগ, নেদারল্যান্ডস—২৫,৬০২ বর্গকিমির মধ্যে ১৯,৪৬৭ বর্গকিমি বাংলাদেশ পায়)। বাংলাদেশের মোট সমুদ্রসীমা = ১,১৮,৮১৩ বর্গকিলোমিটার (২০০ নটিক্যাল মাইল একচ্ছত্র অর্থনৈতিক অঞ্চল)!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>সীমান্ত ও ভৌগোলিক রেকর্ড:</strong><br>• বাংলাদেশের সাথে ভারতের সীমান্তবর্তী জেলা = ৩০টি (মিয়ানমারের সাথে ৩টি: রাঙামাটি, বান্দরবান, কক্সবাজার; রাঙামাটি একমাত্র জেলা যার ভারত ও মিয়ানমার উভয়ের সাথে সীমান্ত আছে!)।<br>• বাংলাদেশের মোট সীমান্ত দৈর্ঘ্য = ৫,১৩৮ কিমি (স্থলসীমান্ত ৪,৪২৭ কিমি: ভারত ৪,১৫৬ কিমি + মিয়ানমার ২৭১ কিমি; এবং সমুদ্র উপকূল ৭১১ কিমি)।<br>• 'ছিটমহল' বিনিময় কার্যকর হয় = ১ আগস্ট ২০১৫ (বাংলাদেশ পায় ১১১টি ছিটমহল ও ভারত পায় ৫১টি)!</p></div>",
-          "tips": "সতর্কতা: বাংলাদেশের একমাত্র জেলা যেটি ভারত ও মিয়ানমার উভয়ের সাথেই সীমান্ত যুক্ত = 'রাঙামাটি'!"
-        },
-        {
-          "id": "slide_mod_gk_16_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "নদ-নদী, ভূগোল ও সমুদ্রসীমা",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -29567,25 +28883,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: ১ম বিশ্বযুদ্ধ শুরু ২৮ জুলাই ১৯১৪; ২য় বিশ্বযুদ্ধ শুরু ১ সেপ্টেম্বর ১৯৩৯; আর 'বাস্তিল দুর্গের পতন' ১৪ জুলাই ১৭৮৯!"
         },
         {
-          "id": "slide_mod_gk_17_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "বিশ্ব ইতিহাস, বিপ্লব ও বিশ্বযুদ্ধ",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "বিশ্ব ইতিহাস, প্রধান বিপ্লবসমূহ (ফরাসি, রুশ, শিল্প) ও বিশ্বযুদ্ধ সমগ্র",
-          "title": "ফরাসি, রুশ, শিল্প বিপ্লব ও দুই বিশ্বযুদ্ধ: সূক্ষ্ম কনফিউশন",
-          "subtitle": "বাস্তিল দুর্গ • বলশেভিক বিপ্লব • ডানকার্ক-স্ট্যালিনগ্রাদ • হিরোশিমা-নাগাসাকি",
-          "highlights": [
-            "শিল্প বিপ্লব (১৭৬০-১৮৪০): শুরু হয় ইংল্যান্ডে (বাষ্পীয় ইঞ্জিন—জেমস ওয়াট, টেক্সটাইল শিল্প); দ্বিতীয় শিল্প বিপ্লব বিদ্যুৎ, তৃতীয় কম্পিউটার/ইন্টারনেট, চতুর্থ শিল্প বিপ্লব (4IR) = AI, রোবটিক্স, IoT (ধারণা দেন ক্লাউস শোয়াব)।",
-            "ফরাসি বিপ্লব (১৭৮৯): 'স্বাধীনতা, সাম্য, ভ্রাতৃত্ব' (Liberty, Equality, Fraternity); বাস্তিল দুর্গের পতন = ১৪ জুলাই ১৭৮৯ (ফ্রান্সের জাতীয় দিবস); সম্রাট ষোড়শ লুইয়ের পতন ও গিলোটিনে মৃত্যু; দার্শনিক = ভলতেয়ার, রুশো ('Social Contract'), মন্তেস্কু।",
-            "রুশ বিপ্লব / বলশেভিক বিপ্লব (১৯১৭): 'অক্টোবর বিপ্লব' (৭ নভেম্বর ১৯১৭—পুরোনো রুশ ক্যালেন্ডারে ২৫ অক্টোবর); নেতা ভ্লাদিমির ইলিচ লেনিন; জার দ্বিতীয় নিকোলাসের পতন ও সোভিয়েত ইউনিয়ন প্রতিষ্ঠা (১৯২২)।",
-            "প্রথম ও দ্বিতীয় বিশ্বযুদ্ধ: ১ম বিশ্বযুদ্ধ (২৮ জুলাই ১৯১৪ – ১১ নভেম্বর ১৯১৮; কারণ অস্ট্রিয়ার যুবরাজ ফ্রাঞ্জ ফার্ডিনান্ড হত্যা [সারায়েভো]; ভার্সাই চুক্তি ১৯১৯)। ২য় বিশ্বযুদ্ধ (১ সেপ্টেম্বর ১৯৩৯ জার্মানির পোল্যান্ড আক্রমণ – ২ সেপ্টেম্বর ১৯৪৫; ডি-ডে/নরম্যান্ডি ল্যান্ডিং ৬ জুন ১৯৪৪; হিরোশিমা ৬ আগস্ট ১৯৪৫ ['লিটল বয়'] ও নাগাসাকি ৯ আগস্ট ১৯৪৫ ['ফ্যাট ম্যান'])!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>স্নায়ুযুদ্ধ (Cold War, ১৯৪৭-১৯৯১) ও বড় পতনসমূহ:</strong><br>• বার্লিন প্রাচীর নির্মিত হয় = ১৯৬১, ভাঙা হয় = ৯ নভেম্বর ১৯৮৯; দুই জার্মানি একত্রিত হয় = ৩ অক্টোবর ১৯৯০।<br>• সোভিয়েত ইউনিয়ন আনুষ্ঠানিকভাবে বিলুপ্ত হয় = ২৬ ডিসেম্বর ১৯৯১ (শেষ প্রেসিডেন্ট মিখাইল গর্বাচেভ—তাঁর নীতি 'গ্লাসনস্ত' ও 'পেরেস্ত্রোইকা')।<br>• আমেরিকার স্বাধীনতা যুদ্ধ = ৪ জুলাই ১৭৭৬ (নেতা জর্জ ওয়াশিংটন)!</p></div>",
-          "tips": "সতর্কতা: ১ম বিশ্বযুদ্ধ শুরু ২৮ জুলাই ১৯১৪; ২য় বিশ্বযুদ্ধ শুরু ১ সেপ্টেম্বর ১৯৩৯; আর 'বাস্তিল দুর্গের পতন' ১৪ জুলাই ১৭৮৯!"
-        },
-        {
           "id": "slide_mod_gk_17_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -29988,25 +29285,6 @@ const MEGA_BOOK_LIBRARY = {
           "id": "slide_mod_gk_18_lec_5",
           "type": "lecture",
           "badgeIcon": "5",
-          "badgeText": "নোবেল, চুক্তি ও পরিবেশ সম্মেলন",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "নোবেল পুরস্কার সমগ্র, আন্তর্জাতিক চুক্তি ও পরিবেশ সম্মেলন (COP/Paris)",
-          "title": "নোবেল পুরস্কার, আন্তর্জাতিক চুক্তি ও জলবায়ু সম্মেলন (COP)",
-          "subtitle": "প্রথম ও সাম্প্রতিক নোবেল • প্যারিস চুক্তি ও কিয়োটো প্রটোকল • গ্রিনহাউস",
-          "highlights": [
-            "নোবেল পুরস্কার: প্রবর্তিত হয় ১৯০১ সালে (আলফ্রেড নোবেলের উইল অনুযায়ী—ডিনামাইটের আবিষ্কারক)। শুরুতে ৫টি বিষয়ে ছিল; অর্থনীতি যুক্ত হয় ১৯৬৯ সালে (সুইডেনের কেন্দ্রীয় ব্যাংকের অর্থায়নে)। ৫টি স্টকহোম (সুইডেন) থেকে, কিন্তু 'শান্তি' পুরস্কার দেওয়া হয় অসলো (নরওয়ে) থেকে!",
-            "এশীয় ও বাঙালি নোবেল: প্রথম এশীয় ও বাঙালি = রবীন্দ্রনাথ ঠাকুর (১৯১৩, গীতাঞ্জলি-র ইংরেজি অনুবাদ 'Song Offerings'); ১ম বাংলাদেশি = ড. মুহাম্মদ ইউনূস ও গ্রামীণ ব্যাংক (২০০৬, শান্তিতে); অমর্ত্য সেন (১৯৯৮, অর্থনীতি) ও অভিজিৎ বিনায়ক বন্দ্যোপাধ্যায় (২০১৯, অর্থনীতি)!",
-            "প্রথম নারী ও দুবার নোবেল: প্রথম নারী = মাদাম মেরি কুরি (১৯০৩ পদার্থ ও ১৯১১ রসায়ন—একমাত্র নারী যিনি দুবার পেয়েছেন এবং দুটি ভিন্ন বিজ্ঞানে!); দুটি ভিন্ন বিষয়ে (রসায়ন ও শান্তি) = লিনাস পাউলিং। একমাত্র প্রতিষ্ঠান যেটি ৩ বার শান্তিতে নোবেল পেয়েছে = রেডক্রস!",
-            "পরিবেশ সম্মেলন ও চুক্তি: ধরিত্রী সম্মেলন = ১৯৯২ (রিও ডি জেনিরো, ব্রাজিল); কিয়োটো প্রটোকল = ১৯৯৭ (কার্যকর ২০০৫—গ্রিনহাউস গ্যাস কমানো); প্যারিস জলবায়ু চুক্তি (COP21) = ২০১৫ (বৈশ্বিক তাপমাত্রা বৃদ্ধি ২°C-এর নিচে ও ১.৫°C-তে সীমিত রাখা); মন্ট্রিল প্রটোকল = ১৯৮৭ (ওজোন স্তর রক্ষায় CFC নিয়ন্ত্রণ); COP28 = দুবাই (২০২৩), COP29 = বাকু, আজারবাইজান (২০২৪)।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>মরণোত্তর নোবেল ও প্রত্যাখ্যান:</strong><br>• ১৯৭৪ সাল থেকে মরণোত্তর নোবেল দেওয়া বন্ধ (তবে ঘোষণা হওয়ার পর মারা গেলে ব্যতিক্রম হয়, যেমন রাল্ফ স্টেইনম্যান ২০১১)।<br>• নোবেল প্রত্যাখ্যান করেছেন দুজন: জ্যাঁ পল সার্ত্রে (১৯৬৪, সাহিত্য—স্বেচ্ছায়) এবং লি ডাক থো (১৯৭৩, শান্তি—ভিয়েতনামের)।</p></div>",
-          "tips": "সতর্কতা: নোবেলের ৬টি শাখার মধ্যে ৫টি দেওয়া হয় সুইডেনের স্টকহোম থেকে, শুধুমাত্র 'শান্তি' পুরস্কার দেওয়া হয় নরওয়ের অসলো থেকে!"
-        },
-        {
-          "id": "slide_mod_gk_18_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
           "badgeText": "নোবেল, চুক্তি ও পরিবেশ সম্মেলন",
           "subject": "gk",
           "subjectBn": "সাধারণ জ্ঞান",
@@ -30441,25 +29719,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: 'জাপানের পার্লামেন্ট' = ডায়েট (Diet); 'ইসরায়েলের পার্লামেন্ট' = নেসেট (Knesset); আর 'রাশিয়ার নিম্নকক্ষ' = ডুমা (Duma)!"
         },
         {
-          "id": "slide_mod_gk_19_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "রাজধানী, মুদ্রা, পার্লামেন্ট ও উপনাম",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "বিশ্বের রাজধানী, মুদ্রা, পার্লামেন্ট ও ভৌগোলিক উপনাম সমগ্র",
-          "title": "বিশ্বের বিভ্রান্তিকর রাজধানী, মুদ্রা, পার্লামেন্ট ও উপনামসমূহ",
-          "subtitle": "যেগুলোতে ৯০% শিক্ষার্থী বড় শহরকে রাজধানী ভেবে ভুল করে!",
-          "highlights": [
-            "বড় শহর বনাম আসল রাজধানী ট্র্যাপ: অস্ট্রেলিয়া = ক্যানবেরা (সিডনি/মেলবোর্ন নয়!); কানাডা = অটোয়া (টরন্টো নয়!); ব্রাজিল = ব্রাসিলিয়া (রিও/সাও পাওলো নয়!); তুরস্ক = আঙ্কারা (ইস্তানবুল নয়!); সুইজারল্যান্ড = বার্ন (জুরিখ/জেনেভা নয়!); মিয়ানমার = নেপিডো (ইয়াঙ্গুন নয়!); দক্ষিণ আফ্রিকা = প্রিটোরিয়া/কেপটাউন/ব্লুমফন্টেইন (জোহানেসবার্গ নয়!); কাজাখস্তান = আস্তানা (নুর-সুলতান ছিল, ২০২২-এ আবার আস্তানা)।",
-            "মুদ্রা ট্র্যাপ: জাপান (ইয়েন) বনাম চীন (ইউয়ান/রেনমিনবি); দক্ষিণ কোরিয়া (ওন); সৌদি/কাতার/ইরান (রিয়াল—ইরানের নতুন প্রস্তাবিত মুদ্রা 'তোমান'); ইসরায়েল (শেকেল); সুইজারল্যান্ড (সুইস ফ্রাঁ—ইউরো নয়!); ভুটান (গুলট্রাম); মালদ্বীপ (রুফিয়া); সুইডেন (ক্রোনা)।",
-            "বিখ্যাত পার্লামেন্ট: বাংলাদেশ (জাতীয় সংসদ), ভারত (লোকসভা ও রাজ্যসভা), যুক্তরাষ্ট্র (কংগ্রেস—সিনেট ও হাউজ অব রিপ্রেজেন্টেটিভস), রাশিয়া (ডুমা), জাপান (ডায়েট), ইরান (মজলিস), ইসরায়েল (নেসেট), আফগানিস্তান (লয়া জিরগা), মালদ্বীপ (মজলিস), নরওয়ে (স্টর্টিং)।",
-            "ভৌগোলিক উপনাম: নিষিদ্ধ শহর = লাসা (তিব্বত); নিশীথ সূর্যের দেশ = নরওয়ে; সূর্যোদয়ের দেশ = জাপান; হাজার হ্রদের দেশ = ফিনল্যান্ড; বজ্রপাতের দেশ = ভুটান; সাদা হাতির দেশ = থাইল্যান্ড; ইউরোপের ক্রীড়াঙ্গন = সুইজারল্যান্ড; চিরশান্তির শহর = রোম; সাত পাহাড়ের শহর = রোম; মুক্তার দ্বীপ = বাহরাইন; ভূমিকম্পের দেশ = জাপান।"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>প্রাচীন ও বর্তমান নাম ট্র্যাপ:</strong><br>• ইরান ← পারস্য; ইরাক ← মেসোপটেমিয়া; থাইল্যান্ড ← শ্যামদেশ; মিয়ানমার ← বার্মা; শ্রীলঙ্কা ← সিলন; জিম্বাবুয়ে ← দক্ষিণ রোডেশিয়া; তাইওয়ান ← ফরমোজা; ইথিওপিয়া ← আবিসিনিয়া; ইস্তানবুল ← কনস্ট্যান্টিনোপল!</p></div>",
-          "tips": "সতর্কতা: 'জাপানের পার্লামেন্ট' = ডায়েট (Diet); 'ইসরায়েলের পার্লামেন্ট' = নেসেট (Knesset); আর 'রাশিয়ার নিম্নকক্ষ' = ডুমা (Duma)!"
-        },
-        {
           "id": "slide_mod_gk_19_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -30878,25 +30137,6 @@ const MEGA_BOOK_LIBRARY = {
           "tips": "সতর্কতা: সংবিধান সংস্কার কমিশনের প্রধান অধ্যাপক আলী রীয়াজ এবং নির্বাচন ব্যবস্থা সংস্কার কমিশনের প্রধান ড. বদিউল আলম মজুমদার!"
         },
         {
-          "id": "slide_mod_gk_20_lec_6",
-          "type": "lecture",
-          "badgeIcon": "6",
-          "badgeText": "সাম্প্রতিক ও বিজ্ঞান-প্রযুক্তি",
-          "subject": "gk",
-          "subjectBn": "সাধারণ জ্ঞান",
-          "topic": "সাম্প্রতিক বাংলাদেশ, বৈশ্বিক ভূরাজনীতি ও বিজ্ঞান-প্রযুক্তি মাইলফলক",
-          "title": "সাম্প্রতিক বাংলাদেশ, বৈশ্বিক ভূরাজনীতি ও বিজ্ঞান মাইলফলক",
-          "subtitle": "সংস্কার কমিশন • বৈশ্বিক সূচক • AI, মহাকাশ ও ক্রীড়াঙ্গন",
-          "highlights": [
-            "বাংলাদেশ ২০২৪-২৬ সাম্প্রতিক: প্রধান উপদেষ্টা ড. মুহাম্মদ ইউনূস (অন্তর্বর্তী সরকার, ৮ আগস্ট ২০২৪); সংবিধান সংস্কার কমিশনের প্রধান = অধ্যাপক আলী রীয়াজ; নির্বাচন ব্যবস্থা সংস্কার = বদিউল আলম মজুমদার; পুলিশ সংস্কার = সফর রাজ হোসেন; জনপ্রশাসন = আবদুল মুয়ীদ চৌধুরী; বিচার বিভাগ = বিচারপতি শাহ আবু নাঈম মমিনুর রহমান; দুর্নীতি দমন = ইফতেখারুজ্জামান!",
-            "অর্থনীতি ও ব্যাংকিং: বাংলাদেশ ব্যাংকের বর্তমান গভর্নর (আগস্ট ২০২৪-পরবর্তী) = ড. আহসান এইচ. মনসুর; বৈদেশিক মুদ্রার রিজার্ভ ও রেমিট্যান্স প্রবাহে প্রবাসী আয় প্রধান চালিকাশক্তি।",
-            "বিজ্ঞান ও মহাকাশ: জেমস ওয়েব স্পেস টেলিস্কোপ (JWST - নাসা/ইসা/সিএসএ, উৎক্ষেপণ ২৫ ডিসেম্বর ২০২১); ভারতের চন্দ্রযান-৩ (২৩ আগস্ট ২০২৩ চাঁদের দক্ষিণ মেরুতে প্রথম অবতরণ); জেনারেটিভ AI বিপ্লব (ChatGPT, Gemini, DeepSeek) ও কোয়ান্টাম কম্পিউটিং।",
-            "ক্রীড়াঙ্গন ও আন্তর্জাতিক: বাংলাদেশ নারী ফুটবল দল ২০২২ ও ২০২৪ সালে পরপর দুবার SAFF নারী চ্যাম্পিয়নশিপ জয় করে (কাঠমান্ডুতে নেপালকে হারিয়ে)! ২০২৪ প্যারিস অলিম্পিকে সর্বোচ্চ পদক = যুক্তরাষ্ট্র (স্বর্ণ ৪০, মোট ১২৬—চীনেরও ৪০ স্বর্ণ); টি-টোয়েন্টি বিশ্বকাপ ২০২৪ চ্যাম্পিয়ন = ভারত; কোপা আমেরিকা ২০২৪ = আর্জেন্টিনা; ইউরো ২০২৪ = স্পেন!"
-          ],
-          "bodyHtml": "<div class=\"deck-card-body\"><p><strong>আরেকটি গুরুত্বপূর্ণ সাম্প্রতিক তথ্য:</strong><br>• ব্রিকস-এর 'নিউ ডেভেলপমেন্ট ব্যাংক' (NDB)-এ বাংলাদেশ যোগ দেয় = ২০২১ সালে।<br>• বাংলাদেশের প্রথম মেয়েদের সাফ শিরোপা = ২০২২ (কোচ গোলাম রব্বানী ছোটন), এবং ২য় শিরোপা = ২০২৪ (কোচ পিটার বাটলার, ঋতুপর্ণা চাকমার গোল—ম্যাচ ও টুর্নামেন্ট সেরা)!</p></div>",
-          "tips": "সতর্কতা: সংবিধান সংস্কার কমিশনের প্রধান অধ্যাপক আলী রীয়াজ এবং নির্বাচন ব্যবস্থা সংস্কার কমিশনের প্রধান ড. বদিউল আলম মজুমদার!"
-        },
-        {
           "id": "slide_mod_gk_20_mcq_1",
           "type": "mcq",
           "year": "DU স্পেশাল",
@@ -31187,3 +30427,6 @@ const MEGA_BOOK_LIBRARY = {
     }
   ]
 };
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { MEGA_BOOK_LIBRARY };
+}

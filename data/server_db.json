@@ -3427,12 +3427,59 @@
       "username": "Hameem Mahmud (Admin)",
       "createdAt": "2026-11-30T15:41:59.941Z",
       "expiresAt": 1796139719941
+    },
+    "adm_16ea5aefdfc75e094e3e48d48b475a9b8be1dafdd3cce861": {
+      "sessionId": "asid_19fe80bddc72e337",
+      "role": "admin",
+      "username": "admin",
+      "device": "Web Browser",
+      "userAgent": "Unknown Device",
+      "ip": "127.0.0.1",
+      "createdAt": "2026-12-16T07:19:10.891Z",
+      "lastActiveAt": "2026-12-16T07:19:10.891Z",
+      "expiresAt": 1797491950891
+    },
+    "adm_c60929e243f680843f179c495b6e10d11b187d25e2db8d65": {
+      "sessionId": "asid_2e6bd107177d7cde",
+      "role": "admin",
+      "username": "admin",
+      "device": "Web Browser",
+      "userAgent": "Unknown Device",
+      "ip": "127.0.0.1",
+      "createdAt": "2026-12-16T07:19:10.905Z",
+      "lastActiveAt": "2026-12-16T07:19:10.905Z",
+      "expiresAt": 1797491950905
+    },
+    "adm_ec33b150eaeb76d47d66a75665023bead4d9cc9fb6558d8a": {
+      "sessionId": "asid_b3de7f41fd7063b4",
+      "role": "admin",
+      "username": "admin",
+      "device": "Web Browser",
+      "userAgent": "Unknown Device",
+      "ip": "127.0.0.1",
+      "createdAt": "2026-12-16T07:22:39.606Z",
+      "lastActiveAt": "2026-12-16T07:22:39.606Z",
+      "expiresAt": 1797492159606
+    },
+    "adm_ebd9fe01a6dcdcd4ea8e404798d23e997f0356bcd120a916": {
+      "sessionId": "asid_0827e4528536ac81",
+      "role": "admin",
+      "username": "admin",
+      "device": "Web Browser",
+      "userAgent": "Unknown Device",
+      "ip": "127.0.0.1",
+      "createdAt": "2026-12-16T07:22:39.619Z",
+      "lastActiveAt": "2026-12-16T07:22:39.619Z",
+      "expiresAt": 1797492159619
     }
   },
   "adminConfig": {
     "username": "admin",
-    "passwordHash": "870517dc1afbbd8285cf0e1dec5fd561fc0b06894308048c4f3f8eda835c209a",
-    "updatedAt": "2026-11-30T15:38:50.901Z"
+    "salt": "956a84601324349730f6e9e063f684f7",
+    "hashIterations": 100000,
+    "passwordHash": "0e8df05e129566d3a2220e24471a870b9f06b76df7294975e52186c490909905",
+    "recoveryEmail": "",
+    "updatedAt": "2026-12-16T07:22:39.606Z"
   },
   "feedback": [
     {
@@ -3458,5 +3505,60 @@
       "status": "open"
     }
   ],
-  "telegramConfig": null
+  "telegramConfig": null,
+  "userSessions": {},
+  "cms": {
+    "questions": [],
+    "books": [],
+    "routine": [],
+    "slides": [],
+    "deletedIds": {
+      "questions": [],
+      "books": [],
+      "routine": [],
+      "slides": []
+    },
+    "updatedAt": null
+  },
+  "notices": [],
+  "oauthConfig": {
+    "googleClientId": "",
+    "facebookAppId": "",
+    "updatedAt": null
+  },
+  "auditLogs": [
+    {
+      "id": "aud_1797405759619_7b0f9b",
+      "timestamp": "2026-12-16T07:22:39.619Z",
+      "actor": "admin",
+      "action": "ADMIN_LOGIN",
+      "target": "Admin Portal",
+      "details": "IP: 127.0.0.1"
+    },
+    {
+      "id": "aud_1797405759606_813286",
+      "timestamp": "2026-12-16T07:22:39.606Z",
+      "actor": "admin",
+      "action": "ADMIN_SETUP",
+      "target": "admin",
+      "details": "Admin credentials configured"
+    },
+    {
+      "id": "aud_1797405550905_bf37e8",
+      "timestamp": "2026-12-16T07:19:10.905Z",
+      "actor": "admin",
+      "action": "ADMIN_LOGIN",
+      "target": "Admin Portal",
+      "details": "IP: 127.0.0.1"
+    },
+    {
+      "id": "aud_1797405550891_c2faca",
+      "timestamp": "2026-12-16T07:19:10.891Z",
+      "actor": "admin",
+      "action": "ADMIN_SETUP",
+      "target": "admin",
+      "details": "Admin credentials configured"
+    }
+  ],
+  "recoveryStore": {}
 }

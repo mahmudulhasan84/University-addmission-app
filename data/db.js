@@ -477,18 +477,29 @@ const DUBankDB = (() => {
         : (typeof MEGA_BOOK_LIBRARY !== 'undefined' ? MEGA_BOOK_LIBRARY : megaLibrary);
       const mod = (lib.modules || []).find(m => m.id === moduleId);
       const list = [];
+      const seen = new Set();
       if (mod && mod.slides) {
-        mod.slides.filter(s => s.type === 'mcq').forEach(q => list.push(q));
+        mod.slides.filter(s => s.type === 'mcq').forEach(q => {
+          const key = (q && q.question ? q.question.trim() : '');
+          if (key && !seen.has(key)) {
+            seen.add(key);
+            list.push(q);
+          }
+        });
       }
       const drills = chapterDrillsData || (typeof CHAPTER_DRILLS !== 'undefined' ? CHAPTER_DRILLS : null);
       if (drills && drills[moduleId] && drills[moduleId].mcqs) {
         drills[moduleId].mcqs.forEach(q => {
-          list.push({
-            ...q,
-            type: "mcq",
-            subjectBn: mod ? mod.tag : "বিষয় ড্রিল",
-            topic: mod ? mod.title : ""
-          });
+          const key = (q && q.question ? q.question.trim() : '');
+          if (key && !seen.has(key)) {
+            seen.add(key);
+            list.push({
+              ...q,
+              type: "mcq",
+              subjectBn: mod ? mod.tag : "বিষয় ড্রিল",
+              topic: mod ? mod.title : ""
+            });
+          }
         });
       }
       return list;

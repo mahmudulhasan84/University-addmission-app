@@ -109,18 +109,28 @@ for (const mod of lib.modules) {
     updatedCount++;
   } else if (enGkMap[mod.id]) {
     const pack = enGkMap[mod.id];
-    const existingLecs = (mod.slides || []).filter(s => s.type === "lecture").map((s, i) => {
-      // Ensure non-empty bodyHtml on existing lecture slides
-      const clone = { ...s };
-      if (!clone.bodyHtml || clone.bodyHtml.trim() === "") {
-        const items = clone.highlights || clone.traps || [];
-        if (items.length > 0) {
-          clone.bodyHtml = `<div class="deck-card-body"><ul>${items.map(x => `<li>${x}</li>`).join("")}</ul></div>`;
+    const extraTitle = (pack.extraLectureSlide && pack.extraLectureSlide.title || "").trim();
+    const seenLecTitles = new Set();
+    const existingLecs = (mod.slides || [])
+      .filter(s => s.type === "lecture")
+      .filter(s => {
+        const t = (s.title || "").trim();
+        if (t === extraTitle || seenLecTitles.has(t)) return false;
+        seenLecTitles.add(t);
+        return true;
+      })
+      .map((s, i) => {
+        // Ensure non-empty bodyHtml on existing lecture slides
+        const clone = { ...s };
+        if (!clone.bodyHtml || clone.bodyHtml.trim() === "") {
+          const items = clone.highlights || clone.traps || [];
+          if (items.length > 0) {
+            clone.bodyHtml = `<div class="deck-card-body"><ul>${items.map(x => `<li>${x}</li>`).join("")}</ul></div>`;
+          }
         }
-      }
-      clone.badgeIcon = String(i + 1);
-      return clone;
-    });
+        clone.badgeIcon = String(i + 1);
+        return clone;
+      });
     const extraLec = buildLectureSlide(mod, pack.extraLectureSlide, existingLecs.length, meta);
     const mcqs = pack.mcqs.map((q, i) => buildMcqSlide(mod, q, i, pack.mcqs.length, meta));
     mod.slides = [...existingLecs, extraLec, ...mcqs];
@@ -170,6 +180,14 @@ for (const mod of lib.modules) {
   if (lecs.length < 5) {
     throw new Error(`Module ${mod.id} has fewer than 5 lecture slides (${lecs.length})`);
   }
+  const seenModLecTitles = new Set();
+  for (const l of lecs) {
+    const lt = (l.title || "").trim();
+    if (seenModLecTitles.has(lt)) {
+      throw new Error(`Duplicate lecture slide in ${mod.id}: ${lt}`);
+    }
+    seenModLecTitles.add(lt);
+  }
   if (mcqs.length < 15 || mcqs.length > 20) {
     throw new Error(`Module ${mod.id} MCQ count out of 15-20 range: ${mcqs.length}`);
   }
@@ -198,7 +216,10 @@ const newLibContent =
   "// ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষা (বি ইউনিট): মেগা বুক লাইব্রেরি\n" +
   "// ৭৪টি মডিউল • সমৃদ্ধ লেকচার স্লাইড ও অধ্যায়ভিত্তিক ১,১৪০+ বিশ্লেষণাত্মক MCQ\n" +
   "// ==========================================================================\n\n" +
-  "const MEGA_BOOK_LIBRARY = " + JSON.stringify(lib, null, 2) + ";\n";
+  "const MEGA_BOOK_LIBRARY = " + JSON.stringify(lib, null, 2) + ";\n" +
+  "if (typeof module !== 'undefined' && module.exports) {\n" +
+  "  module.exports = { MEGA_BOOK_LIBRARY };\n" +
+  "}\n";
 
 fs.writeFileSync(libPath, newLibContent, "utf8");
 
@@ -208,7 +229,10 @@ const newDrillsContent =
   "// ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষা: অধ্যায়ভিত্তিক MCQ ও লিখিত ড্রিল ব্যাংক\n" +
   "// ==========================================================================\n\n" +
   "const CHAPTER_DRILLS = " + JSON.stringify(drills, null, 2) + ";\n" +
-  "if (typeof window !== 'undefined') window.CHAPTER_DRILLS = CHAPTER_DRILLS;\n";
+  "if (typeof window !== 'undefined') window.CHAPTER_DRILLS = CHAPTER_DRILLS;\n" +
+  "if (typeof module !== 'undefined' && module.exports) {\n" +
+  "  module.exports = { CHAPTER_DRILLS };\n" +
+  "}\n";
 
 fs.writeFileSync(drillsPath, newDrillsContent, "utf8");
 

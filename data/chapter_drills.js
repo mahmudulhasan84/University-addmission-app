@@ -17950,3 +17950,6 @@ const CHAPTER_DRILLS = {
   }
 };
 if (typeof window !== 'undefined') window.CHAPTER_DRILLS = CHAPTER_DRILLS;
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { CHAPTER_DRILLS };
+}
