@@ -132,70 +132,127 @@ function hasPositionalOption(mcq) {
   return Array.isArray(mcq.options) && mcq.options.some(opt => POSITIONAL_OPTION_RE.test(opt));
 }
 
+function maxConsecutiveRun(arr) {
+  let maxRun = 0;
+  let curRun = 0;
+  let prev = -1;
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === prev) {
+      curRun++;
+    } else {
+      curRun = 1;
+      prev = arr[i];
+    }
+    if (curRun > maxRun) maxRun = curRun;
+  }
+  return maxRun;
+}
+
 function balanceAllMcqOptions(modules) {
-  const allMcqs = [];
+  let total = 0;
+  let skippedCount = 0;
+
+  // Assign which single index gets 3 (instead of 4) for 15-MCQ modules, balanced across all 4 indices
+  const fifteenMods = modules.filter(
+    m => m.slides.filter(s => s.type === "mcq").length % 4 === 3
+  );
+  const omitPool = [];
+  for (let i = 0; i < fifteenMods.length; i++) {
+    omitPool.push(i % 4);
+  }
+  const shuffledOmits = deterministicShuffle(
+    omitPool,
+    hashString("DU_ADMISSION_MCQ_OMIT_V2")
+  );
+  const omitByModId = new Map();
+  fifteenMods.forEach((m, i) => omitByModId.set(m.id, shuffledOmits[i]));
+
   for (const mod of modules) {
+    const modMcqs = [];
     let mcqIdx = 0;
     for (const slide of mod.slides) {
       if (slide.type === "mcq") {
-        allMcqs.push({ modId: mod.id, idx: mcqIdx++, slide });
+        modMcqs.push({
+          idx: mcqIdx++,
+          slide,
+          fixed: hasPositionalOption(slide)
+        });
       }
     }
-  }
+    total += modMcqs.length;
 
-  const fixedCounts = [0, 0, 0, 0];
-  const balanceable = [];
-  let skippedCount = 0;
-
-  for (const item of allMcqs) {
-    if (hasPositionalOption(item.slide)) {
-      fixedCounts[item.slide.answer]++;
-      skippedCount++;
+    const desired = [0, 0, 0, 0];
+    const base = Math.floor(modMcqs.length / 4);
+    const rem = modMcqs.length % 4;
+    if (rem === 0) {
+      desired.fill(base);
+    } else if (rem === 3) {
+      const omitIdx = omitByModId.get(mod.id);
+      for (let k = 0; k < 4; k++) {
+        desired[k] = k === omitIdx ? base : base + 1;
+      }
     } else {
-      balanceable.push(item);
-    }
-  }
-
-  const total = allMcqs.length;
-  const base = Math.floor(total / 4);
-  const rem = total % 4;
-  const targetPool = [];
-  for (let k = 0; k < 4; k++) {
-    const desired = base + (k < rem ? 1 : 0);
-    const need = Math.max(0, desired - fixedCounts[k]);
-    for (let c = 0; c < need; c++) {
-      targetPool.push(k);
-    }
-  }
-  while (targetPool.length < balanceable.length) {
-    targetPool.push(targetPool.length % 4);
-  }
-
-  const shuffledTargets = deterministicShuffle(
-    targetPool.slice(0, balanceable.length),
-    hashString("DU_ADMISSION_MCQ_BALANCE_V1")
-  );
-
-  for (let i = 0; i < balanceable.length; i++) {
-    const { modId, idx, slide } = balanceable[i];
-    const targetAns = shuffledTargets[i];
-    const correctOption = slide.options[slide.answer];
-    const distractors = slide.options.filter((_, optIdx) => optIdx !== slide.answer);
-    const shuffledDistractors = deterministicShuffle(
-      distractors,
-      hashString(`${modId}:${idx}:${slide.question}`)
-    );
-    const newOptions = new Array(4);
-    let dIdx = 0;
-    for (let pos = 0; pos < 4; pos++) {
-      if (pos === targetAns) {
-        newOptions[pos] = correctOption;
-      } else {
-        newOptions[pos] = shuffledDistractors[dIdx++];
+      for (let k = 0; k < 4; k++) {
+        desired[k] = base + (k < rem ? 1 : 0);
       }
     }
-    slide.options = newOptions;
-    slide.answer = targetAns;
+
+    const modPool = [];
+    const fixedCounts = [0, 0, 0, 0];
+    for (const item of modMcqs) {
+      if (item.fixed) {
+        fixedCounts[item.slide.answer]++;
+        skippedCount++;
+      }
+    }
+    for (let k = 0; k < 4; k++) {
+      const need = Math.max(0, desired[k] - fixedCounts[k]);
+      for (let c = 0; c < need; c++) {
+        modPool.push(k);
+      }
+    }
+
+    const baseSeed = hashString(`DU_ADMISSION_MCQ_MOD_V2:${mod.id}`);
+    let bestTargets = null;
+    let bestRun = Infinity;
+    for (let attempt = 0; attempt < 200; attempt++) {
+      const candidate = deterministicShuffle(modPool, (baseSeed + attempt) >>> 0);
+      const fullSeq = [];
+      let p = 0;
+      for (const item of modMcqs) {
+        fullSeq.push(item.fixed ? item.slide.answer : candidate[p++]);
+      }
+      const run = maxConsecutiveRun(fullSeq);
+      if (run < bestRun) {
+        bestRun = run;
+        bestTargets = candidate;
+      }
+      if (run <= 2) break;
+    }
+
+    let tIdx = 0;
+    for (const item of modMcqs) {
+      if (item.fixed) continue;
+      const { idx, slide } = item;
+      const targetAns = bestTargets[tIdx++];
+      const correctOption = slide.options[slide.answer];
+      const distractors = slide.options.filter((_, optIdx) => optIdx !== slide.answer);
+      const shuffledDistractors = deterministicShuffle(
+        distractors,
+        hashString(`${mod.id}:${idx}:${slide.question}`)
+      );
+      const newOptions = new Array(4);
+      let dIdx = 0;
+      for (let pos = 0; pos < 4; pos++) {
+        if (pos === targetAns) {
+          newOptions[pos] = correctOption;
+        } else {
+          newOptions[pos] = shuffledDistractors[dIdx++];
+        }
+      }
+      slide.options = newOptions;
+      slide.answer = targetAns;
+    }
   }
 
   return { total, skippedCount };
