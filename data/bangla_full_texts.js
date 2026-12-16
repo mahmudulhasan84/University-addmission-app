@@ -2867,7 +2867,7 @@ window.BANGLA_FULL_TEXTS = {
           "মিথ্যা + উক = মিথুক, ঢাক + আই = ঢাকাই",
           "পাণ্ডিত্য = পণ্ডিত + য (ষ্যঞ্)"
         ],
-        "content": "<p><strong>শীর্ষ তদ্ধিত প্রত্যয় বিচ্ছেদ:</strong><br>\n• <strong>মানব:</strong> মনু + ষ্ণ (অ)<br>\n• <strong>দানব:</strong> দনু + ষ্ণ<br>\n• <strong>শৈশব:</strong> শিশু + ষ্ণ<br>\n• <strong>গৌরব:</strong> গুরু + ষ্ণ<br>\n• <strong>সৌন্দর্য:</strong> সুন্দর + ষ্যঞ্ (য)<br>\n• <strong>ধৈর্য:</strong> ধীর + ষ্যঞ্<br>\n• <strong>ধার্মিক:</strong> ধর্ম + ষ্ণিক (ইক)<br>\n• <strong>ঐতিহাসিক:</strong> ইতিহাস + ষ্ণিক<br>\n• <strong>মেধাবী:</strong> মেধা + বিন্<br>\n• <strong>মিতালী:</strong> মিতা + আলী</p>"
+        "content": "<p><strong>শীর্ষ তদ্ধিত প্রত্যয় বিচ্ছেদ:</strong><br>\n• <strong>মানব:</strong> মনু + ষ্ণ (অ)<br>\n• <strong>দানব:</strong> দনু + ষ্ণ<br>\n• <strong>শৈশব:</strong> শিশু + ষ্ণ<br>\n• <strong>গৌরব:</strong> গুরু + ষ্ণ<br>\n• <strong>সৌন্দর্য:</strong> সুন্দর + ষ্যঞ্ (য)<br>\n• <strong>ধৈর্য:</strong> ধীর + ষ্যঞ্<br>\n• <strong>ধার্মিক:</strong> ধর্ম + ষ্ণিক (ইক)<br>\n• <strong>ঐতিহাসিক:</strong> ইতিহাস + ষ্ণিক<br>\n• <strong>মেধাবী:</strong> মেধা + বিন্<br>\n• <strong>মিতালি:</strong> মিতা + আলি</p>"
       }
     ]
   },
