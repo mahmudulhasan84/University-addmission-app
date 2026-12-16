@@ -267,10 +267,10 @@ module.exports = {
       {
         question: "'The book comprises _____ ten chapters.' (Identify the correct option):",
         options: [
-          "of (preposition)",
-          "with (preposition)",
+          "use of 'of'",
+          "use of 'with'",
           "no preposition",
-          "in (preposition)"
+          "use of 'in'"
         ],
         answer: 2,
         explanation: "In active voice, 'comprise' means 'consist of' and takes NO preposition ('comprises ten chapters')."
@@ -567,7 +567,7 @@ module.exports = {
         question: "What distinguishes a Simile from a Metaphor?",
         options: [
           "Simile is used in prose, whereas Metaphor is used in poetry.",
-          "Simile uses 'like' or 'as', whereas Metaphor compares things directly.",
+          "Simile uses like or as, whereas Metaphor compares things directly.",
           "Metaphor is always longer than Simile in modern English prose.",
           "Simile compares identical things, whereas Metaphor compares unrelated nouns."
         ],
