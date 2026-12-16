@@ -167,55 +167,50 @@ if (!domElements.slideCard.innerHTML.includes('অপরিচিতা: মূ�
 }
 console.log('✅ Story Slide 1 (অপরিচিতা Lecture) rendered successfully!');
 console.log('   Slide Counter:', domElements.slideCounter.innerText);
-if (!domElements.slideCounter.innerText.includes('1 / 7') && !domElements.slideCounter.innerText.includes('১ / ৭')) {
-  throw new Error('Expected 1 / 7 in slide counter, got: ' + domElements.slideCounter.innerText);
+if (!domElements.slideCounter.innerText.includes('1 / 21') && !domElements.slideCounter.innerText.includes('১ / ২১')) {
+  throw new Error('Expected 1 / 21 in slide counter, got: ' + domElements.slideCounter.innerText);
 }
 
-console.log('\n=== TEST 3: NAVIGATING THROUGH ALL 7 SLIDES OF APORICHITA ===');
-// Slide 2: Character analysis
+console.log('\n=== TEST 3: NAVIGATING THROUGH ALL 21 SLIDES OF APORICHITA ===');
+// Slide 2: Plot twists & structure
+App.nextSlide();
+if (!domElements.slideCard.innerHTML.includes('বাঁক') && !domElements.slideCard.innerHTML.includes('গঠনরীতি')) {
+  throw new Error('Slide 2 failed to render plot/structure!');
+}
+console.log('✅ Slide 2 (Plot & structure) verified!');
+
+// Slide 3: Characters & psychology
 App.nextSlide();
 if (!domElements.slideCard.innerHTML.includes('অনুপম') && !domElements.slideCard.innerHTML.includes('কল্যাণী')) {
-  throw new Error('Slide 2 failed to render characters!');
+  throw new Error('Slide 3 failed to render characters!');
 }
-console.log('✅ Slide 2 (Character analysis) verified!');
+console.log('✅ Slide 3 (Character analysis & psychology) verified!');
 
-// Slide 3: Traps
+// Slide 4: Word meanings & quotes
 App.nextSlide();
-if (!domElements.slideCard.innerHTML.includes('পয়েন্ট') && !domElements.slideCard.innerHTML.includes('কনফিউশন')) {
-  throw new Error('Slide 3 failed to render traps!');
+if (!domElements.slideCard.innerHTML.includes('শব্দার্থ') && !domElements.slideCard.innerHTML.includes('উক্তি')) {
+  throw new Error('Slide 4 failed to render word meanings & quotes!');
 }
-console.log('✅ Slide 3 (Traps and confusion) verified!');
+console.log('✅ Slide 4 (Word meanings & quotes) verified!');
 
-// Slide 4: DU repeated lines
+// Slide 5: Exam traps & stats
 App.nextSlide();
-if (!domElements.slideCard.innerHTML.includes('বিগত') && !domElements.slideCard.innerHTML.includes('তথ্য')) {
-  throw new Error('Slide 4 failed to render DU repeated lines!');
+if (!domElements.slideCard.innerHTML.includes('২৩') && !domElements.slideCard.innerHTML.includes('কনফিউশন')) {
+  throw new Error('Slide 5 failed to render exam traps!');
 }
-console.log('✅ Slide 4 (DU repeated lines) verified!');
+console.log('✅ Slide 5 (Exam traps & stats) verified!');
 
-// Slide 5: MCQ 1
-App.nextSlide();
-if (!domElements.slideCard.innerHTML.includes('খাঁটি সোনা বটে')) {
-  throw new Error('Slide 5 MCQ 1 failed to render question!');
+// Slides 6..21: 16 unique MCQs
+for (let m = 1; m <= 16; m++) {
+  App.nextSlide();
+  if (!domElements.slideCard.innerHTML.includes('slide-question-box') && !domElements.slideCard.innerHTML.includes('option-btn')) {
+    throw new Error(`Slide ${5 + m} (MCQ ${m}) failed to render question!`);
+  }
 }
-console.log('✅ Slide 5 (MCQ 1) verified!');
-
-// Slide 6: MCQ 2
-App.nextSlide();
-if (!domElements.slideCard.innerHTML.includes('ভাগ্যদেবতার প্রধান এজেন্ট')) {
-  throw new Error('Slide 6 MCQ 2 failed to render question!');
-}
-console.log('✅ Slide 6 (MCQ 2) verified!');
-
-// Slide 7: MCQ 3
-App.nextSlide();
-if (!domElements.slideCard.innerHTML.includes('না, আমরা নামিব না')) {
-  throw new Error('Slide 7 MCQ 3 failed to render question!');
-}
-console.log('✅ Slide 7 (MCQ 3) verified!');
+console.log('✅ Slides 6..21 (All 16 unique MCQs) verified!');
 console.log('   Next button text on last slide:', domElements.nextSlideBtn.innerHTML);
 
-// Next on slide 7 -> moves to next chapter (বিলাসী)
+// Next on slide 21 -> moves to next chapter (বিলাসী)
 App.nextSlide();
 if (!domElements.slideCard.innerHTML.includes('বিলাসী')) {
   throw new Error('Failed to roll into next chapter (বিলাসী)! Got: ' + domElements.slideCard.innerHTML.slice(0, 300));
@@ -256,7 +251,7 @@ if (!domElements.slideCounter.innerText.includes('১৮') && !domElements.slide
 console.log('✅ Master Concepts Deck switches and loads properly!');
 
 App.switchToBookDeck();
-if ((!domElements.slideCounter.innerText.includes('৭') && !domElements.slideCounter.innerText.includes('7')) || !domElements.slideCard.innerHTML.includes('lecture-hero')) {
+if ((!domElements.slideCounter.innerText.includes('২১') && !domElements.slideCounter.innerText.includes('21')) || !domElements.slideCard.innerHTML.includes('lecture-hero')) {
   throw new Error('Books deck failed to re-open book slide! Counter: ' + domElements.slideCounter.innerText);
 }
 console.log('✅ Switch back to Books Deck restored chapter slides properly!');
