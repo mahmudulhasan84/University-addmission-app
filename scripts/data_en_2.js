@@ -31,10 +31,10 @@ module.exports = {
       {
         question: "If someone does a job 'by fits and starts', how do they do it?",
         options: [
-          "With great enthusiasm",
+          "With great enthusiasm and steady energy",
           "Irregularly and without steady effort",
-          "At an amazingly rapid pace",
-          "With extreme perfection"
+          "At an amazingly rapid and steady pace",
+          "With extreme care and near perfection"
         ],
         answer: 1,
         explanation: "'By fits and starts' means irregularly (in sudden bursts with pauses), whereas 'by leaps and bounds' means rapidly."
@@ -42,10 +42,10 @@ module.exports = {
       {
         question: "What is the meaning of 'To bring to book'?",
         options: [
-          "To publish a new book",
-          "To punish or call someone to account for wrongdoing",
-          "To study very hard",
-          "To record financial transactions"
+          "To publish a new literary book soon",
+          "To punish or call someone to account",
+          "To study very hard for an exam",
+          "To record all daily financial transactions"
         ],
         answer: 1,
         explanation: "'Bring to book' means to reprimand, punish, or demand an explanation from someone."
@@ -64,10 +64,10 @@ module.exports = {
       {
         question: "What does 'A dark horse' refer to?",
         options: [
-          "A person with evil intentions",
-          "An unexpected winner or a competitor whose abilities were previously unknown",
-          "A disgrace to the family",
-          "A loyal but quiet friend"
+          "A dangerous person with hidden evil intentions",
+          "An unexpected winner with unknown abilities",
+          "A constant disgrace to the entire family",
+          "A loyal friend who always remains quiet"
         ],
         answer: 1,
         explanation: "A 'dark horse' is a surprise candidate/competitor who wins unexpectedly; 'black sheep' means a disgrace to the family."
@@ -75,10 +75,10 @@ module.exports = {
       {
         question: "His argument simply does not 'hold water'. Here 'hold water' means:",
         options: [
-          "Contain emotional appeal",
-          "Seem valid, logical, or convincing",
+          "Contain deep emotional appeal",
+          "Seem valid or convincing",
           "Last for a long time",
-          "Provide financial benefit"
+          "Provide steady financial benefit"
         ],
         answer: 1,
         explanation: "If an argument or theory 'holds water', it stands up to scrutiny and is logically sound."
@@ -86,10 +86,10 @@ module.exports = {
       {
         question: "The senator's 'maiden speech' was praised by all. 'Maiden speech' means:",
         options: [
-          "A speech about women's rights",
-          "The first public speech made by a person",
-          "A farewell address",
-          "An unprepared, impromptu speech"
+          "A formal speech about women's rights",
+          "The first public speech by someone",
+          "A sentimental farewell address to colleagues",
+          "An unprepared, impromptu speech in parliament"
         ],
         answer: 1,
         explanation: "'Maiden speech' means someone's very first speech (especially in parliament); 'swan song' is the final work."
@@ -97,10 +97,10 @@ module.exports = {
       {
         question: "What does 'To read between the lines' mean?",
         options: [
-          "To read very slowly",
+          "To read every single word slowly",
           "To understand the hidden or implied meaning",
-          "To skip unimportant paragraphs",
-          "To proofread carefully"
+          "To skip the unimportant middle paragraphs",
+          "To proofread the entire text carefully"
         ],
         answer: 1,
         explanation: "'Reading between the lines' means grasping what is meant even though it is not explicitly stated."
@@ -109,9 +109,9 @@ module.exports = {
         question: "The room was 'at sixes and sevens' after the burglary. This means:",
         options: [
           "In complete disorder and confusion",
-          "Locked from both sides",
-          "Divided into two equal parts",
-          "Quiet and peaceful"
+          "Tightly locked from both sides",
+          "Neatly divided into two parts",
+          "Surprisingly quiet and totally peaceful"
         ],
         answer: 0,
         explanation: "'At sixes and sevens' means in a state of total confusion or disarray."
@@ -120,7 +120,7 @@ module.exports = {
         question: "'Once in a blue moon' means:",
         options: [
           "Every full moon night",
-          "Very rarely",
+          "Very rarely indeed",
           "Regularly every month",
           "Never in a lifetime"
         ],
@@ -130,10 +130,10 @@ module.exports = {
       {
         question: "What does 'To burn the midnight oil' mean?",
         options: [
-          "To waste valuable resources",
-          "To work or study late into the night",
-          "To cause an accidental fire",
-          "To feel exhausted early"
+          "To waste valuable household resources",
+          "To work or study late at night",
+          "To cause an accidental kitchen fire",
+          "To feel completely exhausted very early"
         ],
         answer: 1,
         explanation: "It means staying up late at night to study or work hard."
@@ -141,10 +141,10 @@ module.exports = {
       {
         question: "What is the meaning of 'To beat about the bush'?",
         options: [
-          "To search thoroughly in a forest",
-          "To avoid getting to the main point",
-          "To punish someone harshly",
-          "To speak bluntly and rudely"
+          "To search thoroughly inside a forest",
+          "To avoid reaching the main point",
+          "To punish someone very harshly indeed",
+          "To speak quite bluntly and rudely"
         ],
         answer: 1,
         explanation: "'Beat about the bush' means talking around a topic instead of coming directly to the point."
@@ -163,10 +163,10 @@ module.exports = {
       {
         question: "What does 'Bolt from the blue' mean?",
         options: [
-          "A sudden thunderstorm",
+          "A sudden summer thunderstorm with lightning",
           "A completely unexpected and shocking event",
-          "A ray of hope in darkness",
-          "A fast runner"
+          "A bright ray of hope in darkness",
+          "A remarkably fast marathon runner"
         ],
         answer: 1,
         explanation: "Like lightning from a clear blue sky, 'a bolt from the blue' is a total surprise or shock."
@@ -174,10 +174,10 @@ module.exports = {
       {
         question: "Choose the correct meaning of 'Kith and kin':",
         options: [
-          "Friends and enemies",
-          "Blood relatives and close acquaintances",
-          "Ordinary citizens",
-          "Rich and poor"
+          "Close friends and bitter enemies",
+          "Blood relatives and close kin",
+          "Ordinary citizens of the country",
+          "Both rich and poor people"
         ],
         answer: 1,
         explanation: "'Kith and kin' refers to one's friends and relatives (family connections)."
@@ -266,7 +266,12 @@ module.exports = {
       },
       {
         question: "'The book comprises _____ ten chapters.' (Identify the correct option):",
-        options: ["of", "with", "no preposition needed", "in"],
+        options: [
+          "of (preposition)",
+          "with (preposition)",
+          "no preposition",
+          "in (preposition)"
+        ],
         answer: 2,
         explanation: "In active voice, 'comprise' means 'consist of' and takes NO preposition ('comprises ten chapters')."
       },
@@ -515,10 +520,10 @@ module.exports = {
       {
         question: "Which sentence contains Personification?",
         options: [
-          "Life is a walking shadow.",
-          "She is as busy as a bee.",
+          "Life is merely a walking dark shadow.",
+          "She is as busy as a honeybee.",
           "The angry storm swallowed the tiny boat.",
-          "He has a heart of stone."
+          "He surely has a cold heart of stone."
         ],
         answer: 2,
         explanation: "Attributing human emotion ('angry') and action ('swallowed') to a storm is Personification."
@@ -532,9 +537,9 @@ module.exports = {
       {
         question: "What is 'Onomatopoeia'?",
         options: [
-          "Comparing two unlike things",
-          "Words that imitate natural sounds (e.g., buzz, hiss, bang)",
-          "Referring to a mythological figure",
+          "Comparing two totally unlike things directly",
+          "Words that imitate natural everyday sounds",
+          "Referring to a famous mythological figure",
           "Saying the opposite of what is meant"
         ],
         answer: 1,
@@ -561,10 +566,10 @@ module.exports = {
       {
         question: "What distinguishes a Simile from a Metaphor?",
         options: [
-          "Simile is used only in prose.",
-          "Simile explicitly uses comparison words like 'like' or 'as', whereas Metaphor implies the comparison directly.",
-          "Metaphor is always longer than Simile.",
-          "Simile compares identical things."
+          "Simile is used in prose, whereas Metaphor is used in poetry.",
+          "Simile uses 'like' or 'as', whereas Metaphor compares things directly.",
+          "Metaphor is always longer than Simile in modern English prose.",
+          "Simile compares identical things, whereas Metaphor compares unrelated nouns."
         ],
         answer: 1,
         explanation: "Simile uses 'like/as' ('brave as a lion'), while Metaphor states one thing IS another ('he is a lion')."
@@ -572,10 +577,10 @@ module.exports = {
       {
         question: "Identify the Pun (play on words) in the following:",
         options: [
-          "The stars danced in the night sky.",
+          "The bright stars danced in the night sky.",
           "A boiled egg every morning is hard to beat.",
-          "He is as tall as a giraffe.",
-          "The White House issued a statement."
+          "He is nearly as tall as a young giraffe.",
+          "The White House issued an urgent press statement."
         ],
         answer: 1,
         explanation: "'Hard to beat' plays on two meanings: physically beating an egg and 'difficult to surpass'."
@@ -629,10 +634,10 @@ module.exports = {
       {
         question: "In 'You may go wherever you like', the clause 'wherever you like' is a/an:",
         options: [
-          "Noun Clause",
-          "Adjective Clause",
+          "Noun Clause as Object",
+          "Adjective Clause of Place",
           "Adverbial Clause of Place",
-          "Independent Clause"
+          "Independent Main Clause"
         ],
         answer: 2,
         explanation: "It modifies the verb 'go' by telling WHERE you may go, making it an Adverbial Clause of Place."
@@ -654,7 +659,7 @@ module.exports = {
           "He told me that he would come.",
           "That he is honest is known to all.",
           "This is the house that Jack built.",
-          "Wait here until I return."
+          "Wait right here until I return home."
         ],
         answer: 1,
         explanation: "'That he is honest' acts as the subject of the verb 'is known' (replaceable by 'It')."
@@ -673,10 +678,10 @@ module.exports = {
       {
         question: "In 'Though he is poor, he is honest', 'Though he is poor' is a/an:",
         options: [
-          "Noun Clause",
-          "Adjective Clause",
+          "Noun Clause as Subject",
+          "Adjective Clause of Quality",
           "Adverbial Clause of Concession",
-          "Main Clause"
+          "Independent Main Clause"
         ],
         answer: 2,
         explanation: "Clauses introduced by 'though / although / even though' express contrast/concession and are Adverbial Clauses."
@@ -695,10 +700,10 @@ module.exports = {
       {
         question: "In 'The news that he died shocked us', 'that he died' is a/an:",
         options: [
-          "Adjective Clause",
+          "Adjective Clause modifying the noun 'news'",
           "Noun Clause in Apposition to 'news'",
-          "Adverbial Clause",
-          "Coordinate Clause"
+          "Adverbial Clause of Reason for 'news'",
+          "Coordinate Clause joined by 'that' here"
         ],
         answer: 1,
         explanation: "'That he died' explains what 'the news' is (it is not a relative pronoun 'which' replacing 'news'), so it is a Noun Clause in Apposition."
@@ -706,10 +711,10 @@ module.exports = {
       {
         question: "Choose the sentence with proper parallel structure:",
         options: [
-          "It is better to give than receiving.",
+          "It is always better to give than receiving.",
           "It is better to give than to receive.",
-          "Giving is better than to receive.",
-          "To give is better than receiving."
+          "Giving freely is much better than to receive.",
+          "To give freely is better than receiving."
         ],
         answer: 1,
         explanation: "Both sides of 'than' must match: infinitive ('to give') compared with infinitive ('to receive')."
@@ -717,10 +722,10 @@ module.exports = {
       {
         question: "'Strike while the iron is hot.' Here 'while the iron is hot' is a/an:",
         options: [
-          "Noun Clause",
-          "Adjective Clause",
+          "Noun Clause as Object",
+          "Adjective Clause of Time",
           "Adverbial Clause of Time",
-          "Principal Clause"
+          "Independent Principal Clause"
         ],
         answer: 2,
         explanation: "It tells WHEN to strike, modifying the verb 'strike', so it is an Adverbial Clause of Time."
@@ -728,10 +733,10 @@ module.exports = {
       {
         question: "Identify the Adjective Clause:",
         options: [
-          "Tell me why you are crying.",
+          "Tell me clearly why you are crying today.",
           "I do not know the reason why he left.",
-          "He left because he was angry.",
-          "Do whatever you want."
+          "He left early because he was very angry.",
+          "Do whatever you want to do right now."
         ],
         answer: 1,
         explanation: "'Why he left' modifies the noun 'the reason', making it an Adjective Clause."
@@ -741,8 +746,8 @@ module.exports = {
         options: [
           "Pay attention to what the teacher says.",
           "The boy who sits here is my friend.",
-          "She cried when she heard the news.",
-          "What you say is true."
+          "She cried loudly when she heard the news.",
+          "What you say about him is completely true."
         ],
         answer: 0,
         explanation: "'What the teacher says' follows the preposition 'to' as its object."
@@ -761,10 +766,10 @@ module.exports = {
       {
         question: "In 'He walked so fast that I could not overtake him', 'that I could not overtake him' is a/an:",
         options: [
-          "Noun Clause",
-          "Adjective Clause",
+          "Noun Clause as Object",
+          "Adjective Clause of Manner",
           "Adverbial Clause of Result",
-          "Coordinate Clause"
+          "Independent Coordinate Clause"
         ],
         answer: 2,
         explanation: "'So...that' introduces an Adverbial Clause of Result modifying 'so fast'."
@@ -841,10 +846,10 @@ module.exports = {
       {
         question: "What is 'Bibliophile'?",
         options: [
-          "A person who fears books",
+          "A person who deeply fears printed books",
           "A great lover and collector of books",
-          "A person who writes biographies",
-          "A list of books"
+          "A person who writes famous personal biographies",
+          "A carefully arranged list of rare books"
         ],
         answer: 1,
         explanation: "'Biblio' (book) + 'phile' (lover) = a lover of books."
@@ -870,10 +875,10 @@ module.exports = {
       {
         question: "What does 'Claustrophobia' mean?",
         options: [
-          "Fear of heights",
-          "Fear of foreigners",
+          "Fear of high open mountain places",
+          "Fear of unknown foreign strangers",
           "Fear of enclosed or small spaces",
-          "Fear of water"
+          "Fear of deep open water bodies"
         ],
         answer: 2,
         explanation: "'Claustrophobia' is the irrational fear of confined/enclosed spaces."
@@ -898,7 +903,7 @@ module.exports = {
       },
       {
         question: "A speech delivered without any previous preparation is called:",
-        options: ["Verbatim", "Extempore / Impromptu", "Soliloquy", "Epilogue"],
+        options: ["Verbatim", "Extempore", "Soliloquy", "Epilogue"],
         answer: 1,
         explanation: "'Extempore' (or 'Impromptu') means spoken or done without prior preparation."
       }
@@ -924,9 +929,9 @@ module.exports = {
         question: "When answering a 'Best Title' or 'Main Idea' question in Reading Comprehension, which option should you eliminate?",
         options: [
           "An option summarizing the central theme of all paragraphs",
-          "An option focusing only on a minor example from one paragraph",
-          "An option matching the topic sentence",
-          "An option reflecting the author's primary purpose"
+          "An option focusing only on a minor paragraph example",
+          "An option closely matching the main topic sentence",
+          "An option clearly reflecting the author's primary purpose"
         ],
         answer: 1,
         explanation: "A good title/main idea must cover the whole passage, not just a minor detail or single example."
@@ -963,10 +968,10 @@ module.exports = {
       {
         question: "Read: 'The policy was initially hailed as a panacea, though critics soon exposed its fatal flaws.' What does 'panacea' most likely mean from context?",
         options: [
-          "A total failure",
+          "A complete and sudden failure",
           "A cure-all or universal solution",
-          "A temporary delay",
-          "A financial burden"
+          "A brief and temporary delay",
+          "A heavy long-term financial burden"
         ],
         answer: 1,
         explanation: "Contrasted with 'fatal flaws', 'panacea' means a remedy for all problems/difficulties."
@@ -974,10 +979,10 @@ module.exports = {
       {
         question: "In an Inference question, what makes an answer choice INCORRECT?",
         options: [
-          "It is logically implied by the text.",
-          "It relies on outside assumptions not supported by the passage.",
-          "It paraphrases the author's argument.",
-          "It avoids extreme absolutes."
+          "It is logically implied by the given text.",
+          "It relies on unsupported outside assumptions.",
+          "It accurately paraphrases the author's main argument.",
+          "It carefully avoids extreme absolute claims."
         ],
         answer: 1,
         explanation: "Inferences must be strictly supported by evidence in the passage, never outside knowledge."
@@ -1009,9 +1014,9 @@ module.exports = {
         question: "Read: 'Unlike her verbose brother, Maya is known for her laconic remarks.' What does 'laconic' mean?",
         options: [
           "Using very few words; concise",
-          "Speaking loudly",
-          "Being overly emotional",
-          "Repeating the same point"
+          "Speaking very loudly and clearly",
+          "Being overly emotional and dramatic",
+          "Repeating the same point often"
         ],
         answer: 0,
         explanation: "'Unlike her verbose (wordy) brother' gives a direct contrast clue: 'laconic' means brief and concise."
@@ -1019,10 +1024,10 @@ module.exports = {
       {
         question: "Which option is usually a trap in Reading Comprehension multiple-choice questions?",
         options: [
-          "Moderate statements using 'often' or 'may'",
-          "Statements using extreme absolutes like 'always' or 'never' not found in the text",
-          "Paraphrased ideas from the text",
-          "Logical conclusions from data"
+          "Moderate statements using qualifiers like 'often' or 'may'",
+          "Extreme absolute statements like 'always' or 'never'",
+          "Paraphrased ideas taken directly from the passage",
+          "Logical conclusions drawn from the given data"
         ],
         answer: 1,
         explanation: "Extreme qualifiers ('always', 'never', 'all') are classic distractors unless explicitly stated in the passage."
@@ -1036,10 +1041,10 @@ module.exports = {
       {
         question: "What does 'Pragmatic' mean in a passage describing a leader's approach?",
         options: [
-          "Dreamy and impractical",
-          "Practical and focused on realistic results",
-          "Stubborn and rigid",
-          "Careless and impulsive"
+          "Overly dreamy and quite impractical",
+          "Practical and focused on results",
+          "Extremely stubborn and very rigid",
+          "Quite careless and overly impulsive"
         ],
         answer: 1,
         explanation: "'Pragmatic' means dealing with things sensibly and realistically."
@@ -1136,10 +1141,10 @@ module.exports = {
       {
         question: "What does 'Parsimonious' mean?",
         options: [
-          "Extremely generous",
-          "Unwilling to spend money; stingy",
-          "Talkative",
-          "Brave"
+          "Extremely generous with money",
+          "Unwilling to spend money",
+          "Excessively talkative in company",
+          "Remarkably brave in danger"
         ],
         answer: 1,
         explanation: "'Parsimonious' means excessively frugal or stingy."
@@ -1165,10 +1170,10 @@ module.exports = {
       {
         question: "What does 'Eulogy' mean?",
         options: [
-          "A harsh criticism",
-          "A speech or piece of writing praising someone highly (especially after death)",
-          "A tragic poem",
-          "A scientific theory"
+          "A harsh public criticism of someone",
+          "A speech praising someone after death",
+          "A short tragic poem about loss",
+          "A newly proposed scientific research theory"
         ],
         answer: 1,
         explanation: "'Eu-' (good) + '-logy' (speech) = a speech of high praise."
@@ -1194,10 +1199,10 @@ module.exports = {
       {
         question: "Choose the grammatically correct comparison:",
         options: [
-          "The population of Dhaka is larger than Chattogram.",
+          "The population of Dhaka is much larger than Chattogram.",
           "The population of Dhaka is larger than that of Chattogram.",
           "The population of Dhaka is more larger than Chattogram.",
-          "The population of Dhaka is largest than Chattogram."
+          "The population of Dhaka is the largest than Chattogram."
         ],
         answer: 1,
         explanation: "We must compare 'population' with 'population' ('that of Chattogram'), not with the city 'Chattogram' itself."
@@ -1233,10 +1238,10 @@ module.exports = {
       {
         question: "Which sentence is INCORRECT because of an absolute adjective?",
         options: [
-          "This painting is unique.",
-          "Her answer was completely wrong.",
-          "This is the most unique design I have ever seen.",
-          "The circle is perfectly round."
+          "This old oil painting is truly unique.",
+          "Her final written answer was completely wrong.",
+          "This is the most unique design around.",
+          "The drawn circle is quite perfectly round."
         ],
         answer: 2,
         explanation: "'Unique' is an absolute adjective (one of a kind) and cannot take 'more' or 'most'."
@@ -1410,10 +1415,10 @@ module.exports = {
       {
         question: "Transform into Complex: 'Work hard to succeed in life.'",
         options: [
-          "Work hard and succeed in life.",
+          "Work hard and you will succeed in life.",
           "Work hard so that you may succeed in life.",
-          "By working hard, you will succeed in life.",
-          "Working hard leads to success."
+          "By working hard, you will soon succeed in life.",
+          "Working hard always leads to great success in life."
         ],
         answer: 1,
         explanation: "Infinitive of purpose ('to succeed') becomes 'so that + subject + may/can + V1' in a Complex sentence."
@@ -1428,8 +1433,8 @@ module.exports = {
         question: "Identify the Simple sentence:",
         options: [
           "He confessed that he was guilty.",
-          "He confessed his guilt.",
-          "He was guilty, and he confessed it.",
+          "He confessed his own guilt.",
+          "He was guilty, and he confessed.",
           "Since he was guilty, he confessed."
         ],
         answer: 1,
@@ -1446,8 +1451,8 @@ module.exports = {
         options: [
           "Not only he plays cricket, but also football.",
           "He plays not only cricket but also football.",
-          "He not only plays cricket, but also he plays football.",
-          "Both A and C"
+          "He not only plays cricket, but also he plays.",
+          "He plays not only cricket, as well as football."
         ],
         answer: 1,
         explanation: "Placing 'not only' right before 'cricket' keeps it parallel with 'but also football'."

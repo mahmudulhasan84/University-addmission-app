@@ -20,10 +20,10 @@ module.exports = {
       {
         question: "Which of the following sentences is grammatically correct?",
         options: [
-          "He gave me many valuable advices about the exam.",
-          "The sceneries of Cox's Bazar are breathtaking.",
+          "He gave me many valuable advices about the admission exam.",
+          "The sceneries of Cox's Bazar are truly breathtaking today.",
           "She bought two loaves of bread and a piece of furniture.",
-          "All the luggages were checked at the airport."
+          "All the luggages were carefully checked at the Dhaka airport."
         ],
         answer: 2,
         explanation: "'Advice', 'scenery', and 'luggage' are uncountable nouns and cannot take plural '-s' or 'many'. Counting requires unit nouns like 'two loaves of bread' and 'a piece of furniture'."
@@ -33,8 +33,8 @@ module.exports = {
         options: [
           "There is few hope of his recovery because he is in a coma.",
           "There is little hope of his recovery because he is in a coma.",
-          "We have a few milk left in the fridge.",
-          "There are less students in the class today than yesterday."
+          "We have a few milk left in the fridge for making hot tea.",
+          "There are less students in the class today than there were yesterday."
         ],
         answer: 1,
         explanation: "'Hope' is uncountable here, so 'little' (meaning almost none) is correct. 'Students' is countable, so it requires 'fewer', not 'less'."
@@ -53,10 +53,10 @@ module.exports = {
       {
         question: "Identify the correct sentence:",
         options: [
-          "I need three dozens eggs for the cake.",
-          "Dozens of people was injured in the accident.",
+          "I need three dozens eggs for baking the big cake.",
+          "Dozens of people was injured in the sudden road accident.",
           "He bought five dozen pencils and hundreds of notebooks.",
-          "Two hundreds students attended the seminar."
+          "Two hundreds students attended the afternoon academic seminar."
         ],
         answer: 2,
         explanation: "Numerical nouns (dozen, hundred, thousand) do not take '-s' after a specific number ('five dozen'), but take '-s' before 'of' ('hundreds of notebooks')."
@@ -64,10 +64,10 @@ module.exports = {
       {
         question: "In which sentence is 'work' used as a countable noun meaning 'literary or artistic creation'?",
         options: [
-          "I have a lot of work to finish tonight.",
-          "She is looking for work in Dhaka.",
+          "I have a lot of work to finish tonight before sleeping.",
+          "She is currently looking for a good work in Dhaka city.",
           "The complete works of Rabindranath Tagore are in the library.",
-          "Hard work always pays off."
+          "Hard work always pays off in every stage of human life."
         ],
         answer: 2,
         explanation: "'Work' meaning labor/job is uncountable, but 'works' in plural refers to literary/artistic creations or a factory."
@@ -109,10 +109,10 @@ module.exports = {
       {
         question: "Which sentence uses 'a number of' and 'the number of' correctly?",
         options: [
-          "A number of students was absent today.",
-          "The number of applicants have increased this year.",
+          "A number of students was absent from the morning English class today.",
+          "The number of applicants have increased sharply in this academic year.",
           "A number of students were absent, and the number of dropouts is rising.",
-          "The number of cars are causing traffic jam."
+          "The number of private cars are causing severe traffic jam in Dhaka."
         ],
         answer: 2,
         explanation: "'A number of + plural noun' takes a plural verb ('were'), whereas 'The number of + plural noun' takes a singular verb ('is')."
@@ -126,10 +126,10 @@ module.exports = {
       {
         question: "Which of the following is an example of a Material Noun used as a Common Noun?",
         options: [
-          "Gold is a precious metal.",
-          "The ring is made of gold.",
-          "He threw a stone at the dog.",
-          "Water has no color."
+          "Gold is a very precious yellow metal.",
+          "The wedding ring is made of pure gold.",
+          "He threw a stone at the stray dog.",
+          "Pure water has neither color nor taste."
         ],
         answer: 2,
         explanation: "'Stone' as a substance is material, but 'a stone' (an individual countable object) functions as a common noun."
@@ -137,10 +137,10 @@ module.exports = {
       {
         question: "Choose the correct sentence:",
         options: [
-          "He gave me an information.",
-          "She has much friends in London.",
+          "He gave me an important information yesterday.",
+          "She has much close friends living in London.",
           "There is little water left in the bottle.",
-          "I have fewer money than you."
+          "I have fewer money in my pocket than you."
         ],
         answer: 2,
         explanation: "'Water' is uncountable so 'little' is correct; 'information' cannot take 'an', 'friends' requires 'many', and 'money' requires 'less'."
@@ -270,10 +270,10 @@ module.exports = {
       {
         question: "Identify the sentence with a Reciprocal Pronoun:",
         options: [
-          "He hurt himself while playing.",
+          "He accidentally hurt himself while playing football outside.",
           "The two brothers helped each other during the crisis.",
-          "This is the book that I bought.",
-          "Somebody knocked at the door."
+          "This is the exact book that I bought from Nilkhet.",
+          "Somebody knocked loudly at the front door last night."
         ],
         answer: 1,
         explanation: "'Each other' (for two) and 'one another' (for more than two) are reciprocal pronouns."
@@ -328,10 +328,10 @@ module.exports = {
       {
         question: "Choose the correct sentence with linking verbs (smell, taste, feel):",
         options: [
-          "The flowers smell sweetly in the garden.",
-          "She felt badly about missing the concert.",
-          "The mangoes taste sourly.",
-          "The food smells delicious and tastes good."
+          "The flowers smell sweetly in the morning garden.",
+          "She felt badly about missing the evening concert.",
+          "The ripe mangoes taste sourly after the heavy rain.",
+          "The food smells delicious and tastes very good."
         ],
         answer: 3,
         explanation: "'Smell', 'taste', and 'feel' are linking verbs here, so they must be followed by adjectives ('delicious', 'good'), not adverbs."
@@ -356,10 +356,10 @@ module.exports = {
       {
         question: "What is the difference between 'a sleeping child' and 'a sleeping car'?",
         options: [
-          "Both are present participles.",
-          "Both are gerunds.",
-          "'Sleeping child' uses a participle (child who is sleeping), while 'sleeping car' uses a gerund (car for sleeping).",
-          "'Sleeping car' uses a participle, while 'sleeping child' uses a gerund."
+          "'Sleeping child' uses a gerund, and 'sleeping car' uses a gerund too.",
+          "'Sleeping child' uses a participle, and 'sleeping car' uses a participle too.",
+          "'Sleeping child' uses a participle, while 'sleeping car' uses a gerund.",
+          "'Sleeping child' uses a gerund, while 'sleeping car' uses a participle."
         ],
         answer: 2,
         explanation: "A child who is sleeping = Present Participle; a car meant for sleeping = Gerund."
@@ -467,8 +467,8 @@ module.exports = {
       {
         question: "'By next December, she _____ at this university for ten years.'",
         options: [
-          "will teach",
-          "is teaching",
+          "will have taught",
+          "would be teaching",
           "will have been teaching",
           "has been teaching"
         ],
@@ -1125,10 +1125,10 @@ module.exports = {
       {
         question: "Fix the dangling modifier: 'Being very tired, _____.'",
         options: [
-          "the bed looked inviting to me",
-          "my eyes started closing",
+          "the soft bed looked inviting to me",
+          "my tired eyes started closing slowly",
           "I decided to go to bed early",
-          "sleep came quickly"
+          "a deep sleep came very quickly"
         ],
         answer: 2,
         explanation: "The person who was 'being very tired' is 'I', so 'I' must be the subject of the main clause."
@@ -1180,10 +1180,10 @@ module.exports = {
       {
         question: "Identify the sentence with a Misplaced Modifier:",
         options: [
-          "She wore a red dress to the party.",
-          "The boy almost ate the entire pizza.",
-          "He carefully read the instructions.",
-          "They found a wallet on the bus."
+          "She wore a bright red dress to the party.",
+          "The hungry boy almost ate the entire large pizza.",
+          "He carefully read all the printed exam instructions.",
+          "They found a lost leather wallet on the bus."
         ],
         answer: 1,
         explanation: "'Almost ate' means he didn't actually eat it! It should be 'The boy ate almost the entire pizza.'"
@@ -1286,10 +1286,10 @@ module.exports = {
       {
         question: "Change into indirect speech: He said to me, 'Let us go for a walk.'",
         options: [
-          "He told me that we should go for a walk.",
+          "He told me that we should go for a long walk.",
           "He proposed to me that we should go for a walk.",
-          "He requested me to go for a walk.",
-          "He ordered me that we might go for a walk."
+          "He requested me politely to go for a morning walk.",
+          "He ordered me that we might go for an evening walk."
         ],
         answer: 1,
         explanation: "'Let us' expressing a suggestion/proposal uses 'proposed/suggested to + object + that + we/they should + V1'."
@@ -1342,9 +1342,9 @@ module.exports = {
         question: "Identify the correct passive form of 'Honey tastes sweet':",
         options: [
           "Honey is sweet when it is tasted.",
-          "Honey is tasted sweet by us.",
-          "Sweet is tasted by honey.",
-          "Honey was sweet when tasted."
+          "Honey is tasted very sweet by us.",
+          "Sweet is tasted by pure natural honey.",
+          "Honey was sweet when it was tasted."
         ],
         answer: 0,
         explanation: "Quasi-passive verbs with a complement ('tastes sweet') change to 'Subject + is + adjective + when it is + V3'."
@@ -1353,9 +1353,9 @@ module.exports = {
         question: "Change into indirect speech: He said, 'What a pity!'",
         options: [
           "He exclaimed with sorrow that it was a great pity.",
-          "He said that what a pity it was.",
-          "He exclaimed that it is a great pity.",
-          "He asked what a pity it was."
+          "He said to us that what a pity it was indeed.",
+          "He exclaimed in surprise that it is a great pity.",
+          "He asked everyone what a terrible pity it was."
         ],
         answer: 0,
         explanation: "Exclamatory 'What a pity!' becomes 'exclaimed with sorrow that it was a great pity'."
